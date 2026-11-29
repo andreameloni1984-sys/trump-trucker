@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-29T19:02:12.315373+00:00",
+  "updated_at": "2026-11-29T21:21:08.727054+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1102,6 +1102,30 @@
     "OGE": "2f116fd2ea65816c3b0adaba"
   },
   "intelligence_history": {
+    "c61816f7a7bf3eebadab36ef": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43774",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117701811795631185",
+      "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!! The fear now is that the result of t",
+      "published": "Sun, 29 Nov 2026 21:18:38 +0000",
+      "domains": [
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!! The fear now is that the result of t RT @ Schoenlaw Iranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!! The fear now is that the result of the midterms sends us back to a place of weakness, rather than supporting continued pressure on the terrorist Iranian regime!!! @ realDonaldTrump Reposted Schoenlaw Iranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!! The fear now is that the result of the midterms sends us back to a place of weakness, rather than supporting continued pressure on the terrorist Iranian regime!!! @ realDonaldTrump",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-11-29T21:21:08.041973+00:00",
+      "event_id": "c61816f7a7bf3eebadab36ef",
+      "action_reaction": {
+        "event_id": "c61816f7a7bf3eebadab36ef",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "bd98721320d20101cea6881b": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8116,29 +8140,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "c23b64efb2b62d049e10e50e": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43349",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552725478988203",
-      "title": "Senator Roger Marshall is one of the Best Senators in the United States of America. He loves Kansas more than anyone, with the possible exception of me! Roger is all that stands between the people of Kansas and Communists controlling the United States Senate. His opponent, Adam Hamilton, is a Radica",
-      "published": "Tue, 03 Nov 2026 13:24:01 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Senator Roger Marshall is one of the Best Senators in the United States of America. He loves Kansas more than anyone, with the possible exception of me! Roger is all that stands between the people of Kansas and Communists controlling the United States Senate. His opponent, Adam Hamilton, is a Radica Senator Roger Marshall is one of the Best Senators in the United States of America. He loves Kansas more than anyone, with the possible exception of me! Roger is all that stands between the people of Kansas and Communists controlling the United States Senate. His opponent, Adam Hamilton, is a Radical Left Phony who is pretending to be a moderate because he does not have the courage to tell Kansas the truth about who he really is. Hamilton opposed my Travel Ban to keep Terrorists and Extremists out of our Country, supports flooding Kansas with unvetted refugees from the most dangerous places on earth, and wants to take away your guns — He has an “F” rating from the N.R.A. He also didn't report, as he should have, the now famous child molester. Adam Hamilton is a Radical Left LUNATIC Dumocrat, whose Values are not those of the People of Kansas! On the other hand, unlike Adam Hamilton, Roger is endorsed by the N.R.A. and the Kansas Farm Bureau. He will vote for Low Taxes, Less Regulations, a thriving Kansas Oil and Gas Industry, and NO Illegal Immigration! Working together with my Administration, Roger helped bring a 270 MILLION DOLLAR investment from Bombardier, creating THOUSANDS o",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.115715+00:00",
-      "event_id": "c23b64efb2b62d049e10e50e",
-      "action_reaction": {
-        "event_id": "c23b64efb2b62d049e10e50e",
-        "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13248,7 +13249,8 @@
     "686016a0b179d06f0b81b2e2": "2026-11-26T15:51:08.620228+00:00",
     "994b5e21dcb6cc508eecdb78": "2026-11-27T10:27:09.097232+00:00",
     "dcff24261a2ca22ff79ddb01": "2026-11-28T19:13:40.344159+00:00",
-    "2b747564f4ee7e5962784601": "2026-11-28T19:13:40.344415+00:00"
+    "2b747564f4ee7e5962784601": "2026-11-28T19:13:40.344415+00:00",
+    "c61816f7a7bf3eebadab36ef": "2026-11-29T21:21:08.041961+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18311,9 +18313,24 @@
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
   "analyst_outbox": [],
   "analyst_brief_date": "2026-11-29",
-  "analyst_predictions": {},
+  "analyst_predictions": {
+    "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
+      "instrument": "NASDAQ100",
+      "bias": "SHORT_BIAS",
+      "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are ",
+      "first_seen": "2026-11-29T21:21:08.055598+00:00",
+      "entry": 26765.0
+    },
+    "https://www.trumpstruth.org/statuses/43774|GOLD": {
+      "instrument": "GOLD",
+      "bias": "LONG_BIAS",
+      "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are ",
+      "first_seen": "2026-11-29T21:21:08.055598+00:00",
+      "entry": 3668.5
+    }
+  },
   "analyst_counts": {
-    "Trump": 18,
+    "Trump": 19,
     "chiamate al mercato": 0
   },
   "analyst_report_week": "2026-W48",
@@ -18377,6 +18394,10 @@
     "https://www.trumpstruth.org/statuses/43772": {
       "at": "2026-11-29T19:02:12.307715+00:00",
       "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43774": {
+      "at": "2026-11-29T21:21:08.055598+00:00",
+      "market": true
     }
   }
 }
