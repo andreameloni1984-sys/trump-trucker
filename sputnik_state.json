@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-29T23:09:09.966660+00:00",
+  "updated_at": "2026-11-29T23:12:12.289980+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1102,6 +1102,29 @@
     "OGE": "2f116fd2ea65816c3b0adaba"
   },
   "intelligence_history": {
+    "5fa60e4dc74152d7654467a8": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43776",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117702244174982571",
+      "title": "Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed:",
+      "published": "Sun, 29 Nov 2026 23:08:36 +0000",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: https:// thehill.com/media/6231675-trum p-ny-times-lawsuit-proceeds/",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-11-29T23:12:12.264402+00:00",
+      "event_id": "5fa60e4dc74152d7654467a8",
+      "action_reaction": {
+        "event_id": "5fa60e4dc74152d7654467a8",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "9c2689eec617ea9267441fb1": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8118,29 +8141,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "68c8fbfa3434864bf5253b70": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43351",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552723229866028",
-      "title": "It is my Great Honor to endorse the Highly Respected Attorney General of Texas, Ken Paxton, an America First Patriot, and someone who has always been extremely loyal to me and our AMAZING MAGA MOVEMENT, who is running for the United States Senate, to represent a place I love and WON, BIG, three time",
-      "published": "Tue, 03 Nov 2026 13:23:27 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse the Highly Respected Attorney General of Texas, Ken Paxton, an America First Patriot, and someone who has always been extremely loyal to me and our AMAZING MAGA MOVEMENT, who is running for the United States Senate, to represent a place I love and WON, BIG, three time It is my Great Honor to endorse the Highly Respected Attorney General of Texas, Ken Paxton, an America First Patriot, and someone who has always been extremely loyal to me and our AMAZING MAGA MOVEMENT, who is running for the United States Senate, to represent a place I love and WON, BIG, three times, with 6.4 Million Votes in 2024 (The Most Votes in the History of the State, BY FAR)! I know Ken well, have seen him tested at the highest and most difficult levels, and he is a WINNER! Ken is a true MAGA Warrior who has ALWAYS delivered for Texas, and will continue to do so in the United States Senate. His opponent, James TalaFREAKO, is a Radical Left Dumocrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. James TalaFREAKO is Reckless, Radical, and Dangerous! On the other hand, as your next Senator, Ken will tirelessly fight to continue the Great Growth of our Economy, Cut Taxes and Regulations, Advance MADE IN THE U.S.A., Unleash American Energ",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.116969+00:00",
-      "event_id": "68c8fbfa3434864bf5253b70",
-      "action_reaction": {
-        "event_id": "68c8fbfa3434864bf5253b70",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13251,7 +13251,8 @@
     "994b5e21dcb6cc508eecdb78": "2026-11-27T10:27:09.097232+00:00",
     "dcff24261a2ca22ff79ddb01": "2026-11-28T19:13:40.344159+00:00",
     "2b747564f4ee7e5962784601": "2026-11-28T19:13:40.344415+00:00",
-    "c61816f7a7bf3eebadab36ef": "2026-11-29T21:21:08.041961+00:00"
+    "c61816f7a7bf3eebadab36ef": "2026-11-29T21:21:08.041961+00:00",
+    "5fa60e4dc74152d7654467a8": "2026-11-29T23:12:12.264388+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18397,8 +18398,12 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43774": {
-      "at": "2026-11-29T23:09:09.955930+00:00",
+      "at": "2026-11-29T23:12:12.277147+00:00",
       "market": true
+    },
+    "https://www.trumpstruth.org/statuses/43776": {
+      "at": "2026-11-29T23:12:12.277147+00:00",
+      "market": false
     }
   }
 }
