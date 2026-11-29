@@ -803,6 +803,22 @@
       "title": "Renters are now a national political constituency that can influence elections",
       "url": "https://www.marketwatch.com/story/renters-are-now-a-national-political-constituency-that-can-influence-elections-8f028445"
     },
+    "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871": {
+      "acquired": "2026-11-29T12:32:19.848734+00:00",
+      "acquisition_seconds": 379.848734,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-11-29T12:26:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871"
+    },
     "https://www.marketwatch.com/story/see-how-much-more-money-the-richest-americans-are-spending-on-the-holidays-compared-to-everyone-else-f0ff3f4b": {
       "acquired": "2026-11-27T14:32:20.102566+00:00",
       "acquisition_seconds": 560.102566,
@@ -866,22 +882,6 @@
       "status": "SCARTARE",
       "title": "These tech stocks may let you play defense without giving up on AI",
       "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d"
-    },
-    "https://www.marketwatch.com/story/trump-is-open-to-capping-credit-card-interest-rates-but-holiday-shoppers-shouldnt-bank-on-it-yet-34260705": {
-      "acquired": "2026-11-27T12:47:20.600430+00:00",
-      "acquisition_seconds": 1100.60043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-27T12:29:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "A 10% cap on credit-card interest rates? Holiday shoppers shouldn’t bank on it.",
-      "url": "https://www.marketwatch.com/story/trump-is-open-to-capping-credit-card-interest-rates-but-holiday-shoppers-shouldnt-bank-on-it-yet-34260705"
     },
     "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e": {
       "acquired": "2026-11-27T15:16:26.653559+00:00",
@@ -1122,22 +1122,6 @@
       "status": "SCARTARE",
       "title": "First Citizens Bank Enters into Whole Bank Purchase of United Fidelity Bank, fsb",
       "url": "https://www.prnewswire.com/news-releases/first-citizens-bank-enters-into-whole-bank-purchase-of-united-fidelity-bank-fsb-302951956.html"
-    },
-    "https://www.prnewswire.com/news-releases/jones-soda-co-announces-proposed-voluntary-delisting-from-the-canadian-securities-exchange-302951454.html": {
-      "acquired": "2026-11-27T12:32:25.406329+00:00",
-      "acquisition_seconds": 145.406329,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-27T12:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Jones Soda Co. Announces Proposed Voluntary Delisting from the Canadian Securities Exchange",
-      "url": "https://www.prnewswire.com/news-releases/jones-soda-co-announces-proposed-voluntary-delisting-from-the-canadian-securities-exchange-302951454.html"
     },
     "https://www.prnewswire.com/news-releases/keybank-offers-tips-to-help-consumers-spot-and-avoid-holiday-shopping-scams-302948700.html": {
       "acquired": "2026-11-27T14:02:31.271564+00:00",
