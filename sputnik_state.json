@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-29T21:21:08.727054+00:00",
+  "updated_at": "2026-11-29T21:24:08.377078+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18396,7 +18396,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43774": {
-      "at": "2026-11-29T21:21:08.055598+00:00",
+      "at": "2026-11-29T21:24:08.369027+00:00",
       "market": true
     }
   }
