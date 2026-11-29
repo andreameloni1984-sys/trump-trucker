@@ -548,8 +548,8 @@
       "url": "https://www.marketwatch.com/story/12-days-of-sardines-and-croc-charms-are-advent-calendars-getting-out-of-control-81f24548"
     },
     "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd": {
-      "acquired": "2026-11-27T16:32:25.709560+00:00",
-      "acquisition_seconds": 1945.70956,
+      "acquired": "2026-11-29T16:02:29.350614+00:00",
+      "acquisition_seconds": 1049.350614,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -557,7 +557,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-11-27T16:00:00+00:00",
+      "published": "2026-11-29T15:45:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
@@ -754,22 +754,6 @@
       "status": "SCARTARE",
       "title": "The warnings behind this week’s stock-market rally",
       "url": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c"
-    },
-    "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a": {
-      "acquired": "2026-11-27T16:02:25.999130+00:00",
-      "acquisition_seconds": 625.99913,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-27T15:52:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a"
     },
     "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d": {
       "acquired": "2026-11-28T12:32:27.084770+00:00",
