@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117687912933180934": {
-      "acquired": "2026-11-27T10:32:20.805187+00:00",
-      "acquisition_seconds": 502.954518,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-11-27T10:23:58.652000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Ir",
-      "url": "https://truthsocial.com/@realDonaldTrump/117687912933180934"
-    },
     "https://truthsocial.com/@realDonaldTrump/117688960220295521": {
       "acquired": "2026-11-27T15:47:24.116937+00:00",
       "acquisition_seconds": 3426.116937,
@@ -916,22 +899,6 @@
       "title": "Stocks look like a Black Friday bargain. Read the fine print.",
       "url": "https://www.marketwatch.com/story/stocks-look-like-a-black-friday-bargain-read-the-fine-print-b6546539"
     },
-    "https://www.marketwatch.com/story/the-ai-stock-crash-is-mostly-over-jpmorgan-says-but-a-worse-phase-could-be-coming-in-2027-fa769fbd": {
-      "acquired": "2026-11-27T10:47:21.881239+00:00",
-      "acquisition_seconds": 921.881239,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-27T10:32:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The AI stock crash is mostly over, JPMorgan says — but a worse phase could be coming in 2027",
-      "url": "https://www.marketwatch.com/story/the-ai-stock-crash-is-mostly-over-jpmorgan-says-but-a-worse-phase-could-be-coming-in-2027-fa769fbd"
-    },
     "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c": {
       "acquired": "2026-11-27T18:47:25.369465+00:00",
       "acquisition_seconds": 445.369465,
@@ -1507,22 +1474,6 @@
       "status": "SCARTARE",
       "title": "Quantum Space to Hold Financial Update Call",
       "url": "https://www.prnewswire.com/news-releases/quantum-space-to-hold-financial-update-call-302951919.html"
-    },
-    "https://www.prnewswire.com/news-releases/rapport-du-difc-sur-lavenir-de-la-finance--dubai-simpose-comme-une-reference-mondiale-en-integrant-les-cinq-piliers-de-la-competitivite-et-en-facilitant-lacces-aux-entreprises-aux-capitaux-et-aux-talents-302951684.html": {
-      "acquired": "2026-11-27T10:32:20.964320+00:00",
-      "acquisition_seconds": 200.96432,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-27T10:29:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Rapport du DIFC sur l'avenir de la finance: Dubaï s'impose comme une référence mondiale en intégrant les cinq piliers de la compétitivité et en facilitant l'accès aux entreprises, aux capitaux et aux talents",
-      "url": "https://www.prnewswire.com/news-releases/rapport-du-difc-sur-lavenir-de-la-finance--dubai-simpose-comme-une-reference-mondiale-en-integrant-les-cinq-piliers-de-la-competitivite-et-en-facilitant-lacces-aux-entreprises-aux-capitaux-et-aux-talents-302951684.html"
     },
     "https://www.prnewswire.com/news-releases/roundhill-investments-announces-etf-lineup-update-302951912.html": {
       "acquired": "2026-11-27T22:47:17.948073+00:00",
