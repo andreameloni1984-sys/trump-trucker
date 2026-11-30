@@ -1093,13 +1093,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-30T15:30:19.999861+00:00",
+  "updated_at": "2026-11-30T15:32:16.842471+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
     "TRUTH_ARCHIVE": "ba7473724f2ca3786d443c97",
-    "OGE": "2f116fd2ea65816c3b0adaba"
+    "OGE": "466e1640bde841dd3a927adb"
   },
   "intelligence_history": {
     "ba7473724f2ca3786d443c97": {
@@ -18398,11 +18398,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43774": {
-      "at": "2026-11-30T15:30:19.987523+00:00",
+      "at": "2026-11-30T15:32:16.833119+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43776": {
-      "at": "2026-11-30T15:30:19.987523+00:00",
+      "at": "2026-11-30T15:32:16.833119+00:00",
       "market": false
     }
   }
