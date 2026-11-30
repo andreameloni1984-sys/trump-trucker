@@ -458,6 +458,22 @@
       "title": "Before buying cheap tech stocks, consider this warning sign",
       "url": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03"
     },
+    "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f": {
+      "acquired": "2026-11-30T18:32:24.952823+00:00",
+      "acquisition_seconds": 504.952823,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-11-30T18:24:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Bloom Energy’s stock could more than double from here, this analyst says",
+      "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f"
+    },
     "https://www.marketwatch.com/story/chip-stocks-could-be-stuck-in-limbo-for-a-while-heres-why-f7f47bd4": {
       "acquired": "2026-11-30T16:02:22.743330+00:00",
       "acquisition_seconds": 862.74333,
@@ -1865,6 +1881,22 @@
       "status": "SCARTARE",
       "title": "L'intelligenza al tuo servizio: Phemex celebra il 7° anniversario con il lancio di AI Agent e un montepremi di 500.000 dollari",
       "url": "https://www.prnewswire.com/news-releases/lintelligenza-al-tuo-servizio-phemex-celebra-il-7-anniversario-con-il-lancio-di-ai-agent-e-un-montepremi-di-500-000-dollari-302952353.html"
+    },
+    "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html": {
+      "acquired": "2026-11-30T18:32:24.947277+00:00",
+      "acquisition_seconds": 444.947277,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T18:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Luminate Bank Acquires Sammamish Mortgage in Strategic Asset Purchase",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html"
     },
     "https://www.prnewswire.com/news-releases/made-in-chinacom-connects-uae-buyers-with-chinese-suppliers-as-sourcing-priorities-evolve-302951808.html": {
       "acquired": "2026-11-30T13:47:20.595333+00:00",
