@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-30T17:39:10.474293+00:00",
+  "updated_at": "2026-11-30T17:42:14.973397+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1102,6 +1102,29 @@
     "OGE": "2f116fd2ea65816c3b0adaba"
   },
   "intelligence_history": {
+    "e99dd4c7215fabf0fb9a4406": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+      "primary_url": "",
+      "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
+      "published": "Mon, 30 Nov 2026 17:34:19 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House First Lady Melania Trump welcomed children adopted from foster care and military children to the White House today. “Fostering the Future provides America’s foster children a pathway from education to financial independence. This semester, my nationwide network of 26 universities has 100 Fostering the Future academic scholars in attendance. Hopefully, the young children visiting the […] The post First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-11-30T17:42:14.876046+00:00",
+      "event_id": "e99dd4c7215fabf0fb9a4406",
+      "action_reaction": {
+        "event_id": "e99dd4c7215fabf0fb9a4406",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "ba7473724f2ca3786d443c97": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8118,29 +8141,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "de60311a0a4bc4840a6ffeb1": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43359",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552716154319416",
-      "title": "It is my Great Honor to endorse America First Patriot, Bruce Blakeman, who is running to be the next Governor of the Great State of New York! Highly Respected and very popular Nassau County Executive, Bruce is MAGA all the way, and has been with me from the very beginning. As Nassau County Executive",
-      "published": "Tue, 03 Nov 2026 13:21:39 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Bruce Blakeman, who is running to be the next Governor of the Great State of New York! Highly Respected and very popular Nassau County Executive, Bruce is MAGA all the way, and has been with me from the very beginning. As Nassau County Executive It is my Great Honor to endorse America First Patriot, Bruce Blakeman, who is running to be the next Governor of the Great State of New York! Highly Respected and very popular Nassau County Executive, Bruce is MAGA all the way, and has been with me from the very beginning. As Nassau County Executive, he is working tirelessly with the Brave Heroes of ICE, Border Patrol, and Law Enforcement to Keep our Border SECURE, Stop Migrant Crime, Safeguard our Community, and Ensure LAW AND ORDER. His opponent, Kathy Hochul, is a Radical Left Dumocrat who wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. Kathy Hochul is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Bruce will continue to fight hard to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Strengthen our Military/Veterans, Advance Election Integrity, and Protect our always under siege Second Amendment. Bruce Blakeman has my Complete and Total Endorsement to be the next Governor of the Great State of New York. GET OUT AND VOTE FOR BRUCE — HE WILL NEVER LET YOU DOWN! President ",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.121181+00:00",
-      "event_id": "de60311a0a4bc4840a6ffeb1",
-      "action_reaction": {
-        "event_id": "de60311a0a4bc4840a6ffeb1",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13252,7 +13252,8 @@
     "dcff24261a2ca22ff79ddb01": "2026-11-28T19:13:40.344159+00:00",
     "2b747564f4ee7e5962784601": "2026-11-28T19:13:40.344415+00:00",
     "c61816f7a7bf3eebadab36ef": "2026-11-29T21:21:08.041961+00:00",
-    "5fa60e4dc74152d7654467a8": "2026-11-29T23:12:12.264388+00:00"
+    "5fa60e4dc74152d7654467a8": "2026-11-29T23:12:12.264388+00:00",
+    "e99dd4c7215fabf0fb9a4406": "2026-11-30T17:42:14.876031+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18398,11 +18399,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43774": {
-      "at": "2026-11-30T17:39:10.459544+00:00",
+      "at": "2026-11-30T17:42:14.964245+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43776": {
-      "at": "2026-11-30T17:39:10.459544+00:00",
+      "at": "2026-11-30T17:42:14.964245+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/": {
+      "at": "2026-11-30T17:42:14.964245+00:00",
       "market": false
     }
   }
