@@ -1093,15 +1093,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-30T03:21:08.588428+00:00",
+  "updated_at": "2026-11-30T03:21:53.464272+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "e0f069320e0fc44087038ad3",
+    "TRUTH_ARCHIVE": "e635b9b695454f36d79a307f",
     "OGE": "2f116fd2ea65816c3b0adaba"
   },
   "intelligence_history": {
+    "e635b9b695454f36d79a307f": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 29, 2026, 10:19 PM Original Post Spain has a chance to be great again. Liberal “leadership” under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo, a strong Conservative, on this very big and important win! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 29, 2026, 10:07 PM Original Post Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs. Moving along quickly! President DJT Donald J. Trump @realDonaldTrump · November 29, 2026, 7:32 PM Original Post Donald J. Trump @realDonaldTrump · November 29, 2026, 7:32 PM Original Post Donald J. Trump @realDonaldTrump · November 29, 2026, 7:32 PM Original Post Donald J. Trump @realDonaldTrump · November 29, 2026, 7:04 PM Original Post Donald J. Trump @realDonaldTrump · November 29, 2026, 7:04 PM Original Post Donald J. Trump @real",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-11-30T03:21:53.171259+00:00",
+      "event_id": "e635b9b695454f36d79a307f",
+      "action_reaction": {
+        "event_id": "e635b9b695454f36d79a307f",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "e0f069320e0fc44087038ad3": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8116,31 +8139,6 @@
       "action_reaction": {
         "event_id": "b4bf9fd966036176f33b9d76",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "8869672ae9c0a595d628084e": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43357",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552718808673610",
-      "title": "It is my Great Honor to endorse Highly Respected America First Congresswoman, Julia Letlow, of the wonderful State of Louisiana, who is running for the United States Senate in Louisiana, a place I love and WON BIG, six times, including Primaries, in 2016, 2020, and 2024! Julia is a Great Star, has b",
-      "published": "Tue, 03 Nov 2026 13:22:20 +0000",
-      "domains": [
-        "ENERGY",
-        "DEFENSE",
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Highly Respected America First Congresswoman, Julia Letlow, of the wonderful State of Louisiana, who is running for the United States Senate in Louisiana, a place I love and WON BIG, six times, including Primaries, in 2016, 2020, and 2024! Julia is a Great Star, has b It is my Great Honor to endorse Highly Respected America First Congresswoman, Julia Letlow, of the wonderful State of Louisiana, who is running for the United States Senate in Louisiana, a place I love and WON BIG, six times, including Primaries, in 2016, 2020, and 2024! Julia is a Great Star, has been from the very beginning, and only gets better! I know Julia well, have seen her tested at the highest and most difficult levels, and she is a TOTAL WINNER! A Proud Mother of two children, Julia is a wonderful person, and has ALWAYS delivered for Louisiana. Her opponent, Jamie Davis, is a Radical Left Dumocrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. Jamie Davis is Reckless, Radical, and Dangerous! On the other hand, as your next Senator, Julia will work tirelessly to Grow our Economy, Cut Taxes and Regulations, Support our Amazing Farmers and Fishermen, Champion Louisiana Oil & Gas, Unleash American Energy DOMINANCE, Promote MADE IN THE U",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.120071+00:00",
-      "event_id": "8869672ae9c0a595d628084e",
-      "action_reaction": {
-        "event_id": "8869672ae9c0a595d628084e",
-        "event_type": "ENERGY",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -18402,11 +18400,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43774": {
-      "at": "2026-11-30T03:21:08.575147+00:00",
+      "at": "2026-11-30T03:21:53.449904+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43776": {
-      "at": "2026-11-30T03:21:08.575147+00:00",
+      "at": "2026-11-30T03:21:53.449904+00:00",
       "market": false
     }
   }
