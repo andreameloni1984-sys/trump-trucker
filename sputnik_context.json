@@ -20,18 +20,7 @@
     "TRADE_POLICY",
     "RATES_MACRO"
    ],
-   "bias": [
-    {
-     "instrument": "NASDAQ100",
-     "bias": "SHORT_BIAS",
-     "reason": "trade escalation may pressure growth assets and support defensive demand"
-    },
-    {
-     "instrument": "GOLD",
-     "bias": "LONG_BIAS",
-     "reason": "trade escalation may pressure growth assets and support defensive demand"
-    }
-   ]
+   "bias": []
   }
  ],
  "money": [
@@ -147,5 +136,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-29T23:12:12.279743+00:00"
+ "updated_at": "2026-11-30T08:17:14.845753+00:00"
 }
