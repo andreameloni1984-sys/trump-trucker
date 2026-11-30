@@ -475,8 +475,8 @@
       "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d"
     },
     "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303": {
-      "acquired": "2026-11-29T01:17:31.303467+00:00",
-      "acquisition_seconds": 42451.303467,
+      "acquired": "2026-11-30T13:32:27.041563+00:00",
+      "acquisition_seconds": 66747.041563,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -484,7 +484,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-11-28T13:30:00+00:00",
+      "published": "2026-11-29T19:00:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
@@ -970,6 +970,38 @@
       "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
       "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952081.html"
     },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-09-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-9-billion-302952312.html": {
+      "acquired": "2026-11-30T13:32:27.047086+00:00",
+      "acquisition_seconds": 147.047086,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.09 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.9 Billion",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-09-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-9-billion-302952312.html"
+    },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-09-millones-de-tokens-302952563.html": {
+      "acquired": "2026-11-30T13:32:27.047086+00:00",
+      "acquisition_seconds": 147.047086,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) anuncia que sus tenencias de ETH alcanzan los 6,09 millones de tokens",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-09-millones-de-tokens-302952563.html"
+    },
     "https://www.prnewswire.com/news-releases/brad-jacobs-names-new-venture-jxo-302952488.html": {
       "acquired": "2026-11-30T11:02:20.175065+00:00",
       "acquisition_seconds": 140.175065,
@@ -1050,6 +1082,22 @@
       "title": "CME Group Announces Plan to Launch Two New Carbon Offset Futures in January",
       "url": "https://www.prnewswire.com/news-releases/cme-group-announces-plan-to-launch-two-new-carbon-offset-futures-in-january-302952255.html"
     },
+    "https://www.prnewswire.com/news-releases/erez-asset-management-releases-fifth-installment-of-its-right-horse-wrong-jockey-the-case-for-change-at-umh-properties-series-302952140.html": {
+      "acquired": "2026-11-30T13:32:27.047086+00:00",
+      "acquisition_seconds": 147.047086,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Erez Asset Management Releases Fifth Installment of Its \"Right Horse, Wrong Jockey: The Case for Change at UMH Properties\" Series",
+      "url": "https://www.prnewswire.com/news-releases/erez-asset-management-releases-fifth-installment-of-its-right-horse-wrong-jockey-the-case-for-change-at-umh-properties-series-302952140.html"
+    },
     "https://www.prnewswire.com/news-releases/first-mining-expands-miroir-gold-discovery-to-250-m-along-strike-at-the-duparquet-gold-project-intersecting-2-21-gt-au-over-29-25-m-and-2-72-gt-au-over-19-50-m-302952582.html": {
       "acquired": "2026-11-30T12:47:19.684351+00:00",
       "acquisition_seconds": 379.684351,
@@ -1081,6 +1129,22 @@
       "status": "SCARTARE",
       "title": "Glass Lewis Recommends Vail Resorts Shareholders Vote \"FOR\" ALL Nine of Vail Resorts' Director Nominees on the WHITE Proxy Card",
       "url": "https://www.prnewswire.com/news-releases/glass-lewis-recommends-vail-resorts-shareholders-vote-for-all-nine-of-vail-resorts-director-nominees-on-the-white-proxy-card-302952247.html"
+    },
+    "https://www.prnewswire.com/news-releases/goodstack-named-to-fast-companys-annual-brands-that-matter-list-302952625.html": {
+      "acquired": "2026-11-30T13:32:27.047086+00:00",
+      "acquisition_seconds": 447.047086,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T13:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Goodstack Named to Fast Company's Annual Brands That Matter List",
+      "url": "https://www.prnewswire.com/news-releases/goodstack-named-to-fast-companys-annual-brands-that-matter-list-302952625.html"
     },
     "https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html": {
       "acquired": "2026-11-30T13:02:25.054956+00:00",
@@ -1242,6 +1306,22 @@
       "title": "Miami-Based Payabli Co-Founders Selected as Endeavor Entrepreneurs Following International Selection Panel",
       "url": "https://www.prnewswire.com/news-releases/miami-based-payabli-co-founders-selected-as-endeavor-entrepreneurs-following-international-selection-panel-302950828.html"
     },
+    "https://www.prnewswire.com/news-releases/netlist-announces-uplisting-to-nasdaq-global-select-market-302951959.html": {
+      "acquired": "2026-11-30T13:32:27.047086+00:00",
+      "acquisition_seconds": 147.047086,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Netlist Announces Uplisting to Nasdaq Global Select Market",
+      "url": "https://www.prnewswire.com/news-releases/netlist-announces-uplisting-to-nasdaq-global-select-market-302951959.html"
+    },
     "https://www.prnewswire.com/news-releases/new-england-business-growth-collective-nebgc-launches-free-virtual-business-kits-for-100-veterans-302952054.html": {
       "acquired": "2026-11-28T19:02:21.204267+00:00",
       "acquisition_seconds": 261.204267,
@@ -1305,6 +1385,22 @@
       "status": "SCARTARE",
       "title": "PRIVATE CAPITAL TO POWER THE WORLD'S COPPER HEARTLAND AS ZAMBIA AND THE DRC BREAK GROUND ON NEW CROSS-BORDER LINES",
       "url": "https://www.prnewswire.com/news-releases/private-capital-to-power-the-worlds-copper-heartland-as-zambia-and-the-drc-break-ground-on-new-cross-border-lines-302952576.html"
+    },
+    "https://www.prnewswire.com/news-releases/r4-capital-completes-its-largest-california-fund-to-date-at-234-5mm-302949899.html": {
+      "acquired": "2026-11-30T13:32:27.047086+00:00",
+      "acquisition_seconds": 87.047086,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T13:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "R4 CAPITAL COMPLETES ITS LARGEST CALIFORNIA FUND TO DATE AT $234.5MM",
+      "url": "https://www.prnewswire.com/news-releases/r4-capital-completes-its-largest-california-fund-to-date-at-234-5mm-302949899.html"
     },
     "https://www.prnewswire.com/news-releases/shanxi-securities-on-what-apec-means-for-chinas-capital-markets-302952358.html": {
       "acquired": "2026-11-30T07:02:24.290497+00:00",
