@@ -67,3 +67,16 @@ def test_brief_counts_only_market_posts():
                                           "published": t, "domains": ["ENERGY"]}
     text = an.brief_message(state, now)
     assert "3 post, 1 con impatto sui mercati" in text and "Failing" not in text
+
+
+def test_retweets_and_old_sanctions_give_no_direction():
+    from datetime import datetime, timedelta, timezone
+    import sputnik_catalyst as c
+    when = (datetime.now(timezone.utc) - timedelta(hours=1)).isoformat()
+    base = {"evidence": "PUBLIC_RSS_ITEM", "event_id": "e", "url": "https://x.org/1", "published": when,
+            "domains": ["TRADE_POLICY"]}
+    assert not c.directional_news_candidates([{**base, "title": "RT @someone The sanctions imposed by "
+                                                           "President Trump are working!!! New tariffs too"}])
+    assert not c.directional_news_candidates([{**base, "title": "The sanctions imposed by President Trump are working!!!"}])
+    assert c.directional_news_candidates([{**base, "title": "I am announcing new sanctions on Iran"}])
+    assert c.directional_news_candidates([{**base, "title": "New tariffs on China start Monday"}])
