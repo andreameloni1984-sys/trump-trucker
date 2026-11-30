@@ -648,22 +648,6 @@
       "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
       "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040"
     },
-    "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123": {
-      "acquired": "2026-11-28T22:32:19.240219+00:00",
-      "acquisition_seconds": 139.240219,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-28T22:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123"
-    },
     "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889": {
       "acquired": "2026-11-29T19:17:27.359352+00:00",
       "acquisition_seconds": 147.359352,
@@ -999,6 +983,22 @@
       "status": "SCARTARE",
       "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
       "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2"
+    },
+    "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a": {
+      "acquired": "2026-11-30T22:32:21.199530+00:00",
+      "acquisition_seconds": 201.19953,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-11-30T22:29:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a"
     },
     "https://www.prnewswire.com/news-releases/abbisko-launches-phase-ii-expansion-of-chemotherapy-free-all-oral-pd-l1kras-g12c-combination-in-first-line-nsclc-302952276.html": {
       "acquired": "2026-11-30T04:32:20.976120+00:00",
@@ -1880,6 +1880,22 @@
       "title": "Goodstack Named to Fast Company's Annual Brands That Matter List",
       "url": "https://www.prnewswire.com/news-releases/goodstack-named-to-fast-companys-annual-brands-that-matter-list-302952625.html"
     },
+    "https://www.prnewswire.com/news-releases/group-led-by-683-capital-nominates-two-independent-and-highly-qualified-directors-to-stand-for-election-at-upcoming-knop-annual-meeting-302953086.html": {
+      "acquired": "2026-11-30T22:32:21.316105+00:00",
+      "acquisition_seconds": 501.316105,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T22:24:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Group Led by 683 Capital Nominates Two Independent and Highly Qualified Directors to Stand for Election at Upcoming KNOP Annual Meeting",
+      "url": "https://www.prnewswire.com/news-releases/group-led-by-683-capital-nominates-two-independent-and-highly-qualified-directors-to-stand-for-election-at-upcoming-knop-annual-meeting-302953086.html"
+    },
     "https://www.prnewswire.com/news-releases/gtcr-announces-15-7-billion-fund-xv-302952170.html": {
       "acquired": "2026-11-30T13:02:25.054956+00:00",
       "acquisition_seconds": 145.054956,
@@ -2647,6 +2663,22 @@
       "status": "SCARTARE",
       "title": "R4 CAPITAL COMPLETES ITS LARGEST CALIFORNIA FUND TO DATE AT $234.5MM",
       "url": "https://www.prnewswire.com/news-releases/r4-capital-completes-its-largest-california-fund-to-date-at-234-5mm-302949899.html"
+    },
+    "https://www.prnewswire.com/news-releases/redpanda-delivers-another-record-breaking-quarter-as-enterprise-demand-for-its-ai-platform-accelerates-302953083.html": {
+      "acquired": "2026-11-30T22:32:21.316105+00:00",
+      "acquisition_seconds": 681.316105,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T22:21:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Redpanda Delivers Another Record-Breaking Quarter as Enterprise Demand for Its AI Platform Accelerates",
+      "url": "https://www.prnewswire.com/news-releases/redpanda-delivers-another-record-breaking-quarter-as-enterprise-demand-for-its-ai-platform-accelerates-302953083.html"
     },
     "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html": {
       "acquired": "2026-11-30T21:02:19.274570+00:00",
