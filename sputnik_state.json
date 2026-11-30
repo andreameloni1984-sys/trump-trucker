@@ -1093,15 +1093,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-30T15:15:10.108591+00:00",
+  "updated_at": "2026-11-30T15:17:09.215011+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "e635b9b695454f36d79a307f",
+    "TRUTH_ARCHIVE": "ba7473724f2ca3786d443c97",
     "OGE": "2f116fd2ea65816c3b0adaba"
   },
   "intelligence_history": {
+    "ba7473724f2ca3786d443c97": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 30, 2026, 10:15 AM Original Post A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade: https://www. wsj.com/world/middle-east/a-si lent-war-grips-iran-as-its-economy-strains-under-u-s-blockade-36bfa5d4 www.wsj.com A ‘Silent War’ Grips Iran as Its Economy Strains Under U.S. Blockade Cuts to subsidies for fuel and food have put new pressure on the Iranian public, while highlighting internal political divides. Donald J. Trump @realDonaldTrump · November 29, 2026, 10:19 PM Original Post Spain has a chance to be great again. Liberal “leadership” under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo, a strong Conservative, on this very big and important win! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 29, 2026, 10:07 PM Original Post Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-11-30T15:16:48.880678+00:00",
+      "event_id": "ba7473724f2ca3786d443c97",
+      "action_reaction": {
+        "event_id": "ba7473724f2ca3786d443c97",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "e635b9b695454f36d79a307f": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8115,29 +8136,6 @@
       "event_id": "de60311a0a4bc4840a6ffeb1",
       "action_reaction": {
         "event_id": "de60311a0a4bc4840a6ffeb1",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b4bf9fd966036176f33b9d76": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43358",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552716681317109",
-      "title": "It is my Great Honor to endorse Highly Respected and very popular State Treasurer, Stacy Garrity, who is running to be the next Governor of the GREAT Commonwealth of Pennsylvania, a very special place to me in that we had a LANDSLIDE Presidential Election Win on November 5, 2024! A successful Busine",
-      "published": "Tue, 03 Nov 2026 13:21:47 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Highly Respected and very popular State Treasurer, Stacy Garrity, who is running to be the next Governor of the GREAT Commonwealth of Pennsylvania, a very special place to me in that we had a LANDSLIDE Presidential Election Win on November 5, 2024! A successful Busine It is my Great Honor to endorse Highly Respected and very popular State Treasurer, Stacy Garrity, who is running to be the next Governor of the GREAT Commonwealth of Pennsylvania, a very special place to me in that we had a LANDSLIDE Presidential Election Win on November 5, 2024! A successful Businesswoman, retired U.S. Army Reserve Colonel, and now, as State Treasurer, Stacy is a true America First Patriot, who has been with me from the beginning. Her opponent, Josh Shapiro, is a Radical Left Dumocrat who wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. Josh Shapiro is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Stacy will work tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Strengthen our Military/Veterans, Keep our Border SECURE, Ensure LAW AND ORDER, Safeguard our Elections, and Defend our always under siege Second Amendment. Stacy Garrity has my Complete and Total Endorsement to be the next Governor of the Great Commonwealth of Pennsylvania. GET OUT AND VOTE FOR STACY — SHE WILL NEVER LET YOU DOWN! P",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.120630+00:00",
-      "event_id": "b4bf9fd966036176f33b9d76",
-      "action_reaction": {
-        "event_id": "b4bf9fd966036176f33b9d76",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -18400,11 +18398,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43774": {
-      "at": "2026-11-30T15:15:10.095942+00:00",
+      "at": "2026-11-30T15:17:09.207303+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43776": {
-      "at": "2026-11-30T15:15:10.095942+00:00",
+      "at": "2026-11-30T15:17:09.207303+00:00",
       "market": false
     }
   }
