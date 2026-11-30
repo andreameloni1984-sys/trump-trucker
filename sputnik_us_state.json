@@ -471,8 +471,8 @@
       "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303"
     },
     "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040": {
-      "acquired": "2026-11-28T00:02:27.966460+00:00",
-      "acquisition_seconds": 147.96646,
+      "acquired": "2026-11-30T00:02:24.322917+00:00",
+      "acquisition_seconds": 28884.322917,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -480,7 +480,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-11-28T00:00:00+00:00",
+      "published": "2026-11-29T16:01:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
@@ -821,6 +821,22 @@
       "status": "SCARTARE",
       "title": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
       "url": "https://www.prnewswire.com/news-releases/new-england-business-growth-collective-nebgc-launches-free-virtual-business-kits-for-100-veterans-302952054.html"
+    },
+    "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html": {
+      "acquired": "2026-11-30T00:02:24.449070+00:00",
+      "acquisition_seconds": 144.44907,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
+      "url": "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html"
     }
   },
   "pravda": [],
