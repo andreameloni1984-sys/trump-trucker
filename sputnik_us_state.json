@@ -746,6 +746,38 @@
       "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
       "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac"
     },
+    "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94": {
+      "acquired": "2026-11-30T17:16:17.038910+00:00",
+      "acquisition_seconds": 317.03891,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-11-30T17:11:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
+      "url": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94"
+    },
+    "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f": {
+      "acquired": "2026-11-30T17:16:17.038910+00:00",
+      "acquisition_seconds": 977.03891,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-11-30T17:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f"
+    },
     "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6": {
       "acquired": "2026-11-30T14:02:25.178224+00:00",
       "acquisition_seconds": 205.178224,
@@ -2137,6 +2169,22 @@
       "status": "SCARTARE",
       "title": "Sky Frontier Foundation Announces Galaxy Digital-Led Investor Group Has Signed Agreement to Acquire ~3.2 Billion SKY Tokens to Enable Repayment of Largest stUSDS Borrowing Position",
       "url": "https://www.prnewswire.com/news-releases/sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-agreement-to-acquire-3-2-billion-sky-tokens-to-enable-repayment-of-largest-stusds-borrowing-position-302952731.html"
+    },
+    "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html": {
+      "acquired": "2026-11-30T17:16:17.116389+00:00",
+      "acquisition_seconds": 617.116389,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T17:06:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
+      "url": "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html"
     },
     "https://www.prnewswire.com/news-releases/standalone-vision-insurance-for-people-with-medicare-2026-understanding-vsps-routine-eye-care-and-eyewear-benefits-by-better-business-advice-302952262.html": {
       "acquired": "2026-11-30T10:47:22.403380+00:00",
