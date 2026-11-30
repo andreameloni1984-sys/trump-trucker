@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117694939618513531": {
-      "acquired": "2026-11-28T17:02:21.030277+00:00",
-      "acquisition_seconds": 3084.030277,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-11-28T16:10:57+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from November 28, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117694939618513531"
-    },
     "https://truthsocial.com/@realDonaldTrump/117695614932536229": {
       "acquired": "2026-11-28T19:13:48.769774+00:00",
       "acquisition_seconds": 667.596941,
@@ -1018,22 +1002,6 @@
       "title": "Binance Pay, DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan, Starting with USD₮",
       "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952039.html"
     },
-    "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302952037.html": {
-      "acquired": "2026-11-28T16:16:28.013531+00:00",
-      "acquisition_seconds": 568.013531,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-28T16:07:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-      "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302952037.html"
-    },
     "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html": {
       "acquired": "2026-11-29T06:02:24.472004+00:00",
       "acquisition_seconds": 144.472004,
@@ -1882,6 +1850,22 @@
       "title": "Omni Helicopters International Reports Double-Digit Q3 Revenue Growth and Stronger Profitability",
       "url": "https://www.prnewswire.com/news-releases/omni-helicopters-international-reports-double-digit-q3-revenue-growth-and-stronger-profitability-302952643.html"
     },
+    "https://www.prnewswire.com/news-releases/oneamerica-financial-study-finds-caregiving-responsibilities-are-intensifying-302952789.html": {
+      "acquired": "2026-11-30T16:17:22.968896+00:00",
+      "acquisition_seconds": 142.968896,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T16:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "OneAmerica Financial study finds caregiving responsibilities are intensifying",
+      "url": "https://www.prnewswire.com/news-releases/oneamerica-financial-study-finds-caregiving-responsibilities-are-intensifying-302952789.html"
+    },
     "https://www.prnewswire.com/news-releases/phemex-celebra-su-7-aniversario-con-el-lanzamiento-de-un-agente-de-ia-302952460.html": {
       "acquired": "2026-11-30T10:02:27.039269+00:00",
       "acquisition_seconds": 147.039269,
@@ -1897,6 +1881,22 @@
       "status": "SCARTARE",
       "title": "Phemex celebra su 7º aniversario con el lanzamiento de un agente de IA",
       "url": "https://www.prnewswire.com/news-releases/phemex-celebra-su-7-aniversario-con-el-lanzamiento-de-un-agente-de-ia-302952460.html"
+    },
+    "https://www.prnewswire.com/news-releases/pnc-commits-nearly-2-million-over-two-years-to-expand-colorado-gives-days-impact-302952760.html": {
+      "acquired": "2026-11-30T16:17:22.968896+00:00",
+      "acquisition_seconds": 742.968896,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-11-30T16:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PNC Commits Nearly $2 Million Over Two Years to Expand Colorado Gives Day's Impact",
+      "url": "https://www.prnewswire.com/news-releases/pnc-commits-nearly-2-million-over-two-years-to-expand-colorado-gives-days-impact-302952760.html"
     },
     "https://www.prnewswire.com/news-releases/powerfleet-closes-330-million-refinancing-extending-maturities-to-2031-302952110.html": {
       "acquired": "2026-11-30T12:02:30.505393+00:00",
