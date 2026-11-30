@@ -237,7 +237,7 @@ _DIRECTION_RULES = [
         "id": "trade_escalation",
         "domains": {"TRADE_POLICY"},
         "patterns": [
-            r"\b(new tariffs|tariff increase|raises tariffs|tariffs on|trade war|trade restrictions|export ban|sanctions imposed|sanctions expanded|tariff threat|threatens tariffs|tariff deadline)\b"
+            r"\b(new tariffs|tariff increase|raises tariffs|tariffs on|trade war|trade restrictions|export ban|new sanctions|imposes sanctions|imposing sanctions|will impose sanctions|announces? sanctions|sanctions expanded|expands sanctions|tariff threat|threatens tariffs|tariff deadline)\b"
         ],
         "bias": {"NASDAQ100": "SHORT_BIAS", "GOLD": "LONG_BIAS"},
         "reason": "trade escalation may pressure growth assets and support defensive demand",
@@ -312,6 +312,9 @@ def directional_news_candidates(findings: list[dict[str, Any]], limit: int = 8) 
             if not 0 <= age_seconds <= 86400:
                 continue
         except (ValueError, TypeError, OverflowError):
+            continue
+        # Retweets ("RT @utente …") are someone else's words, not a Trump announcement: no direction.
+        if re.match(r"\s*RT\b\s*@?", str(finding.get("title") or "")):
             continue
         text = " ".join(str(finding.get(k) or "") for k in ("title", "text"))
         text = " ".join(text.lower().split())
