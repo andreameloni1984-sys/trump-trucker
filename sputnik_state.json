@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-11-30T21:18:08.508244+00:00",
+  "updated_at": "2026-11-30T21:21:09.474412+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18322,14 +18322,22 @@
       "bias": "SHORT_BIAS",
       "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are ",
       "first_seen": "2026-11-29T21:21:08.055598+00:00",
-      "entry": 26765.0
+      "entry": 26765.0,
+      "exit": 27084.25,
+      "move": 0.01193,
+      "correct": false,
+      "checked_at": "2026-11-30T21:21:09.242662+00:00"
     },
     "https://www.trumpstruth.org/statuses/43774|GOLD": {
       "instrument": "GOLD",
       "bias": "LONG_BIAS",
       "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are ",
       "first_seen": "2026-11-29T21:21:08.055598+00:00",
-      "entry": 3668.5
+      "entry": 3668.5,
+      "exit": 3655.1,
+      "move": -0.00365,
+      "correct": false,
+      "checked_at": "2026-11-30T21:21:09.242662+00:00"
     }
   },
   "analyst_counts": {
@@ -18403,11 +18411,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43776": {
-      "at": "2026-11-30T21:18:08.498410+00:00",
+      "at": "2026-11-30T21:21:09.242662+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/": {
-      "at": "2026-11-30T21:18:08.498410+00:00",
+      "at": "2026-11-30T21:21:09.242662+00:00",
       "market": false
     }
   }
