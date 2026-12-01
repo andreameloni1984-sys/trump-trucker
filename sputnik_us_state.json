@@ -176,22 +176,6 @@
       "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
       "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot"
     },
-    "https://truthsocial.com/@realDonaldTrump/117701811795631185": {
-      "acquired": "2026-11-29T22:15:34.310416+00:00",
-      "acquisition_seconds": 3416.310416,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-11-29T21:18:38+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT @SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar. The blockade and sanctions imposed by President Trump are working!!! It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!! The fear now is that the result of t",
-      "url": "https://truthsocial.com/@realDonaldTrump/117701811795631185"
-    },
     "https://truthsocial.com/@realDonaldTrump/117702244174982571": {
       "acquired": "2026-11-29T23:15:34.297259+00:00",
       "acquisition_seconds": 418.9549,
@@ -2247,6 +2231,22 @@
       "status": "SCARTARE",
       "title": "Abode Parent, LLC Announces Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032, 5.875% First-Priority Senior Secured Notes due 2033 and 4.875% Notes due 2042",
       "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032--5-875-first-priority-senior-se-302952978.html"
+    },
+    "https://www.prnewswire.com/news-releases/abrdn-global-premier-properties-fund-awp-announces-name-change-to-aberdeen-world-property-fund-302954512.html": {
+      "acquired": "2026-12-01T21:21:46.803218+00:00",
+      "acquisition_seconds": 286.803218,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T21:17:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "abrdn Global Premier Properties Fund (AWP) Announces Name Change to Aberdeen World Property Fund",
+      "url": "https://www.prnewswire.com/news-releases/abrdn-global-premier-properties-fund-awp-announces-name-change-to-aberdeen-world-property-fund-302954512.html"
     },
     "https://www.prnewswire.com/news-releases/accounting-expert-john-lee-shows-when-small-business-bookkeeping-may-need-outside-help-302953599.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
@@ -7175,6 +7175,22 @@
       "status": "SCARTARE",
       "title": "Steward Partners Executives Named to 2026 InvestmentNews Hot List",
       "url": "https://www.prnewswire.com/news-releases/steward-partners-executives-named-to-2026-investmentnews-hot-list-302953025.html"
+    },
+    "https://www.prnewswire.com/news-releases/stewart-information-services-corporation-declares-fourth-quarter-dividend-302954438.html": {
+      "acquired": "2026-12-01T21:21:46.803218+00:00",
+      "acquisition_seconds": 106.803218,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T21:20:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "STEWART INFORMATION SERVICES CORPORATION DECLARES FOURTH QUARTER DIVIDEND",
+      "url": "https://www.prnewswire.com/news-releases/stewart-information-services-corporation-declares-fourth-quarter-dividend-302954438.html"
     },
     "https://www.prnewswire.com/news-releases/submit-an-online-inquiry-and-hear-back-from-a-real-person-in-15-minutes-passion-to-care-home-care-rolls-out-new-human-response-standard-for-georgia-and-indiana-families-302950976.html": {
       "acquired": "2026-12-01T16:17:33.051318+00:00",
