@@ -1105,9 +1105,23 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "74f16bd85808c60d7c410aa7": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003130",
+      "form": "4",
+      "filed_at": "2026-11-30",
+      "primary_document": "xslF345X06/ownership.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "event_id": "74f16bd85808c60d7c410aa7",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-01T02:30:23.503724+00:00",
+  "updated_at": "2026-12-01T02:32:18.883060+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -12475,6 +12489,66 @@
       "source_kind": "13F_POSITION",
       "issuer": "",
       "ticker": ""
+    },
+    "f095c279591a886528c31d92": {
+      "event_id": "74f16bd85808c60d7c410aa7",
+      "cik": "0000921669",
+      "company": "ICAHN CARL C",
+      "form": "4",
+      "action": "VENDUTO",
+      "security": "Common Stock, $0.01 par value per share",
+      "shares": "594681",
+      "price": "21.64",
+      "transaction_date": "2026-11-25",
+      "reporting_owner": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_code": "S",
+      "filing_date": "2026-11-30",
+      "source_kind": "FORM4_TRANSACTION",
+      "issuer": "Centuri Holdings, Inc.",
+      "ticker": "CTRI"
+    },
+    "ee33d638560a3b1cc09b8907": {
+      "event_id": "74f16bd85808c60d7c410aa7",
+      "cik": "0000921669",
+      "company": "ICAHN CARL C",
+      "form": "4",
+      "action": "VENDUTO",
+      "security": "Common Stock, $0.01 par value per share",
+      "shares": "180739",
+      "price": "22.55",
+      "transaction_date": "2026-11-27",
+      "reporting_owner": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_code": "S",
+      "filing_date": "2026-11-30",
+      "source_kind": "FORM4_TRANSACTION",
+      "issuer": "Centuri Holdings, Inc.",
+      "ticker": "CTRI"
+    },
+    "1947a5ff91cb4db00afec4f9": {
+      "event_id": "74f16bd85808c60d7c410aa7",
+      "cik": "0000921669",
+      "company": "ICAHN CARL C",
+      "form": "4",
+      "action": "VENDUTO",
+      "security": "Common Stock, $0.01 par value per share",
+      "shares": "1769233",
+      "price": "21.94",
+      "transaction_date": "2026-11-30",
+      "reporting_owner": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_code": "S",
+      "filing_date": "2026-11-30",
+      "source_kind": "FORM4_TRANSACTION",
+      "issuer": "Centuri Holdings, Inc.",
+      "ticker": "CTRI"
     }
   },
   "morning_brief_date": "2026-12-01",
@@ -17963,7 +18037,8 @@
     "e30b4b6599f4bb3b408d2dda": "2026-11-21T16:52:14.330835+00:00",
     "40731f1f7da0d5a8258a8f32": "2026-11-21T16:52:14.330835+00:00",
     "3dab20357182a7c0d4804d4f": "2026-11-23T21:47:11.904064+00:00",
-    "7636d51a26d07c9af7fe7678": "2026-11-30T21:32:16.100210+00:00"
+    "7636d51a26d07c9af7fe7678": "2026-11-30T21:32:16.100210+00:00",
+    "74f16bd85808c60d7c410aa7": "2026-12-01T02:32:15.058353+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -18324,6 +18399,60 @@
       ],
       "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002964/infotable.xml",
       "seen_at": "2026-11-21T16:52:18.277654+00:00"
+    },
+    "74f16bd85808c60d7c410aa7|Common Stock, $0.01 par value per share|594681|21.64|2026-11-25|S": {
+      "kind": "TRADE",
+      "cik": "0000921669",
+      "who": "Carl Icahn",
+      "insider": false,
+      "owner": "ICAHN CARL C",
+      "action": "VENDUTO",
+      "security": "Common Stock",
+      "issuer": "Centuri Holdings, Inc. (CTRI)",
+      "shares": 594681.0,
+      "price": 21.64,
+      "value": 12868896.84,
+      "date": "2026-11-25",
+      "filed": "2026-11-30",
+      "themes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "seen_at": "2026-12-01T02:32:15.724606+00:00"
+    },
+    "74f16bd85808c60d7c410aa7|Common Stock, $0.01 par value per share|180739|22.55|2026-11-27|S": {
+      "kind": "TRADE",
+      "cik": "0000921669",
+      "who": "Carl Icahn",
+      "insider": false,
+      "owner": "ICAHN CARL C",
+      "action": "VENDUTO",
+      "security": "Common Stock",
+      "issuer": "Centuri Holdings, Inc. (CTRI)",
+      "shares": 180739.0,
+      "price": 22.55,
+      "value": 4075664.45,
+      "date": "2026-11-27",
+      "filed": "2026-11-30",
+      "themes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "seen_at": "2026-12-01T02:32:15.724606+00:00"
+    },
+    "74f16bd85808c60d7c410aa7|Common Stock, $0.01 par value per share|1769233|21.94|2026-11-30|S": {
+      "kind": "TRADE",
+      "cik": "0000921669",
+      "who": "Carl Icahn",
+      "insider": false,
+      "owner": "ICAHN CARL C",
+      "action": "VENDUTO",
+      "security": "Common Stock",
+      "issuer": "Centuri Holdings, Inc. (CTRI)",
+      "shares": 1769233.0,
+      "price": 21.94,
+      "value": 38816972.02,
+      "date": "2026-11-30",
+      "filed": "2026-11-30",
+      "themes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003130/xslF345X06/ownership.xml",
+      "seen_at": "2026-12-01T02:32:15.724606+00:00"
     }
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
@@ -18356,7 +18485,8 @@
   "analyst_counts": {
     "Trump": 19,
     "chiamate al mercato": 0,
-    "quote/comunicati": 1
+    "quote/comunicati": 1,
+    "operazioni miliardari": 3
   },
   "analyst_report_week": "2026-W48",
   "analyst_posts_seen": {
@@ -18429,7 +18559,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/": {
-      "at": "2026-12-01T02:30:23.495153+00:00",
+      "at": "2026-12-01T02:32:17.226145+00:00",
       "market": false
     }
   }

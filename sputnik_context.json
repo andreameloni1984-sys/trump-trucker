@@ -16,6 +16,36 @@
   {
    "kind": "TRADE",
    "who": "Carl Icahn",
+   "filed": "2026-11-30",
+   "themes": [],
+   "action": "VENDUTO",
+   "security": "Common Stock",
+   "issuer": "Centuri Holdings, Inc. (CTRI)",
+   "value": 12868896.84
+  },
+  {
+   "kind": "TRADE",
+   "who": "Carl Icahn",
+   "filed": "2026-11-30",
+   "themes": [],
+   "action": "VENDUTO",
+   "security": "Common Stock",
+   "issuer": "Centuri Holdings, Inc. (CTRI)",
+   "value": 4075664.45
+  },
+  {
+   "kind": "TRADE",
+   "who": "Carl Icahn",
+   "filed": "2026-11-30",
+   "themes": [],
+   "action": "VENDUTO",
+   "security": "Common Stock",
+   "issuer": "Centuri Holdings, Inc. (CTRI)",
+   "value": 38816972.02
+  },
+  {
+   "kind": "TRADE",
+   "who": "Carl Icahn",
    "filed": "2026-11-17",
    "themes": [],
    "action": "VENDUTO",
@@ -125,5 +155,5 @@
    ]
   }
  ],
- "updated_at": "2026-11-30T23:09:09.225232+00:00"
+ "updated_at": "2026-12-01T02:32:17.227814+00:00"
 }
