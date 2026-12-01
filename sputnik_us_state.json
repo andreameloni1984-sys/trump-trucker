@@ -1336,22 +1336,6 @@
       "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
       "url": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a"
     },
-    "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040": {
-      "acquired": "2026-11-30T00:02:24.322917+00:00",
-      "acquisition_seconds": 28884.322917,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-29T16:01:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-      "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040"
-    },
     "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889": {
       "acquired": "2026-11-29T19:17:27.359352+00:00",
       "acquisition_seconds": 147.359352,
@@ -2456,6 +2440,22 @@
       "title": "Bank of America Announces $15 Million Commitment to (RED), Bringing Total Partnership to $50 Million",
       "url": "https://www.prnewswire.com/news-releases/bank-of-america-announces-15-million-commitment-to-red-bringing-total-partnership-to-50-million-302953435.html"
     },
+    "https://www.prnewswire.com/news-releases/banks-face-growing-threat-from-neobanks-fintechs-302954082.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Banks Face Growing Threat From Neobanks, Fintechs",
+      "url": "https://www.prnewswire.com/news-releases/banks-face-growing-threat-from-neobanks-fintechs-302954082.html"
+    },
     "https://www.prnewswire.com/news-releases/bebop-launches-onchain-options-in-partnership-with-greek-fi-and-liquidity-provided-by-sts-digital-and-wintermute-302954060.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
       "acquisition_seconds": 383.554462,
@@ -3496,6 +3496,22 @@
       "title": "Farmer sentiment rises in November despite growing policy concerns",
       "url": "https://www.prnewswire.com/news-releases/farmer-sentiment-rises-in-november-despite-growing-policy-concerns-302953573.html"
     },
+    "https://www.prnewswire.com/news-releases/farmtogether-announces-closing-of-ventura-valley-avocado-grove-for-3-6-million-302953872.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FarmTogether Announces Closing of Ventura Valley Avocado Grove for $3.6 Million",
+      "url": "https://www.prnewswire.com/news-releases/farmtogether-announces-closing-of-ventura-valley-avocado-grove-for-3-6-million-302953872.html"
+    },
     "https://www.prnewswire.com/news-releases/federated-hermes-appoints-kevin-silva-as-global-head-of-private-markets-capital-formation-302953947.html": {
       "acquired": "2026-12-01T13:17:36.213559+00:00",
       "acquisition_seconds": 936.213559,
@@ -3575,6 +3591,22 @@
       "status": "SCARTARE",
       "title": "Five Retail Reports Land in 48 Hours as Holiday Shopping Kicks Off",
       "url": "https://www.prnewswire.com/news-releases/five-retail-reports-land-in-48-hours-as-holiday-shopping-kicks-off-302952781.html"
+    },
+    "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Flex Acquires Selfbook, the Fintech Behind $4.2 Billion in Luxury Hotel Bookings",
+      "url": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html"
     },
     "https://www.prnewswire.com/news-releases/flood-insurance-explained-in-hellonation-article-featuring-insurance-expert-andrew-filar-302917768.html": {
       "acquired": "2026-11-30T21:47:20.212382+00:00",
@@ -3735,6 +3767,22 @@
       "status": "SCARTARE",
       "title": "Global X NYSE 100 ETF Begins Week with Nearly 2% Jump: NYSE Content Update",
       "url": "https://www.prnewswire.com/news-releases/global-x-nyse-100-etf-begins-week-with-nearly-2-jump-nyse-content-update-302954026.html"
+    },
+    "https://www.prnewswire.com/news-releases/golden-1-credit-union-reaches-1-million-milestone-in-support-of-california-food-banks-302953345.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Golden 1 Credit Union Reaches $1 Million Milestone in Support of California Food Banks",
+      "url": "https://www.prnewswire.com/news-releases/golden-1-credit-union-reaches-1-million-milestone-in-support-of-california-food-banks-302953345.html"
     },
     "https://www.prnewswire.com/news-releases/goodstack-named-to-fast-companys-annual-brands-that-matter-list-302952625.html": {
       "acquired": "2026-11-30T13:32:27.047086+00:00",
@@ -3927,6 +3975,22 @@
       "status": "SCARTARE",
       "title": "HiddenLayer Expands AI Security and Governance for Enterprise Agents",
       "url": "https://www.prnewswire.com/news-releases/hiddenlayer-expands-ai-security-and-governance-for-enterprise-agents-302952839.html"
+    },
+    "https://www.prnewswire.com/news-releases/high-performance-fiber-market-usd-47-20-billion-opportunity-by-2034-as-aerospace-clean-energy-and-defence-reshape-demand-reports-maximize-market-research-302954116.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "High Performance Fiber Market: USD 47.20 Billion Opportunity by 2034 as Aerospace, Clean Energy and Defence Reshape Demand, reports Maximize Market Research",
+      "url": "https://www.prnewswire.com/news-releases/high-performance-fiber-market-usd-47-20-billion-opportunity-by-2034-as-aerospace-clean-energy-and-defence-reshape-demand-reports-maximize-market-research-302954116.html"
     },
     "https://www.prnewswire.com/news-releases/homeowners-insurance-claim-article-in-hellonation-explains-insurance-deductibles-featuring-insurance-expert-sam-kessler-302917717.html": {
       "acquired": "2026-11-30T21:02:19.274570+00:00",
@@ -4200,6 +4264,22 @@
       "title": "In HelloNation, Real Estate Expert Josh Friend Explains What Buyers Should Know Before Purchasing a Home",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-josh-friend-explains-what-buyers-should-know-before-purchasing-a-home-302954160.html"
     },
+    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-matt-nuzie-explains-what-makes-shelton-connecticut-appealing-to-fairfield-county-commuters-302954174.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 923.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T15:47:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Real Estate Expert Matt Nuzie Explains What Makes Shelton, Connecticut, Appealing to Fairfield County Commuters",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-matt-nuzie-explains-what-makes-shelton-connecticut-appealing-to-fairfield-county-commuters-302954174.html"
+    },
     "https://www.prnewswire.com/news-releases/in-hellonation-tax-expert-sal-julian-outlines-year-end-tax-planning-strategies-for-high-income-earners-302950825.html": {
       "acquired": "2026-11-30T15:02:25.278700+00:00",
       "acquisition_seconds": 445.2787,
@@ -4247,6 +4327,22 @@
       "status": "SCARTARE",
       "title": "ING extends existing analytics and risk workloads to SAS Viya",
       "url": "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html"
+    },
+    "https://www.prnewswire.com/news-releases/insurance-agent-lona-mauk-clarifies-liability-coverage-limits-for-drivers-own-car-repairs-302953660.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 443.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T15:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Insurance Agent Lona Mauk Clarifies Liability Coverage Limits for Drivers' Own Car Repairs",
+      "url": "https://www.prnewswire.com/news-releases/insurance-agent-lona-mauk-clarifies-liability-coverage-limits-for-drivers-own-car-repairs-302953660.html"
     },
     "https://www.prnewswire.com/news-releases/insurance-agent-pat-frizzell-clarifies-homeowners--flood-insurance-coverage-differences-302949747.html": {
       "acquired": "2026-11-30T14:02:24.809567+00:00",
@@ -4648,6 +4744,22 @@
       "title": "L'intelligenza al tuo servizio: Phemex celebra il 7° anniversario con il lancio di AI Agent e un montepremi di 500.000 dollari",
       "url": "https://www.prnewswire.com/news-releases/lintelligenza-al-tuo-servizio-phemex-celebra-il-7-anniversario-con-il-lancio-di-ai-agent-e-un-montepremi-di-500-000-dollari-302952353.html"
     },
+    "https://www.prnewswire.com/news-releases/louis-a-williams--associates-selects-input-1s-pbs-software-and-input-1-payments-to-support-expansion-302953889.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Louis A. Williams & Associates Selects Input 1's PBS Software and Input 1 Payments to Support Expansion",
+      "url": "https://www.prnewswire.com/news-releases/louis-a-williams--associates-selects-input-1s-pbs-software-and-input-1-payments-to-support-expansion-302953889.html"
+    },
     "https://www.prnewswire.com/news-releases/luminate-bank-acquires-sammamish-mortgage-in-strategic-asset-purchase-302952918.html": {
       "acquired": "2026-11-30T18:32:24.947277+00:00",
       "acquisition_seconds": 444.947277,
@@ -4760,6 +4872,22 @@
       "title": "Markel unveils AI-powered Marine War Breach Agent to help keep global trade moving through high-risk regions",
       "url": "https://www.prnewswire.com/news-releases/markel-unveils-ai-powered-marine-war-breach-agent-to-help-keep-global-trade-moving-through-high-risk-regions-302953730.html"
     },
+    "https://www.prnewswire.com/news-releases/masspay-collect-now-gives-clients-dedicated-canadian-virtual-accounts-to-receive-payments-locally-302952830.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MassPay Collect Now Gives Clients Dedicated Canadian Virtual Accounts to Receive Payments Locally",
+      "url": "https://www.prnewswire.com/news-releases/masspay-collect-now-gives-clients-dedicated-canadian-virtual-accounts-to-receive-payments-locally-302952830.html"
+    },
     "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302951938.html": {
       "acquired": "2026-11-30T17:02:27.019613+00:00",
       "acquisition_seconds": 147.019613,
@@ -4839,6 +4967,22 @@
       "status": "SCARTARE",
       "title": "Merit Financial Advisors Acquires San Francisco Wealth Management Firm, Establishing Flagship Office in the City",
       "url": "https://www.prnewswire.com/news-releases/merit-financial-advisors-acquires-san-francisco-wealth-management-firm-establishing-flagship-office-in-the-city-302950879.html"
+    },
+    "https://www.prnewswire.com/news-releases/mesirow-named-one-of-financial-plannings-best-places-to-work-in-money-management-for-2026-302954108.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mesirow Named One of Financial Planning's Best Places to Work in Money Management for 2026",
+      "url": "https://www.prnewswire.com/news-releases/mesirow-named-one-of-financial-plannings-best-places-to-work-in-money-management-for-2026-302954108.html"
     },
     "https://www.prnewswire.com/news-releases/miami-based-payabli-co-founders-selected-as-endeavor-entrepreneurs-following-international-selection-panel-302950828.html": {
       "acquired": "2026-11-30T10:47:22.403380+00:00",
@@ -5240,6 +5384,22 @@
       "title": "OppFi to Participate in the 2026 Jefferies Specialty Finance Crossover Conference",
       "url": "https://www.prnewswire.com/news-releases/oppfi-to-participate-in-the-2026-jefferies-specialty-finance-crossover-conference-302952995.html"
     },
+    "https://www.prnewswire.com/news-releases/parker-financial-advisors-joins-wpwealth-302953866.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Parker Financial Advisors Joins WPWealth",
+      "url": "https://www.prnewswire.com/news-releases/parker-financial-advisors-joins-wpwealth-302953866.html"
+    },
     "https://www.prnewswire.com/news-releases/percent-climbs-to-no-192-on-the-2026-deloitte-technology-fast-500-as-it-adds-pctx-and-percent-asset-management-302950926.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
       "acquisition_seconds": 141.391373,
@@ -5335,6 +5495,22 @@
       "status": "SCARTARE",
       "title": "PNC's 2026 Christmas Price Index: Holiday Inflation Cools, but the Band Gets a Raise",
       "url": "https://www.prnewswire.com/news-releases/pncs-2026-christmas-price-index-holiday-inflation-cools-but-the-band-gets-a-raise-302952987.html"
+    },
+    "https://www.prnewswire.com/news-releases/pocketnest-partners-with-nymbus-302954184.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 443.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T15:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pocketnest Partners with Nymbus",
+      "url": "https://www.prnewswire.com/news-releases/pocketnest-partners-with-nymbus-302954184.html"
     },
     "https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html": {
       "acquired": "2026-12-01T13:17:36.213559+00:00",
@@ -5783,6 +5959,22 @@
       "status": "SCARTARE",
       "title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Kodiak AI, Inc. (NASDAQ: KDK)",
       "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-kodiak-ai-inc-nasdaq-kdk-302953922.html"
+    },
+    "https://www.prnewswire.com/news-releases/simon-announces-expansion-of-desert-hills-premium-outlets-unifying-californias-iconic-collection-of-luxury-outlet-stores-302954178.html": {
+      "acquired": "2026-12-01T16:02:23.882571+00:00",
+      "acquisition_seconds": 143.882571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Simon® Announces Expansion of Desert Hills Premium Outlets®, Unifying California's Iconic Collection of Luxury Outlet Stores",
+      "url": "https://www.prnewswire.com/news-releases/simon-announces-expansion-of-desert-hills-premium-outlets-unifying-californias-iconic-collection-of-luxury-outlet-stores-302954178.html"
     },
     "https://www.prnewswire.com/news-releases/sky-frontier-foundation-announces-galaxy-digital-led-investor-group-has-signed-agreement-to-acquire-3-2-billion-sky-tokens-to-enable-repayment-of-largest-stusds-borrowing-position-302952731.html": {
       "acquired": "2026-11-30T15:17:23.010784+00:00",
