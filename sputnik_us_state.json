@@ -96,6 +96,22 @@
       "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security"
     },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
+      "acquired": "2026-12-01T23:32:19.761827+00:00",
+      "acquisition_seconds": 1102.761827,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-01T23:13:57+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models"
+    },
     "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": {
       "acquired": "2026-12-01T10:17:24.341188+00:00",
       "acquisition_seconds": 1018.341188,
@@ -6998,6 +7014,22 @@
       "status": "SCARTARE",
       "title": "Rick Meyers Appointed Head of Bernstein Private Wealth Management",
       "url": "https://www.prnewswire.com/news-releases/rick-meyers-appointed-head-of-bernstein-private-wealth-management-302952698.html"
+    },
+    "https://www.prnewswire.com/news-releases/rja-asset-management-is-now-lutris-options-advisors-302954631.html": {
+      "acquired": "2026-12-01T23:32:19.562381+00:00",
+      "acquisition_seconds": 199.562381,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T23:29:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "RJA Asset Management is now Lutris Options Advisors",
+      "url": "https://www.prnewswire.com/news-releases/rja-asset-management-is-now-lutris-options-advisors-302954631.html"
     },
     "https://www.prnewswire.com/news-releases/rocket-companies-set-to-join-sp-500-302954599.html": {
       "acquired": "2026-12-01T23:02:21.470014+00:00",
