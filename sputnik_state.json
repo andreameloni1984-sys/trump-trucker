@@ -1135,15 +1135,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-01T23:18:09.597627+00:00",
+  "updated_at": "2026-12-01T23:19:25.367959+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "ea4593ca9a4a7a4d4b2b3ba5",
+    "TRUTH_ARCHIVE": "83a15f5182667479139a69ca",
     "OGE": "4ece1babf71520c0eb4b57c3"
   },
   "intelligence_history": {
+    "83a15f5182667479139a69ca": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 1, 2026, 6:17 PM Original Post Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “Permitting Reform” is a Big Deal, and so good for our Country. Investment will pour in and, literally, millions of High Level Jobs will be created. Many are saying that this is the Most Significant Bipartisan Victory in decades! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 1, 2026, 4:12 PM Original Post We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions. The Prime Minister is working hard to, MAKE IRAQ GREAT AGAIN! President ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-01T23:19:24.765910+00:00",
+      "event_id": "83a15f5182667479139a69ca",
+      "action_reaction": {
+        "event_id": "83a15f5182667479139a69ca",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "ea4593ca9a4a7a4d4b2b3ba5": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8160,29 +8183,6 @@
       "event_id": "61d134be2540dcbdf31b019d",
       "action_reaction": {
         "event_id": "61d134be2540dcbdf31b019d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "ed42b9c385dc94730fade0eb": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43365",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552712995925042",
-      "title": "It is my Great Honor to endorse Highly Respected America First Congressman, Tom Tiffany, who is running to be the next Governor of the GREAT State of Wisconsin, a very special place to me in that we had a BIG Presidential Election Win on November 5, 2024! I endorsed Tom for Congress early and strong",
-      "published": "Tue, 03 Nov 2026 13:20:51 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Highly Respected America First Congressman, Tom Tiffany, who is running to be the next Governor of the GREAT State of Wisconsin, a very special place to me in that we had a BIG Presidential Election Win on November 5, 2024! I endorsed Tom for Congress early and strong It is my Great Honor to endorse Highly Respected America First Congressman, Tom Tiffany, who is running to be the next Governor of the GREAT State of Wisconsin, a very special place to me in that we had a BIG Presidential Election Win on November 5, 2024! I endorsed Tom for Congress early and strong, and he won, BIG. Likewise, he has always been at my side. A very successful Businessman, Family Farmer, and State Legislator, prior to becoming a distinguished United States Congressman, Tom is a Proven Leader who has dedicated his life to serving his Community. His opponent, David Crowley, is a Radical Left Democrat who wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. David Crowley is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Tom will continue to work tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Brave Military/Veterans, Advance Election Integrity, Advocate for the Working Men and Women of Wisconsin, and Protect our always un",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.124575+00:00",
-      "event_id": "ed42b9c385dc94730fade0eb",
-      "action_reaction": {
-        "event_id": "ed42b9c385dc94730fade0eb",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -18587,11 +18587,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
-      "at": "2026-12-01T23:18:09.586041+00:00",
+      "at": "2026-12-01T23:19:25.358060+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-01T23:18:09.586041+00:00",
+      "at": "2026-12-01T23:19:25.358060+00:00",
       "market": false
     }
   }
