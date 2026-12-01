@@ -1048,22 +1048,6 @@
       "title": "Public Law 119 - 146 - An act to authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans' State home, and for other purposes.",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ146"
     },
-    "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd": {
-      "acquired": "2026-11-29T16:02:29.350614+00:00",
-      "acquisition_seconds": 1049.350614,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-29T15:45:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd"
-    },
     "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6": {
       "acquired": "2026-11-30T20:02:21.242118+00:00",
       "acquisition_seconds": 921.242118,
@@ -1399,6 +1383,22 @@
       "status": "SCARTARE",
       "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
       "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375"
+    },
+    "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d": {
+      "acquired": "2026-12-01T15:47:22.546729+00:00",
+      "acquisition_seconds": 142.546729,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-01T15:45:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+      "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d"
     },
     "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e": {
       "acquired": "2026-11-30T21:02:19.264213+00:00",
@@ -4184,6 +4184,22 @@
       "title": "In HelloNation, Real Estate Expert Erica Chouinard Clarifies Online Home Valuation Accuracy in Denver",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-erica-chouinard-clarifies-online-home-valuation-accuracy-in-denver-302950809.html"
     },
+    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-josh-friend-explains-what-buyers-should-know-before-purchasing-a-home-302954160.html": {
+      "acquired": "2026-12-01T15:47:22.503117+00:00",
+      "acquisition_seconds": 742.503117,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T15:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Real Estate Expert Josh Friend Explains What Buyers Should Know Before Purchasing a Home",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-josh-friend-explains-what-buyers-should-know-before-purchasing-a-home-302954160.html"
+    },
     "https://www.prnewswire.com/news-releases/in-hellonation-tax-expert-sal-julian-outlines-year-end-tax-planning-strategies-for-high-income-earners-302950825.html": {
       "acquired": "2026-11-30T15:02:25.278700+00:00",
       "acquisition_seconds": 445.2787,
@@ -5815,6 +5831,22 @@
       "status": "SCARTARE",
       "title": "SMARTIES X Global 2026 Shortlist Revealed: The World's Boldest Marketing Ideas, Proven by Business Impact",
       "url": "https://www.prnewswire.com/news-releases/smarties-x-global-2026-shortlist-revealed-the-worlds-boldest-marketing-ideas-proven-by-business-impact-302952419.html"
+    },
+    "https://www.prnewswire.com/news-releases/smartmark-communications-is-recognized-as-finalist-for-the-2026-platts-global-energy-awards-302954157.html": {
+      "acquired": "2026-12-01T15:47:22.503117+00:00",
+      "acquisition_seconds": 982.503117,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T15:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "SmartMark Communications is Recognized as Finalist for the 2026 Platts Global Energy Awards",
+      "url": "https://www.prnewswire.com/news-releases/smartmark-communications-is-recognized-as-finalist-for-the-2026-platts-global-energy-awards-302954157.html"
     },
     "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html": {
       "acquired": "2026-11-30T17:16:17.116389+00:00",
