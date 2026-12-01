@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-01T06:00:14.970541+00:00",
+  "updated_at": "2026-12-01T06:02:15.571624+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18457,7 +18457,7 @@
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
   "analyst_outbox": [],
-  "analyst_brief_date": "2026-11-30",
+  "analyst_brief_date": "2026-12-01",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
       "instrument": "NASDAQ100",
@@ -18559,7 +18559,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/": {
-      "at": "2026-12-01T06:00:14.960810+00:00",
+      "at": "2026-12-01T06:02:15.022887+00:00",
       "market": false
     }
   }
