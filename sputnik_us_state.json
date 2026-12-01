@@ -32,6 +32,22 @@
       "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
       "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce"
     },
+    "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
+      "acquired": "2026-12-01T18:17:27.337812+00:00",
+      "acquisition_seconds": 1025.337812,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-01T18:00:22+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
+    },
     "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
       "acquired": "2026-12-01T10:17:24.341188+00:00",
       "acquisition_seconds": 1013.341188,
@@ -2358,6 +2374,22 @@
       "status": "SCARTARE",
       "title": "Ares Management Corporation to Present at the 2026 Goldman Sachs Financial Services Conference",
       "url": "https://www.prnewswire.com/news-releases/ares-management-corporation-to-present-at-the-2026-goldman-sachs-financial-services-conference-302953001.html"
+    },
+    "https://www.prnewswire.com/news-releases/argosy-private-equity-exits-wittenbach-business-systems-302954332.html": {
+      "acquired": "2026-12-01T18:17:27.131480+00:00",
+      "acquisition_seconds": 927.13148,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T18:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Argosy Private Equity Exits Wittenbach Business Systems",
+      "url": "https://www.prnewswire.com/news-releases/argosy-private-equity-exits-wittenbach-business-systems-302954332.html"
     },
     "https://www.prnewswire.com/news-releases/aries-global-raises-500-million-from-general-catalyst-to-acquire-technology-businesses-and-transform-them-with-ai-302952991.html": {
       "acquired": "2026-12-01T08:02:24.021362+00:00",
