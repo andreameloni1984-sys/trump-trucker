@@ -1415,22 +1415,6 @@
       "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
       "url": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a"
     },
-    "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889": {
-      "acquired": "2026-11-29T19:17:27.359352+00:00",
-      "acquisition_seconds": 147.359352,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-29T19:15:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889"
-    },
     "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375": {
       "acquired": "2026-12-01T14:32:25.880124+00:00",
       "acquisition_seconds": 265.880124,
@@ -4199,6 +4183,22 @@
       "title": "Guardian Releases Free NIST SP 800-88 Revision 2 Reference Guide for Media Sanitization",
       "url": "https://www.prnewswire.com/news-releases/guardian-releases-free-nist-sp-800-88-revision-2-reference-guide-for-media-sanitization-302953106.html"
     },
+    "https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html": {
+      "acquired": "2026-12-01T19:17:34.094913+00:00",
+      "acquisition_seconds": 574.094913,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T19:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Harvest Partners Completes Acquisition of Parallel Advisors",
+      "url": "https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html"
+    },
     "https://www.prnewswire.com/news-releases/hellonation-article-examines-resale-homes-with-real-estate-expert-nathan-abbott-302952717.html": {
       "acquired": "2026-11-30T15:02:25.278700+00:00",
       "acquisition_seconds": 565.2787,
@@ -5415,6 +5415,22 @@
       "title": "Move Concierge Names The Uptown Agency Its Agency of Record",
       "url": "https://www.prnewswire.com/news-releases/move-concierge-names-the-uptown-agency-its-agency-of-record-302952983.html"
     },
+    "https://www.prnewswire.com/news-releases/mycpe-one-acquires-assureone-ai-first-tech-platform-for-cpa-and-accounting-firms-302954439.html": {
+      "acquired": "2026-12-01T19:17:34.094913+00:00",
+      "acquisition_seconds": 694.094913,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T19:06:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
+      "url": "https://www.prnewswire.com/news-releases/mycpe-one-acquires-assureone-ai-first-tech-platform-for-cpa-and-accounting-firms-302954439.html"
+    },
     "https://www.prnewswire.com/news-releases/myrtle-beach-tops-2027-ranking-of-americas-best-up-and-coming-cities-302953715.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
       "acquisition_seconds": 265.110403,
@@ -6310,6 +6326,38 @@
       "status": "SCARTARE",
       "title": "RoundTable Healthcare Partners Agrees to Sell Everwell Health to Balchem Corporation for $810 Million",
       "url": "https://www.prnewswire.com/news-releases/roundtable-healthcare-partners-agrees-to-sell-everwell-health-to-balchem-corporation-for-810-million-302954031.html"
+    },
+    "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-inc-nyse-rmt-declares-fourth-quarter-common-stock-distribution-of-1-58-per-share-302954442.html": {
+      "acquired": "2026-12-01T19:17:34.094913+00:00",
+      "acquisition_seconds": 214.094913,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T19:14:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Royce Micro-Cap Trust, Inc. (NYSE-RMT) declares Fourth Quarter Common Stock Distribution of $1.58 Per Share",
+      "url": "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-inc-nyse-rmt-declares-fourth-quarter-common-stock-distribution-of-1-58-per-share-302954442.html"
+    },
+    "https://www.prnewswire.com/news-releases/royce-small-cap-trust-inc-nyse-rvt-declares-fourth-quarter-common-stock-distribution-of-1-254-per-share-302954441.html": {
+      "acquired": "2026-12-01T19:17:34.094913+00:00",
+      "acquisition_seconds": 214.094913,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T19:14:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Royce Small-Cap Trust, Inc. (NYSE-RVT) declares Fourth Quarter Common Stock Distribution of $1.254 Per Share",
+      "url": "https://www.prnewswire.com/news-releases/royce-small-cap-trust-inc-nyse-rvt-declares-fourth-quarter-common-stock-distribution-of-1-254-per-share-302954441.html"
     },
     "https://www.prnewswire.com/news-releases/russells-first-december-rebalance-in-decades-is-now-days-away-302953091.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
