@@ -1672,6 +1672,22 @@
       "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5"
     },
+    "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d": {
+      "acquired": "2026-12-01T13:25:33.819838+00:00",
+      "acquisition_seconds": 573.819838,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-01T13:16:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
+      "url": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d"
+    },
     "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a": {
       "acquired": "2026-11-30T22:32:21.199530+00:00",
       "acquisition_seconds": 201.19953,
@@ -3272,6 +3288,38 @@
       "title": "Hyperscale Data Announces Approximately $36 Million in Cash and Restricted Cash; Nears Energization of Michigan AI Data Center",
       "url": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-approximately-36-million-in-cash-and-restricted-cash-nears-energization-of-michigan-ai-data-center-302953637.html"
     },
+    "https://www.prnewswire.com/news-releases/idemia-secure-transactions-and-african-mobile-operators-save-more-than-45-tonnes-of-plastic-through-apoca-sim-card-deployments-302953770.html": {
+      "acquired": "2026-12-01T13:25:33.716614+00:00",
+      "acquisition_seconds": 273.716614,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:21:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "IDEMIA Secure Transactions and African Mobile Operators Save More Than 45 Tonnes of Plastic Through APOCa SIM Card Deployments",
+      "url": "https://www.prnewswire.com/news-releases/idemia-secure-transactions-and-african-mobile-operators-save-more-than-45-tonnes-of-plastic-through-apoca-sim-card-deployments-302953770.html"
+    },
+    "https://www.prnewswire.com/news-releases/idemia-secure-transactions-et-des-operateurs-mobiles-africains-evitent-plus-de-45-tonnes-de-plastique-grace-au-deploiement-des-cartes-sim-apoca-302953784.html": {
+      "acquired": "2026-12-01T13:25:33.716614+00:00",
+      "acquisition_seconds": 273.716614,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:21:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "IDEMIA Secure Transactions et des opérateurs mobiles africains évitent plus de 45 tonnes de plastique grâce au déploiement des cartes SIM APOCa",
+      "url": "https://www.prnewswire.com/news-releases/idemia-secure-transactions-et-des-operateurs-mobiles-africains-evitent-plus-de-45-tonnes-de-plastique-grace-au-deploiement-des-cartes-sim-apoca-302953784.html"
+    },
     "https://www.prnewswire.com/news-releases/ifg-brings-on-220-million-in-client-assets-with-firms-from-lpl-and-cambridge-302950913.html": {
       "acquired": "2026-12-01T10:02:32.101682+00:00",
       "acquisition_seconds": 152.101682,
@@ -3367,6 +3415,22 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Tax Expert Sal Julian Outlines Year-End Tax Planning Strategies for High-Income Earners",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-tax-expert-sal-julian-outlines-year-end-tax-planning-strategies-for-high-income-earners-302950825.html"
+    },
+    "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html": {
+      "acquired": "2026-12-01T13:25:33.716614+00:00",
+      "acquisition_seconds": 453.716614,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:18:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ING extends existing analytics and risk workloads to SAS Viya",
+      "url": "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html"
     },
     "https://www.prnewswire.com/news-releases/insurance-agent-pat-frizzell-clarifies-homeowners--flood-insurance-coverage-differences-302949747.html": {
       "acquired": "2026-11-30T14:02:24.809567+00:00",
