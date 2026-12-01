@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-01T21:12:15.940408+00:00",
+  "updated_at": "2026-12-01T21:15:10.852337+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1130,6 +1130,30 @@
     "OGE": "4ece1babf71520c0eb4b57c3"
   },
   "intelligence_history": {
+    "56bc3a6eb3940e9a549278d9": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43790",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117713111977092816",
+      "title": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Ir",
+      "published": "Tue, 01 Dec 2026 21:12:25 +0000",
+      "domains": [
+        "ENERGY",
+        "DEFENSE"
+      ],
+      "text": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Ir We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions. The Prime Minister is working hard to, MAKE IRAQ GREAT AGAIN! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-01T21:15:10.370968+00:00",
+      "event_id": "56bc3a6eb3940e9a549278d9",
+      "action_reaction": {
+        "event_id": "56bc3a6eb3940e9a549278d9",
+        "event_type": "ENERGY",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "781207d38ce823bd2c960ae4": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8150,29 +8174,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "4aec83fe3e7d0d3dbbd96b16": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43363",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552714000235144",
-      "title": "It is my Great Honor to endorse America First Congressman, John James, who is running to become the next Governor of the Beautiful State of Michigan! A West Point Graduate, Combat Pilot, Brave Iraq War Veteran, Successful Businessman and Job Creator, and now, as a Highly Respected U.S. Congressman,",
-      "published": "Tue, 03 Nov 2026 13:21:06 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Congressman, John James, who is running to become the next Governor of the Beautiful State of Michigan! A West Point Graduate, Combat Pilot, Brave Iraq War Veteran, Successful Businessman and Job Creator, and now, as a Highly Respected U.S. Congressman, It is my Great Honor to endorse America First Congressman, John James, who is running to become the next Governor of the Beautiful State of Michigan! A West Point Graduate, Combat Pilot, Brave Iraq War Veteran, Successful Businessman and Job Creator, and now, as a Highly Respected U.S. Congressman, John has proven he has the Courage and Wisdom to deliver strong results for the incredible people of his wonderful State, and our Nation. His opponent, Jocelyn Benson, is a Radical Left Dumocrat who wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. Jocelyn Benson is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, John will fight tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Strengthen our Brave Military/Veterans, Safeguard our Elections, Defend our always under siege Second Amendment, and Advocate for the Working Men and Women of Michigan. John James has my Complete and Total Endorsement to be the next Governor of the Great State of Michigan. GET OUT AND VOTE FOR JOHN — HE WILL NEVER LET YOU ",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.123442+00:00",
-      "event_id": "4aec83fe3e7d0d3dbbd96b16",
-      "action_reaction": {
-        "event_id": "4aec83fe3e7d0d3dbbd96b16",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13346,7 +13347,8 @@
     "c61816f7a7bf3eebadab36ef": "2026-11-29T21:21:08.041961+00:00",
     "5fa60e4dc74152d7654467a8": "2026-11-29T23:12:12.264388+00:00",
     "e99dd4c7215fabf0fb9a4406": "2026-11-30T17:42:14.876031+00:00",
-    "7176bf5b27d84673422aaad4": "2026-12-01T17:30:09.898536+00:00"
+    "7176bf5b27d84673422aaad4": "2026-12-01T17:30:09.898536+00:00",
+    "56bc3a6eb3940e9a549278d9": "2026-12-01T21:15:10.370953+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18490,7 +18492,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 19,
+    "Trump": 20,
     "chiamate al mercato": 0,
     "quote/comunicati": 1,
     "operazioni miliardari": 3
@@ -18570,7 +18572,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
-      "at": "2026-12-01T21:12:15.929023+00:00",
+      "at": "2026-12-01T21:15:10.381650+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43790": {
+      "at": "2026-12-01T21:15:10.381650+00:00",
       "market": false
     }
   }
