@@ -1121,13 +1121,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-01T15:30:27.002551+00:00",
+  "updated_at": "2026-12-01T15:32:16.972966+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
     "TRUTH_ARCHIVE": "3388b23c2e788e4b6a9e2694",
-    "OGE": "2f116fd2ea65816c3b0adaba"
+    "OGE": "4ece1babf71520c0eb4b57c3"
   },
   "intelligence_history": {
     "3388b23c2e788e4b6a9e2694": {
@@ -18559,7 +18559,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/": {
-      "at": "2026-12-01T15:30:26.989382+00:00",
+      "at": "2026-12-01T15:32:16.962860+00:00",
       "market": false
     }
   }
