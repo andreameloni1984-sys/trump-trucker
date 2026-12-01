@@ -1336,22 +1336,6 @@
       "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
       "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6"
     },
-    "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee": {
-      "acquired": "2026-11-29T15:15:07.591616+00:00",
-      "acquisition_seconds": 6067.591616,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-29T13:34:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-      "url": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee"
-    },
     "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053": {
       "acquired": "2026-11-30T10:17:22.665165+00:00",
       "acquisition_seconds": 142.665165,
@@ -2616,6 +2600,22 @@
       "title": "Chord Energy Provides Update on Williston Basin Crude Quality Testing, Fourth Quarter Volumes and Capital",
       "url": "https://www.prnewswire.com/news-releases/chord-energy-provides-update-on-williston-basin-crude-quality-testing-fourth-quarter-volumes-and-capital-302953175.html"
     },
+    "https://www.prnewswire.com/news-releases/claim-ready-brings-household-financial-risk-intelligence-to-anthropics-claude-302953499.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 865.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:33:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Claim Ready Brings Household Financial Risk Intelligence to Anthropic's Claude",
+      "url": "https://www.prnewswire.com/news-releases/claim-ready-brings-household-financial-risk-intelligence-to-anthropics-claude-302953499.html"
+    },
     "https://www.prnewswire.com/news-releases/cme-group-announces-plan-to-launch-two-new-carbon-offset-futures-in-january-302952255.html": {
       "acquired": "2026-11-30T07:02:24.290497+00:00",
       "acquisition_seconds": 144.290497,
@@ -2696,6 +2696,22 @@
       "title": "Credit Saint Launches Its Website in Spanish, Making Credit Repair Easier to Understand for Millions of Spanish Speakers",
       "url": "https://www.prnewswire.com/news-releases/credit-saint-launches-its-website-in-spanish-making-credit-repair-easier-to-understand-for-millions-of-spanish-speakers-302953064.html"
     },
+    "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 145.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Crosslake Acquires TechTorch, Expanding AI-Native Growth Solutions for Private Equity",
+      "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html"
+    },
     "https://www.prnewswire.com/news-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-expanding-its-zcash-mining-operations-302953309.html": {
       "acquired": "2026-12-01T12:02:21.975805+00:00",
       "acquisition_seconds": 141.975805,
@@ -2759,6 +2775,22 @@
       "status": "SCARTARE",
       "title": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
       "url": "https://www.prnewswire.com/news-releases/dl-holdings-interim-revenue-more-than-doubles-as-it-launches-the-next-gen-ai-securities-strategy-302953780.html"
+    },
+    "https://www.prnewswire.com/news-releases/downtown-san-mateo-expansion-continues-with-two-new-mass-timber-office-developments-302954019.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 865.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:33:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Downtown San Mateo Expansion Continues With Two New Mass-Timber Office Developments",
+      "url": "https://www.prnewswire.com/news-releases/downtown-san-mateo-expansion-continues-with-two-new-mass-timber-office-developments-302954019.html"
     },
     "https://www.prnewswire.com/news-releases/edgewise-therapeutics-reports-inducement-grants-as-permitted-by-the-nasdaq-listing-rules-302953494.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
@@ -2999,6 +3031,22 @@
       "status": "SCARTARE",
       "title": "Forum Markets Takes Full Ownership of Forum Edge AI",
       "url": "https://www.prnewswire.com/news-releases/forum-markets-takes-full-ownership-of-forum-edge-ai-302953487.html"
+    },
+    "https://www.prnewswire.com/news-releases/freeway-insurance-expands-franchise-presence-across-five-states-building-on-national-industry-recognition-302953583.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 565.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Freeway Insurance Expands Franchise Presence Across Five States, Building on National Industry Recognition",
+      "url": "https://www.prnewswire.com/news-releases/freeway-insurance-expands-franchise-presence-across-five-states-building-on-national-industry-recognition-302953583.html"
     },
     "https://www.prnewswire.com/news-releases/freightos-pay-integrated-into-air-canada-cargo-to-help-unlock-frictionless-booking-for-global-forwarders-302953763.html": {
       "acquired": "2026-12-01T12:02:21.975805+00:00",
@@ -3287,6 +3335,22 @@
       "status": "SCARTARE",
       "title": "How Global Instability Can Affect Cash Flow: Why Ukraine Matters to Your Business",
       "url": "https://www.prnewswire.com/news-releases/how-global-instability-can-affect-cash-flow-why-ukraine-matters-to-your-business-302953451.html"
+    },
+    "https://www.prnewswire.com/news-releases/hudson-cove-closes-125-million-credit-facility-for-innofi-auto-finance-queensgiant-serves-as-financial-advisor-302951922.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 745.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hudson Cove Closes $125 Million Credit Facility for InnoFi Auto Finance; QueensGiant Serves as Financial Advisor",
+      "url": "https://www.prnewswire.com/news-releases/hudson-cove-closes-125-million-credit-facility-for-innofi-auto-finance-queensgiant-serves-as-financial-advisor-302951922.html"
     },
     "https://www.prnewswire.com/news-releases/hyperscale-data-announces-approximately-36-million-in-cash-and-restricted-cash-nears-energization-of-michigan-ai-data-center-302953637.html": {
       "acquired": "2026-12-01T11:02:23.032159+00:00",
@@ -3688,6 +3752,22 @@
       "title": "King Risk Partners Appoints Erin Wendell as Chief Financial Officer to Support Continued Growth",
       "url": "https://www.prnewswire.com/news-releases/king-risk-partners-appoints-erin-wendell-as-chief-financial-officer-to-support-continued-growth-302952758.html"
     },
+    "https://www.prnewswire.com/news-releases/kms-lighthouse-named-a-leader-in-knowledge-management-solutions-evaluation-302954018.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 925.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "KMS Lighthouse Named a Leader in Knowledge Management Solutions Evaluation",
+      "url": "https://www.prnewswire.com/news-releases/kms-lighthouse-named-a-leader-in-knowledge-management-solutions-evaluation-302954018.html"
+    },
     "https://www.prnewswire.com/news-releases/kucoin-marks-one-year-of-security-guard-with-us2-07-billion-in-user-funds-protected-302953465.html": {
       "acquired": "2026-12-01T10:02:32.101682+00:00",
       "acquisition_seconds": 152.101682,
@@ -3960,6 +4040,22 @@
       "title": "Move Concierge Names The Uptown Agency Its Agency of Record",
       "url": "https://www.prnewswire.com/news-releases/move-concierge-names-the-uptown-agency-its-agency-of-record-302952983.html"
     },
+    "https://www.prnewswire.com/news-releases/myrtle-beach-tops-2027-ranking-of-americas-best-up-and-coming-cities-302953715.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 265.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:43:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Myrtle Beach Tops 2027 Ranking of America's Best Up-and-Coming Cities",
+      "url": "https://www.prnewswire.com/news-releases/myrtle-beach-tops-2027-ranking-of-americas-best-up-and-coming-cities-302953715.html"
+    },
     "https://www.prnewswire.com/news-releases/namesilo-technologies-corp-announces-q3-2026-results-302953449.html": {
       "acquired": "2026-12-01T12:02:21.975805+00:00",
       "acquisition_seconds": 141.975805,
@@ -4071,6 +4167,22 @@
       "status": "SCARTARE",
       "title": "NEUBERGER REAL ESTATE SECURITIES INCOME FUND ANNOUNCES MONTHLY DISTRIBUTION",
       "url": "https://www.prnewswire.com/news-releases/neuberger-real-estate-securities-income-fund-announces-monthly-distribution-302953118.html"
+    },
+    "https://www.prnewswire.com/news-releases/new-remax-global-housing-report-finds-expectation-gap-between-buyers-and-sellers-302953081.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 145.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New REMAX Global Housing Report Finds 'Expectation Gap' Between Buyers and Sellers",
+      "url": "https://www.prnewswire.com/news-releases/new-remax-global-housing-report-finds-expectation-gap-between-buyers-and-sellers-302953081.html"
     },
     "https://www.prnewswire.com/news-releases/new-research-americans-increasingly-support-expanding-social-security-benefits-as-concerns-about-programs-future-grow-302952727.html": {
       "acquired": "2026-11-30T15:32:25.458581+00:00",
@@ -4248,6 +4360,22 @@
       "title": "OneAmerica Financial study finds caregiving responsibilities are intensifying",
       "url": "https://www.prnewswire.com/news-releases/oneamerica-financial-study-finds-caregiving-responsibilities-are-intensifying-302952789.html"
     },
+    "https://www.prnewswire.com/news-releases/oneproof-launches-reader-trust-services-for-mobile-drivers-licenses-a-managed-reader-auth-pki-and-an-open-rical-302952631.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 805.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:34:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ONEPROOF Launches Reader Trust Services for Mobile Driver's Licenses: A Managed Reader Auth PKI and an Open RICAL",
+      "url": "https://www.prnewswire.com/news-releases/oneproof-launches-reader-trust-services-for-mobile-drivers-licenses-a-managed-reader-auth-pki-and-an-open-rical-302952631.html"
+    },
     "https://www.prnewswire.com/news-releases/oppfi-to-participate-in-the-2026-jefferies-specialty-finance-crossover-conference-302952995.html": {
       "acquired": "2026-11-30T21:16:35.781177+00:00",
       "acquisition_seconds": 95.781177,
@@ -4263,6 +4391,22 @@
       "status": "SCARTARE",
       "title": "OppFi to Participate in the 2026 Jefferies Specialty Finance Crossover Conference",
       "url": "https://www.prnewswire.com/news-releases/oppfi-to-participate-in-the-2026-jefferies-specialty-finance-crossover-conference-302952995.html"
+    },
+    "https://www.prnewswire.com/news-releases/personal-finance-expert-jean-chatzky-joins-forces-with-accredited-debt-relief-to-support-americans-on-their-journey-out-of-debt-302953473.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 685.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Personal Finance Expert Jean Chatzky Joins Forces With Accredited Debt Relief To Support Americans on Their Journey Out of Debt",
+      "url": "https://www.prnewswire.com/news-releases/personal-finance-expert-jean-chatzky-joins-forces-with-accredited-debt-relief-to-support-americans-on-their-journey-out-of-debt-302953473.html"
     },
     "https://www.prnewswire.com/news-releases/phemex-celebra-su-7-aniversario-con-el-lanzamiento-de-un-agente-de-ia-302952460.html": {
       "acquired": "2026-11-30T10:02:27.039269+00:00",
@@ -4519,6 +4663,22 @@
       "status": "SCARTARE",
       "title": "Roundhill Investments Launches S&P 500® Defensive Income ETF (DINK)",
       "url": "https://www.prnewswire.com/news-releases/roundhill-investments-launches-sp-500-defensive-income-etf-dink-302953358.html"
+    },
+    "https://www.prnewswire.com/news-releases/russells-first-december-rebalance-in-decades-is-now-days-away-302953091.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 145.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Russell's First December Rebalance in Decades Is Now Days Away",
+      "url": "https://www.prnewswire.com/news-releases/russells-first-december-rebalance-in-decades-is-now-days-away-302953091.html"
     },
     "https://www.prnewswire.com/news-releases/se-presenta-io-302953769.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
@@ -4952,6 +5112,22 @@
       "title": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
       "url": "https://www.prnewswire.com/news-releases/us-news--world-report-expands-personal-finance-coverage-with-launch-of-best-wealth-management-and-financial-advisory-firms-ratings-in-2027-302953022.html"
     },
+    "https://www.prnewswire.com/news-releases/van-elslander-family-foundation-awards-20-000-grant-to-peaceful-hugs-302952656.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 925.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Van Elslander Family Foundation Awards $20,000 Grant to Peaceful Hugs",
+      "url": "https://www.prnewswire.com/news-releases/van-elslander-family-foundation-awards-20-000-grant-to-peaceful-hugs-302952656.html"
+    },
     "https://www.prnewswire.com/news-releases/vestgen-wealth-partners-expands-into-cincinnati-with-400-million-raymond-james-team-302953284.html": {
       "acquired": "2026-12-01T11:02:23.032159+00:00",
       "acquisition_seconds": 143.032159,
@@ -5047,6 +5223,22 @@
       "status": "SCARTARE",
       "title": "Xryma Plc Nominates Natasa Pilides as Independent Non-Executive Director",
       "url": "https://www.prnewswire.com/news-releases/xryma-plc-nominates-natasa-pilides-as-independent-non-executive-director-302952541.html"
+    },
+    "https://www.prnewswire.com/news-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-repeat-business-302946716.html": {
+      "acquired": "2026-12-01T13:47:25.110403+00:00",
+      "acquisition_seconds": 205.110403,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-01T13:44:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Zwipe Launches Branded Mastercard Payment Cards to Turn Restaurant Payments Into Repeat Business",
+      "url": "https://www.prnewswire.com/news-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-repeat-business-302946716.html"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence": {
       "acquired": "2026-11-30T14:02:24.886280+00:00",
