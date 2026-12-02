@@ -2292,22 +2292,6 @@
       "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
       "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a"
     },
-    "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627": {
-      "acquired": "2026-11-30T12:32:26.665864+00:00",
-      "acquisition_seconds": 386.665864,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T12:26:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
-      "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627"
-    },
     "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238": {
       "acquired": "2026-12-01T12:17:21.253979+00:00",
       "acquisition_seconds": 141.253979,
@@ -3795,6 +3779,22 @@
       "status": "SCARTARE",
       "title": "Bybit Celebrates Eight Years of Building the New Financial Platform",
       "url": "https://www.prnewswire.com/news-releases/bybit-celebrates-eight-years-of-building-the-new-financial-platform-302954089.html"
+    },
+    "https://www.prnewswire.com/news-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-collateral-support-302955378.html": {
+      "acquired": "2026-12-02T12:30:44.528961+00:00",
+      "acquisition_seconds": 824.528961,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:17:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bybit Expands Institutional Financing Capabilities with Third-Party Custody Collateral Support",
+      "url": "https://www.prnewswire.com/news-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-collateral-support-302955378.html"
     },
     "https://www.prnewswire.com/news-releases/ca-trust-litigator-michael-hackard-interviewed-by-the-new-yorker-article-cites-the-hackard-pattern-atlas-302953211.html": {
       "acquired": "2026-12-01T01:02:27.915169+00:00",
@@ -6404,6 +6404,22 @@
       "title": "Medline Inc. (NASDAQ: MDLN) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
       "url": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302951938.html"
     },
+    "https://www.prnewswire.com/news-releases/mending-spins-out-new-company-to-expand-direct-primary-care-through-employers-and-health-plans-302954683.html": {
+      "acquired": "2026-12-02T12:30:44.528961+00:00",
+      "acquisition_seconds": 704.528961,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:19:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mending spins out new company to expand Direct Primary Care through Employers and Health Plans",
+      "url": "https://www.prnewswire.com/news-releases/mending-spins-out-new-company-to-expand-direct-primary-care-through-employers-and-health-plans-302954683.html"
+    },
     "https://www.prnewswire.com/news-releases/mercantile-bank-welcomes-vi-pay-clients-to-mercforce-hcm-302953008.html": {
       "acquired": "2026-12-01T14:02:23.852538+00:00",
       "acquisition_seconds": 143.852538,
@@ -7203,22 +7219,6 @@
       "status": "SCARTARE",
       "title": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
       "url": "https://www.prnewswire.com/news-releases/primo-brands-corporation-announces-closing-of-700-million-senior-notes-offering-and-redemption-in-full-of-6-250-senior-notes-due-2029--302952610.html"
-    },
-    "https://www.prnewswire.com/news-releases/private-capital-to-power-the-worlds-copper-heartland-as-zambia-and-the-drc-break-ground-on-new-cross-border-lines-302952576.html": {
-      "acquired": "2026-11-30T12:32:26.711854+00:00",
-      "acquisition_seconds": 266.711854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T12:28:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "PRIVATE CAPITAL TO POWER THE WORLD'S COPPER HEARTLAND AS ZAMBIA AND THE DRC BREAK GROUND ON NEW CROSS-BORDER LINES",
-      "url": "https://www.prnewswire.com/news-releases/private-capital-to-power-the-worlds-copper-heartland-as-zambia-and-the-drc-break-ground-on-new-cross-border-lines-302952576.html"
     },
     "https://www.prnewswire.com/news-releases/proactive-vacations-names-holden-beach-native-and-real-estate-broker-andrew-nixon-as-vice-president-of-operations-302953986.html": {
       "acquired": "2026-12-01T15:17:20.898974+00:00",
