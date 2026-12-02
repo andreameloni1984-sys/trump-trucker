@@ -1797,22 +1797,6 @@
       "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
       "url": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1"
     },
-    "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e": {
-      "acquired": "2026-11-30T20:17:23.708741+00:00",
-      "acquisition_seconds": 863.708741,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T20:03:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Bond traders are betting on more Fed rate hikes beyond December",
-      "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e"
-    },
     "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121": {
       "acquired": "2026-12-01T15:32:27.829201+00:00",
       "acquisition_seconds": 507.829201,
@@ -2516,6 +2500,22 @@
       "status": "SCARTARE",
       "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5"
+    },
+    "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51": {
+      "acquired": "2026-12-02T20:17:20.790440+00:00",
+      "acquisition_seconds": 500.79044,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-02T20:09:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "What happens to Berkshire’s ‘enormous’ cash pile after Warren Buffett’s death? Perhaps something he long avoided.",
+      "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51"
     },
     "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c": {
       "acquired": "2026-12-01T18:27:05.515187+00:00",
@@ -5444,22 +5444,6 @@
       "status": "SCARTARE",
       "title": "HelloNation Article Featuring Real Estate Expert Leslie Heath Examines What Seasoned Home Buyers in Western Kentucky Should Ask Before Purchasing Their Next Home",
       "url": "https://www.prnewswire.com/news-releases/hellonation-article-featuring-real-estate-expert-leslie-heath-examines-what-seasoned-home-buyers-in-western-kentucky-should-ask-before-purchasing-their-next-home-302922510.html"
-    },
-    "https://www.prnewswire.com/news-releases/hellonation-explains-reynolds-lake-oconee-living-options-with-insights-from-real-estate-expert-brian-quinn-302912637.html": {
-      "acquired": "2026-11-30T20:17:23.747431+00:00",
-      "acquisition_seconds": 203.747431,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T20:14:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "HelloNation Explains Reynolds Lake Oconee Living Options With Insights From Real Estate Expert Brian Quinn",
-      "url": "https://www.prnewswire.com/news-releases/hellonation-explains-reynolds-lake-oconee-living-options-with-insights-from-real-estate-expert-brian-quinn-302912637.html"
     },
     "https://www.prnewswire.com/news-releases/hellonation-features-real-estate-experts-josh-meacham--anthony-marangon-on-golf-community-value-in-payson-302952803.html": {
       "acquired": "2026-12-01T14:02:23.852538+00:00",
@@ -8548,6 +8532,22 @@
       "status": "SCARTARE",
       "title": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
       "url": "https://www.prnewswire.com/news-releases/spire-inc-announces-pricing-of-450-million-of-convertible-senior-notes-offering-302953429.html"
+    },
+    "https://www.prnewswire.com/news-releases/st-bank-named-a-2026-best-places-to-work-in-pa-302955901.html": {
+      "acquired": "2026-12-02T20:17:20.847271+00:00",
+      "acquisition_seconds": 260.847271,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T20:13:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "S&T BANK NAMED A 2026 BEST PLACES TO WORK IN PA",
+      "url": "https://www.prnewswire.com/news-releases/st-bank-named-a-2026-best-places-to-work-in-pa-302955901.html"
     },
     "https://www.prnewswire.com/news-releases/starcompliance-expands-personal-account-dealing-monitoring-to-include-perpetual-markets-surveillance-302954814.html": {
       "acquired": "2026-12-02T13:47:27.105829+00:00",
