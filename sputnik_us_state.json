@@ -2213,6 +2213,22 @@
       "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
       "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21"
     },
+    "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983": {
+      "acquired": "2026-12-02T21:17:25.136745+00:00",
+      "acquisition_seconds": 445.136745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-02T21:10:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
+    },
     "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f": {
       "acquired": "2026-12-02T14:02:24.585486+00:00",
       "acquisition_seconds": 624.585486,
@@ -2708,22 +2724,6 @@
       "status": "SCARTARE",
       "title": "87 Structural Dry-Outs in Just Two Weeks: Miami Mold Specialist Issues Warning to South Florida's Returning Snowbirds",
       "url": "https://www.prnewswire.com/news-releases/87-structural-dry-outs-in-just-two-weeks-miami-mold-specialist-issues-warning-to-south-floridas-returning-snowbirds-302950934.html"
-    },
-    "https://www.prnewswire.com/news-releases/aberdeen-investments-us-closed-end-funds-announce-distribution-payment-details-302952979.html": {
-      "acquired": "2026-11-30T21:32:25.143295+00:00",
-      "acquisition_seconds": 925.143295,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:17:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Aberdeen Investments U.S. Closed-End Funds Announce Distribution Payment Details",
-      "url": "https://www.prnewswire.com/news-releases/aberdeen-investments-us-closed-end-funds-announce-distribution-payment-details-302952979.html"
     },
     "https://www.prnewswire.com/news-releases/abrdn-global-premier-properties-fund-awp-announces-name-change-to-aberdeen-world-property-fund-302954512.html": {
       "acquired": "2026-12-01T21:21:46.803218+00:00",
@@ -3717,22 +3717,6 @@
       "title": "BRC Group Holdings, Inc. Files Pro-Forma Financial Information Ahead of Sangoma Shareholder Meeting",
       "url": "https://www.prnewswire.com/news-releases/brc-group-holdings-inc-files-pro-forma-financial-information-ahead-of-sangoma-shareholder-meeting-302954518.html"
     },
-    "https://www.prnewswire.com/news-releases/brixmor-property-group-announces-fourth-quarter-2026-earnings-release-and-teleconference-dates-302953000.html": {
-      "acquired": "2026-11-30T21:16:35.781177+00:00",
-      "acquisition_seconds": 695.781177,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BRIXMOR PROPERTY GROUP ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE AND TELECONFERENCE DATES",
-      "url": "https://www.prnewswire.com/news-releases/brixmor-property-group-announces-fourth-quarter-2026-earnings-release-and-teleconference-dates-302953000.html"
-    },
     "https://www.prnewswire.com/news-releases/broadridge-acquires-proxymity-accelerating-global-proxy-modernization-302953505.html": {
       "acquired": "2026-12-01T13:17:36.213559+00:00",
       "acquisition_seconds": 756.213559,
@@ -3749,9 +3733,9 @@
       "title": "Broadridge Acquires Proxymity, Accelerating Global Proxy Modernization",
       "url": "https://www.prnewswire.com/news-releases/broadridge-acquires-proxymity-accelerating-global-proxy-modernization-302953505.html"
     },
-    "https://www.prnewswire.com/news-releases/btc-digital-ltd-receives-nasdaq-minimum-bid-price-deficiency-notice-302952894.html": {
-      "acquired": "2026-11-30T21:16:35.781177+00:00",
-      "acquisition_seconds": 695.781177,
+    "https://www.prnewswire.com/news-releases/broadridge-launches-connectivity-to-multiple-cryptocurrency-trading-venues-302955584.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -3759,11 +3743,11 @@
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-11-30T21:05:00+00:00",
+      "published": "2026-12-02T21:15:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "BTC Digital Ltd. Receives Nasdaq Minimum Bid Price Deficiency Notice",
-      "url": "https://www.prnewswire.com/news-releases/btc-digital-ltd-receives-nasdaq-minimum-bid-price-deficiency-notice-302952894.html"
+      "title": "Broadridge Launches Connectivity to Multiple Cryptocurrency Trading Venues",
+      "url": "https://www.prnewswire.com/news-releases/broadridge-launches-connectivity-to-multiple-cryptocurrency-trading-venues-302955584.html"
     },
     "https://www.prnewswire.com/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
@@ -4149,6 +4133,22 @@
       "title": "Construction Recruiter Amundson Group: Texas Leads the Nation in Construction Job Growth, Hits a Record 930,500 Workers",
       "url": "https://www.prnewswire.com/news-releases/construction-recruiter-amundson-group-texas-leads-the-nation-in-construction-job-growth-hits-a-record-930-500-workers-302952933.html"
     },
+    "https://www.prnewswire.com/news-releases/core-lab-to-participate-in-daniel-energy-partners-new-york-executive-series-302955869.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CORE LAB TO PARTICIPATE IN DANIEL ENERGY PARTNERS' NEW YORK EXECUTIVE SERIES",
+      "url": "https://www.prnewswire.com/news-releases/core-lab-to-participate-in-daniel-energy-partners-new-york-executive-series-302955869.html"
+    },
     "https://www.prnewswire.com/news-releases/cornerstone-capital-bank-names-ken-torre-evp-capital-markets-302954603.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
       "acquisition_seconds": 929.683226,
@@ -4452,6 +4452,22 @@
       "status": "SCARTARE",
       "title": "DENSO North America Foundation Donates $250,000 to American Red Cross for Disaster Relief",
       "url": "https://www.prnewswire.com/news-releases/denso-north-america-foundation-donates-250-000-to-american-red-cross-for-disaster-relief-302954482.html"
+    },
+    "https://www.prnewswire.com/news-releases/diamondrock-hospitality-declares-fourth-quarter-dividend-302955840.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 745.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "DIAMONDROCK HOSPITALITY DECLARES FOURTH QUARTER DIVIDEND",
+      "url": "https://www.prnewswire.com/news-releases/diamondrock-hospitality-declares-fourth-quarter-dividend-302955840.html"
     },
     "https://www.prnewswire.com/news-releases/diebold-nixdorf-launches-fifth-generation-cash-recycling-platform-and-expands-dn-series-self-service-portfolio-302953533.html": {
       "acquired": "2026-12-01T13:17:36.213559+00:00",
@@ -4788,6 +4804,22 @@
       "status": "SCARTARE",
       "title": "European Asset Manager Eiffel Investment Group Acquires New York Sustainable Infrastructure Specialist GDEV Management; GDEV Rebrands as Eiffel North America",
       "url": "https://www.prnewswire.com/news-releases/european-asset-manager-eiffel-investment-group-acquires-new-york-sustainable-infrastructure-specialist-gdev-management-gdev-rebrands-as-eiffel-north-america-302953152.html"
+    },
+    "https://www.prnewswire.com/news-releases/evan-greenberg-chubb-chairman-and-chief-executive-officer-to-participate-in-a-fireside-chat-with-john-waldron-president-and-chief-operating-officer-of-goldman-sachs-at-the-goldman-sachs-us-financial-services-conference-on-de-302955920.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Evan Greenberg, Chubb Chairman and Chief Executive Officer, to Participate in a Fireside Chat with John Waldron, President and Chief Operating Officer of Goldman Sachs, at the Goldman Sachs U.S. Financial Services Conference on December 8, 2026",
+      "url": "https://www.prnewswire.com/news-releases/evan-greenberg-chubb-chairman-and-chief-executive-officer-to-participate-in-a-fireside-chat-with-john-waldron-president-and-chief-operating-officer-of-goldman-sachs-at-the-goldman-sachs-us-financial-services-conference-on-de-302955920.html"
     },
     "https://www.prnewswire.com/news-releases/expert-home-builder-john-mcknight-featured-in-hellonation-article-explaining-how-long-it-takes-to-build-a-high-quality-home-302840099.html": {
       "acquired": "2026-11-30T22:17:23.945946+00:00",
@@ -5141,6 +5173,22 @@
       "title": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
       "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-class-action-lawsuit-against-fervo-energy-company-302953303.html"
     },
+    "https://www.prnewswire.com/news-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-302955858.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Galaxy to Present at the Goldman Sachs 2026 U.S. Financial Services Conference",
+      "url": "https://www.prnewswire.com/news-releases/galaxy-to-present-at-the-goldman-sachs-2026-us-financial-services-conference-302955858.html"
+    },
     "https://www.prnewswire.com/news-releases/gamg-expands-washington-dc-development-portfolio-with-acquisition-of-two-northwest-dc-development-sites-302955749.html": {
       "acquired": "2026-12-02T17:47:22.474378+00:00",
       "acquisition_seconds": 982.474378,
@@ -5332,6 +5380,22 @@
       "status": "SCARTARE",
       "title": "Group Led by 683 Capital Nominates Two Independent and Highly Qualified Directors to Stand for Election at Upcoming KNOP Annual Meeting",
       "url": "https://www.prnewswire.com/news-releases/group-led-by-683-capital-nominates-two-independent-and-highly-qualified-directors-to-stand-for-election-at-upcoming-knop-annual-meeting-302953086.html"
+    },
+    "https://www.prnewswire.com/news-releases/group-led-by-683-capital-urges-knop-unitholders-to-vote-blue-at-the-annual-meeting-302955917.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 745.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Group Led by 683 Capital Urges KNOP Unitholders to Vote BLUE at the Annual Meeting",
+      "url": "https://www.prnewswire.com/news-releases/group-led-by-683-capital-urges-knop-unitholders-to-vote-blue-at-the-annual-meeting-302955917.html"
     },
     "https://www.prnewswire.com/news-releases/grupo-vinte-opens-access-channel-for-us-investors-through-adr-program-302954639.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
@@ -6037,6 +6101,22 @@
       "title": "Invesco Ltd. to Participate in the Goldman Sachs Financial Services Conference",
       "url": "https://www.prnewswire.com/news-releases/invesco-ltd-to-participate-in-the-goldman-sachs-financial-services-conference-302953642.html"
     },
+    "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-announces-share-repurchase-program-302955911.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Invesco Mortgage Capital Inc. Announces Share Repurchase Program",
+      "url": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-announces-share-repurchase-program-302955911.html"
+    },
     "https://www.prnewswire.com/news-releases/ireprogram-selects-rkca-as-strategic-advisor-to-support-its-next-stage-of-growth-302955651.html": {
       "acquired": "2026-12-02T15:47:24.486868+00:00",
       "acquisition_seconds": 624.486868,
@@ -6148,22 +6228,6 @@
       "status": "SCARTARE",
       "title": "John Hancock Closed-End Funds Declare Quarterly Distributions",
       "url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html"
-    },
-    "https://www.prnewswire.com/news-releases/john-hancock-premium-dividend-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302952796.html": {
-      "acquired": "2026-11-30T21:16:35.781177+00:00",
-      "acquisition_seconds": 395.781177,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:10:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "John Hancock Premium Dividend Fund Notice to Shareholders - Sources of Distribution Under Section 19(a)",
-      "url": "https://www.prnewswire.com/news-releases/john-hancock-premium-dividend-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302952796.html"
     },
     "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-debuts-insights-iq-an-ai-powered-tool-for-financial-advisors-302953537.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
@@ -7029,6 +7093,22 @@
       "title": "Neurava Raises $3.5 Million to Advance FDA Clearances and Market Readiness of Novel Epilepsy Monitoring Platform",
       "url": "https://www.prnewswire.com/news-releases/neurava-raises-3-5-million-to-advance-fda-clearances-and-market-readiness-of-novel-epilepsy-monitoring-platform-302954233.html"
     },
+    "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New America Acquisition I Corp. Files Definitive Proxy Statement for 2026 Annual Meeting of Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html"
+    },
     "https://www.prnewswire.com/news-releases/new-remax-global-housing-report-finds-expectation-gap-between-buyers-and-sellers-302953081.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
       "acquisition_seconds": 145.110403,
@@ -7252,22 +7332,6 @@
       "status": "SCARTARE",
       "title": "Open Pine Capital Partners with Langdon Title",
       "url": "https://www.prnewswire.com/news-releases/open-pine-capital-partners-with-langdon-title-302954701.html"
-    },
-    "https://www.prnewswire.com/news-releases/oppfi-to-participate-in-the-2026-jefferies-specialty-finance-crossover-conference-302952995.html": {
-      "acquired": "2026-11-30T21:16:35.781177+00:00",
-      "acquisition_seconds": 95.781177,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "OppFi to Participate in the 2026 Jefferies Specialty Finance Crossover Conference",
-      "url": "https://www.prnewswire.com/news-releases/oppfi-to-participate-in-the-2026-jefferies-specialty-finance-crossover-conference-302952995.html"
     },
     "https://www.prnewswire.com/news-releases/organic-peroxide-market-to-reach-usd-3-61-billion-by-2034-as-solar-power-cables-recycled-plastics-and-supply-security-reshape-polymer-chemistry-a-report-by-maximize-market-research-302955542.html": {
       "acquired": "2026-12-02T15:47:24.486868+00:00",
@@ -7573,22 +7637,6 @@
       "title": "Premier Workspaces Expands Long Beach Presence with New Downtown Location at 200 Pine Avenue",
       "url": "https://www.prnewswire.com/news-releases/premier-workspaces-expands-long-beach-presence-with-new-downtown-location-at-200-pine-avenue-302953821.html"
     },
-    "https://www.prnewswire.com/news-releases/primo-brands-corporation-announces-closing-of-700-million-senior-notes-offering-and-redemption-in-full-of-6-250-senior-notes-due-2029--302952610.html": {
-      "acquired": "2026-11-30T21:16:35.781177+00:00",
-      "acquisition_seconds": 395.781177,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:10:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
-      "url": "https://www.prnewswire.com/news-releases/primo-brands-corporation-announces-closing-of-700-million-senior-notes-offering-and-redemption-in-full-of-6-250-senior-notes-due-2029--302952610.html"
-    },
     "https://www.prnewswire.com/news-releases/private-credit-performance-proves-resilient-in-cliffwater-direct-lending-index-data-302954789.html": {
       "acquired": "2026-12-02T15:17:24.243129+00:00",
       "acquisition_seconds": 1044.243129,
@@ -7812,6 +7860,22 @@
       "status": "SCARTARE",
       "title": "Real Estate Expert Amber Hickman Breaks Down Buyer Representation Agreements",
       "url": "https://www.prnewswire.com/news-releases/real-estate-expert-amber-hickman-breaks-down-buyer-representation-agreements-302954550.html"
+    },
+    "https://www.prnewswire.com/news-releases/real-estate-expert-robin-raiff-helps-sellers-prepare-their-homes-for-a-competitive-market-302955949.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 265.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:13:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Real Estate Expert Robin Raiff Helps Sellers Prepare Their Homes for a Competitive Market",
+      "url": "https://www.prnewswire.com/news-releases/real-estate-expert-robin-raiff-helps-sellers-prepare-their-homes-for-a-competitive-market-302955949.html"
     },
     "https://www.prnewswire.com/news-releases/real-estate-experts-ryan-lerwill-and-jeff-lerwill-explain-why-some-homes-sell-faster-than-others-in-todays-market-302954117.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
@@ -8916,6 +8980,22 @@
       "status": "SCARTARE",
       "title": "The Stratos Family of Companies Enhances Investment Resources Through Strategic Relationship with Aptus Capital Advisors",
       "url": "https://www.prnewswire.com/news-releases/the-stratos-family-of-companies-enhances-investment-resources-through-strategic-relationship-with-aptus-capital-advisors-302955610.html"
+    },
+    "https://www.prnewswire.com/news-releases/third-coast-bank-names-jay-baldwin-to-lead-asset-based-lending-302955845.html": {
+      "acquired": "2026-12-02T21:17:25.132513+00:00",
+      "acquisition_seconds": 145.132513,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Third Coast Bank Names Jay Baldwin to Lead Asset-Based Lending",
+      "url": "https://www.prnewswire.com/news-releases/third-coast-bank-names-jay-baldwin-to-lead-asset-based-lending-302955845.html"
     },
     "https://www.prnewswire.com/news-releases/third-coast-bank-partners-with-paige-to-offer-estate-planning-302953653.html": {
       "acquired": "2026-12-01T21:17:23.502051+00:00",
