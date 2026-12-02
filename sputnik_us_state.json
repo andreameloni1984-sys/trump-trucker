@@ -996,6 +996,22 @@
       "title": "H. Res. 1680 (EH) - Electing a Member to certain standing committees of the House of Representatives.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hres1680eh"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119hres1681ih": {
+      "acquired": "2026-12-02T08:02:23.542055+00:00",
+      "acquisition_seconds": 503.542055,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-02T07:54:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H. Res. 1681 (IH) - Commemorating and supporting the goals of World AIDS Day.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hres1681ih"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119s4600es": {
       "acquired": "2026-12-02T07:47:19.730808+00:00",
       "acquisition_seconds": 559.730808,
@@ -3668,22 +3684,6 @@
       "title": "Broadridge Acquires Proxymity, Accelerating Global Proxy Modernization",
       "url": "https://www.prnewswire.com/news-releases/broadridge-acquires-proxymity-accelerating-global-proxy-modernization-302953505.html"
     },
-    "https://www.prnewswire.com/news-releases/broadridge-expands-sentry-platform-front-office-capabilities-adding-portfolio-construction-and-optimization-302951853.html": {
-      "acquired": "2026-11-30T08:02:24.697672+00:00",
-      "acquisition_seconds": 144.697672,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T08:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Broadridge Expands Sentry Platform Front Office Capabilities, Adding Portfolio Construction and Optimization",
-      "url": "https://www.prnewswire.com/news-releases/broadridge-expands-sentry-platform-front-office-capabilities-adding-portfolio-construction-and-optimization-302951853.html"
-    },
     "https://www.prnewswire.com/news-releases/btc-digital-ltd-receives-nasdaq-minimum-bid-price-deficiency-notice-302952894.html": {
       "acquired": "2026-11-30T21:16:35.781177+00:00",
       "acquisition_seconds": 695.781177,
@@ -4867,6 +4867,22 @@
       "status": "SCARTARE",
       "title": "From Cross-Border Payments to U.S. and Hong Kong Stock Trading, BiyaPay Builds a One-Stop Asset Allocation Platform",
       "url": "https://www.prnewswire.com/news-releases/from-cross-border-payments-to-us-and-hong-kong-stock-trading-biyapay-builds-a-one-stop-asset-allocation-platform-302953844.html"
+    },
+    "https://www.prnewswire.com/news-releases/from-landing-in-china-to-connecting-the-world-why-shanghai-pudong-has-become-a-win-win-partner-for-enterprises-302955137.html": {
+      "acquired": "2026-12-02T08:02:23.522999+00:00",
+      "acquisition_seconds": 803.522999,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T07:49:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "From Landing in China to Connecting the World: Why Shanghai Pudong Has Become a Win-Win Partner for Enterprises",
+      "url": "https://www.prnewswire.com/news-releases/from-landing-in-china-to-connecting-the-world-why-shanghai-pudong-has-become-a-win-win-partner-for-enterprises-302955137.html"
     },
     "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-class-action-lawsuit-against-fervo-energy-company-302953303.html": {
       "acquired": "2026-12-01T06:02:25.435075+00:00",
