@@ -1135,7 +1135,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T04:51:08.437951+00:00",
+  "updated_at": "2026-12-02T04:54:10.722090+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1144,6 +1144,38 @@
     "OGE": "4ece1babf71520c0eb4b57c3"
   },
   "intelligence_history": {
+    "a903b5ca2c8ca7cd8dd71ab9": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43792",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117714915643228448",
+      "title": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don’t want to pay the Tariffs that I imposed on them. They are instead spending",
+      "published": "Wed, 02 Dec 2026 04:51:07 +0000",
+      "domains": [
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don’t want to pay the Tariffs that I imposed on them. They are instead spending Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don’t want to pay the Tariffs that I imposed on them. They are instead spending TRILLIONS OF DOLLARS in our Country in order to make their product here so that they don’t have to pay Tariffs at the gate. Once their plant opens, THERE WILL BE NO TARIFF ON THEM. They won’t be stealing our jobs and companies anymore, like has gone on for the past 40 years. Every country was ripping us off, and charging Tariffs at very high, even unsustainable, levels. For years the U.S.A. was said to be run by “STUPID” people. The whole World was “killing” us with Tariffs, and worse. There was a FLIGHT OF JOBS out of the U.SA. Entire industries were being depleted and destroyed - BUT NOT ANYMORE, the exact opposite is happening! Jobs and businesses are coming back, IN RECORD NUMBERS. OUR COUNTRIES FINANCIAL AND JOBS NUMBERS ARE THE BEST EVER, ALL BECAUSE OF TARIFFS, AND ME. Once these leaders’ businesses open, immediately after the facilities are built, there will be no Tariffs on th",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-02T04:54:10.043353+00:00",
+      "event_id": "a903b5ca2c8ca7cd8dd71ab9",
+      "action_reaction": {
+        "event_id": "a903b5ca2c8ca7cd8dd71ab9",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "83a15f5182667479139a69ca": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8165,29 +8197,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "61d134be2540dcbdf31b019d": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43366",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552712441530613",
-      "title": "It is my Great Honor to endorse Rick Jackson, who is running to be the next Governor of the Great State of Georgia! Rick has been a very successful Businessman and Entrepreneur, and will be a tremendous Governor. He is a FANTASTIC person who everyone is very proud of, as am I. His opponent, Keisha L",
-      "published": "Tue, 03 Nov 2026 13:20:42 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Rick Jackson, who is running to be the next Governor of the Great State of Georgia! Rick has been a very successful Businessman and Entrepreneur, and will be a tremendous Governor. He is a FANTASTIC person who everyone is very proud of, as am I. His opponent, Keisha L It is my Great Honor to endorse Rick Jackson, who is running to be the next Governor of the Great State of Georgia! Rick has been a very successful Businessman and Entrepreneur, and will be a tremendous Governor. He is a FANTASTIC person who everyone is very proud of, as am I. His opponent, Keisha Lance Bottoms, is a Radical Left Dumocrat who wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. Keisha Lance Bottoms is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Rick will work closely with me to enact America First Policies, and will work tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Strengthen our Military/Veterans, Keep our Border SECURE, Ensure LAW AND ORDER, Safeguard our Elections, and Protect our always under siege Second Amendment. Rick Jackson has my Complete and Total Endorsement to be the next Governor of the Great State of Georgia. GET OUT AND VOTE FOR RICK — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/georgia/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.125131+00:00",
-      "event_id": "61d134be2540dcbdf31b019d",
-      "action_reaction": {
-        "event_id": "61d134be2540dcbdf31b019d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13362,7 +13371,8 @@
     "5fa60e4dc74152d7654467a8": "2026-11-29T23:12:12.264388+00:00",
     "e99dd4c7215fabf0fb9a4406": "2026-11-30T17:42:14.876031+00:00",
     "7176bf5b27d84673422aaad4": "2026-12-01T17:30:09.898536+00:00",
-    "56bc3a6eb3940e9a549278d9": "2026-12-01T21:15:10.370953+00:00"
+    "56bc3a6eb3940e9a549278d9": "2026-12-01T21:15:10.370953+00:00",
+    "a903b5ca2c8ca7cd8dd71ab9": "2026-12-02T04:54:10.043337+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18507,7 +18517,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 20,
+    "Trump": 21,
     "chiamate al mercato": 0,
     "quote/comunicati": 2,
     "operazioni miliardari": 3
@@ -18587,11 +18597,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
-      "at": "2026-12-02T04:51:08.427135+00:00",
+      "at": "2026-12-02T04:54:10.058257+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-02T04:51:08.427135+00:00",
+      "at": "2026-12-02T04:54:10.058257+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43792": {
+      "at": "2026-12-02T04:54:10.058257+00:00",
       "market": false
     }
   }
