@@ -13,6 +13,8 @@ import json
 from email.utils import parsedate_to_datetime
 import os
 import re
+
+import sputnik_journal
 import threading
 import tempfile
 import time
@@ -1486,7 +1488,10 @@ def telegram_help_message() -> str:
         "/news — ultime correlazioni pubbliche\n"
         "/brief — riepilogo intelligence\n"
         "Cosa comprare? / Cosa compro oggi? — classifica SPUTNIK\n"
-        "/help — mostra questa lista"
+        "/help — mostra questa lista\n\n"
+        "📒 Diario delle tue operazioni (rispondo entro ~15 minuti):\n"
+        "«short oro 0,49 a 3642,57» · «compro nasdaq 0,01 a 27264»\n"
+        "«chiuso oro a 3601,96 +18,24» · «diario» · «annulla»"
     )
 
 
@@ -1643,6 +1648,14 @@ def telegram_trump_order_message(state: dict[str, Any]) -> str:
 
 
 
+def _eurusd_now() -> float | None:
+    try:
+        from sputnik_demo.data import fetch
+        return fetch("EURUSD=X", range_="5d", interval="1d").last_price
+    except Exception:
+        return None
+
+
 def poll_telegram_commands(state: dict[str, Any]) -> bool:
     """Process Telegram commands and auto-discover the first private chat."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
@@ -1713,7 +1726,12 @@ def poll_telegram_commands(state: dict[str, Any]) -> bool:
 
         accepted += 1
 
-        if normalized_command in {"trump ordina", "trump cosa compro", "trump cosa comprare"}:
+        raw_text = str(message.get("text", ""))
+        if sputnik_journal.is_journal(raw_text):
+            reply = sputnik_journal.handle(raw_text, state, eurusd=_eurusd_now)
+            if reply:
+                send_telegram(reply, chat_id=chat_id)
+        elif normalized_command in {"trump ordina", "trump cosa compro", "trump cosa comprare"}:
             send_telegram(telegram_trump_order_message(state), chat_id=chat_id)
         elif command == "/help":
             send_telegram(telegram_help_message(), chat_id=chat_id)

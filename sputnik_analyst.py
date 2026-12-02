@@ -818,6 +818,13 @@ def report_message(state: dict[str, Any], now: datetime | None = None,
         lines.append(f"   {INSTRUMENT_NAMES.get(inst, inst)}: {line(rows)}")
     lines += ["", "📨 Avvisi inviati finora: " + (", ".join(f"{k} {v}" for k, v in sorted(counts.items())) or "nessuno"), ""]
     lines += _demo_section()
+    try:
+        import sputnik_journal
+        diary = sputnik_journal.week_lines(state, now)
+        if diary:
+            lines += [""] + diary
+    except Exception:  # noqa: BLE001
+        pass
     if compare is None:
         import sputnik_compare
         compare = sputnik_compare.section
