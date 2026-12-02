@@ -1135,7 +1135,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T03:00:12.388625+00:00",
+  "updated_at": "2026-12-02T03:02:15.016398+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18587,11 +18587,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
-      "at": "2026-12-02T03:00:12.377401+00:00",
+      "at": "2026-12-02T03:02:15.003811+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-02T03:00:12.377401+00:00",
+      "at": "2026-12-02T03:02:15.003811+00:00",
       "market": false
     }
   }
