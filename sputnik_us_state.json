@@ -224,6 +224,22 @@
       "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
       "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai"
     },
+    "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results": {
+      "acquired": "2026-12-02T13:17:29.862430+00:00",
+      "acquisition_seconds": 5549.86243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "LLY",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-02T11:45:00+00:00",
+      "source": "Eli Lilly Investor Relations",
+      "status": "SCARTARE",
+      "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results"
+    },
     "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot": {
       "acquired": "2026-12-01T21:02:30.742229+00:00",
       "acquisition_seconds": 856.742229,
@@ -659,6 +675,38 @@
       "status": "SCARTARE",
       "title": "Media Advisory: HII’s Newport News Shipbuilding to Host Ceremonial Keel Laying for Doris Miller (CVN 81) Aircraft Carrier",
       "url": "https://www.globenewswire.com/news-release/2026/12/01/3413396/14858/en/media-advisory-hii-s-newport-news-shipbuilding-to-host-ceremonial-keel-laying-for-doris-miller-cvn-81-aircraft-carrier.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/02/3413783/0/en/chaince-digital-holdings-inc-added-to-the-msci-us-small-cap-1750-index-and-msci-us-investable-market-2500-index.html": {
+      "acquired": "2026-12-02T13:17:30.633618+00:00",
+      "acquisition_seconds": 4650.633618,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Chaince Digital Holdings Inc. Added to the MSCI US Small Cap 1750 Index and MSCI US Investable Market 2500 Index",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413783/0/en/chaince-digital-holdings-inc-added-to-the-msci-us-small-cap-1750-index-and-msci-us-investable-market-2500-index.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/02/3413804/0/en/magic-empire-global-to-evaluate-nvidia-nemotron-ai-for-trade-document-review-in-proposed-timber-supply-chain-business.html": {
+      "acquired": "2026-12-02T13:17:30.633618+00:00",
+      "acquisition_seconds": 4650.633618,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Magic Empire Global to Evaluate NVIDIA Nemotron AI for Trade Document Review in Proposed Timber Supply Chain Business",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413804/0/en/magic-empire-global-to-evaluate-nvidia-nemotron-ai-for-trade-document-review-in-proposed-timber-supply-chain-business.html"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11090ih": {
       "acquired": "2026-12-02T06:17:20.871965+00:00",
@@ -2788,6 +2836,22 @@
       "title": "Active Waste Solutions Acquires Suburban Sanitation, Expanding Residential Trash and Recycling Service in the Charlotte Region",
       "url": "https://www.prnewswire.com/news-releases/active-waste-solutions-acquires-suburban-sanitation-expanding-residential-trash-and-recycling-service-in-the-charlotte-region-302952843.html"
     },
+    "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 149.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADP National Employment Report: Private-Sector Employment Increased by 76,000 Jobs in November",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+    },
     "https://www.prnewswire.com/news-releases/adyen-processes-record-49-billion-over-bfcm-on-surging-volume-and-contactless-checkouts-302954335.html": {
       "acquired": "2026-12-01T17:47:22.475607+00:00",
       "acquisition_seconds": 442.475607,
@@ -3188,6 +3252,22 @@
       "title": "Bank of America Announces $15 Million Commitment to (RED), Bringing Total Partnership to $50 Million",
       "url": "https://www.prnewswire.com/news-releases/bank-of-america-announces-15-million-commitment-to-red-bringing-total-partnership-to-50-million-302953435.html"
     },
+    "https://www.prnewswire.com/news-releases/bank-of-america-enhances-cashpro-with-new-features-to-simplify-account-administration-302954486.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bank of America Enhances CashPro® with New Features to Simplify Account Administration",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-enhances-cashpro-with-new-features-to-simplify-account-administration-302954486.html"
+    },
     "https://www.prnewswire.com/news-releases/banks-face-growing-threat-from-neobanks-fintechs-302954082.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
       "acquisition_seconds": 143.882571,
@@ -3491,6 +3571,22 @@
       "status": "SCARTARE",
       "title": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass die ETH-Bestände 6,09 Millionen Token erreicht haben und sich die Gesamtbestände an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 10,9 Milliarden US-Dollar belaufen",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-die-eth-bestande-6-09-millionen-token-erreicht-haben-und-sich-die-gesamtbestande-an-kryptowahrungen-sowie-an-barmitteln-und-marktfahigen-wertpapieren-auf-10-9-milliarden-us--302953881.html"
+    },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-09-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-10-9-miljard-dollar-bedraagt-302955456.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 449.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:10:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,09 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,9 miljard dollar bedraagt",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-09-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-10-9-miljard-dollar-bedraagt-302955456.html"
     },
     "https://www.prnewswire.com/news-releases/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australias-crypto-and-financial-services-markets-302953353.html": {
       "acquired": "2026-12-01T04:02:24.411081+00:00",
@@ -3988,6 +4084,22 @@
       "title": "CME Group to Launch World's First Basketball Futures on December 15",
       "url": "https://www.prnewswire.com/news-releases/cme-group-to-launch-worlds-first-basketball-futures-on-december-15-302952538.html"
     },
+    "https://www.prnewswire.com/news-releases/cognex-completes-acquisition-of-realsense-302954823.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cognex Completes Acquisition of RealSense",
+      "url": "https://www.prnewswire.com/news-releases/cognex-completes-acquisition-of-realsense-302954823.html"
+    },
     "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html": {
       "acquired": "2026-12-02T11:02:23.189482+00:00",
       "acquisition_seconds": 143.189482,
@@ -4068,6 +4180,22 @@
       "title": "Construction Recruiter Amundson Group: Texas Leads the Nation in Construction Job Growth, Hits a Record 930,500 Workers",
       "url": "https://www.prnewswire.com/news-releases/construction-recruiter-amundson-group-texas-leads-the-nation-in-construction-job-growth-hits-a-record-930-500-workers-302952933.html"
     },
+    "https://www.prnewswire.com/news-releases/cornerstone-capital-bank-names-ken-torre-evp-capital-markets-302954603.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 929.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets",
+      "url": "https://www.prnewswire.com/news-releases/cornerstone-capital-bank-names-ken-torre-evp-capital-markets-302954603.html"
+    },
     "https://www.prnewswire.com/news-releases/cosgrove-family-foundation-donates-100-000-to-baldwin-wallace-universitys-transformation-fund-302954199.html": {
       "acquired": "2026-12-01T16:17:33.051318+00:00",
       "acquisition_seconds": 573.051318,
@@ -4131,6 +4259,22 @@
       "status": "SCARTARE",
       "title": "Coventry Expands LILY Funding Program to $1.25 Billion in Life Insurance-Backed Financing",
       "url": "https://www.prnewswire.com/news-releases/coventry-expands-lily-funding-program-to-1-25-billion-in-life-insurance-backed-financing-302954258.html"
+    },
+    "https://www.prnewswire.com/news-releases/credit-card-issuers-enhance-mobile-acquisition-experience-and-virtual-assistant-capabilities-for-cardholders-302954834.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 869.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:03:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Credit Card Issuers Enhance Mobile Acquisition Experience and Virtual Assistant Capabilities for Cardholders",
+      "url": "https://www.prnewswire.com/news-releases/credit-card-issuers-enhance-mobile-acquisition-experience-and-virtual-assistant-capabilities-for-cardholders-302954834.html"
     },
     "https://www.prnewswire.com/news-releases/credit-saint-launches-its-website-in-spanish-making-credit-repair-easier-to-understand-for-millions-of-spanish-speakers-302953064.html": {
       "acquired": "2026-11-30T22:17:23.945946+00:00",
@@ -4708,6 +4852,22 @@
       "title": "FarmTogether Announces Closing of Ventura Valley Avocado Grove for $3.6 Million",
       "url": "https://www.prnewswire.com/news-releases/farmtogether-announces-closing-of-ventura-valley-avocado-grove-for-3-6-million-302953872.html"
     },
+    "https://www.prnewswire.com/news-releases/federally-qualified-health-centers-deploy-artera-ai-agents-to-manage-patient-calls-scheduling-and-more-302954620.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Federally Qualified Health Centers Deploy Artera AI Agents to Manage Patient Calls, Scheduling and More",
+      "url": "https://www.prnewswire.com/news-releases/federally-qualified-health-centers-deploy-artera-ai-agents-to-manage-patient-calls-scheduling-and-more-302954620.html"
+    },
     "https://www.prnewswire.com/news-releases/federated-hermes-appoints-kevin-silva-as-global-head-of-private-markets-capital-formation-302953947.html": {
       "acquired": "2026-12-01T13:17:36.213559+00:00",
       "acquisition_seconds": 936.213559,
@@ -4932,6 +5092,22 @@
       "title": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
       "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-class-action-lawsuit-against-fervo-energy-company-302953303.html"
     },
+    "https://www.prnewswire.com/news-releases/gateway-x-closes-50m-inaugural-fund-to-create-a-third-path-for-ambitious-founders-302954893.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Gateway X Closes $50M Inaugural Fund to Create \"A Third Path\" for Ambitious Founders",
+      "url": "https://www.prnewswire.com/news-releases/gateway-x-closes-50m-inaugural-fund-to-create-a-third-path-for-ambitious-founders-302954893.html"
+    },
     "https://www.prnewswire.com/news-releases/gha-joins-cove-pairing-40-years-of-florida-design-expertise-with-an-ai-first-architecture-firm-302952841.html": {
       "acquired": "2026-11-30T16:47:22.307902+00:00",
       "acquisition_seconds": 622.307902,
@@ -5027,6 +5203,22 @@
       "status": "SCARTARE",
       "title": "Group Led by 683 Capital Nominates Two Independent and Highly Qualified Directors to Stand for Election at Upcoming KNOP Annual Meeting",
       "url": "https://www.prnewswire.com/news-releases/group-led-by-683-capital-nominates-two-independent-and-highly-qualified-directors-to-stand-for-election-at-upcoming-knop-annual-meeting-302953086.html"
+    },
+    "https://www.prnewswire.com/news-releases/grupo-vinte-opens-access-channel-for-us-investors-through-adr-program-302954639.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Grupo Vinte Opens Access Channel for U.S. Investors Through ADR Program",
+      "url": "https://www.prnewswire.com/news-releases/grupo-vinte-opens-access-channel-for-us-investors-through-adr-program-302954639.html"
     },
     "https://www.prnewswire.com/news-releases/guardian-releases-free-nist-sp-800-88-revision-2-reference-guide-for-media-sanitization-302953106.html": {
       "acquired": "2026-11-30T23:32:29.947702+00:00",
@@ -5668,6 +5860,22 @@
       "title": "ING extends existing analytics and risk workloads to SAS Viya",
       "url": "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html"
     },
+    "https://www.prnewswire.com/news-releases/innovative-eyewear-inc-to-participate-in-the-running-event-2026-ces-2027-vision-council-2027-executive-summit--vision-expo-302954513.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Innovative Eyewear, Inc. to Participate in The Running Event 2026, CES 2027, Vision Council 2027 Executive Summit & Vision Expo",
+      "url": "https://www.prnewswire.com/news-releases/innovative-eyewear-inc-to-participate-in-the-running-event-2026-ces-2027-vision-council-2027-executive-summit--vision-expo-302954513.html"
+    },
     "https://www.prnewswire.com/news-releases/insurance-agent-lona-mauk-clarifies-liability-coverage-limits-for-drivers-own-car-repairs-302953660.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
       "acquisition_seconds": 443.882571,
@@ -6036,6 +6244,22 @@
       "title": "King Risk Partners Appoints Erin Wendell as Chief Financial Officer to Support Continued Growth",
       "url": "https://www.prnewswire.com/news-releases/king-risk-partners-appoints-erin-wendell-as-chief-financial-officer-to-support-continued-growth-302952758.html"
     },
+    "https://www.prnewswire.com/news-releases/kingsview-partners-taps-former-hightower-ceo-bob-oros-as-vice-chairman-302954165.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Kingsview Partners Taps Former Hightower CEO Bob Oros as Vice Chairman",
+      "url": "https://www.prnewswire.com/news-releases/kingsview-partners-taps-former-hightower-ceo-bob-oros-as-vice-chairman-302954165.html"
+    },
     "https://www.prnewswire.com/news-releases/kms-lighthouse-named-a-leader-in-knowledge-management-solutions-evaluation-302954018.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
       "acquisition_seconds": 925.110403,
@@ -6244,6 +6468,22 @@
       "title": "Made-in-China.com Connects UAE Buyers with Chinese Suppliers as Sourcing Priorities Evolve",
       "url": "https://www.prnewswire.com/news-releases/made-in-chinacom-connects-uae-buyers-with-chinese-suppliers-as-sourcing-priorities-evolve-302951808.html"
     },
+    "https://www.prnewswire.com/news-releases/magnetar-sends-letter-and-presentation-to-visteon-board-of-directors-detailing-steps-required-to-address-prolonged-share-price-underperformance-302954820.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 149.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MAGNETAR SENDS LETTER AND PRESENTATION TO VISTEON BOARD OF DIRECTORS DETAILING STEPS REQUIRED TO ADDRESS PROLONGED SHARE PRICE UNDERPERFORMANCE",
+      "url": "https://www.prnewswire.com/news-releases/magnetar-sends-letter-and-presentation-to-visteon-board-of-directors-detailing-steps-required-to-address-prolonged-share-price-underperformance-302954820.html"
+    },
     "https://www.prnewswire.com/news-releases/majesco-positioned-as-a-leader-in-the-spark-matrix-pc-core-insurance-platforms-and-life-insurance-policy-administration-system-2026-by-qks-group-302955261.html": {
       "acquired": "2026-12-02T11:32:23.744744+00:00",
       "acquisition_seconds": 143.744744,
@@ -6372,6 +6612,22 @@
       "title": "May River Capital Completes Sale of Parameter to Acuity",
       "url": "https://www.prnewswire.com/news-releases/may-river-capital-completes-sale-of-parameter-to-acuity-302952779.html"
     },
+    "https://www.prnewswire.com/news-releases/media-alert-equinix-to-speak-at-upcoming-investor-conference-302954795.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 989.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MEDIA ALERT: Equinix to Speak at Upcoming Investor Conference",
+      "url": "https://www.prnewswire.com/news-releases/media-alert-equinix-to-speak-at-upcoming-investor-conference-302954795.html"
+    },
     "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302951938.html": {
       "acquired": "2026-11-30T17:02:27.019613+00:00",
       "acquisition_seconds": 147.019613,
@@ -6435,6 +6691,22 @@
       "status": "SCARTARE",
       "title": "Merchants Bancorp Responds to United Fidelity Bank Regulatory Action",
       "url": "https://www.prnewswire.com/news-releases/merchants-bancorp-responds-to-united-fidelity-bank-regulatory-action-302953007.html"
+    },
+    "https://www.prnewswire.com/news-releases/merit-airfinance-provides-financing-to-avianca-for-airbus-a320-200-aircraft-302954874.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Merit AirFinance Provides Financing to Avianca for Airbus A320-200 Aircraft",
+      "url": "https://www.prnewswire.com/news-releases/merit-airfinance-provides-financing-to-avianca-for-airbus-a320-200-aircraft-302954874.html"
     },
     "https://www.prnewswire.com/news-releases/mesirow-named-one-of-financial-plannings-best-places-to-work-in-money-management-for-2026-302954108.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
@@ -7124,6 +7396,22 @@
       "title": "PNC Commits Nearly $2 Million Over Two Years to Expand Colorado Gives Day's Impact",
       "url": "https://www.prnewswire.com/news-releases/pnc-commits-nearly-2-million-over-two-years-to-expand-colorado-gives-days-impact-302952760.html"
     },
+    "https://www.prnewswire.com/news-releases/pnc-wealth-management-adds-retirement-accounts-rewards-program-to-digital-investing-capabilities-302954909.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 149.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PNC Wealth Management Adds Retirement Accounts, Rewards Program to Digital Investing Capabilities",
+      "url": "https://www.prnewswire.com/news-releases/pnc-wealth-management-adds-retirement-accounts-rewards-program-to-digital-investing-capabilities-302954909.html"
+    },
     "https://www.prnewswire.com/news-releases/pncs-2026-christmas-price-index-holiday-inflation-cools-but-the-band-gets-a-raise-302952987.html": {
       "acquired": "2026-12-01T12:17:21.200631+00:00",
       "acquisition_seconds": 741.200631,
@@ -7492,6 +7780,22 @@
       "title": "Republic Business Credit Provides $10 Million E-Commerce ABL Facility to Powersports Parts Retailer",
       "url": "https://www.prnewswire.com/news-releases/republic-business-credit-provides-10-million-e-commerce-abl-facility-to-powersports-parts-retailer-302953633.html"
     },
+    "https://www.prnewswire.com/news-releases/revspring-launches-visit-autopay-and-token-score-to-help-ambulatory-practices-improve-point-of-care-collections-302954589.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "RevSpring Launches Visit AutoPay and Token Score to Help Ambulatory Practices Improve Point-of-Care Collections",
+      "url": "https://www.prnewswire.com/news-releases/revspring-launches-visit-autopay-and-token-score-to-help-ambulatory-practices-improve-point-of-care-collections-302954589.html"
+    },
     "https://www.prnewswire.com/news-releases/rick-meyers-appointed-head-of-bernstein-private-wealth-management-302952698.html": {
       "acquired": "2026-11-30T14:32:21.424400+00:00",
       "acquisition_seconds": 141.4244,
@@ -7828,6 +8132,22 @@
       "title": "SmartMark Communications is Recognized as Finalist for the 2026 Platts Global Energy Awards",
       "url": "https://www.prnewswire.com/news-releases/smartmark-communications-is-recognized-as-finalist-for-the-2026-platts-global-energy-awards-302954157.html"
     },
+    "https://www.prnewswire.com/news-releases/smith--howard-advances-women-in-leadership-with-two-new-partner-promotions-302954381.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 809.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:04:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Smith + Howard Advances Women in Leadership with Two New Partner Promotions",
+      "url": "https://www.prnewswire.com/news-releases/smith--howard-advances-women-in-leadership-with-two-new-partner-promotions-302954381.html"
+    },
     "https://www.prnewswire.com/news-releases/so-young-reports-unaudited-third-quarter-2026-financial-results-302955248.html": {
       "acquired": "2026-12-02T10:02:21.111900+00:00",
       "acquisition_seconds": 501.1119,
@@ -8035,6 +8355,22 @@
       "status": "SCARTARE",
       "title": "SVRN Granted Extended Stay by Nasdaq Hearings Panel; Shares Continue to Trade on Nasdaq as SEC Accounting Consultation Proceeds",
       "url": "https://www.prnewswire.com/news-releases/svrn-granted-extended-stay-by-nasdaq-hearings-panel-shares-continue-to-trade-on-nasdaq-as-sec-accounting-consultation-proceeds-302953967.html"
+    },
+    "https://www.prnewswire.com/news-releases/sycurio-identifies-top-enterprise-payment-trends-for-2027-302954840.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 749.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Sycurio Identifies Top Enterprise Payment Trends for 2027",
+      "url": "https://www.prnewswire.com/news-releases/sycurio-identifies-top-enterprise-payment-trends-for-2027-302954840.html"
     },
     "https://www.prnewswire.com/news-releases/synchrony-to-participate-in-the-2026-goldman-sachs-financial-services-conference-302940959.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
@@ -8372,6 +8708,22 @@
       "title": "Travel Tuesday Deposits Start the Coverage Clock: 77% of Big-Spending Travelers Plan to Buy Insurance, InsureMyTrip Survey Finds",
       "url": "https://www.prnewswire.com/news-releases/travel-tuesday-deposits-start-the-coverage-clock-77-of-big-spending-travelers-plan-to-buy-insurance-insuremytrip-survey-finds-302953829.html"
     },
+    "https://www.prnewswire.com/news-releases/trinity-capital-expands-healthcare--life-sciences-vertical-with-appointment-of-michael-white-as-managing-director-302954921.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trinity Capital Expands Healthcare & Life Sciences Vertical with Appointment of Michael White as Managing Director",
+      "url": "https://www.prnewswire.com/news-releases/trinity-capital-expands-healthcare--life-sciences-vertical-with-appointment-of-michael-white-as-managing-director-302954921.html"
+    },
     "https://www.prnewswire.com/news-releases/trinity-street-capital-partners-tscp-announces-the-origination-of-a-34-5mm-bridge-loan-for-the-stabilization-of-a-250-plus-key-four-star-dual-branded-acresidence-inn-located-in-dallas-tx-302954664.html": {
       "acquired": "2026-12-02T12:02:19.686243+00:00",
       "acquisition_seconds": 139.686243,
@@ -8499,6 +8851,22 @@
       "status": "SCARTARE",
       "title": "Two Generations, One Standard: Akel Homes Celebrates 40 Years of Building South Florida Communities",
       "url": "https://www.prnewswire.com/news-releases/two-generations-one-standard-akel-homes-celebrates-40-years-of-building-south-florida-communities-302954140.html"
+    },
+    "https://www.prnewswire.com/news-releases/uatp-adds-cash-app-pay-and-afterpay-to-its-travel-payments-network-302954805.html": {
+      "acquired": "2026-12-02T13:17:29.683226+00:00",
+      "acquisition_seconds": 1049.683226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "UATP Adds Cash App Pay and Afterpay to Its Travel Payments Network",
+      "url": "https://www.prnewswire.com/news-releases/uatp-adds-cash-app-pay-and-afterpay-to-its-travel-payments-network-302954805.html"
     },
     "https://www.prnewswire.com/news-releases/unlimited-systems-and-cinnamon-join-forces-to-revolutionize-healthcare-financial-workflows-302954197.html": {
       "acquired": "2026-12-01T16:17:33.051318+00:00",
