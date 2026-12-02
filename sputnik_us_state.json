@@ -404,38 +404,6 @@
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/11/30/3411972/0/en/edible-garden-to-showcase-expanding-portfolio-of-organic-fresh-herbs-and-value-added-food-products-at-the-2026-new-york-produce-show-december-3-at-the-jacob-javits-center-in-new-yo.html": {
-      "acquired": "2026-11-30T15:17:23.255558+00:00",
-      "acquisition_seconds": 4643.255558,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Edible Garden to Showcase Expanding Portfolio of Organic Fresh Herbs and Value-Added Food Products at the 2026 New York Produce Show, December 3 at The Jacob Javits Center in New York City",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411972/0/en/edible-garden-to-showcase-expanding-portfolio-of-organic-fresh-herbs-and-value-added-food-products-at-the-2026-new-york-produce-show-december-3-at-the-jacob-javits-center-in-new-yo.html"
-    },
-    "https://www.globenewswire.com/news-release/2026/11/30/3411977/0/en/greenland-mines-more-than-doubles-sarfartoq-rare-earth-district-footprint-to-454-km-with-new-exploration-license.html": {
-      "acquired": "2026-11-30T15:17:23.255558+00:00",
-      "acquisition_seconds": 4643.255558,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Greenland Mines More Than Doubles Sarfartoq Rare Earth District Footprint to 454 km² with New Exploration License",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411977/0/en/greenland-mines-more-than-doubles-sarfartoq-rare-earth-district-footprint-to-454-km-with-new-exploration-license.html"
-    },
     "https://www.globenewswire.com/news-release/2026/11/30/3412006/0/en/41caijing-launches-media-awards-application-services-for-ces-2027.html": {
       "acquired": "2026-11-30T15:17:23.255558+00:00",
       "acquisition_seconds": 3983.255558,
@@ -2308,6 +2276,22 @@
       "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
       "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21"
     },
+    "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f": {
+      "acquired": "2026-12-02T14:02:24.585486+00:00",
+      "acquisition_seconds": 624.585486,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-02T13:52:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Social Security’s new name for age 62 comes with a warning —a ‘minimum’ claim could now lock in a 45% cut for life.",
+      "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f"
+    },
     "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7": {
       "acquired": "2026-12-02T11:17:31.607561+00:00",
       "acquisition_seconds": 751.607561,
@@ -2435,22 +2419,6 @@
       "status": "SCARTARE",
       "title": "These were the worst-performing stocks during a November marked by market mood swings",
       "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f"
-    },
-    "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6": {
-      "acquired": "2026-11-30T14:02:25.178224+00:00",
-      "acquisition_seconds": 205.178224,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T13:59:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "This biotech’s stock rocketed 68% after lung-cancer drug outperforms Merck’s Keytruda",
-      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6"
     },
     "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036": {
       "acquired": "2026-11-30T18:17:20.390943+00:00",
@@ -2708,6 +2676,22 @@
       "title": "2027 AFP FP&A Forum to Deliver Hands-On AI Learning for Finance Professionals",
       "url": "https://www.prnewswire.com/news-releases/2027-afp-fpa-forum-to-deliver-hands-on-ai-learning-for-finance-professionals-302949969.html"
     },
+    "https://www.prnewswire.com/news-releases/2027-eddie-awards-applications-rise-eightfold-to-a-record-485-entrepreneurs-302954967.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "2027 EDDIE Awards Applications Rise Eightfold to a Record 485 Entrepreneurs",
+      "url": "https://www.prnewswire.com/news-releases/2027-eddie-awards-applications-rise-eightfold-to-a-record-485-entrepreneurs-302954967.html"
+    },
     "https://www.prnewswire.com/news-releases/50-years-countless-memories-southern-management-celebrates-residents-who-have-called-its-communities-home-for-half-a-century-302953585.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
       "acquisition_seconds": 143.554462,
@@ -2931,22 +2915,6 @@
       "status": "SCARTARE",
       "title": "Airlines Run Peak Schedules as Thanksgiving Travelers Head Home",
       "url": "https://www.prnewswire.com/news-releases/airlines-run-peak-schedules-as-thanksgiving-travelers-head-home-302952845.html"
-    },
-    "https://www.prnewswire.com/news-releases/aitc-names-safet-kalaba-and-teddy-banica-to-product-leadership-roles-302949854.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 144.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "AITC names Safet Kalaba and Teddy Banica to product leadership roles",
-      "url": "https://www.prnewswire.com/news-releases/aitc-names-safet-kalaba-and-teddy-banica-to-product-leadership-roles-302949854.html"
     },
     "https://www.prnewswire.com/news-releases/algorand-opens-its-network-wallets-and-post-quantum-security-to-the-evm-ecosystem-302954220.html": {
       "acquired": "2026-12-01T16:25:09.946892+00:00",
@@ -3220,21 +3188,21 @@
       "title": "Atelier Ace Announces Ace Hotel Osaka",
       "url": "https://www.prnewswire.com/news-releases/atelier-ace-announces-ace-hotel-osaka-302954039.html"
     },
-    "https://www.prnewswire.com/news-releases/atmus-raises-full-year-outlook-following-q3-earnings-nyse-content-update-302952640.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 444.809567,
+    "https://www.prnewswire.com/news-releases/avalara-survey-finds-most-software-sellers-unprepared-for-californias-sb-122-saas-tax-302954997.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
       "beneficiaries": [],
       "bias": null,
-      "category": "earnings",
+      "category": "other",
       "evidence": "direzione o conferma insufficiente",
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-11-30T13:55:00+00:00",
+      "published": "2026-12-02T14:00:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "Atmus Raises Full-Year Outlook Following Q3 Earnings: NYSE Content Update",
-      "url": "https://www.prnewswire.com/news-releases/atmus-raises-full-year-outlook-following-q3-earnings-nyse-content-update-302952640.html"
+      "title": "Avalara Survey Finds Most Software Sellers Unprepared for California's SB 122 SaaS Tax",
+      "url": "https://www.prnewswire.com/news-releases/avalara-survey-finds-most-software-sellers-unprepared-for-californias-sb-122-saas-tax-302954997.html"
     },
     "https://www.prnewswire.com/news-releases/aventura-private-wealth-welcomes-tyler-burstyn-as-financial-advisor-serving-miami-and-south-florida-302953111.html": {
       "acquired": "2026-12-01T12:02:21.975805+00:00",
@@ -3251,22 +3219,6 @@
       "status": "SCARTARE",
       "title": "Aventura Private Wealth Welcomes Tyler Burstyn as Financial Advisor Serving Miami and South Florida",
       "url": "https://www.prnewswire.com/news-releases/aventura-private-wealth-welcomes-tyler-burstyn-as-financial-advisor-serving-miami-and-south-florida-302953111.html"
-    },
-    "https://www.prnewswire.com/news-releases/baker-publishing-group-cuts-monthly-tax-reporting-time-in-half-across-42-states-with-avalara-302952270.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 144.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Baker Publishing Group Cuts Monthly Tax Reporting Time in Half Across 42 States with Avalara",
-      "url": "https://www.prnewswire.com/news-releases/baker-publishing-group-cuts-monthly-tax-reporting-time-in-half-across-42-states-with-avalara-302952270.html"
     },
     "https://www.prnewswire.com/news-releases/balavant-insurance-group-names-mike-bendokaitis-head-of-corporate-development-302953995.html": {
       "acquired": "2026-12-02T12:32:21.285899+00:00",
@@ -3444,6 +3396,22 @@
       "title": "BestEx Research Expands Futures Coverage to Six New Markets, Including London Metal Exchange",
       "url": "https://www.prnewswire.com/news-releases/bestex-research-expands-futures-coverage-to-six-new-markets-including-london-metal-exchange-302954627.html"
     },
+    "https://www.prnewswire.com/news-releases/beyond-the-gpu-themes-etfs-launches-ddrx-and-optc-targeting-the-critical-infrastructure-powering-ai-302955003.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
+      "url": "https://www.prnewswire.com/news-releases/beyond-the-gpu-themes-etfs-launches-ddrx-and-optc-targeting-the-critical-infrastructure-powering-ai-302955003.html"
+    },
     "https://www.prnewswire.com/news-releases/bgl-welcomes-vincent-van-gerven-as-a-managing-director-in-industrials-302952906.html": {
       "acquired": "2026-11-30T18:17:20.460505+00:00",
       "acquisition_seconds": 860.460505,
@@ -3619,6 +3587,22 @@
       "status": "SCARTARE",
       "title": "Blue Tide Announces Expansion of Baytown Re-Refinery",
       "url": "https://www.prnewswire.com/news-releases/blue-tide-announces-expansion-of-baytown-re-refinery-302953616.html"
+    },
+    "https://www.prnewswire.com/news-releases/bluevine-launches-bluevine-accounting-powered-by-xero-to-unify-business-banking-and-accounting-302954454.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bluevine Launches Bluevine Accounting Powered by Xero to Unify Business Banking and Accounting",
+      "url": "https://www.prnewswire.com/news-releases/bluevine-launches-bluevine-accounting-powered-by-xero-to-unify-business-banking-and-accounting-302954454.html"
     },
     "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-302955290.html": {
       "acquired": "2026-12-02T11:02:23.189482+00:00",
@@ -4036,6 +4020,22 @@
       "title": "Christopherson to Become First Agency to Implement ARC Connex Orders",
       "url": "https://www.prnewswire.com/news-releases/christopherson-to-become-first-agency-to-implement-arc-connex-orders-302953519.html"
     },
+    "https://www.prnewswire.com/news-releases/chubb-survey-finds-majority-of-affluent-north-americans-have-no-estate-transfer-plan-nearly-four-in-10-lack-cyber-insurance-302955470.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Chubb Survey Finds Majority of Affluent North Americans Have No Estate-Transfer Plan; Nearly Four in 10 Lack Cyber Insurance",
+      "url": "https://www.prnewswire.com/news-releases/chubb-survey-finds-majority-of-affluent-north-americans-have-no-estate-transfer-plan-nearly-four-in-10-lack-cyber-insurance-302955470.html"
+    },
     "https://www.prnewswire.com/news-releases/claim-ready-brings-household-financial-risk-intelligence-to-anthropics-claude-302953499.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
       "acquisition_seconds": 865.110403,
@@ -4372,6 +4372,22 @@
       "title": "Cypherpunk Technologies Acquires 15 MW Data Center, Vertically Integrating and Expanding its Zcash Mining Operations",
       "url": "https://www.prnewswire.com/news-releases/cypherpunk-technologies-acquires-15-mw-data-center-vertically-integrating-and-expanding-its-zcash-mining-operations-302953309.html"
     },
+    "https://www.prnewswire.com/news-releases/ddb-capital-explains-its-land-and-lot-investment-strategy-as-an-alternative-to-multifamily-and-build-to-rent-ownership-302954990.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "DDB Capital Explains Its Land-and-Lot Investment Strategy as an Alternative to Multifamily and Build-to-Rent Ownership",
+      "url": "https://www.prnewswire.com/news-releases/ddb-capital-explains-its-land-and-lot-investment-strategy-as-an-alternative-to-multifamily-and-build-to-rent-ownership-302954990.html"
+    },
     "https://www.prnewswire.com/news-releases/decking-the-halls-three-ways-to-keep-holiday-decorations-from-becoming-fire-hazards-302953605.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
       "acquisition_seconds": 683.554462,
@@ -4660,6 +4676,22 @@
       "title": "Einführung von IO",
       "url": "https://www.prnewswire.com/news-releases/einfuhrung-von-io-302953174.html"
     },
+    "https://www.prnewswire.com/news-releases/emoney-advisor-delivers-faster-path-to-financial-planning-with-new-prospecting-and-onboarding-tools-302955452.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "eMoney Advisor Delivers Faster Path to Financial Planning with New Prospecting and Onboarding Tools",
+      "url": "https://www.prnewswire.com/news-releases/emoney-advisor-delivers-faster-path-to-financial-planning-with-new-prospecting-and-onboarding-tools-302955452.html"
+    },
     "https://www.prnewswire.com/news-releases/empower-brokerage-launches-senior-friendly-consumer-medicare-supplement-website-302941007.html": {
       "acquired": "2026-12-01T14:02:23.852538+00:00",
       "acquisition_seconds": 563.852538,
@@ -4836,22 +4868,6 @@
       "title": "Fabrix.ai Recognized in the 2026 Gartner® Magic Quadrant™ for Observability Pipelines",
       "url": "https://www.prnewswire.com/news-releases/fabrixai-recognized-in-the-2026-gartner-magic-quadrant-for-observability-pipelines-302954428.html"
     },
-    "https://www.prnewswire.com/news-releases/farmer-mac-announces-tender-offer-for-any-and-all-of-certain-farm-certificates-302952145.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 144.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Farmer Mac Announces Tender Offer for Any and All of Certain FARM Certificates",
-      "url": "https://www.prnewswire.com/news-releases/farmer-mac-announces-tender-offer-for-any-and-all-of-certain-farm-certificates-302952145.html"
-    },
     "https://www.prnewswire.com/news-releases/farmer-sentiment-rises-in-november-despite-growing-policy-concerns-302953573.html": {
       "acquired": "2026-12-01T14:32:25.960852+00:00",
       "acquisition_seconds": 145.960852,
@@ -4915,6 +4931,22 @@
       "status": "SCARTARE",
       "title": "Federated Hermes appoints Kevin Silva as Global Head of Private Markets Capital Formation",
       "url": "https://www.prnewswire.com/news-releases/federated-hermes-appoints-kevin-silva-as-global-head-of-private-markets-capital-formation-302953947.html"
+    },
+    "https://www.prnewswire.com/news-releases/fetch-launches-fetch-go-american-express-card-bringing-full-rewards-and-no-annual-fee-to-more-consumers-302954948.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Fetch Launches Fetch Go American Express® Card Bringing Full Rewards and No Annual Fee To More Consumers",
+      "url": "https://www.prnewswire.com/news-releases/fetch-launches-fetch-go-american-express-card-bringing-full-rewards-and-no-annual-fee-to-more-consumers-302954948.html"
     },
     "https://www.prnewswire.com/news-releases/fiduciary-services-group-acquires-carpenter-morse-group-in-fourth-tpa-deal-of-2026-302954424.html": {
       "acquired": "2026-12-01T19:02:27.183064+00:00",
@@ -5156,6 +5188,22 @@
       "title": "Gateway X Closes $50M Inaugural Fund to Create \"A Third Path\" for Ambitious Founders",
       "url": "https://www.prnewswire.com/news-releases/gateway-x-closes-50m-inaugural-fund-to-create-a-third-path-for-ambitious-founders-302954893.html"
     },
+    "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 324.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T13:57:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Gemspring Capital Announces Agreement to Acquire NES Fircroft and Combine with Airswift",
+      "url": "https://www.prnewswire.com/news-releases/gemspring-capital-announces-agreement-to-acquire-nes-fircroft-and-combine-with-airswift-302954812.html"
+    },
     "https://www.prnewswire.com/news-releases/gha-joins-cove-pairing-40-years-of-florida-design-expertise-with-an-ai-first-architecture-firm-302952841.html": {
       "acquired": "2026-11-30T16:47:22.307902+00:00",
       "acquisition_seconds": 622.307902,
@@ -5299,6 +5347,22 @@
       "status": "SCARTARE",
       "title": "Harvest Partners Completes Acquisition of Parallel Advisors",
       "url": "https://www.prnewswire.com/news-releases/harvest-partners-completes-acquisition-of-parallel-advisors-302954440.html"
+    },
+    "https://www.prnewswire.com/news-releases/hecto-innovation-partners-with-one-store-to-pilot-stablecoin-payments-for-international-users-302954726.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hecto Innovation Partners with ONE Store to Pilot Stablecoin Payments for International Users",
+      "url": "https://www.prnewswire.com/news-releases/hecto-innovation-partners-with-one-store-to-pilot-stablecoin-payments-for-international-users-302954726.html"
     },
     "https://www.prnewswire.com/news-releases/hellonation-article-examines-resale-homes-with-real-estate-expert-nathan-abbott-302952717.html": {
       "acquired": "2026-11-30T15:02:25.278700+00:00",
@@ -5796,22 +5860,6 @@
       "title": "In HelloNation, Property Management Expert Jennifer Oliver Explores When to Buy Another Investment Property",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-property-management-expert-jennifer-oliver-explores-when-to-buy-another-investment-property-302952825.html"
     },
-    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-carol-anne-hazelman-explains-what-factors-affect-home-values-in-the-savannah-ga-302949597.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 684.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T13:51:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Real Estate Expert Carol Anne Hazelman Explains What Factors Affect Home Values in the Savannah, GA",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-carol-anne-hazelman-explains-what-factors-affect-home-values-in-the-savannah-ga-302949597.html"
-    },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-catherine-yeoman-explains-what-first-time-buyers-should-expect-in-lafayette-302952767.html": {
       "acquired": "2026-12-01T14:02:23.852538+00:00",
       "acquisition_seconds": 683.852538,
@@ -5972,22 +6020,6 @@
       "title": "Insurance Agent Lona Mauk Clarifies Liability Coverage Limits for Drivers' Own Car Repairs",
       "url": "https://www.prnewswire.com/news-releases/insurance-agent-lona-mauk-clarifies-liability-coverage-limits-for-drivers-own-car-repairs-302953660.html"
     },
-    "https://www.prnewswire.com/news-releases/insurance-agent-pat-frizzell-clarifies-homeowners--flood-insurance-coverage-differences-302949747.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 624.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T13:52:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Insurance Agent Pat Frizzell Clarifies Homeowners & Flood Insurance Coverage Differences",
-      "url": "https://www.prnewswire.com/news-releases/insurance-agent-pat-frizzell-clarifies-homeowners--flood-insurance-coverage-differences-302949747.html"
-    },
     "https://www.prnewswire.com/news-releases/insurance-expert-jack-sughrue-explains-what-affects-car-insurance-premiums-in-colorado-302952751.html": {
       "acquired": "2026-11-30T15:32:25.458581+00:00",
       "acquisition_seconds": 385.458581,
@@ -6115,22 +6147,6 @@
       "status": "SCARTARE",
       "title": "Jack Henry Leaders to Present at Upcoming Investor Conferences",
       "url": "https://www.prnewswire.com/news-releases/jack-henry-leaders-to-present-at-upcoming-investor-conferences-302954399.html"
-    },
-    "https://www.prnewswire.com/news-releases/jason-goldberg-rejoins-idb-bank-as-head-of-new-york-commercial-banking-302949570.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 144.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Jason Goldberg Rejoins IDB Bank as Head of New York Commercial Banking",
-      "url": "https://www.prnewswire.com/news-releases/jason-goldberg-rejoins-idb-bank-as-head-of-new-york-commercial-banking-302949570.html"
     },
     "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302954504.html": {
       "acquired": "2026-12-01T21:17:23.502051+00:00",
@@ -6644,6 +6660,22 @@
       "title": "Manufacturing PMI® at 55.4%; November 2026 ISM® Manufacturing PMI® Report",
       "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     },
+    "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-launches-new-active-international-equity-etf-302955508.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Manulife John Hancock Investments Launches New Active International Equity ETF",
+      "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-launches-new-active-international-equity-etf-302955508.html"
+    },
     "https://www.prnewswire.com/news-releases/manulife-john-hancock-retirement-brings-ai-enabled-student-loan-support-to-retirement-plans-and-participants-302954680.html": {
       "acquired": "2026-12-02T12:02:19.686243+00:00",
       "acquisition_seconds": 139.686243,
@@ -7140,22 +7172,6 @@
       "title": "Norris McLaughlin P.A. Welcomes Real Estate Attorney Kathryn Kopp to New Jersey Office",
       "url": "https://www.prnewswire.com/news-releases/norris-mclaughlin-pa-welcomes-real-estate-attorney-kathryn-kopp-to-new-jersey-office-302954472.html"
     },
-    "https://www.prnewswire.com/news-releases/north-wins-best-employer-and-best-esg-campaign-at-2026-us-fintech-awards-302952193.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 144.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "North Wins Best Employer and Best ESG Campaign at 2026 US FinTech Awards",
-      "url": "https://www.prnewswire.com/news-releases/north-wins-best-employer-and-best-esg-campaign-at-2026-us-fintech-awards-302952193.html"
-    },
     "https://www.prnewswire.com/news-releases/northstar-reports-third-quarter-2026-results-and-provides-comprehensive-production-update-webcast-today-302953404.html": {
       "acquired": "2026-12-01T11:32:28.239638+00:00",
       "acquisition_seconds": 148.239638,
@@ -7284,6 +7300,38 @@
       "title": "ONEPROOF Launches Reader Trust Services for Mobile Driver's Licenses: A Managed Reader Auth PKI and an Open RICAL",
       "url": "https://www.prnewswire.com/news-releases/oneproof-launches-reader-trust-services-for-mobile-drivers-licenses-a-managed-reader-auth-pki-and-an-open-rical-302952631.html"
     },
+    "https://www.prnewswire.com/news-releases/onyx-bridge-wealth-group-selects-mili-as-its-ai-platform-for-tax-aware-wealth-management-302955507.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Onyx Bridge Wealth Group Selects Mili as Its AI Platform for Tax-Aware Wealth Management",
+      "url": "https://www.prnewswire.com/news-releases/onyx-bridge-wealth-group-selects-mili-as-its-ai-platform-for-tax-aware-wealth-management-302955507.html"
+    },
+    "https://www.prnewswire.com/news-releases/open-pine-capital-partners-with-langdon-title-302954701.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Open Pine Capital Partners with Langdon Title",
+      "url": "https://www.prnewswire.com/news-releases/open-pine-capital-partners-with-langdon-title-302954701.html"
+    },
     "https://www.prnewswire.com/news-releases/oppfi-to-participate-in-the-2026-jefferies-specialty-finance-crossover-conference-302952995.html": {
       "acquired": "2026-11-30T21:16:35.781177+00:00",
       "acquisition_seconds": 95.781177,
@@ -7395,6 +7443,22 @@
       "status": "SCARTARE",
       "title": "Percent Climbs to No. 192 on the 2026 Deloitte Technology Fast 500™ as It Adds PCTX and Percent Asset Management",
       "url": "https://www.prnewswire.com/news-releases/percent-climbs-to-no-192-on-the-2026-deloitte-technology-fast-500-as-it-adds-pctx-and-percent-asset-management-302950926.html"
+    },
+    "https://www.prnewswire.com/news-releases/permian-basin-royalty-trust-announces-termination-and-liquidation-of-the-trust-302954807.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PERMIAN BASIN ROYALTY TRUST ANNOUNCES TERMINATION AND LIQUIDATION OF THE TRUST",
+      "url": "https://www.prnewswire.com/news-releases/permian-basin-royalty-trust-announces-termination-and-liquidation-of-the-trust-302954807.html"
     },
     "https://www.prnewswire.com/news-releases/personal-finance-expert-jean-chatzky-joins-forces-with-accredited-debt-relief-to-support-americans-on-their-journey-out-of-debt-302953473.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
@@ -7636,22 +7700,6 @@
       "title": "Qtonic Quantum Launches Time to Swap™ to Clock Encryption Replacement",
       "url": "https://www.prnewswire.com/news-releases/qtonic-quantum-launches-time-to-swap-to-clock-encryption-replacement-302954111.html"
     },
-    "https://www.prnewswire.com/news-releases/quest-products-llc-announces-expansion-of-oregon-manufacturing-operations-to-support-continued-growth-302950608.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 144.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Quest Products, LLC Announces Expansion of Oregon Manufacturing Operations to Support Continued Growth",
-      "url": "https://www.prnewswire.com/news-releases/quest-products-llc-announces-expansion-of-oregon-manufacturing-operations-to-support-continued-growth-302950608.html"
-    },
     "https://www.prnewswire.com/news-releases/rbc-capital-markets-celebrates-over-a-decade-of-supporting-youth-and-giving-more-than-c-63-million-dollars-to-200-youth-focused-charities-844751023.html": {
       "acquired": "2026-12-01T12:02:21.975805+00:00",
       "acquisition_seconds": 81.975805,
@@ -7844,6 +7892,22 @@
       "title": "REI Nation Names The Uptown Agency as Agency of Record",
       "url": "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html"
     },
+    "https://www.prnewswire.com/news-releases/rent-manager-collaborates-with-leasetrack-to-offer-new-manufactured-housing-insurance-option-302952866.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Rent Manager Collaborates with LeaseTrack to Offer New Manufactured Housing Insurance Option",
+      "url": "https://www.prnewswire.com/news-releases/rent-manager-collaborates-with-leasetrack-to-offer-new-manufactured-housing-insurance-option-302952866.html"
+    },
     "https://www.prnewswire.com/news-releases/republic-business-credit-provides-10-million-e-commerce-abl-facility-to-powersports-parts-retailer-302953633.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
       "acquisition_seconds": 141.391373,
@@ -7859,6 +7923,22 @@
       "status": "SCARTARE",
       "title": "Republic Business Credit Provides $10 Million E-Commerce ABL Facility to Powersports Parts Retailer",
       "url": "https://www.prnewswire.com/news-releases/republic-business-credit-provides-10-million-e-commerce-abl-facility-to-powersports-parts-retailer-302953633.html"
+    },
+    "https://www.prnewswire.com/news-releases/research-alliance-corporation-v-announces-pricing-of-62-million-initial-public-offering-302954744.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "RESEARCH ALLIANCE CORPORATION V ANNOUNCES PRICING OF $62 MILLION INITIAL PUBLIC OFFERING",
+      "url": "https://www.prnewswire.com/news-releases/research-alliance-corporation-v-announces-pricing-of-62-million-initial-public-offering-302954744.html"
     },
     "https://www.prnewswire.com/news-releases/restoringvision-appoints-nonprofit-leader-anne-marie-grey-as-chief-executive-officer-302954694.html": {
       "acquired": "2026-12-02T13:32:20.141044+00:00",
@@ -7891,6 +7971,22 @@
       "status": "SCARTARE",
       "title": "RevSpring Launches Visit AutoPay and Token Score to Help Ambulatory Practices Improve Point-of-Care Collections",
       "url": "https://www.prnewswire.com/news-releases/revspring-launches-visit-autopay-and-token-score-to-help-ambulatory-practices-improve-point-of-care-collections-302954589.html"
+    },
+    "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
+      "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html"
     },
     "https://www.prnewswire.com/news-releases/rick-meyers-appointed-head-of-bernstein-private-wealth-management-302952698.html": {
       "acquired": "2026-11-30T14:32:21.424400+00:00",
@@ -8035,6 +8131,22 @@
       "status": "SCARTARE",
       "title": "Russell's First December Rebalance in Decades Is Now Days Away",
       "url": "https://www.prnewswire.com/news-releases/russells-first-december-rebalance-in-decades-is-now-days-away-302953091.html"
+    },
+    "https://www.prnewswire.com/news-releases/sandbox-industries-raises-clinical-ventures-fund-to-accelerate-healthcare-innovation-302954474.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Sandbox Industries Raises Clinical Ventures Fund to Accelerate Healthcare Innovation",
+      "url": "https://www.prnewswire.com/news-releases/sandbox-industries-raises-clinical-ventures-fund-to-accelerate-healthcare-innovation-302954474.html"
     },
     "https://www.prnewswire.com/news-releases/scage-future-receives-nasdaq-notice-regarding-late-filing-of-annual-report-on-form-20-f-302955362.html": {
       "acquired": "2026-12-02T13:32:20.141044+00:00",
@@ -8532,6 +8644,22 @@
       "title": "Synchrony to Participate in the 2026 Goldman Sachs Financial Services Conference",
       "url": "https://www.prnewswire.com/news-releases/synchrony-to-participate-in-the-2026-goldman-sachs-financial-services-conference-302940959.html"
     },
+    "https://www.prnewswire.com/news-releases/talus-bio-adds-14-million-to-scale-structure-free-ai-drug-discovery-across-the-entire-human-proteome-302954610.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome",
+      "url": "https://www.prnewswire.com/news-releases/talus-bio-adds-14-million-to-scale-structure-free-ai-drug-discovery-across-the-entire-human-proteome-302954610.html"
+    },
     "https://www.prnewswire.com/news-releases/tax-expert-kandy-stearns-clarifies-who-needs-quarterly-estimated-tax-payments-302953578.html": {
       "acquired": "2026-12-01T14:47:25.081894+00:00",
       "acquisition_seconds": 625.081894,
@@ -8611,22 +8739,6 @@
       "status": "SCARTARE",
       "title": "TENEO APPOINTS 71ST U.S. SECRETARY OF STATE ANTONY BLINKEN AS VICE CHAIRMAN AND HEAD OF GLOBAL AFFAIRS",
       "url": "https://www.prnewswire.com/news-releases/teneo-appoints-71st-us-secretary-of-state-antony-blinken-as-vice-chairman-and-head-of-global-affairs-302952649.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-hanover-insurance-group-inc-increases-quarterly-dividend-to-1-05-per-common-share-302952651.html": {
-      "acquired": "2026-11-30T14:02:24.809567+00:00",
-      "acquisition_seconds": 744.809567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T13:50:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Hanover Insurance Group, Inc. Increases Quarterly Dividend to $1.05 Per Common Share",
-      "url": "https://www.prnewswire.com/news-releases/the-hanover-insurance-group-inc-increases-quarterly-dividend-to-1-05-per-common-share-302952651.html"
     },
     "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-george-ballew-as-a-pinnacle-professional-member-inner-circle-of-excellence-302954047.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
@@ -9188,6 +9300,22 @@
       "title": "Waterdrop Releases Q3 2026 Financial Results: AI Deepens Business Synergies and Consolidates High-Quality Growth",
       "url": "https://www.prnewswire.com/news-releases/waterdrop-releases-q3-2026-financial-results-ai-deepens-business-synergies-and-consolidates-high-quality-growth-302955373.html"
     },
+    "https://www.prnewswire.com/news-releases/wealthcare-announces-acquisition-of-bucket-list-wealth-management--senior-financial-security-adding-450-million-in-auma-302954903.html": {
+      "acquired": "2026-12-02T14:02:24.613923+00:00",
+      "acquisition_seconds": 144.613923,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Wealthcare Announces Acquisition of Bucket List Wealth Management & Senior Financial Security, Adding $450 Million in AUM/A",
+      "url": "https://www.prnewswire.com/news-releases/wealthcare-announces-acquisition-of-bucket-list-wealth-management--senior-financial-security-adding-450-million-in-auma-302954903.html"
+    },
     "https://www.prnewswire.com/news-releases/webull-to-introduce-247-equities-trading-302954011.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
       "acquisition_seconds": 1043.554462,
@@ -9315,22 +9443,6 @@
       "status": "SCARTARE",
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence": {
-      "acquired": "2026-11-30T14:02:24.886280+00:00",
-      "acquisition_seconds": 144.88628,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-11-30T14:00:00+00:00",
-      "source": "Casa Bianca – comunicati",
-      "status": "SCARTARE",
-      "title": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house": {
       "acquired": "2026-11-30T17:47:43.184731+00:00",
