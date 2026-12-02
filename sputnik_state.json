@@ -1135,7 +1135,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T19:34:03.867352+00:00",
+  "updated_at": "2026-12-02T19:36:09.977400+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1144,6 +1144,38 @@
     "OGE": "16f96a0d714de9df515045fd"
   },
   "intelligence_history": {
+    "bbc6e657940fe0dc7a276e77": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43794",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117718388201619979",
+      "title": "China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we will be plac",
+      "published": "Wed, 02 Dec 2026 19:34:14 +0000",
+      "domains": [
+        "DEFENSE",
+        "RATES_MACRO"
+      ],
+      "text": "China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we will be plac China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we will be placed in a very precarious position. We are all set to go — READY, WILLING, AND ABLE. Nobody will be even close to competing with us. The 1.5 Trillion Dollar Military Request cannot be cut! Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-02T19:36:09.939998+00:00",
+      "event_id": "bbc6e657940fe0dc7a276e77",
+      "action_reaction": {
+        "event_id": "bbc6e657940fe0dc7a276e77",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "d9431bde5500d9b2dbd9a4e1": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8178,29 +8210,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "3f2ffcc740e559b27cd963df": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43318",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552700415511756",
-      "title": "Wilton Simpson is the strong and highly popular Agriculture Commissioner for Florida, my “Home” State, which I love and won SIX times, including with 6.1 Million Votes in 2024, the most in History (BY FAR)! Wilton is a Fifth Generation Floridian, lifelong Egg Farmer, successful Businessman, former P",
-      "published": "Tue, 03 Nov 2026 13:17:39 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Wilton Simpson is the strong and highly popular Agriculture Commissioner for Florida, my “Home” State, which I love and won SIX times, including with 6.1 Million Votes in 2024, the most in History (BY FAR)! Wilton is a Fifth Generation Floridian, lifelong Egg Farmer, successful Businessman, former P Wilton Simpson is the strong and highly popular Agriculture Commissioner for Florida, my “Home” State, which I love and won SIX times, including with 6.1 Million Votes in 2024, the most in History (BY FAR)! Wilton is a Fifth Generation Floridian, lifelong Egg Farmer, successful Businessman, former President of the State Senate, and now, as Agriculture Commissioner, has served the Sunshine State during a career “loaded up” with accolades and wins. A true America First Patriot, who has been with us from the very beginning, Wilton is an incredibly effective Voice for Florida Agriculture, and our amazing Farmers and Ranchers. He is fighting tirelessly to Grow our Economy, Cut Taxes and Regulations, Champion American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Murderers, and other Criminals from illegally entering our Country, and Protect our always under siege Second Amendment. Wilton Simpson has my Complete and Total Endorsement for Re-Election! GET OUT AND VOTE FOR WILTON — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/florida/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.126841+00:00",
-      "event_id": "3f2ffcc740e559b27cd963df",
-      "action_reaction": {
-        "event_id": "3f2ffcc740e559b27cd963df",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13376,7 +13385,8 @@
     "e99dd4c7215fabf0fb9a4406": "2026-11-30T17:42:14.876031+00:00",
     "7176bf5b27d84673422aaad4": "2026-12-01T17:30:09.898536+00:00",
     "56bc3a6eb3940e9a549278d9": "2026-12-01T21:15:10.370953+00:00",
-    "a903b5ca2c8ca7cd8dd71ab9": "2026-12-02T04:54:10.043337+00:00"
+    "a903b5ca2c8ca7cd8dd71ab9": "2026-12-02T04:54:10.043337+00:00",
+    "bbc6e657940fe0dc7a276e77": "2026-12-02T19:36:09.939981+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18605,11 +18615,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-02T19:34:03.854059+00:00",
+      "at": "2026-12-02T19:36:09.960143+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-02T19:34:03.854059+00:00",
+      "at": "2026-12-02T19:36:09.960143+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43794": {
+      "at": "2026-12-02T19:36:09.960143+00:00",
       "market": false
     }
   }
