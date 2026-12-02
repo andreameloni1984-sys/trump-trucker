@@ -1135,7 +1135,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T18:00:12.045096+00:00",
+  "updated_at": "2026-12-02T18:02:13.828224+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18605,11 +18605,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-02T18:00:12.034919+00:00",
+      "at": "2026-12-02T18:02:13.814114+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-02T18:00:12.034919+00:00",
+      "at": "2026-12-02T18:02:13.814114+00:00",
       "market": false
     }
   }
