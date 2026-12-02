@@ -1972,22 +1972,6 @@
       "title": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
       "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee"
     },
-    "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f": {
-      "acquired": "2026-11-30T17:32:22.316393+00:00",
-      "acquisition_seconds": 382.316393,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T17:26:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "How copper cables became a multibillion-dollar battleground for the future of AI",
-      "url": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f"
-    },
     "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8": {
       "acquired": "2026-12-01T15:02:21.404250+00:00",
       "acquisition_seconds": 621.40425,
@@ -4115,6 +4099,22 @@
       "status": "SCARTARE",
       "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
       "url": "https://www.prnewswire.com/news-releases/cognizant-acquires-illumifin-extending-its-ai-builder-strategy-into-agentic-operations-for-long-term-care-and-insurance-administration-302954828.html"
+    },
+    "https://www.prnewswire.com/news-releases/cognizant-fait-lacquisition-dillumifin-et-etend-sa-strategie-de-developpement-de-lia-aux-operations-automatisees-pour-les-soins-de-longue-duree-et-ladministration-des-assurances-302955746.html": {
+      "acquired": "2026-12-02T17:32:27.866467+00:00",
+      "acquisition_seconds": 747.866467,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:20:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cognizant fait l'acquisition d'illumifin et étend sa stratégie de développement de l'IA aux opérations automatisées pour les soins de longue durée et l'administration des assurances",
+      "url": "https://www.prnewswire.com/news-releases/cognizant-fait-lacquisition-dillumifin-et-etend-sa-strategie-de-developpement-de-lia-aux-operations-automatisees-pour-les-soins-de-longue-duree-et-ladministration-des-assurances-302955746.html"
     },
     "https://www.prnewswire.com/news-releases/commercial-real-estate-debt-markets-remain-strong-as-investors-adjust-to-higher-interest-rates-302954193.html": {
       "acquired": "2026-12-01T16:17:33.051318+00:00",
