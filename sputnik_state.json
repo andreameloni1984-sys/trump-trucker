@@ -1149,15 +1149,40 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T23:00:10.181187+00:00",
+  "updated_at": "2026-12-02T23:02:15.556779+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "6135e9b160fb003f6e7b43b7",
+    "TRUTH_ARCHIVE": "92ee9ee3a67cca475b8b55c0",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "92ee9ee3a67cca475b8b55c0": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 2, 2026, 5:49 PM Original Post Donald J. Trump @realDonaldTrump · December 2, 2026, 2:34 PM Original Post China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we will be placed in a very precarious position. We are all set to go — READY, WILLING, AND ABLE. Nobody will be even close to competing with us. The 1.5 Trillion Dollar Military Request cannot be cut! Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 2, 2026, 10:30 AM Original Post By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal Government is 100% against this move, and wi",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-02T23:02:14.577037+00:00",
+      "event_id": "92ee9ee3a67cca475b8b55c0",
+      "action_reaction": {
+        "event_id": "92ee9ee3a67cca475b8b55c0",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "6135e9b160fb003f6e7b43b7": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8203,29 +8228,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "7b821388cdb351f136b716e7": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43320",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552698979611720",
-      "title": "It is my Great Honor to endorse “MAGA” Mayes Middleton, who is running to be the next Attorney General of the Wonderful State of Texas, a place I love and WON BIG three times, including with 6.4 Million Votes in 2024 (The most Votes in History, BY FAR)! As a 7th Generation Texan, dedicated Rancher,",
-      "published": "Tue, 03 Nov 2026 13:17:17 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse “MAGA” Mayes Middleton, who is running to be the next Attorney General of the Wonderful State of Texas, a place I love and WON BIG three times, including with 6.4 Million Votes in 2024 (The most Votes in History, BY FAR)! As a 7th Generation Texan, dedicated Rancher, It is my Great Honor to endorse “MAGA” Mayes Middleton, who is running to be the next Attorney General of the Wonderful State of Texas, a place I love and WON BIG three times, including with 6.4 Million Votes in 2024 (The most Votes in History, BY FAR)! As a 7th Generation Texan, dedicated Rancher, highly respected State Senator, and very successful President of Middleton Oil Company, Mayes has served the Lone Star State during a career “loaded up” with accolades and wins. Mayes has a great wife, Macy, and four beautiful children. His opponent, Nathan Johnson, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Nathan Johnson is Reckless, Radical, and Dangerous! On the other hand, as your next Attorney General, Mayes will continue working tirelessly to Ensure LAW AND ORDER, Champion our Brave Law Enforcement and First Responders, Support our Incredible Military/Veterans, Safeguard our Elections, Keep our Border SECURE, St",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.127996+00:00",
-      "event_id": "7b821388cdb351f136b716e7",
-      "action_reaction": {
-        "event_id": "7b821388cdb351f136b716e7",
-        "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -12610,7 +12612,7 @@
       "ticker": "CTRI"
     }
   },
-  "morning_brief_date": "2026-12-02",
+  "morning_brief_date": "2026-12-03",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
@@ -18636,11 +18638,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-02T23:00:10.167093+00:00",
+      "at": "2026-12-02T23:02:15.546017+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-02T23:00:10.167093+00:00",
+      "at": "2026-12-02T23:02:15.546017+00:00",
       "market": false
     }
   }
