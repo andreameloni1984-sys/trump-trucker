@@ -2036,22 +2036,6 @@
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
       "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0"
     },
-    "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a": {
-      "acquired": "2026-11-30T17:47:43.168780+00:00",
-      "acquisition_seconds": 463.16878,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T17:40:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
-      "url": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a"
-    },
     "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6": {
       "acquired": "2026-12-02T11:32:23.730292+00:00",
       "acquisition_seconds": 83.730292,
@@ -4212,6 +4196,22 @@
       "title": "Cosgrove Family Foundation Donates $100,000 to Baldwin Wallace University's Transformation Fund",
       "url": "https://www.prnewswire.com/news-releases/cosgrove-family-foundation-donates-100-000-to-baldwin-wallace-universitys-transformation-fund-302954199.html"
     },
+    "https://www.prnewswire.com/news-releases/coventry-breidt-het-lily-financieringsprogramma-uit-tot-1-25-miljard-dollar-aan-financiering-met-levensverzekeringen-als-onderpand-302955754.html": {
+      "acquired": "2026-12-02T17:47:22.474378+00:00",
+      "acquisition_seconds": 562.474378,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Coventry breidt het LILY-financieringsprogramma uit tot 1,25 miljard dollar aan financiering met levensverzekeringen als onderpand",
+      "url": "https://www.prnewswire.com/news-releases/coventry-breidt-het-lily-financieringsprogramma-uit-tot-1-25-miljard-dollar-aan-financiering-met-levensverzekeringen-als-onderpand-302955754.html"
+    },
     "https://www.prnewswire.com/news-releases/coventry-erweitert-das-lily-finanzierungsprogramm-auf-1-25-milliarden-us-dollar-an-lebensversicherungsgestutzten-finanzierungen-302954966.html": {
       "acquired": "2026-12-02T06:17:20.885814+00:00",
       "acquisition_seconds": 860.885814,
@@ -5124,6 +5124,22 @@
       "title": "FRVO Shareholder Notice: Shareholder Rights Law Firm Robbins LLP Reminds Investors of the Class Action Lawsuit Against Fervo Energy Company",
       "url": "https://www.prnewswire.com/news-releases/frvo-shareholder-notice-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-class-action-lawsuit-against-fervo-energy-company-302953303.html"
     },
+    "https://www.prnewswire.com/news-releases/gamg-expands-washington-dc-development-portfolio-with-acquisition-of-two-northwest-dc-development-sites-302955749.html": {
+      "acquired": "2026-12-02T17:47:22.474378+00:00",
+      "acquisition_seconds": 982.474378,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "GAMG Expands Washington, D.C. Development Portfolio with Acquisition of Two Northwest D.C. Development Sites",
+      "url": "https://www.prnewswire.com/news-releases/gamg-expands-washington-dc-development-portfolio-with-acquisition-of-two-northwest-dc-development-sites-302955749.html"
+    },
     "https://www.prnewswire.com/news-releases/gateway-x-closes-50m-inaugural-fund-to-create-a-third-path-for-ambitious-founders-302954893.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
       "acquisition_seconds": 1049.683226,
@@ -5859,6 +5875,22 @@
       "status": "SCARTARE",
       "title": "Individual Vision Insurance During Medicare Open Enrollment (2026): An Overview of VSP's Standalone Vision Coverage by Better Business Advice",
       "url": "https://www.prnewswire.com/news-releases/individual-vision-insurance-during-medicare-open-enrollment-2026-an-overview-of-vsps-standalone-vision-coverage-by-better-business-advice-302955154.html"
+    },
+    "https://www.prnewswire.com/news-releases/indivisible-partners-welcomes-consiglio-advisors-an-independent-multi-family-office-led-by-paul-s-lee-302955750.html": {
+      "acquired": "2026-12-02T17:47:22.474378+00:00",
+      "acquisition_seconds": 802.474378,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:34:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Indivisible Partners Welcomes Consiglio Advisors, an Independent Multi-Family Office Led by Paul S. Lee",
+      "url": "https://www.prnewswire.com/news-releases/indivisible-partners-welcomes-consiglio-advisors-an-independent-multi-family-office-led-by-paul-s-lee-302955750.html"
     },
     "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html": {
       "acquired": "2026-12-01T13:25:33.716614+00:00",
@@ -9491,22 +9523,6 @@
       "status": "SCARTARE",
       "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations"
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house": {
-      "acquired": "2026-11-30T17:47:43.184731+00:00",
-      "acquisition_seconds": 804.184731,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-11-30T17:34:19+00:00",
-      "source": "Casa Bianca – comunicati",
-      "status": "SCARTARE",
-      "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators": {
       "acquired": "2026-12-02T17:17:23.993237+00:00",
