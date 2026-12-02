@@ -2324,22 +2324,6 @@
       "title": "Stocks just had their best Thanksgiving week since 2008. Back then, the S&P 500 plunged on Cyber Monday.",
       "url": "https://www.marketwatch.com/story/stocks-just-had-their-best-thanksgiving-week-since-2008-back-then-the-s-p-500-plunged-on-cyber-monday-ea623627"
     },
-    "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac": {
-      "acquired": "2026-11-30T12:02:30.518322+00:00",
-      "acquisition_seconds": 690.518322,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T11:51:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
-      "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac"
-    },
     "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238": {
       "acquired": "2026-12-01T12:17:21.253979+00:00",
       "acquisition_seconds": 141.253979,
@@ -2611,6 +2595,22 @@
       "status": "SCARTARE",
       "title": "Why the housing slump hasn’t broken the U.S. economy: the stock market has replaced the American dream",
       "url": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d"
+    },
+    "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af": {
+      "acquired": "2026-12-02T12:02:19.841256+00:00",
+      "acquisition_seconds": 319.841256,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-02T11:57:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why Warren Buffett’s death is a pivotal moment for a stock market caught between ‘gambling’ and artificial intelligence",
+      "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af"
     },
     "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a": {
       "acquired": "2026-11-30T22:32:21.199530+00:00",
@@ -4419,6 +4419,22 @@
       "status": "SCARTARE",
       "title": "EastGroup Properties Announces CEO Succession Plan",
       "url": "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-ceo-succession-plan-302954533.html"
+    },
+    "https://www.prnewswire.com/news-releases/ecovadis-helps-procurement-put-a-financial-value-on-supply-chain-sustainability-302954721.html": {
+      "acquired": "2026-12-02T12:02:19.686243+00:00",
+      "acquisition_seconds": 139.686243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "contract",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "EcoVadis Helps Procurement Put a Financial Value on Supply Chain Sustainability",
+      "url": "https://www.prnewswire.com/news-releases/ecovadis-helps-procurement-put-a-financial-value-on-supply-chain-sustainability-302954721.html"
     },
     "https://www.prnewswire.com/news-releases/edgewise-therapeutics-reports-inducement-grants-as-permitted-by-the-nasdaq-listing-rules-302953494.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
@@ -6308,6 +6324,22 @@
       "title": "Manufacturing PMI® at 55.4%; November 2026 ISM® Manufacturing PMI® Report",
       "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
     },
+    "https://www.prnewswire.com/news-releases/manulife-john-hancock-retirement-brings-ai-enabled-student-loan-support-to-retirement-plans-and-participants-302954680.html": {
+      "acquired": "2026-12-02T12:02:19.686243+00:00",
+      "acquisition_seconds": 139.686243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Manulife John Hancock Retirement Brings AI-enabled Student Loan Support to Retirement Plans and Participants",
+      "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-retirement-brings-ai-enabled-student-loan-support-to-retirement-plans-and-participants-302954680.html"
+    },
     "https://www.prnewswire.com/news-releases/markel-unveils-ai-powered-marine-war-breach-agent-to-help-keep-global-trade-moving-through-high-risk-regions-302953712.html": {
       "acquired": "2026-12-01T09:02:25.369536+00:00",
       "acquisition_seconds": 145.369536,
@@ -7156,22 +7188,6 @@
       "title": "Polymath Launches Confidential Assets Enabling Privacy-Preserving Settlement of Tokenized Assets on its Public Blockchain",
       "url": "https://www.prnewswire.com/news-releases/polymath-launches-confidential-assets-enabling-privacy-preserving-settlement-of-tokenized-assets-on-its-public-blockchain-302953666.html"
     },
-    "https://www.prnewswire.com/news-releases/powerfleet-closes-330-million-refinancing-extending-maturities-to-2031-302952110.html": {
-      "acquired": "2026-11-30T12:02:30.505393+00:00",
-      "acquisition_seconds": 150.505393,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T12:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Powerfleet Closes $330 Million Refinancing, Extending Maturities to 2031",
-      "url": "https://www.prnewswire.com/news-releases/powerfleet-closes-330-million-refinancing-extending-maturities-to-2031-302952110.html"
-    },
     "https://www.prnewswire.com/news-releases/premier-workspaces-expands-long-beach-presence-with-new-downtown-location-at-200-pine-avenue-302953821.html": {
       "acquired": "2026-12-01T14:02:23.852538+00:00",
       "acquisition_seconds": 263.852538,
@@ -7988,6 +8004,22 @@
       "title": "STEWART INFORMATION SERVICES CORPORATION DECLARES FOURTH QUARTER DIVIDEND",
       "url": "https://www.prnewswire.com/news-releases/stewart-information-services-corporation-declares-fourth-quarter-dividend-302954438.html"
     },
+    "https://www.prnewswire.com/news-releases/strava-reaches-a-quarter-billion-users-and-3-2b-valuation-302954711.html": {
+      "acquired": "2026-12-02T12:02:19.686243+00:00",
+      "acquisition_seconds": 139.686243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Strava Reaches a Quarter Billion Users and $3.2B Valuation",
+      "url": "https://www.prnewswire.com/news-releases/strava-reaches-a-quarter-billion-users-and-3-2b-valuation-302954711.html"
+    },
     "https://www.prnewswire.com/news-releases/stronger-revenues-support-asean3-fiscal-response-as-financing-conditions-diverge-302954765.html": {
       "acquired": "2026-12-02T06:32:21.927281+00:00",
       "acquisition_seconds": 141.927281,
@@ -8372,6 +8404,22 @@
       "title": "Travel Tuesday Deposits Start the Coverage Clock: 77% of Big-Spending Travelers Plan to Buy Insurance, InsureMyTrip Survey Finds",
       "url": "https://www.prnewswire.com/news-releases/travel-tuesday-deposits-start-the-coverage-clock-77-of-big-spending-travelers-plan-to-buy-insurance-insuremytrip-survey-finds-302953829.html"
     },
+    "https://www.prnewswire.com/news-releases/trinity-street-capital-partners-tscp-announces-the-origination-of-a-34-5mm-bridge-loan-for-the-stabilization-of-a-250-plus-key-four-star-dual-branded-acresidence-inn-located-in-dallas-tx-302954664.html": {
+      "acquired": "2026-12-02T12:02:19.686243+00:00",
+      "acquisition_seconds": 139.686243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trinity Street Capital Partners (TSCP) Announces the Origination of a $34.5MM Bridge Loan for the Stabilization of a 250-Plus-Key, Four-Star, Dual-Branded, AC/Residence Inn Located in Dallas, TX",
+      "url": "https://www.prnewswire.com/news-releases/trinity-street-capital-partners-tscp-announces-the-origination-of-a-34-5mm-bridge-loan-for-the-stabilization-of-a-250-plus-key-four-star-dual-branded-acresidence-inn-located-in-dallas-tx-302954664.html"
+    },
     "https://www.prnewswire.com/news-releases/trios-intermediary-insurance-solutions-introduces-integrated-approach-to-specialty-insurance-302949973.html": {
       "acquired": "2026-12-01T16:47:22.735988+00:00",
       "acquisition_seconds": 862.735988,
@@ -8723,6 +8771,22 @@
       "status": "SCARTARE",
       "title": "W.T.B. Financial Corporation Declares Special Common Shareholder Dividend",
       "url": "https://www.prnewswire.com/news-releases/wtb-financial-corporation-declares-special-common-shareholder-dividend-302953092.html"
+    },
+    "https://www.prnewswire.com/news-releases/yellow-wood-partners-completes-acquisition-of-nestles-holistic-health-platform-302954677.html": {
+      "acquired": "2026-12-02T12:02:19.686243+00:00",
+      "acquisition_seconds": 139.686243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Yellow Wood Partners Completes Acquisition of Nestlé's Holistic Health Platform",
+      "url": "https://www.prnewswire.com/news-releases/yellow-wood-partners-completes-acquisition-of-nestles-holistic-health-platform-302954677.html"
     },
     "https://www.prnewswire.com/news-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-repeat-business-302946716.html": {
       "acquired": "2026-12-01T13:47:25.110403+00:00",
