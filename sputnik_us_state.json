@@ -2404,22 +2404,6 @@
       "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
       "url": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34"
     },
-    "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94": {
-      "acquired": "2026-11-30T17:16:17.038910+00:00",
-      "acquisition_seconds": 317.03891,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T17:11:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "These AI stocks have risen the most since ChatGPT’s launch four years ago",
-      "url": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94"
-    },
     "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02": {
       "acquired": "2026-12-01T16:47:22.739009+00:00",
       "acquisition_seconds": 502.739009,
@@ -3588,6 +3572,22 @@
       "title": "Block Earner secures Visa Principal Membership to issue credit cards across Australia's crypto and financial services markets",
       "url": "https://www.prnewswire.com/news-releases/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australias-crypto-and-financial-services-markets-302953353.html"
     },
+    "https://www.prnewswire.com/news-releases/blue-ridge-construction-capital-establishes-outdoor-living-platform-with-acquisition-of-fa-outdoor-spaces-302955736.html": {
+      "acquired": "2026-12-02T17:17:24.062515+00:00",
+      "acquisition_seconds": 564.062515,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Blue Ridge Construction Capital Establishes Outdoor Living Platform with Acquisition of FA Outdoor Spaces",
+      "url": "https://www.prnewswire.com/news-releases/blue-ridge-construction-capital-establishes-outdoor-living-platform-with-acquisition-of-fa-outdoor-spaces-302955736.html"
+    },
     "https://www.prnewswire.com/news-releases/blue-tide-announces-expansion-of-baytown-re-refinery-302953616.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
       "acquisition_seconds": 141.391373,
@@ -4259,6 +4259,22 @@
       "status": "SCARTARE",
       "title": "Coventry Expands LILY Funding Program to $1.25 Billion in Life Insurance-Backed Financing",
       "url": "https://www.prnewswire.com/news-releases/coventry-expands-lily-funding-program-to-1-25-billion-in-life-insurance-backed-financing-302954258.html"
+    },
+    "https://www.prnewswire.com/news-releases/coventrys-gary-kuchera-elected-to-the-life-insurance-settlement-association-board-of-directors-302955738.html": {
+      "acquired": "2026-12-02T17:17:24.062515+00:00",
+      "acquisition_seconds": 504.062515,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:09:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Coventry's Gary Kuchera Elected to the Life Insurance Settlement Association Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/coventrys-gary-kuchera-elected-to-the-life-insurance-settlement-association-board-of-directors-302955738.html"
     },
     "https://www.prnewswire.com/news-releases/credit-card-issuers-enhance-mobile-acquisition-experience-and-virtual-assistant-capabilities-for-cardholders-302954834.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
@@ -5763,6 +5779,22 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Real Estate Expert Catherine Yeoman Explains What First-Time Buyers Should Expect in Lafayette",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-catherine-yeoman-explains-what-first-time-buyers-should-expect-in-lafayette-302952767.html"
+    },
+    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-erica-chouinard-explains-what-buyers-should-know-before-purchasing-a-scottsdale-home-302955731.html": {
+      "acquired": "2026-12-02T17:17:24.062515+00:00",
+      "acquisition_seconds": 804.062515,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T17:04:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Real Estate Expert Erica Chouinard Explains What Buyers Should Know Before Purchasing a Scottsdale Home",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-erica-chouinard-explains-what-buyers-should-know-before-purchasing-a-scottsdale-home-302955731.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-josh-friend-explains-what-buyers-should-know-before-purchasing-a-home-302954160.html": {
       "acquired": "2026-12-01T15:47:22.503117+00:00",
@@ -8388,22 +8420,6 @@
       "title": "Society of Actuaries Research Institute and MIT FutureTech Release New Research on AI and the Future of the Actuarial Profession",
       "url": "https://www.prnewswire.com/news-releases/society-of-actuaries-research-institute-and-mit-futuretech-release-new-research-on-ai-and-the-future-of-the-actuarial-profession-302954251.html"
     },
-    "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html": {
-      "acquired": "2026-11-30T17:16:17.116389+00:00",
-      "acquisition_seconds": 617.116389,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T17:06:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Southern Land Company Starts Preleasing at CORA Westhaven, a New 55+ Luxury Senior Living Rental Community & Amenity Club",
-      "url": "https://www.prnewswire.com/news-releases/southern-land-company-starts-preleasing-at-cora-westhaven-a-new-55-luxury-senior-living-rental-community--amenity-club-302952868.html"
-    },
     "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html": {
       "acquired": "2026-11-30T22:47:21.653936+00:00",
       "acquisition_seconds": 501.653936,
@@ -9491,6 +9507,22 @@
       "status": "SCARTARE",
       "title": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators": {
+      "acquired": "2026-12-02T17:17:23.993237+00:00",
+      "acquisition_seconds": 100.993237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-02T17:15:43+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-e060": {
       "acquired": "2026-11-30T20:32:25.846842+00:00",
