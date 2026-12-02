@@ -256,6 +256,22 @@
       "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
       "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results"
     },
+    "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30": {
+      "acquired": "2026-12-02T22:47:23.054574+00:00",
+      "acquisition_seconds": 287.054574,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "MSFT",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-02T22:42:36+00:00",
+      "source": "Microsoft Source",
+      "status": "SCARTARE",
+      "title": "Microsoft announces quarterly dividend",
+      "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30"
+    },
     "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot": {
       "acquired": "2026-12-01T21:02:30.742229+00:00",
       "acquisition_seconds": 856.742229,
@@ -8405,22 +8421,6 @@
       "title": "Society of Actuaries Research Institute and MIT FutureTech Release New Research on AI and the Future of the Actuarial Profession",
       "url": "https://www.prnewswire.com/news-releases/society-of-actuaries-research-institute-and-mit-futuretech-release-new-research-on-ai-and-the-future-of-the-actuarial-profession-302954251.html"
     },
-    "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html": {
-      "acquired": "2026-11-30T22:47:21.653936+00:00",
-      "acquisition_seconds": 501.653936,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T22:39:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "S&P DOW JONES INDICES AND MSCI ANNOUNCE REVISIONS TO THE GLOBAL INDUSTRY CLASSIFICATION STANDARD (GICS®) STRUCTURE IN 2028",
-      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
-    },
     "https://www.prnewswire.com/news-releases/sp-global-energy-launches-platts-us-gpu-compute-price-assessments-to-improve-market-transparency-302953324.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
       "acquisition_seconds": 144.012237,
@@ -8724,6 +8724,22 @@
       "status": "SCARTARE",
       "title": "TDI Receives Growth Investment from Falfurrias Management Partners and Launches Refreshed Brand",
       "url": "https://www.prnewswire.com/news-releases/tdi-receives-growth-investment-from-falfurrias-management-partners-and-launches-refreshed-brand-302953333.html"
+    },
+    "https://www.prnewswire.com/news-releases/telcoin-network-mainnet-is-live-the-telecom-industrys-trust-layer-for-money-and-ai-302955999.html": {
+      "acquired": "2026-12-02T22:47:23.035955+00:00",
+      "acquisition_seconds": 923.035955,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T22:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Telcoin Network Mainnet Is Live: The Telecom Industry's Trust Layer for Money and AI",
+      "url": "https://www.prnewswire.com/news-releases/telcoin-network-mainnet-is-live-the-telecom-industrys-trust-layer-for-money-and-ai-302955999.html"
     },
     "https://www.prnewswire.com/news-releases/tempus-realty-partners-names-clay-ramey-chief-operating-officer-302953137.html": {
       "acquired": "2026-11-30T23:32:29.947702+00:00",
@@ -9492,22 +9508,6 @@
       "status": "SCARTARE",
       "title": "Wright National Flood Insurance Company announces agreement with QBE North America",
       "url": "https://www.prnewswire.com/news-releases/wright-national-flood-insurance-company-announces-agreement-with-qbe-north-america-302955795.html"
-    },
-    "https://www.prnewswire.com/news-releases/wtb-financial-corporation-declares-special-common-shareholder-dividend-302953092.html": {
-      "acquired": "2026-11-30T22:47:21.653936+00:00",
-      "acquisition_seconds": 861.653936,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T22:33:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "W.T.B. Financial Corporation Declares Special Common Shareholder Dividend",
-      "url": "https://www.prnewswire.com/news-releases/wtb-financial-corporation-declares-special-common-shareholder-dividend-302953092.html"
     },
     "https://www.prnewswire.com/news-releases/yellow-wood-partners-completes-acquisition-of-nestles-holistic-health-platform-302954677.html": {
       "acquired": "2026-12-02T12:02:19.686243+00:00",
