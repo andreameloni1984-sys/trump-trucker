@@ -1135,15 +1135,40 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T19:45:15.172831+00:00",
+  "updated_at": "2026-12-02T19:47:15.177063+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "d9431bde5500d9b2dbd9a4e1",
+    "TRUTH_ARCHIVE": "6135e9b160fb003f6e7b43b7",
     "OGE": "16f96a0d714de9df515045fd"
   },
   "intelligence_history": {
+    "6135e9b160fb003f6e7b43b7": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 2, 2026, 2:34 PM Original Post China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we will be placed in a very precarious position. We are all set to go — READY, WILLING, AND ABLE. Nobody will be even close to competing with us. The 1.5 Trillion Dollar Military Request cannot be cut! Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 2, 2026, 10:30 AM Original Post By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal Government is 100% against this move, and will act accordingly. Thank you for your attention to this matter! President ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-02T19:47:14.388909+00:00",
+      "event_id": "6135e9b160fb003f6e7b43b7",
+      "action_reaction": {
+        "event_id": "6135e9b160fb003f6e7b43b7",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "bbc6e657940fe0dc7a276e77": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8183,29 +8208,6 @@
       "action_reaction": {
         "event_id": "7b821388cdb351f136b716e7",
         "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b171ecda26e9c7b10d14fac8": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43319",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552699890579848",
-      "title": "I am proud to once again endorse Texas Lieutenant Governor, Dan Patrick, for Re-Election! As Texas Chair of our Presidential Campaigns in 2016, 2020, and 2024, Dan has been an incredible friend to our Movement, helping us WIN BIG in the Primaries and General Elections. In his next Term, Dan will fig",
-      "published": "Tue, 03 Nov 2026 13:17:31 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "I am proud to once again endorse Texas Lieutenant Governor, Dan Patrick, for Re-Election! As Texas Chair of our Presidential Campaigns in 2016, 2020, and 2024, Dan has been an incredible friend to our Movement, helping us WIN BIG in the Primaries and General Elections. In his next Term, Dan will fig I am proud to once again endorse Texas Lieutenant Governor, Dan Patrick, for Re-Election! As Texas Chair of our Presidential Campaigns in 2016, 2020, and 2024, Dan has been an incredible friend to our Movement, helping us WIN BIG in the Primaries and General Elections. In his next Term, Dan will fight tirelessly alongside of us to Keep our Border SECURE, Stop Migrant Crime, Grow the Economy, Cut Taxes and Regulations, Champion School Choice, Support our Great Military/Vets, Restore American Energy DOMINANCE, and Strongly Protect our always under siege Second Amendment. Dan’s opponent, Vikki Goodwin, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Vikki Goodwin is Reckless, Radical, and Dangerous! Dan Patrick has my Complete and Total Endorsement for Re-Election as Lieutenant Governor of the Great State of Texas. GET OUT AND VOTE FOR DAN — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteus",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.127367+00:00",
-      "event_id": "b171ecda26e9c7b10d14fac8",
-      "action_reaction": {
-        "event_id": "b171ecda26e9c7b10d14fac8",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -18615,15 +18617,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-02T19:45:15.160654+00:00",
+      "at": "2026-12-02T19:47:15.165023+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-02T19:45:15.160654+00:00",
+      "at": "2026-12-02T19:47:15.165023+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-02T19:45:15.160654+00:00",
+      "at": "2026-12-02T19:47:15.165023+00:00",
       "market": false
     }
   }
