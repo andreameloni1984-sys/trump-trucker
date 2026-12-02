@@ -240,23 +240,6 @@
       "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
       "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot"
     },
-    "https://truthsocial.com/@realDonaldTrump/117703181722852617": {
-      "acquired": "2026-11-30T03:17:19.537226+00:00",
-      "acquisition_seconds": 618.165636,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-11-30T03:07:01.894000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs. Moving along quickly! President DJT",
-      "url": "https://truthsocial.com/@realDonaldTrump/117703181722852617"
-    },
     "https://truthsocial.com/@realDonaldTrump/117703231401820060": {
       "acquired": "2026-11-30T03:22:00.345806+00:00",
       "acquisition_seconds": 140.813978,
@@ -404,22 +387,6 @@
       "status": "SCARTARE",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-    },
-    "https://www.globenewswire.com/news-release/2026/11/30/3411617/0/en/zhongshan-business-brand-promotion-association-to-hold-its-eighth-anniversary-celebration-on-nov-30.html": {
-      "acquired": "2026-11-30T05:17:27.305254+00:00",
-      "acquisition_seconds": 7467.305254,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T03:13:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Zhongshan Business Brand Promotion Association to hold its eighth-anniversary celebration on Nov. 30",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411617/0/en/zhongshan-business-brand-promotion-association-to-hold-its-eighth-anniversary-celebration-on-nov-30.html"
     },
     "https://www.globenewswire.com/news-release/2026/11/30/3411655/0/en/41caijing-unveils-pr-led-geo-growth-strategy-at-second-geo-conference-connecting-ai-visibility-with-business-conversion.html": {
       "acquired": "2026-11-30T08:17:28.087462+00:00",
@@ -6532,6 +6499,22 @@
       "status": "SCARTARE",
       "title": "Ovation Launches Bravo, an AI Platform That Helps Convert Retirement Plan Participants into Wealth Clients",
       "url": "https://www.prnewswire.com/news-releases/ovation-launches-bravo-an-ai-platform-that-helps-convert-retirement-plan-participants-into-wealth-clients-302953900.html"
+    },
+    "https://www.prnewswire.com/news-releases/paamc-hk-earns-biamac-recommendations-for-sixth-consecutive-year-underscoring-investment-expertise-302954778.html": {
+      "acquired": "2026-12-02T03:17:24.249918+00:00",
+      "acquisition_seconds": 204.249918,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T03:14:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PAAMC HK Earns BIAMAC Recommendations for Sixth Consecutive Year Underscoring Investment Expertise",
+      "url": "https://www.prnewswire.com/news-releases/paamc-hk-earns-biamac-recommendations-for-sixth-consecutive-year-underscoring-investment-expertise-302954778.html"
     },
     "https://www.prnewswire.com/news-releases/parker-financial-advisors-joins-wpwealth-302953866.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
