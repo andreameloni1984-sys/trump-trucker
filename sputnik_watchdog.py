@@ -46,14 +46,16 @@ CHECKS = (
 
 
 def fetch_runs(repo: str, workflow: str) -> list[dict]:
-    url = f"https://api.github.com/repos/{OWNER}/{repo}/actions/workflows/{workflow}/runs?branch=main&per_page=6"
+    url = f"https://api.github.com/repos/{OWNER}/{repo}/actions/workflows/{workflow}/runs?per_page=10"
     req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
                                                "User-Agent": "sputnik-watchdog"})
     token = os.getenv("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.load(resp).get("workflow_runs", [])
+        runs = json.load(resp).get("workflow_runs", [])
+    # Filtro sul ramo fatto qui: l'elenco filtrato da GitHub (?branch=main) a volte resta indietro di ore.
+    return [r for r in runs if r.get("head_branch", "main") == "main"]
 
 
 def _t(value: str) -> datetime:
