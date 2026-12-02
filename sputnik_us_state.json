@@ -1589,22 +1589,6 @@
       "title": "S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119sres979pcs"
     },
-    "https://www.govinfo.gov/app/details/PLAW-119publ119": {
-      "acquired": "2026-11-30T20:47:26.340880+00:00",
-      "acquisition_seconds": 266.34088,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-11-30T20:43:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 119 - Improving Social Security's Service to Victims of Identity Theft Act",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ119"
-    },
     "https://www.govinfo.gov/app/details/PLAW-119publ143": {
       "acquired": "2026-12-01T15:02:21.365227+00:00",
       "acquisition_seconds": 501.365227,
@@ -2565,6 +2549,22 @@
       "title": "What Warren Buffett can teach families about estate planning",
       "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17"
     },
+    "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e": {
+      "acquired": "2026-12-02T20:47:27.912693+00:00",
+      "acquisition_seconds": 867.912693,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-02T20:33:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+      "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e"
+    },
     "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d": {
       "acquired": "2026-12-01T13:25:33.819838+00:00",
       "acquisition_seconds": 573.819838,
@@ -2628,6 +2628,22 @@
       "status": "SCARTARE",
       "title": "100 Women, 100 Signals: CCN Releases National Report on the Forces Shaping Canada's Digital Future",
       "url": "https://www.prnewswire.com/news-releases/100-women-100-signals-ccn-releases-national-report-on-the-forces-shaping-canadas-digital-future-302950971.html"
+    },
+    "https://www.prnewswire.com/news-releases/2026-election-results-put-healthcare-affordability-and-medicaid-funding-in-focus-for-2027-state-budgets-hma-experts-say-302955922.html": {
+      "acquired": "2026-12-02T20:47:27.945735+00:00",
+      "acquisition_seconds": 747.945735,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T20:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "2026 Election Results Put Healthcare Affordability and Medicaid Funding in Focus for 2027 State Budgets, HMA Experts Say",
+      "url": "https://www.prnewswire.com/news-releases/2026-election-results-put-healthcare-affordability-and-medicaid-funding-in-focus-for-2027-state-budgets-hma-experts-say-302955922.html"
     },
     "https://www.prnewswire.com/news-releases/2027-afp-fpa-forum-to-deliver-hands-on-ai-learning-for-finance-professionals-302949969.html": {
       "acquired": "2026-12-01T15:17:20.898974+00:00",
@@ -9269,22 +9285,6 @@
       "title": "U.S. News & World Report Announces Winners of the 2027 Renters Insurance Companies Awards",
       "url": "https://www.prnewswire.com/news-releases/us-news--world-report-announces-winners-of-the-2027-renters-insurance-companies-awards-302954522.html"
     },
-    "https://www.prnewswire.com/news-releases/us-news--world-report-expands-personal-finance-coverage-with-launch-of-best-wealth-management-and-financial-advisory-firms-ratings-in-2027-302953022.html": {
-      "acquired": "2026-11-30T21:02:19.274570+00:00",
-      "acquisition_seconds": 979.27457,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T20:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "U.S. News & World Report Expands Personal Finance Coverage with Launch of Best Wealth Management and Financial Advisory Firms Ratings in 2027",
-      "url": "https://www.prnewswire.com/news-releases/us-news--world-report-expands-personal-finance-coverage-with-launch-of-best-wealth-management-and-financial-advisory-firms-ratings-in-2027-302953022.html"
-    },
     "https://www.prnewswire.com/news-releases/us17-45b-in-ma-the-liquidity-lps-didnt-expect-from-latin-america-302954904.html": {
       "acquired": "2026-12-02T13:47:27.105829+00:00",
       "acquisition_seconds": 207.105829,
@@ -9396,6 +9396,22 @@
       "status": "SCARTARE",
       "title": "Vision Coverage to Consider Alongside Medicare During Open Enrollment (2026): Exploring VSP's Routine Eye Care and Eyewear Benefits by Consumer365",
       "url": "https://www.prnewswire.com/news-releases/vision-coverage-to-consider-alongside-medicare-during-open-enrollment-2026-exploring-vsps-routine-eye-care-and-eyewear-benefits-by-consumer365-302953509.html"
+    },
+    "https://www.prnewswire.com/news-releases/volatility-drops-as-small-caps-and-chipmakers-lead-midweek-advance-302955923.html": {
+      "acquired": "2026-12-02T20:47:27.945735+00:00",
+      "acquisition_seconds": 627.945735,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T20:37:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Volatility Drops as Small Caps and Chipmakers Lead Midweek Advance",
+      "url": "https://www.prnewswire.com/news-releases/volatility-drops-as-small-caps-and-chipmakers-lead-midweek-advance-302955923.html"
     },
     "https://www.prnewswire.com/news-releases/waterdrop-inc-announces-third-quarter-2026-unaudited-financial-results-302955052.html": {
       "acquired": "2026-12-02T10:02:21.111900+00:00",
