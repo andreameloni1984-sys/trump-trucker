@@ -421,22 +421,6 @@
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/11/30/3412436/0/en/defi-development-corp-s-chad-preferred-stock-completes-40-consecutive-daily-dividend-payments.html": {
-      "acquired": "2026-12-01T01:02:28.265664+00:00",
-      "acquisition_seconds": 14548.265664,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "DeFi Development Corp.’s CHAD Preferred Stock Completes 40 Consecutive Daily Dividend Payments",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412436/0/en/defi-development-corp-s-chad-preferred-stock-completes-40-consecutive-daily-dividend-payments.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/01/3412559/0/en/acpt-media-launches-marketplace-bringing-self-service-media-publications-to-its-global-pr-services.html": {
       "acquired": "2026-12-01T06:32:23.761587+00:00",
       "acquisition_seconds": 4043.761587,
@@ -2052,22 +2036,6 @@
       "status": "SCARTARE",
       "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
       "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d"
-    },
-    "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e": {
-      "acquired": "2026-11-30T21:02:19.264213+00:00",
-      "acquisition_seconds": 439.264213,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T20:55:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Launch of ‘GTA 6’ was so big it kept people from going to the gym",
-      "url": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e"
     },
     "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948": {
       "acquired": "2026-12-01T22:02:21.735046+00:00",
@@ -3973,6 +3941,22 @@
       "title": "CfC St. Moritz 2027 Announces New Speakers from Circle, Consensys, Blockstream, Apollo, Nasdaq, Cantor Fitzgerald and More",
       "url": "https://www.prnewswire.com/news-releases/cfc-st-moritz-2027-announces-new-speakers-from-circle-consensys-blockstream-apollo-nasdaq-cantor-fitzgerald-and-more-302953970.html"
     },
+    "https://www.prnewswire.com/news-releases/choiceone-financial-announces-cash-dividends-302955764.html": {
+      "acquired": "2026-12-02T21:02:22.408161+00:00",
+      "acquisition_seconds": 82.408161,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ChoiceOne Financial Announces Cash Dividends",
+      "url": "https://www.prnewswire.com/news-releases/choiceone-financial-announces-cash-dividends-302955764.html"
+    },
     "https://www.prnewswire.com/news-releases/chord-energy-provides-update-on-williston-basin-crude-quality-testing-fourth-quarter-volumes-and-capital-302953175.html": {
       "acquired": "2026-12-01T12:30:47.373684+00:00",
       "acquisition_seconds": 47.373684,
@@ -5556,22 +5540,6 @@
       "status": "SCARTARE",
       "title": "Home Repairs Cut Into Retirement Savings More Than Job Loss, Divorce or Major Medical Events, Investors Say",
       "url": "https://www.prnewswire.com/news-releases/home-repairs-cut-into-retirement-savings-more-than-job-loss-divorce-or-major-medical-events-investors-say-302955602.html"
-    },
-    "https://www.prnewswire.com/news-releases/homeowners-insurance-claim-article-in-hellonation-explains-insurance-deductibles-featuring-insurance-expert-sam-kessler-302917717.html": {
-      "acquired": "2026-11-30T21:02:19.274570+00:00",
-      "acquisition_seconds": 859.27457,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T20:48:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Homeowners Insurance Claim Article in HelloNation Explains Insurance Deductibles, Featuring Insurance Expert Sam Kessler",
-      "url": "https://www.prnewswire.com/news-releases/homeowners-insurance-claim-article-in-hellonation-explains-insurance-deductibles-featuring-insurance-expert-sam-kessler-302917717.html"
     },
     "https://www.prnewswire.com/news-releases/horizon-media-selected-as-strategic-growth-partner-for-finance-of-america-302953351.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
@@ -7908,22 +7876,6 @@
       "status": "SCARTARE",
       "title": "Redpanda Delivers Another Record-Breaking Quarter as Enterprise Demand for Its AI Platform Accelerates",
       "url": "https://www.prnewswire.com/news-releases/redpanda-delivers-another-record-breaking-quarter-as-enterprise-demand-for-its-ai-platform-accelerates-302953083.html"
-    },
-    "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html": {
-      "acquired": "2026-11-30T21:02:19.274570+00:00",
-      "acquisition_seconds": 379.27457,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T20:56:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "REI Nation Names The Uptown Agency as Agency of Record",
-      "url": "https://www.prnewswire.com/news-releases/rei-nation-names-the-uptown-agency-as-agency-of-record-302953030.html"
     },
     "https://www.prnewswire.com/news-releases/rent-manager-collaborates-with-leasetrack-to-offer-new-manufactured-housing-insurance-option-302952866.html": {
       "acquired": "2026-12-02T14:02:24.613923+00:00",
