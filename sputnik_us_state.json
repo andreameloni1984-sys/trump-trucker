@@ -48,6 +48,22 @@
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
     },
+    "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
+      "acquired": "2026-12-02T22:02:26.044111+00:00",
+      "acquisition_seconds": 248.044111,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-02T21:58:18+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26"
+    },
     "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
       "acquired": "2026-12-01T10:17:24.341188+00:00",
       "acquisition_seconds": 1013.341188,
@@ -255,22 +271,6 @@
       "status": "SCARTARE",
       "title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
       "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117707589529384323": {
-      "acquired": "2026-11-30T22:47:21.619959+00:00",
-      "acquisition_seconds": 3562.619959,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-11-30T21:47:59+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from November 30, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117707589529384323"
     },
     "https://truthsocial.com/@realDonaldTrump/117712389382686861": {
       "acquired": "2026-12-01T19:02:28.410879+00:00",
@@ -1861,22 +1861,6 @@
       "title": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
       "url": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585"
     },
-    "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743": {
-      "acquired": "2026-11-30T22:02:20.688801+00:00",
-      "acquisition_seconds": 740.688801,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T21:50:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-      "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743"
-    },
     "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35": {
       "acquired": "2026-12-02T13:23:26.246227+00:00",
       "acquisition_seconds": 506.246227,
@@ -2084,22 +2068,6 @@
       "status": "SCARTARE",
       "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053"
-    },
-    "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a": {
-      "acquired": "2026-11-30T22:02:20.688801+00:00",
-      "acquisition_seconds": 140.688801,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T22:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a"
     },
     "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca": {
       "acquired": "2026-12-02T15:02:20.493485+00:00",
@@ -2340,22 +2308,6 @@
       "status": "SCARTARE",
       "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
       "url": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238"
-    },
-    "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34": {
-      "acquired": "2026-11-30T22:02:20.688801+00:00",
-      "acquisition_seconds": 860.688801,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T21:48:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
-      "url": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34"
     },
     "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02": {
       "acquired": "2026-12-01T16:47:22.739009+00:00",
@@ -3876,22 +3828,6 @@
       "status": "SCARTARE",
       "title": "Canada's Economy Grew 0.5% in Q3 as Bank Results Week Gets Underway",
       "url": "https://www.prnewswire.com/news-releases/canadas-economy-grew-0-5-in-q3-as-bank-results-week-gets-underway-302955637.html"
-    },
-    "https://www.prnewswire.com/news-releases/cango-inc-reports-third-quarter-2026-unaudited-financial-results-302952535.html": {
-      "acquired": "2026-11-30T22:02:20.690870+00:00",
-      "acquisition_seconds": 140.69087,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Cango Inc. Reports Third Quarter 2026 Unaudited Financial Results",
-      "url": "https://www.prnewswire.com/news-releases/cango-inc-reports-third-quarter-2026-unaudited-financial-results-302952535.html"
     },
     "https://www.prnewswire.com/news-releases/canyon-partners-closes-500-million-clo-fourth-of-2026-302952957.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
