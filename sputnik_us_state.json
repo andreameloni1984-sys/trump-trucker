@@ -2373,22 +2373,6 @@
       "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
       "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02"
     },
-    "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2": {
-      "acquired": "2026-11-30T21:32:25.104734+00:00",
-      "acquisition_seconds": 325.104734,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-11-30T21:27:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "This new $1,000 tax break is another great reason to donate on Giving Tuesday — and beyond",
-      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2"
-    },
     "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e": {
       "acquired": "2026-12-01T14:02:23.887842+00:00",
       "acquisition_seconds": 923.887842,
@@ -3044,22 +3028,6 @@
       "status": "SCARTARE",
       "title": "Anthropic Has Entered the Chat: ANT Joins TRLL",
       "url": "https://www.prnewswire.com/news-releases/anthropic-has-entered-the-chat-ant-joins-trll-302955712.html"
-    },
-    "https://www.prnewswire.com/news-releases/ares-management-corporation-to-present-at-the-2026-goldman-sachs-financial-services-conference-302953001.html": {
-      "acquired": "2026-11-30T21:32:25.143295+00:00",
-      "acquisition_seconds": 145.143295,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Ares Management Corporation to Present at the 2026 Goldman Sachs Financial Services Conference",
-      "url": "https://www.prnewswire.com/news-releases/ares-management-corporation-to-present-at-the-2026-goldman-sachs-financial-services-conference-302953001.html"
     },
     "https://www.prnewswire.com/news-releases/argosy-private-equity-exits-wittenbach-business-systems-302954332.html": {
       "acquired": "2026-12-01T18:17:27.131480+00:00",
@@ -5029,22 +4997,6 @@
       "title": "Flex Acquires Selfbook, the Fintech Behind $4.2 Billion in Luxury Hotel Bookings",
       "url": "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html"
     },
-    "https://www.prnewswire.com/news-releases/flood-insurance-explained-in-hellonation-article-featuring-insurance-expert-andrew-filar-302917768.html": {
-      "acquired": "2026-11-30T21:47:20.212382+00:00",
-      "acquisition_seconds": 920.212382,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:32:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Flood Insurance Explained in HelloNation Article Featuring Insurance Expert Andrew Filar",
-      "url": "https://www.prnewswire.com/news-releases/flood-insurance-explained-in-hellonation-article-featuring-insurance-expert-andrew-filar-302917768.html"
-    },
     "https://www.prnewswire.com/news-releases/fofo-announces-us6-0-million-private-placement-at-us4-00-per-share-with-hong-kong-family-office-302955305.html": {
       "acquired": "2026-12-02T19:17:24.223141+00:00",
       "acquisition_seconds": 144.223141,
@@ -6516,6 +6468,22 @@
       "status": "SCARTARE",
       "title": "Lennar Announces Rivergrass Coming Soon to Naples, Florida",
       "url": "https://www.prnewswire.com/news-releases/lennar-announces-rivergrass-coming-soon-to-naples-florida-302953687.html"
+    },
+    "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html": {
+      "acquired": "2026-12-02T21:32:26.768194+00:00",
+      "acquisition_seconds": 146.768194,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Lennar Corporation to Broadcast Its Fourth Quarter 2026 Earnings Call on December 17, 2026",
+      "url": "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html"
     },
     "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html": {
       "acquired": "2026-12-02T15:17:24.243129+00:00",
@@ -8325,22 +8293,6 @@
       "title": "Second Avenue Capital Partners and Ares Commercial Finance Upsize Backcountry Credit Facility to Support Acquisition of Christy Sports",
       "url": "https://www.prnewswire.com/news-releases/second-avenue-capital-partners-and-ares-commercial-finance-upsize-backcountry-credit-facility-to-support-acquisition-of-christy-sports-302953241.html"
     },
-    "https://www.prnewswire.com/news-releases/securitize-joins-msci-usa-small-cap-index-302952165.html": {
-      "acquired": "2026-11-30T21:32:25.143295+00:00",
-      "acquisition_seconds": 145.143295,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-11-30T21:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Securitize Joins MSCI USA Small Cap Index",
-      "url": "https://www.prnewswire.com/news-releases/securitize-joins-msci-usa-small-cap-index-302952165.html"
-    },
     "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-kodiak-ai-inc-nasdaq-kdk-302953922.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
       "acquisition_seconds": 141.391373,
@@ -8404,6 +8356,22 @@
       "status": "SCARTARE",
       "title": "Silver Point Leads $300 Million Term Loan Financing for Gibson",
       "url": "https://www.prnewswire.com/news-releases/silver-point-leads-300-million-term-loan-financing-for-gibson-302954422.html"
+    },
+    "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-to-host-investor-day-302955785.html": {
+      "acquired": "2026-12-02T21:32:26.768194+00:00",
+      "acquisition_seconds": 146.768194,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-02T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Simmons First National Corporation to Host Investor Day",
+      "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-to-host-investor-day-302955785.html"
     },
     "https://www.prnewswire.com/news-releases/simon-announces-expansion-of-desert-hills-premium-outlets-unifying-californias-iconic-collection-of-luxury-outlet-stores-302954178.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
