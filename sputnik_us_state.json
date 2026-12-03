@@ -378,22 +378,6 @@
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/01/3413396/14858/en/media-advisory-hii-s-newport-news-shipbuilding-to-host-ceremonial-keel-laying-for-doris-miller-cvn-81-aircraft-carrier.html": {
-      "acquired": "2026-12-01T20:17:27.567668+00:00",
-      "acquisition_seconds": 1047.567668,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T20:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Media Advisory: HII’s Newport News Shipbuilding to Host Ceremonial Keel Laying for Doris Miller (CVN 81) Aircraft Carrier",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413396/14858/en/media-advisory-hii-s-newport-news-shipbuilding-to-host-ceremonial-keel-laying-for-doris-miller-cvn-81-aircraft-carrier.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/02/3413783/0/en/chaince-digital-holdings-inc-added-to-the-msci-us-small-cap-1750-index-and-msci-us-investable-market-2500-index.html": {
       "acquired": "2026-12-02T13:17:30.633618+00:00",
       "acquisition_seconds": 4650.633618,
@@ -2121,6 +2105,22 @@
       "status": "SCARTARE",
       "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on.",
       "url": "https://www.marketwatch.com/story/nvidias-boardroom-drama-heads-to-the-senate-this-time-the-cameras-are-on-7c3e6fbb"
+    },
+    "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984": {
+      "acquired": "2026-12-03T20:02:25.340956+00:00",
+      "acquisition_seconds": 325.340956,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T19:57:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984"
     },
     "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4": {
       "acquired": "2026-12-02T10:17:24.309319+00:00",
