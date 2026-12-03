@@ -18706,6 +18706,17 @@
     "open": [],
     "closed": [
       {
+        "name": "Oro",
+        "side": -1,
+        "qty": 0.49075315,
+        "entry": 3642.57,
+        "opened_at": "2026-12-01T14:02:41+00:00",
+        "exit": 3601.96,
+        "eur": 18.24,
+        "estimated": false,
+        "closed_at": "2026-12-01T16:03:03+00:00"
+      },
+      {
         "name": "Petrolio WTI",
         "side": -1,
         "qty": 6.040612,
