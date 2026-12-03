@@ -1944,6 +1944,22 @@
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
       "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0"
     },
+    "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b": {
+      "acquired": "2026-12-03T13:23:38.360785+00:00",
+      "acquisition_seconds": 518.360785,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T13:15:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b"
+    },
     "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6": {
       "acquired": "2026-12-02T11:32:23.730292+00:00",
       "acquisition_seconds": 83.730292,
@@ -3495,6 +3511,22 @@
       "status": "SCARTARE",
       "title": "Book a Real Astronaut for Your Next Keynote -- and Be the Hero of Your Event",
       "url": "https://www.prnewswire.com/news-releases/book-a-real-astronaut-for-your-next-keynote--and-be-the-hero-of-your-event-302953638.html"
+    },
+    "https://www.prnewswire.com/news-releases/bp-confirms-plans-for-remaining-deepwater-horizon-payments---building-on-recent-actions-to-strengthen-financial-resilience-302956883.html": {
+      "acquired": "2026-12-03T13:23:38.387967+00:00",
+      "acquisition_seconds": 458.387967,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T13:16:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "bp confirms plans for remaining Deepwater Horizon payments - building on recent actions to strengthen financial resilience",
+      "url": "https://www.prnewswire.com/news-releases/bp-confirms-plans-for-remaining-deepwater-horizon-payments---building-on-recent-actions-to-strengthen-financial-resilience-302956883.html"
     },
     "https://www.prnewswire.com/news-releases/brc-group-holdings-inc-files-pro-forma-financial-information-ahead-of-sangoma-shareholder-meeting-302954518.html": {
       "acquired": "2026-12-01T21:32:30.610162+00:00",
@@ -5480,38 +5512,6 @@
       "title": "iBusiness Funding Brings Small Business Financing Options with New Plugin in ChatGPT",
       "url": "https://www.prnewswire.com/news-releases/ibusiness-funding-brings-small-business-financing-options-with-new-plugin-in-chatgpt-302953456.html"
     },
-    "https://www.prnewswire.com/news-releases/idemia-secure-transactions-and-african-mobile-operators-save-more-than-45-tonnes-of-plastic-through-apoca-sim-card-deployments-302953770.html": {
-      "acquired": "2026-12-01T13:25:33.716614+00:00",
-      "acquisition_seconds": 273.716614,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:21:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "IDEMIA Secure Transactions and African Mobile Operators Save More Than 45 Tonnes of Plastic Through APOCa SIM Card Deployments",
-      "url": "https://www.prnewswire.com/news-releases/idemia-secure-transactions-and-african-mobile-operators-save-more-than-45-tonnes-of-plastic-through-apoca-sim-card-deployments-302953770.html"
-    },
-    "https://www.prnewswire.com/news-releases/idemia-secure-transactions-et-des-operateurs-mobiles-africains-evitent-plus-de-45-tonnes-de-plastique-grace-au-deploiement-des-cartes-sim-apoca-302953784.html": {
-      "acquired": "2026-12-01T13:25:33.716614+00:00",
-      "acquisition_seconds": 273.716614,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:21:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "IDEMIA Secure Transactions et des opérateurs mobiles africains évitent plus de 45 tonnes de plastique grâce au déploiement des cartes SIM APOCa",
-      "url": "https://www.prnewswire.com/news-releases/idemia-secure-transactions-et-des-operateurs-mobiles-africains-evitent-plus-de-45-tonnes-de-plastique-grace-au-deploiement-des-cartes-sim-apoca-302953784.html"
-    },
     "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html": {
       "acquired": "2026-12-02T11:02:23.189482+00:00",
       "acquisition_seconds": 143.189482,
@@ -5719,22 +5719,6 @@
       "status": "SCARTARE",
       "title": "Indivisible Partners Welcomes Consiglio Advisors, an Independent Multi-Family Office Led by Paul S. Lee",
       "url": "https://www.prnewswire.com/news-releases/indivisible-partners-welcomes-consiglio-advisors-an-independent-multi-family-office-led-by-paul-s-lee-302955750.html"
-    },
-    "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html": {
-      "acquired": "2026-12-01T13:25:33.716614+00:00",
-      "acquisition_seconds": 453.716614,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:18:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ING extends existing analytics and risk workloads to SAS Viya",
-      "url": "https://www.prnewswire.com/news-releases/ing-extends-existing-analytics-and-risk-workloads-to-sas-viya-302953511.html"
     },
     "https://www.prnewswire.com/news-releases/innovative-eyewear-inc-to-participate-in-the-running-event-2026-ces-2027-vision-council-2027-executive-summit--vision-expo-302954513.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
