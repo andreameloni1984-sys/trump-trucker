@@ -235,3 +235,41 @@ class SputnikUSTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_undelivered_messages_stay_queued_and_expired_are_dropped(tmp_path, monkeypatch):
+    import json as _json
+    import sys as _sys
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+    import sputnik_us_intraday as us
+
+    outbox = tmp_path / "outbox.json"
+    state = tmp_path / "state.json"
+    now = _dt(2026, 12, 3, 15, tzinfo=_tz.utc)
+    old = {"text": "vecchio", "stage": "PREPARARE", "quote_timestamp": None,
+           "expires": (now - _td(hours=1)).isoformat()}
+    fresh = {"text": "nuovo", "stage": "PREPARARE", "quote_timestamp": None,
+             "expires": (now + _td(hours=1)).isoformat()}
+    outbox.write_text(_json.dumps([old, fresh]), encoding="utf-8")
+    monkeypatch.setenv("SPUTNIK_US_TELEGRAM_ENABLED", "true")
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
+    monkeypatch.setattr(us, "utc_now", lambda: now)
+    sent = []
+    monkeypatch.setattr(us, "send_telegram", lambda text: sent.append(text) or False)
+    monkeypatch.setattr(us.deliver, "__kwdefaults__", {"send": lambda text: sent.append(text) or False, "clock": lambda: now})
+    monkeypatch.setattr(_sys, "argv", ["x", "deliver", "--outbox", str(outbox), "--state", str(state)])
+    try:
+        us.main()
+    except SystemExit:
+        pass
+    assert sent == ["nuovo"]                                   # lo scaduto è saltato
+    assert [m["text"] for m in _json.loads(outbox.read_text())] == ["nuovo"]   # resta in coda
+
+    # il giro successivo aggiunge i nuovi segnali a quelli rimasti
+    monkeypatch.setattr(us, "collect_news", lambda: [])
+    monkeypatch.setattr(us, "load_catalog", lambda: {})
+    monkeypatch.setattr(us, "scan_invest", lambda *a, **k: [{"text": "terzo", "quote_timestamp": None}])
+    monkeypatch.setattr(_sys, "argv", ["x", "collect", "--outbox", str(outbox), "--state", str(state)])
+    us.main()
+    assert [m["text"] for m in _json.loads(outbox.read_text())] == ["nuovo", "terzo"]

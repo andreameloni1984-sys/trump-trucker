@@ -3,6 +3,9 @@ name: SPUTNIK ranking tests
 on:
   pull_request:
     paths:
+      - "sputnik_*.py"
+      - "sputnik_demo/**"
+      - "tests/**"
       - "sputnik_us_*.py"
       - "sputnik_equity_confirmation.py"
       - "sputnik_public_sources.py"
@@ -38,6 +41,9 @@ on:
     branches:
       - main
     paths:
+      - "sputnik_*.py"
+      - "sputnik_demo/**"
+      - "tests/**"
       - "sputnik_trading_instrument.py"
       - "sputnik_catalyst.py"
       - ".github/workflows/sputnik_tests.yml"
@@ -74,5 +80,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run ranking tests
-        run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Install test tools
+        run: python -m pip install pytest requests
+      - name: Run all Sputnik tests
+        # alcuni test sono scritti per pytest (fixture tmp_path/monkeypatch): unittest non li trova
+        run: python -m pytest -q tests test_invest_demo_guard.py
