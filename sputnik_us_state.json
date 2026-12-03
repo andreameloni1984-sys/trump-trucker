@@ -48,22 +48,6 @@
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
     },
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": {
-      "acquired": "2026-12-01T22:32:29.869843+00:00",
-      "acquisition_seconds": 519.869843,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T22:23:50+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security"
-    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
       "acquired": "2026-12-01T23:32:19.761827+00:00",
       "acquisition_seconds": 1102.761827,
@@ -1801,6 +1785,22 @@
       "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
       "url": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1"
     },
+    "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e": {
+      "acquired": "2026-12-03T22:32:25.119451+00:00",
+      "acquisition_seconds": 385.119451,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T22:26:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+      "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e"
+    },
     "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35": {
       "acquired": "2026-12-02T13:23:26.246227+00:00",
       "acquisition_seconds": 506.246227,
@@ -2360,22 +2360,6 @@
       "status": "SCARTARE",
       "title": "To win the pizza wars, Domino’s might need more chicken, analyst says",
       "url": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8"
-    },
-    "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc": {
-      "acquired": "2026-12-01T22:32:29.722519+00:00",
-      "acquisition_seconds": 629.722519,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T22:22:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc"
     },
     "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9": {
       "acquired": "2026-12-01T23:19:34.788026+00:00",
@@ -3544,6 +3528,22 @@
       "status": "SCARTARE",
       "title": "Cboe Enhances Trading Floor Visitor Experience with Opening of New State-of-the-Art Customer Experience Center",
       "url": "https://www.prnewswire.com/news-releases/cboe-enhances-trading-floor-visitor-experience-with-opening-of-new-state-of-the-art-customer-experience-center-302956856.html"
+    },
+    "https://www.prnewswire.com/news-releases/cboe-global-markets-announces-election-of-japan-mehta-and-thomas-stoddard-to-board-of-directors-302957377.html": {
+      "acquired": "2026-12-03T22:32:25.118058+00:00",
+      "acquisition_seconds": 145.118058,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T22:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cboe Global Markets Announces Election of Japan Mehta and Thomas Stoddard to Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-announces-election-of-japan-mehta-and-thomas-stoddard-to-board-of-directors-302957377.html"
     },
     "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html": {
       "acquired": "2026-12-03T22:02:25.528773+00:00",
@@ -6168,22 +6168,6 @@
       "status": "SCARTARE",
       "title": "Millennial Shift Technologies Adds K2 Cyber to mShift Marketplace",
       "url": "https://www.prnewswire.com/news-releases/millennial-shift-technologies-adds-k2-cyber-to-mshift-marketplace-302957025.html"
-    },
-    "https://www.prnewswire.com/news-releases/monarch-landing-and-sedgebrook-senior-living-communities-join-humangood-302954590.html": {
-      "acquired": "2026-12-01T22:32:29.833294+00:00",
-      "acquisition_seconds": 209.833294,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T22:29:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Monarch Landing and Sedgebrook Senior Living Communities Join HumanGood",
-      "url": "https://www.prnewswire.com/news-releases/monarch-landing-and-sedgebrook-senior-living-communities-join-humangood-302954590.html"
     },
     "https://www.prnewswire.com/news-releases/mps-appoints-former-info-edge-engineering-leader-ramneek-thukral-as-chief-technology-officer-302955372.html": {
       "acquired": "2026-12-02T15:17:24.243129+00:00",
