@@ -1163,15 +1163,41 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T16:30:22.088919+00:00",
+  "updated_at": "2026-12-03T16:32:14.771966+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "02d2725148c47e03ad1be91d",
+    "TRUTH_ARCHIVE": "469a288b97dd44ce17f03ed4",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "469a288b97dd44ce17f03ed4": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "AI_TECH",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 3, 2026, 11:23 AM Original Post Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really “grilling” Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard “Da Nang Dick” Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great “War Hero” when, in fact, he was never even there — We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the “Babe Ruth” of the very important Chip Industry, and through Chips, Super Intelligence,",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-03T16:32:13.889285+00:00",
+      "event_id": "469a288b97dd44ce17f03ed4",
+      "action_reaction": {
+        "event_id": "469a288b97dd44ce17f03ed4",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "0ced9ba4ae4d7d29e1c3e239": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8229,29 +8255,6 @@
       "action_reaction": {
         "event_id": "f762739551fa333e8ba7ba49",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "c50c47bdc5b00580cf03c2a8": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43307",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552494016911225",
-      "title": "Congressman Clay Higgins is a MAGA Warrior who is doing a tremendous job representing the wonderful people of Louisiana's 3rd Congressional District! A tough Law Enforcement Officer, and brave U.S. Army Veteran, Clay strongly supports our incredible Law Enforcement, Military, and Veterans, and knows",
-      "published": "Tue, 03 Nov 2026 12:25:09 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Clay Higgins is a MAGA Warrior who is doing a tremendous job representing the wonderful people of Louisiana's 3rd Congressional District! A tough Law Enforcement Officer, and brave U.S. Army Veteran, Clay strongly supports our incredible Law Enforcement, Military, and Veterans, and knows Congressman Clay Higgins is a MAGA Warrior who is doing a tremendous job representing the wonderful people of Louisiana's 3rd Congressional District! A tough Law Enforcement Officer, and brave U.S. Army Veteran, Clay strongly supports our incredible Law Enforcement, Military, and Veterans, and knows the Wisdom and Courage it takes to Ensure LAW AND ORDER. An America First Patriot, who has been with us from the very beginning, Clay is fighting tirelessly to Grow our Economy, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Advance Election Integrity, and Defend our always under siege Second Amendment. Clay Higgins has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR CLAY — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/louisiana/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.130354+00:00",
-      "event_id": "c50c47bdc5b00580cf03c2a8",
-      "action_reaction": {
-        "event_id": "c50c47bdc5b00580cf03c2a8",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -18711,11 +18714,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-03T16:30:22.075795+00:00",
+      "at": "2026-12-03T16:32:14.760059+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-03T16:30:22.075795+00:00",
+      "at": "2026-12-03T16:32:14.760059+00:00",
       "market": false
     }
   },
