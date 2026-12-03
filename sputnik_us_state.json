@@ -1896,22 +1896,6 @@
       "title": "Jensen Huang makes a surprise appearance on an Nvidia panel in a display of confidence",
       "url": "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9"
     },
-    "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d": {
-      "acquired": "2026-12-01T15:47:22.546729+00:00",
-      "acquisition_seconds": 142.546729,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T15:45:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
-      "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d"
-    },
     "https://www.marketwatch.com/story/marvells-stock-falls-as-pending-lumentum-deal-clouds-over-upbeat-earnings-88fb1948": {
       "acquired": "2026-12-01T22:02:21.735046+00:00",
       "acquisition_seconds": 921.735046,
@@ -2247,6 +2231,22 @@
       "status": "SCARTARE",
       "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
       "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02"
+    },
+    "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211": {
+      "acquired": "2026-12-03T15:47:24.673565+00:00",
+      "acquisition_seconds": 984.673565,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T15:31:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "They lined up at 3:45 a.m. for the Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’",
+      "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211"
     },
     "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00": {
       "acquired": "2026-12-03T14:17:32.792111+00:00",
@@ -5304,38 +5304,6 @@
       "title": "In HelloNation, Real Estate Expert Erica Chouinard Explains What Buyers Should Know Before Purchasing a Scottsdale Home",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-erica-chouinard-explains-what-buyers-should-know-before-purchasing-a-scottsdale-home-302955731.html"
     },
-    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-josh-friend-explains-what-buyers-should-know-before-purchasing-a-home-302954160.html": {
-      "acquired": "2026-12-01T15:47:22.503117+00:00",
-      "acquisition_seconds": 742.503117,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Real Estate Expert Josh Friend Explains What Buyers Should Know Before Purchasing a Home",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-josh-friend-explains-what-buyers-should-know-before-purchasing-a-home-302954160.html"
-    },
-    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-matt-nuzie-explains-what-makes-shelton-connecticut-appealing-to-fairfield-county-commuters-302954174.html": {
-      "acquired": "2026-12-01T16:02:23.882571+00:00",
-      "acquisition_seconds": 923.882571,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:47:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Real Estate Expert Matt Nuzie Explains What Makes Shelton, Connecticut, Appealing to Fairfield County Commuters",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-matt-nuzie-explains-what-makes-shelton-connecticut-appealing-to-fairfield-county-commuters-302954174.html"
-    },
     "https://www.prnewswire.com/news-releases/incline-announces-senior-leadership-promotions-302955997.html": {
       "acquired": "2026-12-03T12:17:21.232995+00:00",
       "acquisition_seconds": 141.232995,
@@ -6631,6 +6599,22 @@
       "status": "SCARTARE",
       "title": "Obstetrics Claims: December Malpractice Risk Review--Insights to Reduce Patient Harm and Malpractice Exposure",
       "url": "https://www.prnewswire.com/news-releases/obstetrics-claims-december-malpractice-risk-reviewinsights-to-reduce-patient-harm-and-malpractice-exposure-302955645.html"
+    },
+    "https://www.prnewswire.com/news-releases/octane-and-forest-river-expand-captive-as-a-service-partnership-to-the-marine-market-302957040.html": {
+      "acquired": "2026-12-03T15:47:24.702018+00:00",
+      "acquisition_seconds": 984.702018,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Octane and Forest River Expand Captive-as-a-Service™ Partnership to the Marine Market",
+      "url": "https://www.prnewswire.com/news-releases/octane-and-forest-river-expand-captive-as-a-service-partnership-to-the-marine-market-302957040.html"
     },
     "https://www.prnewswire.com/news-releases/onyx-bridge-wealth-group-selects-mili-as-its-ai-platform-for-tax-aware-wealth-management-302955507.html": {
       "acquired": "2026-12-02T14:02:24.613923+00:00",
