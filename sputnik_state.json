@@ -1163,15 +1163,40 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T13:15:30.711759+00:00",
+  "updated_at": "2026-12-03T13:17:19.425212+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "1b002ba0a9a60126807b0f79",
+    "TRUTH_ARCHIVE": "02d2725148c47e03ad1be91d",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "02d2725148c47e03ad1be91d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 3, 2026, 8:08 AM Original Post The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton & Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT Donald J. Trump @realDonaldTrump · December 3, 2026, 7:46 AM Original Post The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving conclusively that, despite long-time statements to the contrary, the Nobel Committee is highly p",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-03T13:17:18.618992+00:00",
+      "event_id": "02d2725148c47e03ad1be91d",
+      "action_reaction": {
+        "event_id": "02d2725148c47e03ad1be91d",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "1b002ba0a9a60126807b0f79": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8217,29 +8242,6 @@
       "event_id": "877b0f6a1fc042cb82792944",
       "action_reaction": {
         "event_id": "877b0f6a1fc042cb82792944",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3fbc1ae56525c4a18690c9df": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43323",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552695535731342",
-      "title": "State Representative “MAGA” Meg Weinberger is an America First Patriot who is doing an incredible job representing Florida's 94th State House District! Meg is MAGA all the way, and has been with us from the very beginning, helping advance our AMERICA FIRST Agenda. In the State House, she is working",
-      "published": "Tue, 03 Nov 2026 13:16:24 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "State Representative “MAGA” Meg Weinberger is an America First Patriot who is doing an incredible job representing Florida's 94th State House District! Meg is MAGA all the way, and has been with us from the very beginning, helping advance our AMERICA FIRST Agenda. In the State House, she is working State Representative “MAGA” Meg Weinberger is an America First Patriot who is doing an incredible job representing Florida's 94th State House District! Meg is MAGA all the way, and has been with us from the very beginning, helping advance our AMERICA FIRST Agenda. In the State House, she is working tirelessly to Grow our Economy, Cut Taxes and Regulations, Champion American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Safeguard our Elections, and Defend our always under siege Second Amendment. “MAGA” Meg Weinberger has my Complete and Total Endorsement for Re-Election! GET OUT AND VOTE FOR “MAGA” MEG — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/florida/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.129319+00:00",
-      "event_id": "3fbc1ae56525c4a18690c9df",
-      "action_reaction": {
-        "event_id": "3fbc1ae56525c4a18690c9df",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -18699,7 +18701,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-03T13:15:30.702194+00:00",
+      "at": "2026-12-03T13:17:19.414040+00:00",
       "market": false
     }
   },
