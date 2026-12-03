@@ -768,6 +768,11 @@ def _demo_section() -> list[str]:
     else:
         lines.append("📈 Trend lento: primo controllo al primo giorno di borsa del mese")
 
+    bf = demo.get("buffett") or {}
+    if bf.get("holdings"):
+        spent = sum(h.get("eur", 0) for h in bf["holdings"].values())
+        lines.append(f"🎩 Azioni alla Buffett (Intuit, ResMed, Cognizant): investiti {spent:.2f} € ".replace(".", ",")
+                     + f"· rate {len(bf.get('months') or [])}/3 · andamento nel confronto con VOO qui sotto")
     tt = demo.get("trump_trades") or {}
     closed = tt.get("closed") or []
     if tt.get("open"):
