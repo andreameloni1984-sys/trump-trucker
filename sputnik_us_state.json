@@ -2246,6 +2246,22 @@
       "title": "Shares of neocloud companies are soaring amid promising news in the AI infrastructure space",
       "url": "https://www.marketwatch.com/story/shares-of-neocloud-companies-are-soaring-amid-promising-news-in-the-ai-infrastructure-space-8d875e21"
     },
+    "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d": {
+      "acquired": "2026-12-03T05:02:25.445092+00:00",
+      "acquisition_seconds": 85.445092,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T05:01:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
+      "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d"
+    },
     "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983": {
       "acquired": "2026-12-02T21:17:25.136745+00:00",
       "acquisition_seconds": 445.136745,
@@ -8421,22 +8437,6 @@
       "status": "SCARTARE",
       "title": "S&P Global Energy launches Platts US GPU Compute price assessments to improve market transparency",
       "url": "https://www.prnewswire.com/news-releases/sp-global-energy-launches-platts-us-gpu-compute-price-assessments-to-improve-market-transparency-302953324.html"
-    },
-    "https://www.prnewswire.com/news-releases/spire-inc-announces-pricing-of-450-million-of-convertible-senior-notes-offering-302953429.html": {
-      "acquired": "2026-12-01T05:17:20.163847+00:00",
-      "acquisition_seconds": 980.163847,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T05:01:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Spire Inc. Announces Pricing of $450 Million of Convertible Senior Notes Offering",
-      "url": "https://www.prnewswire.com/news-releases/spire-inc-announces-pricing-of-450-million-of-convertible-senior-notes-offering-302953429.html"
     },
     "https://www.prnewswire.com/news-releases/st-bank-named-a-2026-best-places-to-work-in-pa-302955901.html": {
       "acquired": "2026-12-02T20:17:20.847271+00:00",
