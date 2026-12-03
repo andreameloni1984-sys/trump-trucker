@@ -2262,9 +2262,9 @@
       "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
       "url": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f"
     },
-    "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238": {
-      "acquired": "2026-12-01T12:17:21.253979+00:00",
-      "acquisition_seconds": 141.253979,
+    "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98": {
+      "acquired": "2026-12-03T12:17:21.256779+00:00",
+      "acquisition_seconds": 381.256779,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2272,11 +2272,11 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-01T12:15:00+00:00",
+      "published": "2026-12-03T12:11:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "The S&P 500 has fallen in two Decembers in a row. A third would make history.",
-      "url": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238"
+      "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
+      "url": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98"
     },
     "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02": {
       "acquired": "2026-12-01T16:47:22.739009+00:00",
@@ -2805,6 +2805,22 @@
       "status": "SCARTARE",
       "title": "Ally Corporate Finance Plans Expansion Into Aviation Finance",
       "url": "https://www.prnewswire.com/news-releases/ally-corporate-finance-plans-expansion-into-aviation-finance-302952788.html"
+    },
+    "https://www.prnewswire.com/news-releases/altair-industries-closes-debut-fund-at-650-million-above-target-and-at-hard-cap-302955943.html": {
+      "acquired": "2026-12-03T12:17:21.232995+00:00",
+      "acquisition_seconds": 681.232995,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T12:06:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Altair Industries Closes Debut Fund at $650 Million, Above Target and at Hard Cap",
+      "url": "https://www.prnewswire.com/news-releases/altair-industries-closes-debut-fund-at-650-million-above-target-and-at-hard-cap-302955943.html"
     },
     "https://www.prnewswire.com/news-releases/alvarez--marsal-adds-jeff-goltara-as-managing-director-to-expand-cfo-services-offering-302954955.html": {
       "acquired": "2026-12-02T15:17:24.243129+00:00",
@@ -3830,6 +3846,22 @@
       "title": "Cognizant fait l'acquisition d'illumifin et étend sa stratégie de développement de l'IA aux opérations automatisées pour les soins de longue durée et l'administration des assurances",
       "url": "https://www.prnewswire.com/news-releases/cognizant-fait-lacquisition-dillumifin-et-etend-sa-strategie-de-developpement-de-lia-aux-operations-automatisees-pour-les-soins-de-longue-duree-et-ladministration-des-assurances-302955746.html"
     },
+    "https://www.prnewswire.com/news-releases/cognizant-neemt-illumifin-over-en-breidt-zijn-ai-builder-strategie-uit-naar-agentic-operations-op-het-gebied-van-langdurige-zorg-en-verzekeringsadministratie-302956794.html": {
+      "acquired": "2026-12-03T12:17:21.232995+00:00",
+      "acquisition_seconds": 561.232995,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T12:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cognizant neemt illumifin over en breidt zijn AI Builder-strategie uit naar agentic operations op het gebied van langdurige zorg en verzekeringsadministratie",
+      "url": "https://www.prnewswire.com/news-releases/cognizant-neemt-illumifin-over-en-breidt-zijn-ai-builder-strategie-uit-naar-agentic-operations-op-het-gebied-van-langdurige-zorg-en-verzekeringsadministratie-302956794.html"
+    },
     "https://www.prnewswire.com/news-releases/commercial-real-estate-debt-markets-remain-strong-as-investors-adjust-to-higher-interest-rates-302954193.html": {
       "acquired": "2026-12-01T16:17:33.051318+00:00",
       "acquisition_seconds": 993.051318,
@@ -4838,6 +4870,22 @@
       "title": "FirstService Residential Selected to Manage Stoneybrook East in Orlando",
       "url": "https://www.prnewswire.com/news-releases/firstservice-residential-selected-to-manage-stoneybrook-east-in-orlando-302953625.html"
     },
+    "https://www.prnewswire.com/news-releases/fisher-investments-nhl-drop-the-puck-on-international-partnership-302956099.html": {
+      "acquired": "2026-12-03T12:17:21.232995+00:00",
+      "acquisition_seconds": 1041.232995,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Fisher Investments, NHL Drop the Puck on International Partnership",
+      "url": "https://www.prnewswire.com/news-releases/fisher-investments-nhl-drop-the-puck-on-international-partnership-302956099.html"
+    },
     "https://www.prnewswire.com/news-releases/flex-acquires-selfbook-the-fintech-behind-4-2-billion-in-luxury-hotel-bookings-302954173.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
       "acquisition_seconds": 143.882571,
@@ -5686,6 +5734,22 @@
       "title": "Inaugural Independent Banking Report Details Rise of \"Investment Bank of One,\" As Bankers Use AI to Leave Wall Street and Pursue Middle Market Deals",
       "url": "https://www.prnewswire.com/news-releases/inaugural-independent-banking-report-details-rise-of-investment-bank-of-one-as-bankers-use-ai-to-leave-wall-street-and-pursue-middle-market-deals-302953116.html"
     },
+    "https://www.prnewswire.com/news-releases/incline-announces-senior-leadership-promotions-302955997.html": {
+      "acquired": "2026-12-03T12:17:21.232995+00:00",
+      "acquisition_seconds": 141.232995,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T12:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Incline Announces Senior Leadership Promotions",
+      "url": "https://www.prnewswire.com/news-releases/incline-announces-senior-leadership-promotions-302955997.html"
+    },
     "https://www.prnewswire.com/news-releases/individual-vision-insurance-during-medicare-open-enrollment-2026-an-overview-of-vsps-standalone-vision-coverage-by-better-business-advice-302955154.html": {
       "acquired": "2026-12-02T10:47:22.806259+00:00",
       "acquisition_seconds": 142.806259,
@@ -6165,22 +6229,6 @@
       "status": "SCARTARE",
       "title": "Ledger and Broadridge to Deliver Investor Communications Directly to Ledger Enterprise and Ledger Wallet, Facilitating Governance and Disclosure",
       "url": "https://www.prnewswire.com/news-releases/ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-enterprise-and-ledger-wallet-facilitating-governance-and-disclosure-302953680.html"
-    },
-    "https://www.prnewswire.com/news-releases/ledger-run-partners-with-clinical-research-billing-to-get-clinical-trial-sites-paid-faster-and-give-sponsors-full-spend-visibility-302952660.html": {
-      "acquired": "2026-12-01T12:17:21.200631+00:00",
-      "acquisition_seconds": 741.200631,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T12:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Ledger Run Partners with Clinical Research Billing to Get Clinical Trial Sites Paid Faster and Give Sponsors Full Spend Visibility",
-      "url": "https://www.prnewswire.com/news-releases/ledger-run-partners-with-clinical-research-billing-to-get-clinical-trial-sites-paid-faster-and-give-sponsors-full-spend-visibility-302952660.html"
     },
     "https://www.prnewswire.com/news-releases/lennar-announces-rivergrass-coming-soon-to-naples-florida-302953687.html": {
       "acquired": "2026-12-01T13:17:36.213559+00:00",
@@ -7174,22 +7222,6 @@
       "title": "PNC Wealth Management Adds Retirement Accounts, Rewards Program to Digital Investing Capabilities",
       "url": "https://www.prnewswire.com/news-releases/pnc-wealth-management-adds-retirement-accounts-rewards-program-to-digital-investing-capabilities-302954909.html"
     },
-    "https://www.prnewswire.com/news-releases/pncs-2026-christmas-price-index-holiday-inflation-cools-but-the-band-gets-a-raise-302952987.html": {
-      "acquired": "2026-12-01T12:17:21.200631+00:00",
-      "acquisition_seconds": 741.200631,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T12:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "PNC's 2026 Christmas Price Index: Holiday Inflation Cools, but the Band Gets a Raise",
-      "url": "https://www.prnewswire.com/news-releases/pncs-2026-christmas-price-index-holiday-inflation-cools-but-the-band-gets-a-raise-302952987.html"
-    },
     "https://www.prnewswire.com/news-releases/pocketnest-partners-with-nymbus-302954184.html": {
       "acquired": "2026-12-01T16:02:23.882571+00:00",
       "acquisition_seconds": 443.882571,
@@ -7349,6 +7381,22 @@
       "status": "SCARTARE",
       "title": "Qtonic Quantum Launches Time to Swap™ to Clock Encryption Replacement",
       "url": "https://www.prnewswire.com/news-releases/qtonic-quantum-launches-time-to-swap-to-clock-encryption-replacement-302954111.html"
+    },
+    "https://www.prnewswire.com/news-releases/rain-expands-to-europe-bringing-services-to-more-than-100-countries-through-one-global-platform-302956493.html": {
+      "acquired": "2026-12-03T12:17:21.232995+00:00",
+      "acquisition_seconds": 1041.232995,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Rain expands to Europe, bringing services to more than 100 countries through one global platform",
+      "url": "https://www.prnewswire.com/news-releases/rain-expands-to-europe-bringing-services-to-more-than-100-countries-through-one-global-platform-302956493.html"
     },
     "https://www.prnewswire.com/news-releases/rbc-capital-markets-feiert-mehr-als-ein-jahrzehnt-engagement-fur-die-jugend-und-hat-uber-63-millionen-kanadische-dollar-an-mehr-als-200-auf-jugendliche-ausgerichtete-wohltatigkeitsorganisationen-gespendet-302954501.html": {
       "acquired": "2026-12-01T20:47:21.017269+00:00",
