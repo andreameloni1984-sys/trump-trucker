@@ -43,7 +43,7 @@ jobs:
             exit 1
           fi
           if [ -z "$TELEGRAM_CHAT_ID" ]; then
-            echo "::error::TELEGRAM_CHAT_ID is required: the scheduled collector sets SPUTNIK_TELEGRAM_POLLING=0 and cannot auto-discover a destination."
+            echo "::error::TELEGRAM_CHAT_ID is required: the scheduled collector replies only to the configured chat."
             exit 1
           fi
 
@@ -64,7 +64,10 @@ jobs:
           NARWHAL_REFERENCE_ENABLED: "1"
           NARWHAL_API_KEY: ${{ secrets.NARWHAL_API_KEY }}
           SPUTNIK_MORNING_HOUR: "5"
-          SPUTNIK_TELEGRAM_POLLING: "0"
+          # Legge i messaggi Telegram (diario, «azioni») una volta per giro, senza attese.
+          SPUTNIK_TELEGRAM_POLLING: "1"
+          SPUTNIK_TELEGRAM_POLL_TIMEOUT: "0"
+          SPUTNIK_TELEGRAM_LISTEN_SECONDS: "0"
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python trump_tracker.py
