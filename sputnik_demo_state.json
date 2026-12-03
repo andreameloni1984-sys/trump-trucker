@@ -75,7 +75,31 @@
   "nasdaq": "SXRVd_EQ"
  },
  "buffett": {
-  "months": [],
-  "holdings": {}
+  "months": [
+   "2026-12"
+  ],
+  "holdings": {
+   "intu": {
+    "qty": 0.0403,
+    "eur": 10.0,
+    "ticker": "INTU_US_EQ"
+   },
+   "rmd": {
+    "qty": 0.0462,
+    "eur": 9.99,
+    "ticker": "RMD_US_EQ"
+   },
+   "ctsh": {
+    "qty": 0.172,
+    "eur": 9.98,
+    "ticker": "CTSH_US_EQ"
+   }
+  },
+  "tickers": {
+   "_date": "2026-12-03",
+   "intu": "INTU_US_EQ",
+   "rmd": "RMD_US_EQ",
+   "ctsh": "CTSH_US_EQ"
+  }
  }
 }
