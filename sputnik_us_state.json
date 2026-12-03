@@ -32,6 +32,22 @@
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26"
     },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare": {
+      "acquired": "2026-12-03T16:17:27.364693+00:00",
+      "acquisition_seconds": 1014.364693,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-03T16:00:33+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare"
+    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": {
       "acquired": "2026-12-01T22:32:29.869843+00:00",
       "acquisition_seconds": 519.869843,
@@ -919,6 +935,22 @@
       "status": "SCARTARE",
       "title": "H.R. 3100 (EH) - Comprehensive Health and Integrity in Licensing and Documentation Act of 2026",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr3100eh"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr8495rh": {
+      "acquired": "2026-12-03T16:17:27.138617+00:00",
+      "acquisition_seconds": 927.138617,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-03T16:02:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr8495rh"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr9503eh": {
       "acquired": "2026-12-03T06:02:27.719999+00:00",
@@ -1864,22 +1896,6 @@
       "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
       "url": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d"
     },
-    "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2": {
-      "acquired": "2026-12-01T16:17:33.004483+00:00",
-      "acquisition_seconds": 273.004483,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T16:13:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-      "url": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2"
-    },
     "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1": {
       "acquired": "2026-12-02T12:47:21.782975+00:00",
       "acquisition_seconds": 1041.782975,
@@ -2455,6 +2471,22 @@
       "status": "SCARTARE",
       "title": "Warren Buffett wanted the richest Americans to pay more in taxes. ‘He changed the conversation, but he didn’t change the tax code.’",
       "url": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e"
+    },
+    "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5": {
+      "acquired": "2026-12-03T16:17:27.165517+00:00",
+      "acquisition_seconds": 147.165517,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T16:15:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5"
     },
     "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51": {
       "acquired": "2026-12-02T20:17:20.790440+00:00",
@@ -3960,22 +3992,6 @@
       "title": "Cornerstone Capital Bank Names Ken Torre EVP, Capital Markets",
       "url": "https://www.prnewswire.com/news-releases/cornerstone-capital-bank-names-ken-torre-evp-capital-markets-302954603.html"
     },
-    "https://www.prnewswire.com/news-releases/cosgrove-family-foundation-donates-100-000-to-baldwin-wallace-universitys-transformation-fund-302954199.html": {
-      "acquired": "2026-12-01T16:17:33.051318+00:00",
-      "acquisition_seconds": 573.051318,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:08:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Cosgrove Family Foundation Donates $100,000 to Baldwin Wallace University's Transformation Fund",
-      "url": "https://www.prnewswire.com/news-releases/cosgrove-family-foundation-donates-100-000-to-baldwin-wallace-universitys-transformation-fund-302954199.html"
-    },
     "https://www.prnewswire.com/news-releases/coventry-breidt-het-lily-financieringsprogramma-uit-tot-1-25-miljard-dollar-aan-financiering-met-levensverzekeringen-als-onderpand-302955754.html": {
       "acquired": "2026-12-02T17:47:22.474378+00:00",
       "acquisition_seconds": 562.474378,
@@ -4663,6 +4679,22 @@
       "status": "SCARTARE",
       "title": "Financial Counseling Field Excellence Recognized at the 2026 AFCPE Awards Luncheon",
       "url": "https://www.prnewswire.com/news-releases/financial-counseling-field-excellence-recognized-at-the-2026-afcpe-awards-luncheon-302954898.html"
+    },
+    "https://www.prnewswire.com/news-releases/financial-planning-expert-david-jordan-details-what-retirees-should-understand-about-taxes-in-retirement-302957088.html": {
+      "acquired": "2026-12-03T16:17:27.181951+00:00",
+      "acquisition_seconds": 687.181951,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T16:06:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Financial Planning Expert David Jordan Details What Retirees Should Understand About Taxes in Retirement",
+      "url": "https://www.prnewswire.com/news-releases/financial-planning-expert-david-jordan-details-what-retirees-should-understand-about-taxes-in-retirement-302957088.html"
     },
     "https://www.prnewswire.com/news-releases/first-horizon-bank-sponsors-steven-mcmahons-the-nutcracker-with-the-memphis-symphony-orchestra-302957010.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
@@ -7944,22 +7976,6 @@
       "title": "Stronger Revenues Support ASEAN+3 Fiscal Response as Financing Conditions Diverge",
       "url": "https://www.prnewswire.com/news-releases/stronger-revenues-support-asean3-fiscal-response-as-financing-conditions-diverge-302954765.html"
     },
-    "https://www.prnewswire.com/news-releases/submit-an-online-inquiry-and-hear-back-from-a-real-person-in-15-minutes-passion-to-care-home-care-rolls-out-new-human-response-standard-for-georgia-and-indiana-families-302950976.html": {
-      "acquired": "2026-12-01T16:17:33.051318+00:00",
-      "acquisition_seconds": 813.051318,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:04:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Submit an Online Inquiry and Hear Back from a Real Person in 15 Minutes: Passion to Care Home Care Rolls Out New Human Response Standard for Georgia and Indiana Families",
-      "url": "https://www.prnewswire.com/news-releases/submit-an-online-inquiry-and-hear-back-from-a-real-person-in-15-minutes-passion-to-care-home-care-rolls-out-new-human-response-standard-for-georgia-and-indiana-families-302950976.html"
-    },
     "https://www.prnewswire.com/news-releases/summit-global-private-wealth-and-solomon-financial-form-cross-border-strategic-partnership-302956510.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
       "acquisition_seconds": 147.639754,
@@ -8023,6 +8039,22 @@
       "status": "SCARTARE",
       "title": "Sycurio Identifies Top Enterprise Payment Trends for 2027",
       "url": "https://www.prnewswire.com/news-releases/sycurio-identifies-top-enterprise-payment-trends-for-2027-302954840.html"
+    },
+    "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html": {
+      "acquired": "2026-12-03T16:17:27.181951+00:00",
+      "acquisition_seconds": 147.181951,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T16:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "T. ROWE PRICE CLOSES LATE-STAGE VENTURE AND GROWTH FUND AT APPROXIMATELY $880 MILLION",
+      "url": "https://www.prnewswire.com/news-releases/t-rowe-price-closes-late-stage-venture-and-growth-fund-at-approximately-880-million-302957055.html"
     },
     "https://www.prnewswire.com/news-releases/t-rowe-price-explores-what-investors-can-learn-from-moderna-ceos-long-term-bet-on-mrna-and-the-next-frontier-in-cancer-treatment-302954837.html": {
       "acquired": "2026-12-02T14:32:23.827362+00:00",
@@ -8487,22 +8519,6 @@
       "status": "SCARTARE",
       "title": "UFP Industries Names Andrea Groom Senior Manager of Corporate Communications",
       "url": "https://www.prnewswire.com/news-releases/ufp-industries-names-andrea-groom-senior-manager-of-corporate-communications-302956006.html"
-    },
-    "https://www.prnewswire.com/news-releases/unlimited-systems-and-cinnamon-join-forces-to-revolutionize-healthcare-financial-workflows-302954197.html": {
-      "acquired": "2026-12-01T16:17:33.051318+00:00",
-      "acquisition_seconds": 753.051318,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Unlimited Systems and Cinnamon Join Forces to Revolutionize Healthcare Financial Workflows",
-      "url": "https://www.prnewswire.com/news-releases/unlimited-systems-and-cinnamon-join-forces-to-revolutionize-healthcare-financial-workflows-302954197.html"
     },
     "https://www.prnewswire.com/news-releases/untethered-ventures-launches-a-40-million-fund-to-back-tech-companies-forging-the-future-of-human-health-302957017.html": {
       "acquired": "2026-12-03T16:02:39.366370+00:00",
