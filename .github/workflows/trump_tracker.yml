@@ -114,13 +114,14 @@ jobs:
           SPUTNIK_INVEST_DEMO_API_KEY: ${{ secrets.SPUTNIK_INVEST_DEMO_API_KEY }}
           SPUTNIK_INVEST_DEMO_API_SECRET: ${{ secrets.SPUTNIK_INVEST_DEMO_API_SECRET }}
           SPUTNIK_REUTERS_FEED_URL: ${{ vars.SPUTNIK_REUTERS_FEED_URL }}
-        run: python sputnik_us_intraday.py collect --outbox "$RUNNER_TEMP/sputnik-usa.json"
+        run: python sputnik_us_intraday.py collect --outbox sputnik_us_outbox.json
 
       - name: Persist Sputnik USA events and notification reservations
         run: |
           git config user.name "SPUTNIK Bot"
           git config user.email "sputnik-bot@users.noreply.github.com"
           git add sputnik_us_state.json
+          if [ -e sputnik_us_outbox.json ] || git ls-files --error-unmatch sputnik_us_outbox.json >/dev/null 2>&1; then git add -A sputnik_us_outbox.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "chore: persist Sputnik USA state"
             git push origin HEAD:main
@@ -132,4 +133,15 @@ jobs:
           SPUTNIK_US_TELEGRAM_ENABLED: ${{ vars.SPUTNIK_US_TELEGRAM_ENABLED }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python sputnik_us_intraday.py deliver --outbox "$RUNNER_TEMP/sputnik-usa.json"
+        run: python sputnik_us_intraday.py deliver --outbox sputnik_us_outbox.json
+
+      - name: Persist undelivered Sputnik USA messages
+        # Se Telegram non ha confermato, i messaggi restano nella coda per il giro successivo.
+        if: always() && vars.SPUTNIK_US_TELEGRAM_ENABLED == 'true'
+        run: |
+          if [ -e sputnik_us_outbox.json ] || git ls-files --error-unmatch sputnik_us_outbox.json >/dev/null 2>&1; then git add -A sputnik_us_outbox.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: persist Sputnik USA outbox"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

@@ -304,6 +304,12 @@ def main():
         # Checkpoint each acknowledged send to avoid replaying already delivered messages.
         while outbox:
             message = outbox[0]
+            expires = message.get("expires")
+            if expires and utc_now() > datetime.fromisoformat(expires):
+                # scaduto: non ha più senso mandarlo, non deve bloccare la coda
+                outbox.pop(0)
+                write_json(args.outbox, outbox)
+                continue
             if deliver([message]) != 1:
                 print(f"SPUTNIK INVEST: consegna interrotta dopo {delivered_count}/{total}; outbox residua conservata.")
                 raise SystemExit(1)
@@ -323,8 +329,11 @@ def main():
     outbox = scan_invest(news, state, utc_now(), catalog, reserve=args.mode == "collect" and send_enabled)
     print(f"SPUTNIK INVEST: {len(news)} notizie, {len(outbox)} segnali, {monotonic() - started:.2f}s.")
     if args.mode == "collect":
+        # I messaggi non consegnati al giro precedente restano in coda (l'outbox è salvata nel repository).
         write_json(args.state, state)
-        write_json(args.outbox, outbox)
+        if send_enabled:
+            pending = json.loads(args.outbox.read_text(encoding="utf-8")) if args.outbox.exists() else []
+            write_json(args.outbox, pending + outbox)
     else:
         for message in outbox:
             print(message["text"])
