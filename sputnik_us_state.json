@@ -1849,8 +1849,8 @@
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191"
     },
     "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0": {
-      "acquired": "2026-12-01T15:22:01.885390+00:00",
-      "acquisition_seconds": 121.88539,
+      "acquired": "2026-12-03T15:22:27.051774+00:00",
+      "acquisition_seconds": 4047.051774,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1858,7 +1858,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-01T15:20:00+00:00",
+      "published": "2026-12-03T14:15:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
@@ -6327,6 +6327,22 @@
       "status": "SCARTARE",
       "title": "MGI North America Launches Industry-Advancing Leadership Academy as 84% of Accounting Firms Prioritize Succession",
       "url": "https://www.prnewswire.com/news-releases/mgi-north-america-launches-industry-advancing-leadership-academy-as-84-of-accounting-firms-prioritize-succession-302955264.html"
+    },
+    "https://www.prnewswire.com/news-releases/millennial-shift-technologies-adds-k2-cyber-to-mshift-marketplace-302957025.html": {
+      "acquired": "2026-12-03T15:22:27.063477+00:00",
+      "acquisition_seconds": 207.063477,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:19:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Millennial Shift Technologies Adds K2 Cyber to mShift Marketplace",
+      "url": "https://www.prnewswire.com/news-releases/millennial-shift-technologies-adds-k2-cyber-to-mshift-marketplace-302957025.html"
     },
     "https://www.prnewswire.com/news-releases/monarch-landing-and-sedgebrook-senior-living-communities-join-humangood-302954590.html": {
       "acquired": "2026-12-01T22:32:29.833294+00:00",
