@@ -96,22 +96,6 @@
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
     },
-    "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": {
-      "acquired": "2026-12-01T22:32:29.869843+00:00",
-      "acquisition_seconds": 1170.869843,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T22:12:59+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"
-    },
     "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results": {
       "acquired": "2026-12-02T13:17:29.862430+00:00",
       "acquisition_seconds": 5549.86243,
@@ -3161,22 +3145,6 @@
       "title": "Beyond the GPU: Themes ETFs Launches DDRX and OPTC, Targeting the Critical Infrastructure Powering AI",
       "url": "https://www.prnewswire.com/news-releases/beyond-the-gpu-themes-etfs-launches-ddrx-and-optc-targeting-the-critical-infrastructure-powering-ai-302955003.html"
     },
-    "https://www.prnewswire.com/news-releases/bingx-vip-launches-exclusive-2026-year-end-gift-initiative-302954574.html": {
-      "acquired": "2026-12-01T22:17:27.407305+00:00",
-      "acquisition_seconds": 807.407305,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T22:04:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BingX VIP Launches Exclusive 2026 Year-End Gift Initiative",
-      "url": "https://www.prnewswire.com/news-releases/bingx-vip-launches-exclusive-2026-year-end-gift-initiative-302954574.html"
-    },
     "https://www.prnewswire.com/news-releases/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near-302956872.html": {
       "acquired": "2026-12-03T13:32:26.310128+00:00",
       "acquisition_seconds": 146.310128,
@@ -3784,6 +3752,22 @@
       "status": "SCARTARE",
       "title": "Cognizant übernimmt illumifin und erweitert damit seine „AI Builder\"-Strategie auf agenturbasierte Abläufe in den Bereichen Pflegeversicherung und Versicherungsverwaltung",
       "url": "https://www.prnewswire.com/news-releases/cognizant-ubernimmt-illumifin-und-erweitert-damit-seine-ai-builder-strategie-auf-agenturbasierte-ablaufe-in-den-bereichen-pflegeversicherung-und-versicherungsverwaltung-302956802.html"
+    },
+    "https://www.prnewswire.com/news-releases/collective-defence-fuhrt-q-defence-ein-um-unternehmen-und-regierungen-vor-den-risiken-des-q-day-zu-schutzen-302957396.html": {
+      "acquired": "2026-12-03T22:17:22.927406+00:00",
+      "acquisition_seconds": 442.927406,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T22:10:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Collective Defence führt „Q-Defence\" ein, um Unternehmen und Regierungen vor den Risiken des „Q-Day\" zu schützen",
+      "url": "https://www.prnewswire.com/news-releases/collective-defence-fuhrt-q-defence-ein-um-unternehmen-und-regierungen-vor-den-risiken-des-q-day-zu-schutzen-302957396.html"
     },
     "https://www.prnewswire.com/news-releases/collective-defence-launches-q-defence-to-protect-companies-and-governments-against-the-risk-of-q-day-302957180.html": {
       "acquired": "2026-12-03T17:47:29.063745+00:00",
@@ -4856,22 +4840,6 @@
       "status": "SCARTARE",
       "title": "Green Wednesday Tops 4/20 at Perfect Union's Flagship Sacramento Northside Store as Green Wednesday Sales Hit Record High",
       "url": "https://www.prnewswire.com/news-releases/green-wednesday-tops-420-at-perfect-unions-flagship-sacramento-northside-store-as-green-wednesday-sales-hit-record-high-302954637.html"
-    },
-    "https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html": {
-      "acquired": "2026-12-01T22:17:27.407305+00:00",
-      "acquisition_seconds": 387.407305,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T22:11:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "GreenPointe Holdings completes acquisition of Treasure Cay",
-      "url": "https://www.prnewswire.com/news-releases/greenpointe-holdings-completes-acquisition-of-treasure-cay-302954578.html"
     },
     "https://www.prnewswire.com/news-releases/group-led-by-683-capital-urges-knop-unitholders-to-vote-blue-at-the-annual-meeting-302955917.html": {
       "acquired": "2026-12-02T21:17:25.132513+00:00",
