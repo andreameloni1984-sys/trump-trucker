@@ -470,38 +470,6 @@
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/01/3412603/0/de/s-p-global-ratings-hebt-rating-der-renk-group-ag-auf-bb-an-ausblick-stabil.html": {
-      "acquired": "2026-12-01T09:32:28.826107+00:00",
-      "acquisition_seconds": 9208.826107,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T06:59:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "S&P Global Ratings hebt Rating der RENK Group AG auf „BB+“ an – Ausblick stabil",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412603/0/de/s-p-global-ratings-hebt-rating-der-renk-group-ag-auf-bb-an-ausblick-stabil.html"
-    },
-    "https://www.globenewswire.com/news-release/2026/12/01/3412603/0/en/s-p-global-ratings-upgrades-renk-group-ag-to-bb-with-a-stable-outlook.html": {
-      "acquired": "2026-12-01T09:32:28.826107+00:00",
-      "acquisition_seconds": 9208.826107,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T06:59:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "S&P Global Ratings upgrades RENK Group AG to ‘BB+’ with a stable outlook",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412603/0/en/s-p-global-ratings-upgrades-renk-group-ag-to-bb-with-a-stable-outlook.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/01/3412796/0/en/stratum-reports-improved-third-quarter-2026-operating-performance-as-it-advances-strategy-to-build-recurring-ai-infrastructure-revenue.html": {
       "acquired": "2026-12-01T20:17:27.567668+00:00",
       "acquisition_seconds": 27147.567668,
@@ -2853,6 +2821,22 @@
       "status": "SCARTARE",
       "title": "87 Structural Dry-Outs in Just Two Weeks: Miami Mold Specialist Issues Warning to South Florida's Returning Snowbirds",
       "url": "https://www.prnewswire.com/news-releases/87-structural-dry-outs-in-just-two-weeks-miami-mold-specialist-issues-warning-to-south-floridas-returning-snowbirds-302950934.html"
+    },
+    "https://www.prnewswire.com/news-releases/abacum-and-constancia-partner-to-bring-ai-native-planning-to-multi-entity-finance-teams-302955806.html": {
+      "acquired": "2026-12-03T07:02:25.345040+00:00",
+      "acquisition_seconds": 145.34504,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T07:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Abacum and Constancia partner to bring AI-native planning to multi-entity finance teams",
+      "url": "https://www.prnewswire.com/news-releases/abacum-and-constancia-partner-to-bring-ai-native-planning-to-multi-entity-finance-teams-302955806.html"
     },
     "https://www.prnewswire.com/news-releases/abrdn-global-premier-properties-fund-awp-announces-name-change-to-aberdeen-world-property-fund-302954512.html": {
       "acquired": "2026-12-01T21:21:46.803218+00:00",
@@ -8997,6 +8981,22 @@
       "status": "SCARTARE",
       "title": "Thornburg Income Builder Opportunities Trust Announces Distribution",
       "url": "https://www.prnewswire.com/news-releases/thornburg-income-builder-opportunities-trust-announces-distribution-302954189.html"
+    },
+    "https://www.prnewswire.com/news-releases/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure-302955672.html": {
+      "acquired": "2026-12-03T07:02:25.345040+00:00",
+      "acquisition_seconds": 145.34504,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T07:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Thunes to Acquire Januar in Landmark Move to Redefine Global Payments Interoperability Across Digital Asset and Fiat Infrastructure",
+      "url": "https://www.prnewswire.com/news-releases/thunes-to-acquire-januar-in-landmark-move-to-redefine-global-payments-interoperability-across-digital-asset-and-fiat-infrastructure-302955672.html"
     },
     "https://www.prnewswire.com/news-releases/toto-finance-founder-monty-c-m-metzger-releases-tokenization-capital-for-humanity-302952814.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
