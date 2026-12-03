@@ -2377,22 +2377,6 @@
       "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
       "url": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98"
     },
-    "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02": {
-      "acquired": "2026-12-01T16:47:22.739009+00:00",
-      "acquisition_seconds": 502.739009,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T16:39:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
-      "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02"
-    },
     "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211": {
       "acquired": "2026-12-03T15:47:24.673565+00:00",
       "acquisition_seconds": 984.673565,
@@ -2585,6 +2569,22 @@
       "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
       "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e"
     },
+    "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697": {
+      "acquired": "2026-12-03T16:47:25.569734+00:00",
+      "acquisition_seconds": 445.569734,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T16:40:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+      "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697"
+    },
     "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6": {
       "acquired": "2026-12-03T10:47:28.787886+00:00",
       "acquisition_seconds": 568.787886,
@@ -2680,6 +2680,22 @@
       "status": "SCARTARE",
       "title": "2027 EDDIE Awards Applications Rise Eightfold to a Record 485 Entrepreneurs",
       "url": "https://www.prnewswire.com/news-releases/2027-eddie-awards-applications-rise-eightfold-to-a-record-485-entrepreneurs-302954967.html"
+    },
+    "https://www.prnewswire.com/news-releases/a-better-approach-to-pricing-service-oversight-302957110.html": {
+      "acquired": "2026-12-03T16:47:25.660033+00:00",
+      "acquisition_seconds": 745.660033,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T16:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "A Better Approach to Pricing Service Oversight",
+      "url": "https://www.prnewswire.com/news-releases/a-better-approach-to-pricing-service-oversight-302957110.html"
     },
     "https://www.prnewswire.com/news-releases/abacum-and-constancia-partner-to-bring-ai-native-planning-to-multi-entity-finance-teams-302955806.html": {
       "acquired": "2026-12-03T07:02:25.345040+00:00",
@@ -3625,6 +3641,22 @@
       "title": "Bybit Expands Institutional Financing Capabilities with Third-Party Custody Collateral Support",
       "url": "https://www.prnewswire.com/news-releases/bybit-expands-institutional-financing-capabilities-with-third-party-custody-collateral-support-302955378.html"
     },
+    "https://www.prnewswire.com/news-releases/cabei-achieves-outstanding-results-in-independent-international-transparency-assessment-conducted-by-publish-what-you-fund-302957116.html": {
+      "acquired": "2026-12-03T16:47:25.660033+00:00",
+      "acquisition_seconds": 565.660033,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T16:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CABEI achieves outstanding results in independent international transparency assessment conducted by Publish What You Fund",
+      "url": "https://www.prnewswire.com/news-releases/cabei-achieves-outstanding-results-in-independent-international-transparency-assessment-conducted-by-publish-what-you-fund-302957116.html"
+    },
     "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html": {
       "acquired": "2026-12-01T21:17:23.502051+00:00",
       "acquisition_seconds": 743.502051,
@@ -4024,22 +4056,6 @@
       "status": "SCARTARE",
       "title": "Coventry étend son programme LILY à 1,25 milliard de dollars de financement adossé à l'assurance-vie",
       "url": "https://www.prnewswire.com/news-releases/coventry-etend-son-programme-lily-a-1-25-milliard-de-dollars-de-financement-adosse-a-lassurance-vie-302954448.html"
-    },
-    "https://www.prnewswire.com/news-releases/coventry-expands-lily-funding-program-to-1-25-billion-in-life-insurance-backed-financing-302954258.html": {
-      "acquired": "2026-12-01T16:47:22.735988+00:00",
-      "acquisition_seconds": 142.735988,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Coventry Expands LILY Funding Program to $1.25 Billion in Life Insurance-Backed Financing",
-      "url": "https://www.prnewswire.com/news-releases/coventry-expands-lily-funding-program-to-1-25-billion-in-life-insurance-backed-financing-302954258.html"
     },
     "https://www.prnewswire.com/news-releases/coventrys-gary-kuchera-elected-to-the-life-insurance-settlement-association-board-of-directors-302955738.html": {
       "acquired": "2026-12-02T17:17:24.062515+00:00",
@@ -4680,6 +4696,22 @@
       "status": "SCARTARE",
       "title": "Financial Planning Expert David Jordan Details What Retirees Should Understand About Taxes in Retirement",
       "url": "https://www.prnewswire.com/news-releases/financial-planning-expert-david-jordan-details-what-retirees-should-understand-about-taxes-in-retirement-302957088.html"
+    },
+    "https://www.prnewswire.com/news-releases/finboa-receives-paytech-awards-usa-2026-recognition-for-third-consecutive-year-302957119.html": {
+      "acquired": "2026-12-03T16:47:25.660033+00:00",
+      "acquisition_seconds": 505.660033,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T16:39:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FINBOA Receives PayTech Awards USA 2026 Recognition for Third Consecutive Year",
+      "url": "https://www.prnewswire.com/news-releases/finboa-receives-paytech-awards-usa-2026-recognition-for-third-consecutive-year-302957119.html"
     },
     "https://www.prnewswire.com/news-releases/first-horizon-bank-sponsors-steven-mcmahons-the-nutcracker-with-the-memphis-symphony-orchestra-302957010.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
@@ -6505,22 +6537,6 @@
       "title": "NHI Announces $144.6 Million Investment",
       "url": "https://www.prnewswire.com/news-releases/nhi-announces-144-6-million-investment-302954729.html"
     },
-    "https://www.prnewswire.com/news-releases/niobiumx-launches-niospec-airborne-survey-program-to-image-the-never-drilled-centre-of-its-magnetic-low-302954255.html": {
-      "acquired": "2026-12-01T16:47:22.735988+00:00",
-      "acquisition_seconds": 262.735988,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:43:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NIOBIUMX LAUNCHES NIOSPEC™ AIRBORNE SURVEY PROGRAM TO IMAGE THE NEVER-DRILLED CENTRE OF ITS MAGNETIC LOW",
-      "url": "https://www.prnewswire.com/news-releases/niobiumx-launches-niospec-airborne-survey-program-to-image-the-never-drilled-centre-of-its-magnetic-low-302954255.html"
-    },
     "https://www.prnewswire.com/news-releases/nnn-reit-inc-prices-offering-of-450-million-of-5-800-senior-unsecured-notes-due-2036--302956052.html": {
       "acquired": "2026-12-03T00:02:21.250280+00:00",
       "acquisition_seconds": 141.25028,
@@ -7177,22 +7193,6 @@
       "title": "RBC Capital Markets viert meer dan tien jaar steun aan jongeren en ruim 63 miljoen Canadese dollar aan donaties aan meer dan 200 goede doelen voor jongeren",
       "url": "https://www.prnewswire.com/news-releases/rbc-capital-markets-viert-meer-dan-tien-jaar-steun-aan-jongeren-en-ruim-63-miljoen-canadese-dollar-aan-donaties-aan-meer-dan-200-goede-doelen-voor-jongeren-302955300.html"
     },
-    "https://www.prnewswire.com/news-releases/rbc-marches-des-capitaux-celebre-plus-dune-decennie-de-soutien-a-la-jeunesse-et-des-dons-de-plus-de-63-millions-de-dollars-canadiens-a-plus-de-200-organismes-de-bienfaisance-axes-sur-la-jeunesse-302954250.html": {
-      "acquired": "2026-12-01T16:47:22.735988+00:00",
-      "acquisition_seconds": 382.735988,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "RBC Marchés des capitaux célèbre plus d'une décennie de soutien à la jeunesse et des dons de plus de 63 millions de dollars canadiens à plus de 200 organismes de bienfaisance axés sur la jeunesse",
-      "url": "https://www.prnewswire.com/news-releases/rbc-marches-des-capitaux-celebre-plus-dune-decennie-de-soutien-a-la-jeunesse-et-des-dons-de-plus-de-63-millions-de-dollars-canadiens-a-plus-de-200-organismes-de-bienfaisance-axes-sur-la-jeunesse-302954250.html"
-    },
     "https://www.prnewswire.com/news-releases/real-estate-expert-amber-hickman-breaks-down-buyer-representation-agreements-302954550.html": {
       "acquired": "2026-12-01T21:32:30.610162+00:00",
       "acquisition_seconds": 90.610162,
@@ -7784,22 +7784,6 @@
       "status": "SCARTARE",
       "title": "So-Young Reports Unaudited Third Quarter 2026 Financial Results",
       "url": "https://www.prnewswire.com/news-releases/so-young-reports-unaudited-third-quarter-2026-financial-results-302955248.html"
-    },
-    "https://www.prnewswire.com/news-releases/society-of-actuaries-research-institute-and-mit-futuretech-release-new-research-on-ai-and-the-future-of-the-actuarial-profession-302954251.html": {
-      "acquired": "2026-12-01T16:47:22.735988+00:00",
-      "acquisition_seconds": 382.735988,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Society of Actuaries Research Institute and MIT FutureTech Release New Research on AI and the Future of the Actuarial Profession",
-      "url": "https://www.prnewswire.com/news-releases/society-of-actuaries-research-institute-and-mit-futuretech-release-new-research-on-ai-and-the-future-of-the-actuarial-profession-302954251.html"
     },
     "https://www.prnewswire.com/news-releases/soluna-unlocks-power-for-ai-in-spring-lane-restructuring-302956543.html": {
       "acquired": "2026-12-03T12:32:22.236402+00:00",
@@ -8425,22 +8409,6 @@
       "title": "Trintech Earns 10 No. 1 Rankings in G2's Winter 2027 Reports",
       "url": "https://www.prnewswire.com/news-releases/trintech-earns-10-no-1-rankings-in-g2s-winter-2027-reports-302956587.html"
     },
-    "https://www.prnewswire.com/news-releases/trios-intermediary-insurance-solutions-introduces-integrated-approach-to-specialty-insurance-302949973.html": {
-      "acquired": "2026-12-01T16:47:22.735988+00:00",
-      "acquisition_seconds": 862.735988,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T16:33:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TRIOS Intermediary Insurance Solutions Introduces Integrated Approach to Specialty Insurance",
-      "url": "https://www.prnewswire.com/news-releases/trios-intermediary-insurance-solutions-introduces-integrated-approach-to-specialty-insurance-302949973.html"
-    },
     "https://www.prnewswire.com/news-releases/tripcom-group-limited-nasdaq-tcom-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302952887.html": {
       "acquired": "2026-12-03T11:47:33.177881+00:00",
       "acquisition_seconds": 153.177881,
@@ -8648,6 +8616,22 @@
       "status": "SCARTARE",
       "title": "Velosio and Ramp Help Microsoft Dynamics 365 Customers Simplify Spend Management",
       "url": "https://www.prnewswire.com/news-releases/velosio-and-ramp-help-microsoft-dynamics-365-customers-simplify-spend-management-302952963.html"
+    },
+    "https://www.prnewswire.com/news-releases/vertafore-advances-its-digital-underwriter-vision-with-latest-velocity-ai-agent-to-accelerate-mga-speed-to-market-and-expand-team-capacity-302957113.html": {
+      "acquired": "2026-12-03T16:47:25.660033+00:00",
+      "acquisition_seconds": 685.660033,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T16:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Vertafore Advances its Digital Underwriter Vision with Latest Velocity AI Agent to Accelerate MGA Speed to Market and Expand Team Capacity",
+      "url": "https://www.prnewswire.com/news-releases/vertafore-advances-its-digital-underwriter-vision-with-latest-velocity-ai-agent-to-accelerate-mga-speed-to-market-and-expand-team-capacity-302957113.html"
     },
     "https://www.prnewswire.com/news-releases/vessel-ai-fund-administration-is-now-available-to-all-us-and-canadian-vc-and-pe-firms-as-the-ai-native-gp-operator-becomes-the-new-standard-302956507.html": {
       "acquired": "2026-12-03T14:24:33.634417+00:00",
