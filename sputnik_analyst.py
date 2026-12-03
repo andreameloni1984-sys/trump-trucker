@@ -825,6 +825,13 @@ def report_message(state: dict[str, Any], now: datetime | None = None,
             lines += [""] + diary
     except Exception:  # noqa: BLE001
         pass
+    try:
+        import sputnik_stocks
+        stocks = sputnik_stocks.week_lines(state)
+        if stocks:
+            lines += [""] + stocks
+    except Exception:  # noqa: BLE001
+        pass
     if compare is None:
         import sputnik_compare
         compare = sputnik_compare.section
