@@ -2328,22 +2328,6 @@
       "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
       "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02"
     },
-    "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e": {
-      "acquired": "2026-12-01T14:02:23.887842+00:00",
-      "acquisition_seconds": 923.887842,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T13:47:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
-      "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e"
-    },
     "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8": {
       "acquired": "2026-12-02T12:17:23.547650+00:00",
       "acquisition_seconds": 1043.54765,
@@ -3608,6 +3592,22 @@
       "title": "Broe Real Estate Group Completes Indiana's New U.S. Census Bureau National Processing Center",
       "url": "https://www.prnewswire.com/news-releases/broe-real-estate-group-completes-indianas-new-us-census-bureau-national-processing-center-302956200.html"
     },
+    "https://www.prnewswire.com/news-releases/broward-county-first-county-in-the-nation-to-fund-preventative-cancer-and-cardiac-tests-for-residents-302955730.html": {
+      "acquired": "2026-12-03T13:47:25.746448+00:00",
+      "acquisition_seconds": 205.746448,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T13:44:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Broward County First County in the Nation to Fund Preventative Cancer and Cardiac Tests for Residents",
+      "url": "https://www.prnewswire.com/news-releases/broward-county-first-county-in-the-nation-to-fund-preventative-cancer-and-cardiac-tests-for-residents-302955730.html"
+    },
     "https://www.prnewswire.com/news-releases/bybit-celebrates-eight-years-of-building-the-new-financial-platform-302954089.html": {
       "acquired": "2026-12-01T14:47:25.081894+00:00",
       "acquisition_seconds": 865.081894,
@@ -3783,22 +3783,6 @@
       "status": "SCARTARE",
       "title": "Chubb Survey Finds Majority of Affluent North Americans Have No Estate-Transfer Plan; Nearly Four in 10 Lack Cyber Insurance",
       "url": "https://www.prnewswire.com/news-releases/chubb-survey-finds-majority-of-affluent-north-americans-have-no-estate-transfer-plan-nearly-four-in-10-lack-cyber-insurance-302955470.html"
-    },
-    "https://www.prnewswire.com/news-releases/claim-ready-brings-household-financial-risk-intelligence-to-anthropics-claude-302953499.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 865.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:33:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Claim Ready Brings Household Financial Risk Intelligence to Anthropic's Claude",
-      "url": "https://www.prnewswire.com/news-releases/claim-ready-brings-household-financial-risk-intelligence-to-anthropics-claude-302953499.html"
     },
     "https://www.prnewswire.com/news-releases/clip-broadens-acceptance-of-discover-network-across-mexico-302952860.html": {
       "acquired": "2026-12-01T14:32:25.960852+00:00",
@@ -4200,22 +4184,6 @@
       "title": "CrossCountry Mortgage Leads Industry on Scotsman Guide's Emerging Stars List",
       "url": "https://www.prnewswire.com/news-releases/crosscountry-mortgage-leads-industry-on-scotsman-guides-emerging-stars-list-302954517.html"
     },
-    "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 145.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Crosslake Acquires TechTorch, Expanding AI-Native Growth Solutions for Private Equity",
-      "url": "https://www.prnewswire.com/news-releases/crosslake-acquires-techtorch-expanding-ai-native-growth-solutions-for-private-equity-302953334.html"
-    },
     "https://www.prnewswire.com/news-releases/customers-who-use-ai-for-financial-decisions-are-up-to-five-times-as-likely-to-switch-banks-302956201.html": {
       "acquired": "2026-12-03T05:17:27.098610+00:00",
       "acquisition_seconds": 987.09861,
@@ -4391,22 +4359,6 @@
       "status": "SCARTARE",
       "title": "DoubleLine Yield Opportunities Fund Declares December 2026 Distribution",
       "url": "https://www.prnewswire.com/news-releases/doubleline-yield-opportunities-fund-declares-december-2026-distribution-302953598.html"
-    },
-    "https://www.prnewswire.com/news-releases/downtown-san-mateo-expansion-continues-with-two-new-mass-timber-office-developments-302954019.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 865.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:33:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Downtown San Mateo Expansion Continues With Two New Mass-Timber Office Developments",
-      "url": "https://www.prnewswire.com/news-releases/downtown-san-mateo-expansion-continues-with-two-new-mass-timber-office-developments-302954019.html"
     },
     "https://www.prnewswire.com/news-releases/ea-and-coda-partnership-adds-25-local-payment-methods-to-the-ea-app-in-asia-and-the-middle-east-302956084.html": {
       "acquired": "2026-12-03T00:47:23.784001+00:00",
@@ -4968,6 +4920,22 @@
       "title": "FOFO Signs Non-Binding MOU for Proposed 30% Investment in XOX Technology Limited, a Technology Service Provider to a Decentralized Derivatives Platform",
       "url": "https://www.prnewswire.com/news-releases/fofo-signs-non-binding-mou-for-proposed-30-investment-in-xox-technology-limited-a-technology-service-provider-to-a-decentralized-derivatives-platform-302955411.html"
     },
+    "https://www.prnewswire.com/news-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-board-302955625.html": {
+      "acquired": "2026-12-03T13:47:25.746448+00:00",
+      "acquisition_seconds": 865.746448,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T13:33:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Former UBS Chairman and Bundesbank President Axel Weber Chairs Vivox AI Advisory Board",
+      "url": "https://www.prnewswire.com/news-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-board-302955625.html"
+    },
     "https://www.prnewswire.com/news-releases/fortrade-introduces-new-uk-website-improvements-in-the-next-phase-after-its-2026-website-launch-302954071.html": {
       "acquired": "2026-12-01T14:21:52.300497+00:00",
       "acquisition_seconds": 232.300497,
@@ -4983,22 +4951,6 @@
       "status": "SCARTARE",
       "title": "Fortrade Introduces New UK Website Improvements in the Next Phase After Its 2026 Website Launch",
       "url": "https://www.prnewswire.com/news-releases/fortrade-introduces-new-uk-website-improvements-in-the-next-phase-after-its-2026-website-launch-302954071.html"
-    },
-    "https://www.prnewswire.com/news-releases/freeway-insurance-expands-franchise-presence-across-five-states-building-on-national-industry-recognition-302953583.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 565.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:38:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Freeway Insurance Expands Franchise Presence Across Five States, Building on National Industry Recognition",
-      "url": "https://www.prnewswire.com/news-releases/freeway-insurance-expands-franchise-presence-across-five-states-building-on-national-industry-recognition-302953583.html"
     },
     "https://www.prnewswire.com/news-releases/from-landing-in-china-to-connecting-the-world-why-shanghai-pudong-has-become-a-win-win-partner-for-enterprises-302955137.html": {
       "acquired": "2026-12-02T08:02:23.522999+00:00",
@@ -5496,22 +5448,6 @@
       "title": "HPR to Extend Direct Market Access and Support as Industry Moves to 23/5 Trading",
       "url": "https://www.prnewswire.com/news-releases/hpr-to-extend-direct-market-access-and-support-as-industry-moves-to-235-trading-302956174.html"
     },
-    "https://www.prnewswire.com/news-releases/hudson-cove-closes-125-million-credit-facility-for-innofi-auto-finance-queensgiant-serves-as-financial-advisor-302951922.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 745.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Hudson Cove Closes $125 Million Credit Facility for InnoFi Auto Finance; QueensGiant Serves as Financial Advisor",
-      "url": "https://www.prnewswire.com/news-releases/hudson-cove-closes-125-million-credit-facility-for-innofi-auto-finance-queensgiant-serves-as-financial-advisor-302951922.html"
-    },
     "https://www.prnewswire.com/news-releases/hudson-valley-property-group-acquires-158-unit-senior-affordable-housing-community-in-pittsburgh-302954107.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
       "acquisition_seconds": 141.391373,
@@ -5799,6 +5735,22 @@
       "status": "SCARTARE",
       "title": "Insurance Agent Lona Mauk Clarifies Liability Coverage Limits for Drivers' Own Car Repairs",
       "url": "https://www.prnewswire.com/news-releases/insurance-agent-lona-mauk-clarifies-liability-coverage-limits-for-drivers-own-car-repairs-302953660.html"
+    },
+    "https://www.prnewswire.com/news-releases/insurance-workers-like-their-jobs-but-pressure-is-mounting-from-all-sides-new-cake--arrow-report-finds-302956807.html": {
+      "acquired": "2026-12-03T13:47:25.746448+00:00",
+      "acquisition_seconds": 865.746448,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T13:33:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Insurance Workers Like Their Jobs, But Pressure Is Mounting From All Sides, New Cake & Arrow Report Finds",
+      "url": "https://www.prnewswire.com/news-releases/insurance-workers-like-their-jobs-but-pressure-is-mounting-from-all-sides-new-cake--arrow-report-finds-302956807.html"
     },
     "https://www.prnewswire.com/news-releases/invesco-ltd-to-participate-in-the-goldman-sachs-financial-services-conference-302953642.html": {
       "acquired": "2026-12-01T21:17:23.502051+00:00",
@@ -6600,22 +6552,6 @@
       "title": "MYCPE ONE Acquires AssureOne, AI-First Tech Platform for CPA and Accounting Firms",
       "url": "https://www.prnewswire.com/news-releases/mycpe-one-acquires-assureone-ai-first-tech-platform-for-cpa-and-accounting-firms-302954439.html"
     },
-    "https://www.prnewswire.com/news-releases/myrtle-beach-tops-2027-ranking-of-americas-best-up-and-coming-cities-302953715.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 265.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:43:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Myrtle Beach Tops 2027 Ranking of America's Best Up-and-Coming Cities",
-      "url": "https://www.prnewswire.com/news-releases/myrtle-beach-tops-2027-ranking-of-americas-best-up-and-coming-cities-302953715.html"
-    },
     "https://www.prnewswire.com/news-releases/near-announces-private-money-summit-convening-institutional-and-digital-asset-leaders-on-privacy-in-onchain-finance-302955666.html": {
       "acquired": "2026-12-02T16:02:24.467142+00:00",
       "acquisition_seconds": 444.467142,
@@ -6648,6 +6584,22 @@
       "title": "Neurava Raises $3.5 Million to Advance FDA Clearances and Market Readiness of Novel Epilepsy Monitoring Platform",
       "url": "https://www.prnewswire.com/news-releases/neurava-raises-3-5-million-to-advance-fda-clearances-and-market-readiness-of-novel-epilepsy-monitoring-platform-302954233.html"
     },
+    "https://www.prnewswire.com/news-releases/new-ai-agent-in-precoros-lineup-now-for-purchase-orders-302955633.html": {
+      "acquired": "2026-12-03T13:47:25.746448+00:00",
+      "acquisition_seconds": 805.746448,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T13:34:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New AI Agent in Precoro's Lineup, Now for Purchase Orders",
+      "url": "https://www.prnewswire.com/news-releases/new-ai-agent-in-precoros-lineup-now-for-purchase-orders-302955633.html"
+    },
     "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html": {
       "acquired": "2026-12-02T21:17:25.132513+00:00",
       "acquisition_seconds": 145.132513,
@@ -6663,22 +6615,6 @@
       "status": "SCARTARE",
       "title": "New America Acquisition I Corp. Files Definitive Proxy Statement for 2026 Annual Meeting of Shareholders",
       "url": "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html"
-    },
-    "https://www.prnewswire.com/news-releases/new-remax-global-housing-report-finds-expectation-gap-between-buyers-and-sellers-302953081.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 145.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "New REMAX Global Housing Report Finds 'Expectation Gap' Between Buyers and Sellers",
-      "url": "https://www.prnewswire.com/news-releases/new-remax-global-housing-report-finds-expectation-gap-between-buyers-and-sellers-302953081.html"
     },
     "https://www.prnewswire.com/news-releases/new-study-finds-b2b-finance-teams-leaving-earned-cash-uncollected-as-economic-pressure-makes-every-dollar-count-302953078.html": {
       "acquired": "2026-12-01T15:02:21.391373+00:00",
@@ -6823,22 +6759,6 @@
       "status": "SCARTARE",
       "title": "Obstetrics Claims: December Malpractice Risk Review--Insights to Reduce Patient Harm and Malpractice Exposure",
       "url": "https://www.prnewswire.com/news-releases/obstetrics-claims-december-malpractice-risk-reviewinsights-to-reduce-patient-harm-and-malpractice-exposure-302955645.html"
-    },
-    "https://www.prnewswire.com/news-releases/oneproof-launches-reader-trust-services-for-mobile-drivers-licenses-a-managed-reader-auth-pki-and-an-open-rical-302952631.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 805.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:34:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ONEPROOF Launches Reader Trust Services for Mobile Driver's Licenses: A Managed Reader Auth PKI and an Open RICAL",
-      "url": "https://www.prnewswire.com/news-releases/oneproof-launches-reader-trust-services-for-mobile-drivers-licenses-a-managed-reader-auth-pki-and-an-open-rical-302952631.html"
     },
     "https://www.prnewswire.com/news-releases/onyx-bridge-wealth-group-selects-mili-as-its-ai-platform-for-tax-aware-wealth-management-302955507.html": {
       "acquired": "2026-12-02T14:02:24.613923+00:00",
@@ -7063,22 +6983,6 @@
       "status": "SCARTARE",
       "title": "PERMIAN BASIN ROYALTY TRUST ANNOUNCES TERMINATION AND LIQUIDATION OF THE TRUST",
       "url": "https://www.prnewswire.com/news-releases/permian-basin-royalty-trust-announces-termination-and-liquidation-of-the-trust-302954807.html"
-    },
-    "https://www.prnewswire.com/news-releases/personal-finance-expert-jean-chatzky-joins-forces-with-accredited-debt-relief-to-support-americans-on-their-journey-out-of-debt-302953473.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 685.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:36:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Personal Finance Expert Jean Chatzky Joins Forces With Accredited Debt Relief To Support Americans on Their Journey Out of Debt",
-      "url": "https://www.prnewswire.com/news-releases/personal-finance-expert-jean-chatzky-joins-forces-with-accredited-debt-relief-to-support-americans-on-their-journey-out-of-debt-302953473.html"
     },
     "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html": {
       "acquired": "2026-12-01T14:47:25.081894+00:00",
@@ -7720,22 +7624,6 @@
       "title": "Rocket Companies Set to Join S&P 500",
       "url": "https://www.prnewswire.com/news-releases/rocket-companies-set-to-join-sp-500-302954599.html"
     },
-    "https://www.prnewswire.com/news-releases/roundtable-healthcare-partners-agrees-to-sell-everwell-health-to-balchem-corporation-for-810-million-302954031.html": {
-      "acquired": "2026-12-01T14:02:23.852538+00:00",
-      "acquisition_seconds": 983.852538,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "RoundTable Healthcare Partners Agrees to Sell Everwell Health to Balchem Corporation for $810 Million",
-      "url": "https://www.prnewswire.com/news-releases/roundtable-healthcare-partners-agrees-to-sell-everwell-health-to-balchem-corporation-for-810-million-302954031.html"
-    },
     "https://www.prnewswire.com/news-releases/royce-global-trust-inc-nyse-rgt-declares-year-end-common-stock-distribution-of-3-636-per-share-302954488.html": {
       "acquired": "2026-12-01T20:17:27.223211+00:00",
       "acquisition_seconds": 267.223211,
@@ -7783,22 +7671,6 @@
       "status": "SCARTARE",
       "title": "Royce Small-Cap Trust, Inc. (NYSE-RVT) declares Fourth Quarter Common Stock Distribution of $1.254 Per Share",
       "url": "https://www.prnewswire.com/news-releases/royce-small-cap-trust-inc-nyse-rvt-declares-fourth-quarter-common-stock-distribution-of-1-254-per-share-302954441.html"
-    },
-    "https://www.prnewswire.com/news-releases/russells-first-december-rebalance-in-decades-is-now-days-away-302953091.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 145.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Russell's First December Rebalance in Decades Is Now Days Away",
-      "url": "https://www.prnewswire.com/news-releases/russells-first-december-rebalance-in-decades-is-now-days-away-302953091.html"
     },
     "https://www.prnewswire.com/news-releases/sanctuary-wealth-expands-resources-to-help-partner-firms-serve-clients-beyond-traditional-wealth-management-302956422.html": {
       "acquired": "2026-12-03T13:02:28.702937+00:00",
@@ -9143,22 +9015,6 @@
       "status": "SCARTARE",
       "title": "Zillow predicts 2027 will be the slowest year for home sales since the housing bust",
       "url": "https://www.prnewswire.com/news-releases/zillow-predicts-2027-will-be-the-slowest-year-for-home-sales-since-the-housing-bust-302956328.html"
-    },
-    "https://www.prnewswire.com/news-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-repeat-business-302946716.html": {
-      "acquired": "2026-12-01T13:47:25.110403+00:00",
-      "acquisition_seconds": 205.110403,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T13:44:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Zwipe Launches Branded Mastercard Payment Cards to Turn Restaurant Payments Into Repeat Business",
-      "url": "https://www.prnewswire.com/news-releases/zwipe-launches-branded-mastercard-payment-cards-to-turn-restaurant-payments-into-repeat-business-302946716.html"
     },
     "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations": {
       "acquired": "2026-12-01T22:22:16.244036+00:00",
