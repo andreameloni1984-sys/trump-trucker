@@ -2518,6 +2518,22 @@
       "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
       "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e"
     },
+    "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6": {
+      "acquired": "2026-12-03T10:47:28.787886+00:00",
+      "acquisition_seconds": 568.787886,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T10:38:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
+      "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6"
+    },
     "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d": {
       "acquired": "2026-12-01T13:25:33.819838+00:00",
       "acquisition_seconds": 573.819838,
@@ -6998,6 +7014,22 @@
       "title": "NSV raises S$70 million in first close of inaugural fund to build next-gen biotech companies",
       "url": "https://www.prnewswire.com/news-releases/nsv-raises-s70-million-in-first-close-of-inaugural-fund-to-build-next-gen-biotech-companies-302951061.html"
     },
+    "https://www.prnewswire.com/news-releases/ntt-data-business-solutions-launches-glasswing-for-sap-cloud-erp-302956708.html": {
+      "acquired": "2026-12-03T10:47:28.767444+00:00",
+      "acquisition_seconds": 988.767444,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T10:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "NTT DATA Business Solutions launches GLASSWING for SAP Cloud ERP",
+      "url": "https://www.prnewswire.com/news-releases/ntt-data-business-solutions-launches-glasswing-for-sap-cloud-erp-302956708.html"
+    },
     "https://www.prnewswire.com/news-releases/nxg-cushing-midstream-energy-fund-nyse-srv-announces-distributions-302953476.html": {
       "acquired": "2026-12-01T13:02:24.012237+00:00",
       "acquisition_seconds": 144.012237,
@@ -9125,22 +9157,6 @@
       "status": "SCARTARE",
       "title": "VINFAST REPORTS HIGHEST QUARTERLY REVENUE IN THE FIRST NINE MONTHS OF 2026",
       "url": "https://www.prnewswire.com/news-releases/vinfast-reports-highest-quarterly-revenue-in-the-first-nine-months-of-2026-302955628.html"
-    },
-    "https://www.prnewswire.com/news-releases/vision-coverage-to-consider-alongside-medicare-during-open-enrollment-2026-exploring-vsps-routine-eye-care-and-eyewear-benefits-by-consumer365-302953509.html": {
-      "acquired": "2026-12-01T10:47:24.403820+00:00",
-      "acquisition_seconds": 144.40382,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T10:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Vision Coverage to Consider Alongside Medicare During Open Enrollment (2026): Exploring VSP's Routine Eye Care and Eyewear Benefits by Consumer365",
-      "url": "https://www.prnewswire.com/news-releases/vision-coverage-to-consider-alongside-medicare-during-open-enrollment-2026-exploring-vsps-routine-eye-care-and-eyewear-benefits-by-consumer365-302953509.html"
     },
     "https://www.prnewswire.com/news-releases/volatility-drops-as-small-caps-and-chipmakers-lead-midweek-advance-302955923.html": {
       "acquired": "2026-12-02T20:47:27.945735+00:00",
