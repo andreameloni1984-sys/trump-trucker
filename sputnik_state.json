@@ -686,20 +686,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "51f45cf8c5bd8b9641e2f184": {
-      "source": "SEC_EDGAR",
-      "cik": "0001067983",
-      "accession": "0001193125-26-333151",
-      "form": "4",
-      "filed_at": "2026-08-04",
-      "primary_document": "xslF345X06/ownership.xml",
-      "company": "BERKSHIRE HATHAWAY INC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526333151/xslF345X06/ownership.xml",
-      "event_id": "51f45cf8c5bd8b9641e2f184",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "9e9658fe064155ed7b317b7e": {
       "source": "SEC_EDGAR",
       "cik": "0001336528",
@@ -1149,7 +1135,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-02T23:57:09.044192+00:00",
+  "updated_at": "2026-12-03T00:00:12.229208+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18638,11 +18624,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-02T23:57:09.029863+00:00",
+      "at": "2026-12-03T00:00:12.221304+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-02T23:57:09.029863+00:00",
+      "at": "2026-12-03T00:00:12.221304+00:00",
       "market": false
     }
   }
