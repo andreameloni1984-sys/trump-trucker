@@ -1448,6 +1448,22 @@
       "title": "S. 921 (EAH) - Tyler’s Law",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s921eah"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119sjres209pcs": {
+      "acquired": "2026-12-03T15:17:23.257543+00:00",
+      "acquisition_seconds": 143.257543,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-03T15:15:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "S.J. Res. 209 (PCS) - Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119sjres209pcs"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119sjres221pcs": {
       "acquired": "2026-12-03T06:02:27.719999+00:00",
       "acquisition_seconds": 624.719999,
@@ -1687,22 +1703,6 @@
       "status": "SCARTARE",
       "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing",
       "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf"
-    },
-    "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1": {
-      "acquired": "2026-12-01T15:17:20.836501+00:00",
-      "acquisition_seconds": 680.836501,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T15:06:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Bloom Energy’s stock is surging as investors cheer a possible SpaceX deal",
-      "url": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1"
     },
     "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121": {
       "acquired": "2026-12-01T15:32:27.829201+00:00",
@@ -2312,22 +2312,6 @@
       "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
       "url": "https://www.marketwatch.com/story/treasury-yields-and-oil-prices-are-surging-why-this-time-it-could-actually-signal-good-news-for-the-economy-e1fbd1fc"
     },
-    "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677": {
-      "acquired": "2026-12-01T15:17:20.836501+00:00",
-      "acquisition_seconds": 440.836501,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "indiscrezione",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T15:10:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Trump reportedly wants a U.S. stake in Nvidia. Here’s how past bets have paid off.",
-      "url": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677"
-    },
     "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9": {
       "acquired": "2026-12-01T23:19:34.788026+00:00",
       "acquisition_seconds": 214.788026,
@@ -2519,22 +2503,6 @@
       "status": "SCARTARE",
       "title": "2026 Election Results Put Healthcare Affordability and Medicaid Funding in Focus for 2027 State Budgets, HMA Experts Say",
       "url": "https://www.prnewswire.com/news-releases/2026-election-results-put-healthcare-affordability-and-medicaid-funding-in-focus-for-2027-state-budgets-hma-experts-say-302955922.html"
-    },
-    "https://www.prnewswire.com/news-releases/2027-afp-fpa-forum-to-deliver-hands-on-ai-learning-for-finance-professionals-302949969.html": {
-      "acquired": "2026-12-01T15:17:20.898974+00:00",
-      "acquisition_seconds": 320.898974,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:12:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "2027 AFP FP&A Forum to Deliver Hands-On AI Learning for Finance Professionals",
-      "url": "https://www.prnewswire.com/news-releases/2027-afp-fpa-forum-to-deliver-hands-on-ai-learning-for-finance-professionals-302949969.html"
     },
     "https://www.prnewswire.com/news-releases/2027-eddie-awards-applications-rise-eightfold-to-a-record-485-entrepreneurs-302954967.html": {
       "acquired": "2026-12-02T14:02:24.613923+00:00",
@@ -2791,22 +2759,6 @@
       "status": "SCARTARE",
       "title": "American Land Title Association (ALTA) and TerraPro Solutions to Present a Webinar Examining Title Challenges in Complex Renewable Energy Transactions",
       "url": "https://www.prnewswire.com/news-releases/american-land-title-association-alta-and-terrapro-solutions-to-present-a-webinar-examining-title-challenges-in-complex-renewable-energy-transactions-302956799.html"
-    },
-    "https://www.prnewswire.com/news-releases/americans-answer-the-call-to-remember-pearl-harbor-as-museum-raises-more-than-23-million-in-just-11-months-302953646.html": {
-      "acquired": "2026-12-01T15:17:20.898974+00:00",
-      "acquisition_seconds": 380.898974,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:11:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Americans Answer the Call to Remember Pearl Harbor as Museum Raises More Than $23 Million in Just 11 Months",
-      "url": "https://www.prnewswire.com/news-releases/americans-answer-the-call-to-remember-pearl-harbor-as-museum-raises-more-than-23-million-in-just-11-months-302953646.html"
     },
     "https://www.prnewswire.com/news-releases/ameritas-names-anschutz-to-new-group-leadership-position-302956187.html": {
       "acquired": "2026-12-03T14:17:32.779712+00:00",
@@ -4904,6 +4856,22 @@
       "title": "Gen Z Buyers Drive VA Purchase Growth as Overall Lending Climbs 23% in FY26",
       "url": "https://www.prnewswire.com/news-releases/gen-z-buyers-drive-va-purchase-growth-as-overall-lending-climbs-23-in-fy26-302955847.html"
     },
+    "https://www.prnewswire.com/news-releases/global-wealth-management-opens-venice-florida-office-its-seventh-in-the-state-302956976.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Global Wealth Management Opens Venice, Florida Office, Its Seventh in the State",
+      "url": "https://www.prnewswire.com/news-releases/global-wealth-management-opens-venice-florida-office-its-seventh-in-the-state-302956976.html"
+    },
     "https://www.prnewswire.com/news-releases/globee-awards-for-innovation-highlight-vertafores-technology-leadership-across-the-insurance-distribution-channel-302955683.html": {
       "acquired": "2026-12-02T17:02:32.599153+00:00",
       "acquisition_seconds": 152.599153,
@@ -5336,22 +5304,6 @@
       "title": "IM Cannabis Signs Definitive Agreement to Acquire 51% of Space Defense Innovations, Operating in the European Tactical UAS Market",
       "url": "https://www.prnewswire.com/news-releases/im-cannabis-signs-definitive-agreement-to-acquire-51-of-space-defense-innovations-operating-in-the-european-tactical-uas-market-302955414.html"
     },
-    "https://www.prnewswire.com/news-releases/in-hellonation-interior-design-expert-wendy-anguiano-explains-coastal-home-design-considerations-for-30a-and-gulf-homes-302954137.html": {
-      "acquired": "2026-12-01T15:17:20.898974+00:00",
-      "acquisition_seconds": 380.898974,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:11:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Interior Design Expert Wendy Anguiano Explains Coastal Home Design Considerations for 30A and Gulf Homes",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-interior-design-expert-wendy-anguiano-explains-coastal-home-design-considerations-for-30a-and-gulf-homes-302954137.html"
-    },
     "https://www.prnewswire.com/news-releases/in-hellonation-precast-concrete-expert-clay-prewitt-breaks-down-choosing-a-precast-catch-basin-for-commercial-sites-302954284.html": {
       "acquired": "2026-12-01T18:02:25.419939+00:00",
       "acquisition_seconds": 445.419939,
@@ -5623,6 +5575,38 @@
       "status": "SCARTARE",
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cypherpunk Technologies Inc. - CYPH",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cypherpunk-technologies-inc---cyph-302956690.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-iovance-biotherapeutics-inc---iova-302956706.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Iovance Biotherapeutics, Inc. - IOVA",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-iovance-biotherapeutics-inc---iova-302956706.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-red-robin-gourmet-burgers-inc---rrgb-302956670.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Red Robin Gourmet Burgers, Inc. - RRGB",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-red-robin-gourmet-burgers-inc---rrgb-302956670.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-trinet-group-inc---tnet-302956716.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
@@ -6968,6 +6952,22 @@
       "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against lululemon athletica inc. and Certain Officers - LULU",
       "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-lululemon-athletica-inc-and-certain-officers--lulu-302956542.html"
     },
+    "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302956545.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
+      "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302956545.html"
+    },
     "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-triller-group-inc-and-certain-officers--illr-302956533.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
       "acquisition_seconds": 147.639754,
@@ -7015,22 +7015,6 @@
       "status": "SCARTARE",
       "title": "Private Credit Performance Proves Resilient in Cliffwater Direct Lending Index Data",
       "url": "https://www.prnewswire.com/news-releases/private-credit-performance-proves-resilient-in-cliffwater-direct-lending-index-data-302954789.html"
-    },
-    "https://www.prnewswire.com/news-releases/proactive-vacations-names-holden-beach-native-and-real-estate-broker-andrew-nixon-as-vice-president-of-operations-302953986.html": {
-      "acquired": "2026-12-01T15:17:20.898974+00:00",
-      "acquisition_seconds": 140.898974,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "PROACTIVE Vacations Names Holden Beach Native and Real Estate Broker Andrew Nixon as Vice President of Operations",
-      "url": "https://www.prnewswire.com/news-releases/proactive-vacations-names-holden-beach-native-and-real-estate-broker-andrew-nixon-as-vice-president-of-operations-302953986.html"
     },
     "https://www.prnewswire.com/news-releases/prospera-financial-services-welcomes-1-8-billion-tri-oak-private-wealth-management-team-to-its-network-302954503.html": {
       "acquired": "2026-12-02T11:02:23.189482+00:00",
@@ -7416,6 +7400,22 @@
       "title": "RevSpring Launches Visit AutoPay and Token Score to Help Ambulatory Practices Improve Point-of-Care Collections",
       "url": "https://www.prnewswire.com/news-releases/revspring-launches-visit-autopay-and-token-score-to-help-ambulatory-practices-improve-point-of-care-collections-302954589.html"
     },
+    "https://www.prnewswire.com/news-releases/rhoads--rhoads-injury-lawyers-secure-1-65-million-settlement-for-daviess-county-man-seriously-injured-in-motor-vehicle-collision-302956594.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 143.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Rhoads & Rhoads Injury Lawyers Secure $1.65 Million Settlement for Daviess County Man Seriously Injured in Motor Vehicle Collision",
+      "url": "https://www.prnewswire.com/news-releases/rhoads--rhoads-injury-lawyers-secure-1-65-million-settlement-for-daviess-county-man-seriously-injured-in-motor-vehicle-collision-302956594.html"
+    },
     "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html": {
       "acquired": "2026-12-02T14:02:24.613923+00:00",
       "acquisition_seconds": 144.613923,
@@ -7576,22 +7576,6 @@
       "title": "Scage Future Receives Nasdaq Notice Regarding Late Filing of Annual Report on Form 20-F",
       "url": "https://www.prnewswire.com/news-releases/scage-future-receives-nasdaq-notice-regarding-late-filing-of-annual-report-on-form-20-f-302955362.html"
     },
-    "https://www.prnewswire.com/news-releases/seawolf-therapeutics-sanofi-partnership-highlights-promise-of-next-generation-therapies-for-bleeding-disorders-302950124.html": {
-      "acquired": "2026-12-01T15:22:01.846819+00:00",
-      "acquisition_seconds": 301.846819,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:17:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Seawolf Therapeutics' Sanofi Partnership Highlights Promise of Next-Generation Therapies for Bleeding Disorders",
-      "url": "https://www.prnewswire.com/news-releases/seawolf-therapeutics-sanofi-partnership-highlights-promise-of-next-generation-therapies-for-bleeding-disorders-302950124.html"
-    },
     "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
       "acquisition_seconds": 147.639754,
@@ -7607,6 +7591,22 @@
       "status": "SCARTARE",
       "title": "Services PMI® at 55.8%; November 2026 ISM® Services PMI® Report",
       "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+    },
+    "https://www.prnewswire.com/news-releases/severe-weather-is-increasingly-reshaping-americans-lives-finances-and-sense-of-security-according-to-the-weather-company-survey-302956491.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Severe Weather Is Increasingly Reshaping Americans' Lives, Finances and Sense of Security, According to The Weather Company Survey",
+      "url": "https://www.prnewswire.com/news-releases/severe-weather-is-increasingly-reshaping-americans-lives-finances-and-sense-of-security-according-to-the-weather-company-survey-302956491.html"
     },
     "https://www.prnewswire.com/news-releases/shaya-pragers-opal-holdings-announces-over-650-000-square-feet-of-commercial-real-estate-leasing-activity-302955667.html": {
       "acquired": "2026-12-02T16:02:24.467142+00:00",
@@ -8184,6 +8184,22 @@
       "title": "THE MONEY CONFIDENCE PROJECT LAUNCHES \"FINANCE FEATURE\" SERIES ON ITS MILLION STORIES NETWORK",
       "url": "https://www.prnewswire.com/news-releases/the-money-confidence-project-launches-finance-feature-series-on-its-million-stories-network-302956410.html"
     },
+    "https://www.prnewswire.com/news-releases/the-putt-club-completes-sale-leaseback-with-store-capital-302956656.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 623.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:07:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The Putt Club Completes Sale-Leaseback with STORE Capital",
+      "url": "https://www.prnewswire.com/news-releases/the-putt-club-completes-sale-leaseback-with-store-capital-302956656.html"
+    },
     "https://www.prnewswire.com/news-releases/the-royal-vault-opens-sovereign-crown-vault-unveils-nearly-1-million-holiday-gold--silver-spectacular-to-the-world-302956245.html": {
       "acquired": "2026-12-03T13:32:26.310128+00:00",
       "acquisition_seconds": 26.310128,
@@ -8360,6 +8376,22 @@
       "title": "Tradr Launches New Triple Threat and Single-Stock Leveraged ETFs",
       "url": "https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html"
     },
+    "https://www.prnewswire.com/news-releases/trillium-surveyor-integrates-bruce-markets-data-to-strengthen-oversight-in-overnight-markets-302956588.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trillium Surveyor Integrates Bruce Markets' Data to Strengthen Oversight in Overnight Markets",
+      "url": "https://www.prnewswire.com/news-releases/trillium-surveyor-integrates-bruce-markets-data-to-strengthen-oversight-in-overnight-markets-302956588.html"
+    },
     "https://www.prnewswire.com/news-releases/trinity-capital-expands-healthcare--life-sciences-vertical-with-appointment-of-michael-white-as-managing-director-302954921.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
       "acquisition_seconds": 1049.683226,
@@ -8391,6 +8423,22 @@
       "status": "SCARTARE",
       "title": "Trinity Street Capital Partners (TSCP) Announces the Origination of a $34.5MM Bridge Loan for the Stabilization of a 250-Plus-Key, Four-Star, Dual-Branded, AC/Residence Inn Located in Dallas, TX",
       "url": "https://www.prnewswire.com/news-releases/trinity-street-capital-partners-tscp-announces-the-origination-of-a-34-5mm-bridge-loan-for-the-stabilization-of-a-250-plus-key-four-star-dual-branded-acresidence-inn-located-in-dallas-tx-302954664.html"
+    },
+    "https://www.prnewswire.com/news-releases/trintech-earns-10-no-1-rankings-in-g2s-winter-2027-reports-302956587.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 743.313707,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trintech Earns 10 No. 1 Rankings in G2's Winter 2027 Reports",
+      "url": "https://www.prnewswire.com/news-releases/trintech-earns-10-no-1-rankings-in-g2s-winter-2027-reports-302956587.html"
     },
     "https://www.prnewswire.com/news-releases/trios-intermediary-insurance-solutions-introduces-integrated-approach-to-specialty-insurance-302949973.html": {
       "acquired": "2026-12-01T16:47:22.735988+00:00",
@@ -8439,22 +8487,6 @@
       "status": "SCARTARE",
       "title": "TriStar Bank Helps Package Opportunity With Box Printing Sponsorship for The King's Daughters' School",
       "url": "https://www.prnewswire.com/news-releases/tristar-bank-helps-package-opportunity-with-box-printing-sponsorship-for-the-kings-daughters-school-302954632.html"
-    },
-    "https://www.prnewswire.com/news-releases/two-generations-one-standard-akel-homes-celebrates-40-years-of-building-south-florida-communities-302954140.html": {
-      "acquired": "2026-12-01T15:22:01.846819+00:00",
-      "acquisition_seconds": 301.846819,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:17:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Two Generations, One Standard: Akel Homes Celebrates 40 Years of Building South Florida Communities",
-      "url": "https://www.prnewswire.com/news-releases/two-generations-one-standard-akel-homes-celebrates-40-years-of-building-south-florida-communities-302954140.html"
     },
     "https://www.prnewswire.com/news-releases/uatp-adds-cash-app-pay-and-afterpay-to-its-travel-payments-network-302954805.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
@@ -8776,21 +8808,21 @@
       "title": "Westfield Specialty Names Brian Thompson Global Head of Accident & Health",
       "url": "https://www.prnewswire.com/news-releases/westfield-specialty-names-brian-thompson-global-head-of-accident--health-302956977.html"
     },
-    "https://www.prnewswire.com/news-releases/what-happens-to-your-car-between-36-000-and-60-000-miles-carshield-highlights-the-repair-risks-after-factory-warranties-expire-302953636.html": {
-      "acquired": "2026-12-01T15:17:20.898974+00:00",
-      "acquisition_seconds": 320.898974,
+    "https://www.prnewswire.com/news-releases/whitley-penn-launches-capital-projects-advisory-services-302955276.html": {
+      "acquired": "2026-12-03T15:17:23.313707+00:00",
+      "acquisition_seconds": 1043.313707,
       "beneficiaries": [],
       "bias": null,
-      "category": "industrial-tech",
+      "category": "other",
       "evidence": "direzione o conferma insufficiente",
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-12-01T15:12:00+00:00",
+      "published": "2026-12-03T15:00:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "What Happens to Your Car Between 36,000 and 60,000 Miles? CarShield Highlights the Repair Risks After Factory Warranties Expire",
-      "url": "https://www.prnewswire.com/news-releases/what-happens-to-your-car-between-36-000-and-60-000-miles-carshield-highlights-the-repair-risks-after-factory-warranties-expire-302953636.html"
+      "title": "Whitley Penn Launches Capital Projects Advisory Services",
+      "url": "https://www.prnewswire.com/news-releases/whitley-penn-launches-capital-projects-advisory-services-302955276.html"
     },
     "https://www.prnewswire.com/news-releases/winston-salem-realtor-micaela-wall-featured-on-cover-of-triad-real-producers-magazine-302954545.html": {
       "acquired": "2026-12-01T21:32:30.610162+00:00",
