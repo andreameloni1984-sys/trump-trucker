@@ -1163,7 +1163,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T04:21:08.744533+00:00",
+  "updated_at": "2026-12-03T04:22:30.897160+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -18694,11 +18694,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-03T04:21:08.735620+00:00",
+      "at": "2026-12-03T04:22:28.295467+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-03T04:21:08.735620+00:00",
+      "at": "2026-12-03T04:22:28.295467+00:00",
       "market": false
     }
   },
@@ -18728,5 +18728,30 @@
         "closed_at": "2026-12-02T23:32:57+00:00"
       }
     ]
+  },
+  "stock_watch": {
+    "start": "2026-12-03",
+    "items": {
+      "INTU": {
+        "name": "Intuit",
+        "start_price": 276.53,
+        "start": "2026-12-03",
+        "last_quarter": "2026-10-31"
+      },
+      "RMD": {
+        "name": "ResMed",
+        "start_price": 236.41,
+        "start": "2026-12-03",
+        "last_quarter": "2026-09-30"
+      },
+      "CTSH": {
+        "name": "Cognizant",
+        "start_price": 63.88,
+        "start": "2026-12-03",
+        "last_quarter": "2026-09-30"
+      }
+    },
+    "benchmark_start": 679.17,
+    "checked": "2026-12-03"
   }
 }
