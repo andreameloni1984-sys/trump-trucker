@@ -28,6 +28,16 @@
   {
    "kind": "TRADE",
    "who": "Carl Icahn",
+   "filed": "2026-12-02",
+   "themes": [],
+   "action": "VENDUTO",
+   "security": "Common Stock",
+   "issuer": "Centuri Holdings, Inc. (CTRI)",
+   "value": 7939090.720000001
+  },
+  {
+   "kind": "TRADE",
+   "who": "Carl Icahn",
    "filed": "2026-11-30",
    "themes": [],
    "action": "VENDUTO",
@@ -167,5 +177,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-02T21:15:11.308467+00:00"
+ "updated_at": "2026-12-03T02:32:13.983281+00:00"
 }
