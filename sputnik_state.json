@@ -1163,7 +1163,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T16:25:08.694094+00:00",
+  "updated_at": "2026-12-03T16:27:10.659137+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1172,6 +1172,38 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "0ced9ba4ae4d7d29e1c3e239": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43799",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117723302346950955",
+      "title": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really “grilling” Jensen Huang at a Senate Bankin",
+      "published": "Thu, 03 Dec 2026 16:23:58 +0000",
+      "domains": [
+        "AI_TECH",
+        "RATES_MACRO"
+      ],
+      "text": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really “grilling” Jensen Huang at a Senate Bankin Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education and Jobs that she was in no way entitled to have, is really “grilling” Jensen Huang at a Senate Banking Committee Hearing. Between her and Richard “Da Nang Dick” Blumenthal, who spent his entire political career falsely saying and certifying that he fought bravely in Vietnam, for years, and was a great “War Hero” when, in fact, he was never even there — We have to all remember these sources of anger and vitriol being spewed out at Committee Meetings, and beyond! The investigation of NVIDIA and its leadership should be strong, tough, and concise, but then, if nothing important is found, Mr. Huang, the “Babe Ruth” of the very important Chip Industry, and through Chips, Super Intelligence, must be allowed to go and continue to develop what he does better than anyone in the World has ever done, and that’s not even close! Chips far superior to the vaunted “Blackwell” are in the making, and he is well along on a path to completing this unthinkable innovation. There is no one close to comparab",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-03T16:27:10.627342+00:00",
+      "event_id": "0ced9ba4ae4d7d29e1c3e239",
+      "action_reaction": {
+        "event_id": "0ced9ba4ae4d7d29e1c3e239",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "02d2725148c47e03ad1be91d": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8224,29 +8256,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "877b0f6a1fc042cb82792944": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43324",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552694023605630",
-      "title": "It is my Great Honor to endorse T.W. Shannon, an America First Patriot who is running for Lieutenant Governor of Oklahoma, a place I love and WON BIG, winning all 77 out of 77 Counties in 2016, 2020, and 2024! As the youngest House Speaker in Oklahoma’s History, the National Chair of Black Voices fo",
-      "published": "Tue, 03 Nov 2026 13:16:01 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse T.W. Shannon, an America First Patriot who is running for Lieutenant Governor of Oklahoma, a place I love and WON BIG, winning all 77 out of 77 Counties in 2016, 2020, and 2024! As the youngest House Speaker in Oklahoma’s History, the National Chair of Black Voices fo It is my Great Honor to endorse T.W. Shannon, an America First Patriot who is running for Lieutenant Governor of Oklahoma, a place I love and WON BIG, winning all 77 out of 77 Counties in 2016, 2020, and 2024! As the youngest House Speaker in Oklahoma’s History, the National Chair of Black Voices for Trump and, as a former Senior Appointee at the U.S. Department of Agriculture in my Administration, T.W. has proven he has the Courage and Wisdom to deliver strong results for the incredible people of his State, and our Nation — He has truly been with us from the beginning! His opponent, Kelly Forbes, is a Radical Left Democrat who wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Kelly Forbes is Reckless, Radical, and Dangerous! On the other hand, as your next Lieutenant Governor, T.W. will work hard to Grow our Economy, Cut Taxes and Regulations, Support our Amazing Farmers and Ranchers, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Advance Election Integrity, Ensure LAW AND ORDER, Strengthen our Military, Veterans, and Law Enforcement, and Protect our ",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.129889+00:00",
-      "event_id": "877b0f6a1fc042cb82792944",
-      "action_reaction": {
-        "event_id": "877b0f6a1fc042cb82792944",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13443,7 +13452,8 @@
     "7176bf5b27d84673422aaad4": "2026-12-01T17:30:09.898536+00:00",
     "56bc3a6eb3940e9a549278d9": "2026-12-01T21:15:10.370953+00:00",
     "a903b5ca2c8ca7cd8dd71ab9": "2026-12-02T04:54:10.043337+00:00",
-    "bbc6e657940fe0dc7a276e77": "2026-12-02T19:36:09.939981+00:00"
+    "bbc6e657940fe0dc7a276e77": "2026-12-02T19:36:09.939981+00:00",
+    "0ced9ba4ae4d7d29e1c3e239": "2026-12-03T16:27:10.627325+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18701,7 +18711,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-03T16:25:08.686658+00:00",
+      "at": "2026-12-03T16:27:10.647137+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43799": {
+      "at": "2026-12-03T16:27:10.647137+00:00",
       "market": false
     }
   },
