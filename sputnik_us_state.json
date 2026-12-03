@@ -2506,8 +2506,8 @@
       "url": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51"
     },
     "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c": {
-      "acquired": "2026-12-01T18:27:05.515187+00:00",
-      "acquisition_seconds": 305.515187,
+      "acquired": "2026-12-03T18:25:00.141649+00:00",
+      "acquisition_seconds": 2520.141649,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2515,7 +2515,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-01T18:22:00+00:00",
+      "published": "2026-12-03T17:43:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "What it’s like to study abroad — 40 years after graduating from college",
@@ -3176,22 +3176,6 @@
       "status": "SCARTARE",
       "title": "Berlin Heals cierra una ronda de financiación de 38 millones de dólares",
       "url": "https://www.prnewswire.com/news-releases/berlin-heals-cierra-una-ronda-de-financiacion-de-38-millones-de-dolares-302954400.html"
-    },
-    "https://www.prnewswire.com/news-releases/berlin-heals-finalise-un-financement-de-38-millions-de-dollars-302954391.html": {
-      "acquired": "2026-12-01T18:27:05.559016+00:00",
-      "acquisition_seconds": 485.559016,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T18:19:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Berlin Heals finalise un financement de 38 millions de dollars",
-      "url": "https://www.prnewswire.com/news-releases/berlin-heals-finalise-un-financement-de-38-millions-de-dollars-302954391.html"
     },
     "https://www.prnewswire.com/news-releases/berlin-heals-schlieWt-finanzierung-uber-38-millionen-us-dollar-ab-302954793.html": {
       "acquired": "2026-12-02T03:47:25.810853+00:00",
@@ -6568,6 +6552,22 @@
       "status": "SCARTARE",
       "title": "New America Acquisition I Corp. Files Definitive Proxy Statement for 2026 Annual Meeting of Shareholders",
       "url": "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-files-definitive-proxy-statement-for-2026-annual-meeting-of-shareholders-302955880.html"
+    },
+    "https://www.prnewswire.com/news-releases/new-wipfli-research-finds-wealth-and-asset-managers-embracing-ai-as-growth-expectations-remain-strong-302957165.html": {
+      "acquired": "2026-12-03T18:25:00.169044+00:00",
+      "acquisition_seconds": 540.169044,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T18:16:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New Wipfli research finds wealth and asset managers embracing AI as growth expectations remain strong",
+      "url": "https://www.prnewswire.com/news-releases/new-wipfli-research-finds-wealth-and-asset-managers-embracing-ai-as-growth-expectations-remain-strong-302957165.html"
     },
     "https://www.prnewswire.com/news-releases/nhi-announces-144-6-million-investment-302954729.html": {
       "acquired": "2026-12-02T11:02:23.189482+00:00",
