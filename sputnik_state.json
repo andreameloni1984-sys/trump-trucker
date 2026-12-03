@@ -1135,15 +1135,40 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T00:30:12.560335+00:00",
+  "updated_at": "2026-12-03T00:32:22.182606+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "92ee9ee3a67cca475b8b55c0",
+    "TRUTH_ARCHIVE": "d043464bf39d53a2e99bb1dc",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "d043464bf39d53a2e99bb1dc": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 2, 2026, 7:20 PM Original Post It is my Honor today to give a Full and Complete Pardon to the Late, Great, Joe Louis, one of the Greatest Boxing Champions of All Time! Joe was a Heavyweight who defended his title 25 times, a Record that stands to this day. During his life, he spent much of his time going all over the World with the fantastic Bob Hope, entertaining our Troops abroad. See attached Proclamation. Thank you for your attention to this matter! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 2, 2026, 5:49 PM Original Post Donald J. Trump @realDonaldTrump · December 2, 2026, 2:34 PM Original Post China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we wil",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-03T00:32:21.462669+00:00",
+      "event_id": "d043464bf39d53a2e99bb1dc",
+      "action_reaction": {
+        "event_id": "d043464bf39d53a2e99bb1dc",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "92ee9ee3a67cca475b8b55c0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8186,29 +8211,6 @@
       "event_id": "dab7b9d2c6c0e9ebd0472ab9",
       "action_reaction": {
         "event_id": "dab7b9d2c6c0e9ebd0472ab9",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b59894b32aa573d3433b2b00": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43321",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552697172635076",
-      "title": "Don Huffines is a MAGA Warrior — He has been with me from the very beginning, and is running for Comptroller of Public Accounts in Texas, which I love and WON BIG in 2016, 2020, and 2024, getting the highest vote in the State’s History. As a successful Businessman, Don knows the America First Polici",
-      "published": "Tue, 03 Nov 2026 13:16:49 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Don Huffines is a MAGA Warrior — He has been with me from the very beginning, and is running for Comptroller of Public Accounts in Texas, which I love and WON BIG in 2016, 2020, and 2024, getting the highest vote in the State’s History. As a successful Businessman, Don knows the America First Polici Don Huffines is a MAGA Warrior — He has been with me from the very beginning, and is running for Comptroller of Public Accounts in Texas, which I love and WON BIG in 2016, 2020, and 2024, getting the highest vote in the State’s History. As a successful Businessman, Don knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., and Unleash American Energy DOMINANCE. As your next Comptroller, Don will fight tirelessly to Keep our Border SECURE, Ensure LAW AND ORDER, Strengthen our Military/Veterans, and Defend our always under siege Second Amendment. Don Huffines has my Complete and Total Endorsement to be the next Texas Comptroller of Public Accounts. GET OUT AND VOTE FOR DON — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/texas/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.128465+00:00",
-      "event_id": "b59894b32aa573d3433b2b00",
-      "action_reaction": {
-        "event_id": "b59894b32aa573d3433b2b00",
         "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
@@ -18624,11 +18626,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43792": {
-      "at": "2026-12-03T00:30:12.545882+00:00",
+      "at": "2026-12-03T00:32:22.173166+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43794": {
-      "at": "2026-12-03T00:30:12.545882+00:00",
+      "at": "2026-12-03T00:32:22.173166+00:00",
       "market": false
     }
   }
