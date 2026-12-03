@@ -1,37 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1039.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "industrial-tech",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:05+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers"
-    },
-    "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1036.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "industrial-tech",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:08+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce"
-    },
     "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
       "acquired": "2026-12-01T18:17:27.337812+00:00",
       "acquisition_seconds": 1025.337812,
@@ -63,38 +31,6 @@
       "status": "SCARTARE",
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26"
-    },
-    "https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1013.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:31+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research"
-    },
-    "https://blogs.nvidia.com/blog/geonemo-open-toolkit": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 997.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:47+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit"
     },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": {
       "acquired": "2026-12-01T22:32:29.869843+00:00",
@@ -144,22 +80,6 @@
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
     },
-    "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1018.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:26+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research"
-    },
     "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": {
       "acquired": "2026-12-01T22:32:29.869843+00:00",
       "acquisition_seconds": 1170.869843,
@@ -175,70 +95,6 @@
       "status": "SCARTARE",
       "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
       "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"
-    },
-    "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1042.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:02+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc"
-    },
-    "https://blogs.nvidia.com/blog/open-model-risk-management-framework": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1040.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:04+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework"
-    },
-    "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 1042.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:02+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction"
-    },
-    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
-      "acquired": "2026-12-01T10:17:24.341188+00:00",
-      "acquisition_seconds": 992.341188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T10:00:52+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai"
     },
     "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results": {
       "acquired": "2026-12-02T13:17:29.862430+00:00",
@@ -645,6 +501,22 @@
       "status": "SCARTARE",
       "title": "SEDA Welcomes Talat Khan, a Capital Markets and European Equities Expert",
       "url": "https://www.globenewswire.com/news-release/2026/12/02/3414098/0/en/seda-welcomes-talat-khan-a-capital-markets-and-european-equities-expert.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/03/3414506/0/en/guoyuan-securities-unveils-integrated-research-approach-to-connect-global-capital-with-china-s-emerging-growth-sectors.html": {
+      "acquired": "2026-12-03T10:02:35.145441+00:00",
+      "acquisition_seconds": 3995.145441,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T08:56:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "GUOYUAN SECURITIES Unveils Integrated Research Approach to Connect Global Capital with China’s Emerging Growth Sectors",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414506/0/en/guoyuan-securities-unveils-integrated-research-approach-to-connect-global-capital-with-china-s-emerging-growth-sectors.html"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11090ih": {
       "acquired": "2026-12-02T06:17:20.871965+00:00",
@@ -2437,6 +2309,22 @@
       "status": "SCARTARE",
       "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
       "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046"
+    },
+    "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f": {
+      "acquired": "2026-12-03T10:02:34.875729+00:00",
+      "acquisition_seconds": 94.875729,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T10:01:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
+      "url": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f"
     },
     "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238": {
       "acquired": "2026-12-01T12:17:21.253979+00:00",
@@ -4534,22 +4422,6 @@
       "title": "DigitalTrust.com Names Kurt DeVries Chief Institutional Officer",
       "url": "https://www.prnewswire.com/news-releases/digitaltrustcom-names-kurt-devries-chief-institutional-officer-302954640.html"
     },
-    "https://www.prnewswire.com/news-releases/dl-holdings-interim-revenue-more-than-doubles-as-it-launches-the-next-gen-ai-securities-strategy-302953780.html": {
-      "acquired": "2026-12-01T10:02:32.101682+00:00",
-      "acquisition_seconds": 212.101682,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T09:59:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "DL Holdings' Interim Revenue More Than Doubles as It Launches \"The Next-Gen AI Securities\" Strategy",
-      "url": "https://www.prnewswire.com/news-releases/dl-holdings-interim-revenue-more-than-doubles-as-it-launches-the-next-gen-ai-securities-strategy-302953780.html"
-    },
     "https://www.prnewswire.com/news-releases/doubleline-income-solutions-fund-declares-december-2026-distribution-302953630.html": {
       "acquired": "2026-12-01T14:17:23.554462+00:00",
       "acquisition_seconds": 443.554462,
@@ -5846,22 +5718,6 @@
       "title": "IDEMIA Secure Transactions et des opérateurs mobiles africains évitent plus de 45 tonnes de plastique grâce au déploiement des cartes SIM APOCa",
       "url": "https://www.prnewswire.com/news-releases/idemia-secure-transactions-et-des-operateurs-mobiles-africains-evitent-plus-de-45-tonnes-de-plastique-grace-au-deploiement-des-cartes-sim-apoca-302953784.html"
     },
-    "https://www.prnewswire.com/news-releases/ifg-brings-on-220-million-in-client-assets-with-firms-from-lpl-and-cambridge-302950913.html": {
-      "acquired": "2026-12-01T10:02:32.101682+00:00",
-      "acquisition_seconds": 152.101682,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "IFG Brings on $220 Million in Client Assets with Firms from LPL and Cambridge",
-      "url": "https://www.prnewswire.com/news-releases/ifg-brings-on-220-million-in-client-assets-with-firms-from-lpl-and-cambridge-302950913.html"
-    },
     "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html": {
       "acquired": "2026-12-02T11:02:23.189482+00:00",
       "acquisition_seconds": 143.189482,
@@ -5877,22 +5733,6 @@
       "status": "SCARTARE",
       "title": "IFI Ranks S&P 100 Companies by Global Patent Holdings",
       "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
-    },
-    "https://www.prnewswire.com/news-releases/ilikos-launches-advanced-investment-intelligence-advisory-solutions-302932737.html": {
-      "acquired": "2026-12-01T10:02:32.101682+00:00",
-      "acquisition_seconds": 152.101682,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ILIKOS Launches Advanced Investment Intelligence Advisory Solutions",
-      "url": "https://www.prnewswire.com/news-releases/ilikos-launches-advanced-investment-intelligence-advisory-solutions-302932737.html"
     },
     "https://www.prnewswire.com/news-releases/im-cannabis-signs-definitive-agreement-to-acquire-51-of-space-defense-innovations-operating-in-the-european-tactical-uas-market-302955414.html": {
       "acquired": "2026-12-02T12:47:21.800563+00:00",
@@ -6469,22 +6309,6 @@
       "status": "SCARTARE",
       "title": "KuCoin Deepens Its Commitment to Australia, Bringing Its Community Together Through Music at CryptoCon Sydney",
       "url": "https://www.prnewswire.com/news-releases/kucoin-deepens-its-commitment-to-australia-bringing-its-community-together-through-music-at-cryptocon-sydney-302954703.html"
-    },
-    "https://www.prnewswire.com/news-releases/kucoin-marks-one-year-of-security-guard-with-us2-07-billion-in-user-funds-protected-302953465.html": {
-      "acquired": "2026-12-01T10:02:32.101682+00:00",
-      "acquisition_seconds": 152.101682,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "KuCoin Marks One Year of Security Guard, with US$2.07 Billion in User Funds Protected",
-      "url": "https://www.prnewswire.com/news-releases/kucoin-marks-one-year-of-security-guard-with-us2-07-billion-in-user-funds-protected-302953465.html"
     },
     "https://www.prnewswire.com/news-releases/lama-ai-partners-with-finastra-to-bring-ai-assisted-lending-from-application-through-closing-302953734.html": {
       "acquired": "2026-12-01T12:02:21.975805+00:00",
