@@ -2217,6 +2217,22 @@
       "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
       "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046"
     },
+    "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c": {
+      "acquired": "2026-12-03T23:32:25.585232+00:00",
+      "acquisition_seconds": 565.585232,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T23:23:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+      "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c"
+    },
     "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc": {
       "acquired": "2026-12-03T17:02:29.625233+00:00",
       "acquisition_seconds": 509.625233,
@@ -7192,22 +7208,6 @@
       "status": "SCARTARE",
       "title": "Rhone Appoints Simon Kendall as Its First-Ever President",
       "url": "https://www.prnewswire.com/news-releases/rhone-appoints-simon-kendall-as-its-first-ever-president-302952943.html"
-    },
-    "https://www.prnewswire.com/news-releases/rja-asset-management-is-now-lutris-options-advisors-302954631.html": {
-      "acquired": "2026-12-01T23:32:19.562381+00:00",
-      "acquisition_seconds": 199.562381,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T23:29:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "RJA Asset Management is now Lutris Options Advisors",
-      "url": "https://www.prnewswire.com/news-releases/rja-asset-management-is-now-lutris-options-advisors-302954631.html"
     },
     "https://www.prnewswire.com/news-releases/roars-and-more-raises-366-000-to-support-children-and-families-through-community-pdscare-302955677.html": {
       "acquired": "2026-12-02T16:17:20.842246+00:00",
