@@ -484,10 +484,11 @@ class SputnikItemIntelligenceTests(unittest.TestCase):
             / "trump_tracker.yml"
         )
         workflow = workflow_path.read_text(encoding="utf-8")
-        self.assertIn('SPUTNIK_TELEGRAM_POLLING: "0"', workflow)
+        # Lettura dei messaggi una volta per giro (diario, comandi), senza restare in ascolto.
+        self.assertIn('SPUTNIK_TELEGRAM_POLLING: "1"', workflow)
+        self.assertIn('SPUTNIK_TELEGRAM_LISTEN_SECONDS: "0"', workflow)
         self.assertIn(
-            "TELEGRAM_CHAT_ID is required: the scheduled collector sets "
-            "SPUTNIK_TELEGRAM_POLLING=0 and cannot auto-discover a destination.",
+            "TELEGRAM_CHAT_ID is required: the scheduled collector replies only to the configured chat.",
             workflow,
         )
         self.assertNotIn("AUTO-DISCOVERY ATTIVO", workflow)
