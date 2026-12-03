@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
-      "acquired": "2026-12-01T18:17:27.337812+00:00",
-      "acquisition_seconds": 1025.337812,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-01T18:00:22+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
-    },
     "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
       "acquired": "2026-12-02T22:02:26.044111+00:00",
       "acquisition_seconds": 248.044111,
@@ -47,6 +31,22 @@
       "status": "SCARTARE",
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare"
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": {
+      "acquired": "2026-12-03T18:02:28.731939+00:00",
+      "acquisition_seconds": 1118.731939,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-03T17:43:50+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
     },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security": {
       "acquired": "2026-12-01T22:32:29.869843+00:00",
@@ -1849,22 +1849,6 @@
       "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
       "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02"
     },
-    "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312": {
-      "acquired": "2026-12-01T18:02:25.471218+00:00",
-      "acquisition_seconds": 505.471218,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T17:54:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312"
-    },
     "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf": {
       "acquired": "2026-12-02T15:17:26.673241+00:00",
       "acquisition_seconds": 686.673241,
@@ -2377,6 +2361,22 @@
       "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
       "url": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f"
     },
+    "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5": {
+      "acquired": "2026-12-03T18:02:28.635949+00:00",
+      "acquisition_seconds": 628.635949,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T17:52:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+      "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5"
+    },
     "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98": {
       "acquired": "2026-12-03T12:17:21.256779+00:00",
       "acquisition_seconds": 381.256779,
@@ -2761,22 +2761,6 @@
       "title": "abrdn Global Premier Properties Fund (AWP) Announces Name Change to Aberdeen World Property Fund",
       "url": "https://www.prnewswire.com/news-releases/abrdn-global-premier-properties-fund-awp-announces-name-change-to-aberdeen-world-property-fund-302954512.html"
     },
-    "https://www.prnewswire.com/news-releases/active-surfaces-raises-8-million-to-put-more-solar-in-more-places-302954341.html": {
-      "acquired": "2026-12-01T18:02:25.419939+00:00",
-      "acquisition_seconds": 145.419939,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T18:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Active Surfaces Raises $8 Million to Put More Solar in More Places",
-      "url": "https://www.prnewswire.com/news-releases/active-surfaces-raises-8-million-to-put-more-solar-in-more-places-302954341.html"
-    },
     "https://www.prnewswire.com/news-releases/administr-and-california-broker-magazine-announce-strategic-partnership-to-modernize-insurance-agency-operations-302956346.html": {
       "acquired": "2026-12-03T14:02:20.952903+00:00",
       "acquisition_seconds": 500.952903,
@@ -3016,22 +3000,6 @@
       "status": "SCARTARE",
       "title": "Aravo Wins 2026 TechFinitive Business Applications Excellence Award",
       "url": "https://www.prnewswire.com/news-releases/aravo-wins-2026-techfinitive-business-applications-excellence-award-302956572.html"
-    },
-    "https://www.prnewswire.com/news-releases/argosy-private-equity-exits-wittenbach-business-systems-302954332.html": {
-      "acquired": "2026-12-01T18:17:27.131480+00:00",
-      "acquisition_seconds": 927.13148,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T18:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Argosy Private Equity Exits Wittenbach Business Systems",
-      "url": "https://www.prnewswire.com/news-releases/argosy-private-equity-exits-wittenbach-business-systems-302954332.html"
     },
     "https://www.prnewswire.com/news-releases/aria-care-partners-acquires-dental-service-line-of-senovacare-302955600.html": {
       "acquired": "2026-12-02T15:47:24.486868+00:00",
@@ -3545,6 +3513,22 @@
       "title": "bp confirms plans for remaining Deepwater Horizon payments - building on recent actions to strengthen financial resilience",
       "url": "https://www.prnewswire.com/news-releases/bp-confirms-plans-for-remaining-deepwater-horizon-payments---building-on-recent-actions-to-strengthen-financial-resilience-302956883.html"
     },
+    "https://www.prnewswire.com/news-releases/brand-engagement-network-to-host-earnings-conference-call-on-december-7-2026-302957196.html": {
+      "acquired": "2026-12-03T18:02:28.629446+00:00",
+      "acquisition_seconds": 448.629446,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T17:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Brand Engagement Network to Host Earnings Conference Call on December 7, 2026",
+      "url": "https://www.prnewswire.com/news-releases/brand-engagement-network-to-host-earnings-conference-call-on-december-7-2026-302957196.html"
+    },
     "https://www.prnewswire.com/news-releases/brc-group-holdings-inc-files-pro-forma-financial-information-ahead-of-sangoma-shareholder-meeting-302954518.html": {
       "acquired": "2026-12-01T21:32:30.610162+00:00",
       "acquisition_seconds": 150.610162,
@@ -3688,22 +3672,6 @@
       "status": "SCARTARE",
       "title": "Calamos Investments Closed-End Funds (NASDAQ: CHI, CHY, CSQ, CGO, CHW, CCD and CPZ) Announce Monthly Distributions and Required Notifications of Sources of Distribution",
       "url": "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html"
-    },
-    "https://www.prnewswire.com/news-releases/camden-national-bank-honors-five-nonprofit-board-leaders-with-25-000-for-their-organizations-302954364.html": {
-      "acquired": "2026-12-01T18:02:25.419939+00:00",
-      "acquisition_seconds": 325.419939,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T17:57:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Camden National Bank Honors Five Nonprofit Board Leaders with $25,000 for Their Organizations",
-      "url": "https://www.prnewswire.com/news-releases/camden-national-bank-honors-five-nonprofit-board-leaders-with-25-000-for-their-organizations-302954364.html"
     },
     "https://www.prnewswire.com/news-releases/canadas-economy-grew-0-5-in-q3-as-bank-results-week-gets-underway-302955637.html": {
       "acquired": "2026-12-02T15:32:23.137560+00:00",
@@ -5512,22 +5480,6 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Custom Pool Experts Danny Franke and Mike Scheck Review Pool Features That Improve Value and Daily Enjoyment in Milton",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-custom-pool-experts-danny-franke-and-mike-scheck-review-pool-features-that-improve-value-and-daily-enjoyment-in-milton-302957142.html"
-    },
-    "https://www.prnewswire.com/news-releases/in-hellonation-precast-concrete-expert-clay-prewitt-breaks-down-choosing-a-precast-catch-basin-for-commercial-sites-302954284.html": {
-      "acquired": "2026-12-01T18:02:25.419939+00:00",
-      "acquisition_seconds": 445.419939,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T17:55:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Precast Concrete Expert Clay Prewitt Breaks Down Choosing a Precast Catch Basin for Commercial Sites",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-precast-concrete-expert-clay-prewitt-breaks-down-choosing-a-precast-catch-basin-for-commercial-sites-302954284.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-erica-chouinard-explains-what-buyers-should-know-before-purchasing-a-scottsdale-home-302955731.html": {
       "acquired": "2026-12-02T17:17:24.062515+00:00",
