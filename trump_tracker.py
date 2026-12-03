@@ -15,6 +15,7 @@ import os
 import re
 
 import sputnik_journal
+import sputnik_stocks
 import threading
 import tempfile
 import time
@@ -1491,7 +1492,9 @@ def telegram_help_message() -> str:
         "/help — mostra questa lista\n\n"
         "📒 Diario delle tue operazioni (rispondo entro ~15 minuti):\n"
         "«short oro 0,49 a 3642,57» · «compro nasdaq 0,01 a 27264»\n"
-        "«chiuso oro a 3601,96 +18,24» · «diario» · «annulla»"
+        "«chiuso oro a 3601,96 +18,24» · «diario» · «annulla»\n\n"
+        "👁️ Azioni seguite (trimestrali e cali forti):\n"
+        "«azioni» · «segui RMD» · «segui INTU a 410» · «smetti CTSH»"
     )
 
 
@@ -1731,6 +1734,10 @@ def poll_telegram_commands(state: dict[str, Any]) -> bool:
             reply = sputnik_journal.handle(raw_text, state, eurusd=_eurusd_now)
             if reply:
                 send_telegram(reply, chat_id=chat_id)
+        elif sputnik_stocks.is_command(raw_text):
+            reply = sputnik_stocks.handle(raw_text, state)
+            if reply:
+                send_telegram(reply, chat_id=chat_id)
         elif normalized_command in {"trump ordina", "trump cosa compro", "trump cosa comprare"}:
             send_telegram(telegram_trump_order_message(state), chat_id=chat_id)
         elif command == "/help":
@@ -1950,6 +1957,12 @@ def main() -> None:
             f"{len(state.get('analyst_outbox') or [])} in attesa di nuovo invio.",
             flush=True,
         )
+    try:
+        sent = sputnik_stocks.daily_check(state, send_telegram)
+        save_state(state)
+        print(f"SPUTNIK AZIONI: controllo giornaliero fatto, {sent} avvisi.", flush=True)
+    except Exception as exc:  # noqa: BLE001
+        print(f"SPUTNIK AZIONI: controllo non riuscito: {type(exc).__name__}", flush=True)
     # Research/filing summaries are not validated equity LONG/SHORT signals.
     # Retain collection and deduplication, but do not push them to Telegram.
     # Only a separately validated equity signal may use the delivery channel.
