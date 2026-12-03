@@ -1673,22 +1673,6 @@
       "title": "ADP says businesses created mild 76,000 new jobs in November. It’s still a low-hire low fire labor market.",
       "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210"
     },
-    "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e": {
-      "acquired": "2026-12-01T23:02:21.477089+00:00",
-      "acquisition_seconds": 441.477089,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T22:55:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
-      "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e"
-    },
     "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1": {
       "acquired": "2026-12-03T18:17:27.992332+00:00",
       "acquisition_seconds": 987.992332,
@@ -1784,6 +1768,22 @@
       "status": "SCARTARE",
       "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
       "url": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1"
+    },
+    "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0": {
+      "acquired": "2026-12-03T23:02:23.135587+00:00",
+      "acquisition_seconds": 1043.135587,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T22:45:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+      "url": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0"
     },
     "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e": {
       "acquired": "2026-12-03T22:32:25.119451+00:00",
@@ -4745,6 +4745,22 @@
       "title": "Gen Z Buyers Drive VA Purchase Growth as Overall Lending Climbs 23% in FY26",
       "url": "https://www.prnewswire.com/news-releases/gen-z-buyers-drive-va-purchase-growth-as-overall-lending-climbs-23-in-fy26-302955847.html"
     },
+    "https://www.prnewswire.com/news-releases/global-financial-services-firm-to-cut-cloud-egress-costs-with-varnish-virtual-registry-302957418.html": {
+      "acquired": "2026-12-03T23:02:23.072663+00:00",
+      "acquisition_seconds": 983.072663,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T22:46:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Global Financial Services Firm to Cut Cloud Egress Costs With Varnish Virtual Registry",
+      "url": "https://www.prnewswire.com/news-releases/global-financial-services-firm-to-cut-cloud-egress-costs-with-varnish-virtual-registry-302957418.html"
+    },
     "https://www.prnewswire.com/news-releases/global-wealth-management-opens-venice-florida-office-its-seventh-in-the-state-302956976.html": {
       "acquired": "2026-12-03T15:17:23.313707+00:00",
       "acquisition_seconds": 1043.313707,
@@ -5384,6 +5400,22 @@
       "status": "SCARTARE",
       "title": "Invesco Mortgage Capital Inc. Announces Share Repurchase Program",
       "url": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-announces-share-repurchase-program-302955911.html"
+    },
+    "https://www.prnewswire.com/news-releases/invest-seoul-and-snowflake-wrap-up-eight-month-global-growth-program-for-six-core20-bio-and-digital-healthcare-startups-302956853.html": {
+      "acquired": "2026-12-03T23:02:23.072663+00:00",
+      "acquisition_seconds": 143.072663,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T23:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
+      "url": "https://www.prnewswire.com/news-releases/invest-seoul-and-snowflake-wrap-up-eight-month-global-growth-program-for-six-core20-bio-and-digital-healthcare-startups-302956853.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-alnylam-pharmaceuticals-inc---alny-302956724.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
