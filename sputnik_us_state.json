@@ -2617,6 +2617,22 @@
       "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
       "url": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6"
     },
+    "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f": {
+      "acquired": "2026-12-03T17:47:28.948764+00:00",
+      "acquisition_seconds": 688.948764,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T17:36:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+      "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f"
+    },
     "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af": {
       "acquired": "2026-12-02T12:02:19.841256+00:00",
       "acquisition_seconds": 319.841256,
@@ -2792,22 +2808,6 @@
       "status": "SCARTARE",
       "title": "ADP National Employment Report: Private-Sector Employment Increased by 76,000 Jobs in November",
       "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
-    },
-    "https://www.prnewswire.com/news-releases/adyen-processes-record-49-billion-over-bfcm-on-surging-volume-and-contactless-checkouts-302954335.html": {
-      "acquired": "2026-12-01T17:47:22.475607+00:00",
-      "acquisition_seconds": 442.475607,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T17:40:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Adyen Processes Record $49 Billion Over BFCM on Surging Volume and Contactless Checkouts",
-      "url": "https://www.prnewswire.com/news-releases/adyen-processes-record-49-billion-over-bfcm-on-surging-volume-and-contactless-checkouts-302954335.html"
     },
     "https://www.prnewswire.com/news-releases/aea-completes-sale-of-spectrum-control-to-greenbriar-equity-group-302954523.html": {
       "acquired": "2026-12-01T21:02:30.718474+00:00",
@@ -3960,6 +3960,38 @@
       "status": "SCARTARE",
       "title": "Cognizant übernimmt illumifin und erweitert damit seine „AI Builder\"-Strategie auf agenturbasierte Abläufe in den Bereichen Pflegeversicherung und Versicherungsverwaltung",
       "url": "https://www.prnewswire.com/news-releases/cognizant-ubernimmt-illumifin-und-erweitert-damit-seine-ai-builder-strategie-auf-agenturbasierte-ablaufe-in-den-bereichen-pflegeversicherung-und-versicherungsverwaltung-302956802.html"
+    },
+    "https://www.prnewswire.com/news-releases/collective-defence-launches-q-defence-to-protect-companies-and-governments-against-the-risk-of-q-day-302957180.html": {
+      "acquired": "2026-12-03T17:47:29.063745+00:00",
+      "acquisition_seconds": 269.063745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T17:43:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Collective Defence launches Q-Defence to protect companies and governments against the risk of Q-Day",
+      "url": "https://www.prnewswire.com/news-releases/collective-defence-launches-q-defence-to-protect-companies-and-governments-against-the-risk-of-q-day-302957180.html"
+    },
+    "https://www.prnewswire.com/news-releases/collective-defence-launches-q-defence-to-protect-companies-and-governments-against-the-risk-of-q-day-302957183.html": {
+      "acquired": "2026-12-03T17:47:29.063745+00:00",
+      "acquisition_seconds": 149.063745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T17:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Collective Defence launches Q-Defence to protect companies and governments against the risk of Q-Day",
+      "url": "https://www.prnewswire.com/news-releases/collective-defence-launches-q-defence-to-protect-companies-and-governments-against-the-risk-of-q-day-302957183.html"
     },
     "https://www.prnewswire.com/news-releases/commercial-real-estate-expert-mark-graham-explains-how-to-prepare-a-commercial-property-for-sale-in-hellonation-302955989.html": {
       "acquired": "2026-12-03T14:02:20.952903+00:00",
@@ -5336,6 +5368,22 @@
       "status": "SCARTARE",
       "title": "Home Repairs Cut Into Retirement Savings More Than Job Loss, Divorce or Major Medical Events, Investors Say",
       "url": "https://www.prnewswire.com/news-releases/home-repairs-cut-into-retirement-savings-more-than-job-loss-divorce-or-major-medical-events-investors-say-302955602.html"
+    },
+    "https://www.prnewswire.com/news-releases/how-real-estate-expert-tim-ferruzzi-of-greenville-north-carolina-explains-home-appraisal-process-and-underwriting-for-hellonation-302957177.html": {
+      "acquired": "2026-12-03T17:47:29.063745+00:00",
+      "acquisition_seconds": 389.063745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T17:41:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "How Real Estate Expert Tim Ferruzzi of Greenville, North Carolina Explains Home Appraisal Process and Underwriting for HelloNation",
+      "url": "https://www.prnewswire.com/news-releases/how-real-estate-expert-tim-ferruzzi-of-greenville-north-carolina-explains-home-appraisal-process-and-underwriting-for-hellonation-302957177.html"
     },
     "https://www.prnewswire.com/news-releases/hpr-to-extend-direct-market-access-and-support-as-industry-moves-to-235-trading-302956174.html": {
       "acquired": "2026-12-03T13:02:28.702937+00:00",
@@ -7912,6 +7960,22 @@
       "status": "SCARTARE",
       "title": "S&T BANK NAMED A 2026 BEST PLACES TO WORK IN PA",
       "url": "https://www.prnewswire.com/news-releases/st-bank-named-a-2026-best-places-to-work-in-pa-302955901.html"
+    },
+    "https://www.prnewswire.com/news-releases/st-louis-standard-brings-luxury-real-estate-architecture-dining-and-local-culture-to-real-shows-network-302957173.html": {
+      "acquired": "2026-12-03T17:47:29.063745+00:00",
+      "acquisition_seconds": 869.063745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T17:33:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "St. Louis Standard Brings Luxury Real Estate, Architecture, Dining and Local Culture to REAL Shows Network",
+      "url": "https://www.prnewswire.com/news-releases/st-louis-standard-brings-luxury-real-estate-architecture-dining-and-local-culture-to-real-shows-network-302957173.html"
     },
     "https://www.prnewswire.com/news-releases/stan-lees-the-femizons-first-introduced-by-marvel-comics-headlines-the-omniverse-collection-sale-of-more-than-200-ip-assets-302956389.html": {
       "acquired": "2026-12-03T13:02:28.702937+00:00",
