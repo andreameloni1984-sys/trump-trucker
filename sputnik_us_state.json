@@ -1704,22 +1704,6 @@
       "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing",
       "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf"
     },
-    "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121": {
-      "acquired": "2026-12-01T15:32:27.829201+00:00",
-      "acquisition_seconds": 507.829201,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T15:24:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
-      "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121"
-    },
     "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf": {
       "acquired": "2026-12-01T20:17:27.181228+00:00",
       "acquisition_seconds": 387.181228,
@@ -4424,22 +4408,6 @@
       "title": "equipifi® Joins Jack Henry® Strategic Partner Program",
       "url": "https://www.prnewswire.com/news-releases/equipifi-joins-jack-henry-strategic-partner-program-302954500.html"
     },
-    "https://www.prnewswire.com/news-releases/erie-insurance-named-best-for-bundling-by-quotecom-302953700.html": {
-      "acquired": "2026-12-01T15:32:27.831781+00:00",
-      "acquisition_seconds": 327.831781,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:27:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Erie Insurance Named Best for Bundling by Quote.com",
-      "url": "https://www.prnewswire.com/news-releases/erie-insurance-named-best-for-bundling-by-quotecom-302953700.html"
-    },
     "https://www.prnewswire.com/news-releases/evan-greenberg-chubb-chairman-and-chief-executive-officer-to-participate-in-a-fireside-chat-with-john-waldron-president-and-chief-operating-officer-of-goldman-sachs-at-the-goldman-sachs-us-financial-services-conference-on-de-302955920.html": {
       "acquired": "2026-12-02T21:17:25.132513+00:00",
       "acquisition_seconds": 145.132513,
@@ -5576,6 +5544,22 @@
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cypherpunk Technologies Inc. - CYPH",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cypherpunk-technologies-inc---cyph-302956690.html"
     },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-gilat-satellite-networks-ltd---gilt-302956553.html": {
+      "acquired": "2026-12-03T15:32:29.585803+00:00",
+      "acquisition_seconds": 1949.585803,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Gilat Satellite Networks Ltd. - GILT",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-gilat-satellite-networks-ltd---gilt-302956553.html"
+    },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-iovance-biotherapeutics-inc---iova-302956706.html": {
       "acquired": "2026-12-03T15:17:23.313707+00:00",
       "acquisition_seconds": 1043.313707,
@@ -5591,6 +5575,22 @@
       "status": "SCARTARE",
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Iovance Biotherapeutics, Inc. - IOVA",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-iovance-biotherapeutics-inc---iova-302956706.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-liquidity-services-inc---lqdt-302956676.html": {
+      "acquired": "2026-12-03T15:32:29.585803+00:00",
+      "acquisition_seconds": 1949.585803,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Liquidity Services, Inc. - LQDT",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-liquidity-services-inc---lqdt-302956676.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-red-robin-gourmet-burgers-inc---rrgb-302956670.html": {
       "acquired": "2026-12-03T15:17:23.313707+00:00",
@@ -6984,6 +6984,22 @@
       "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
       "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302956545.html"
     },
+    "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-tenax-therapeutics-inc-and-certain-officers--tenx-302956538.html": {
+      "acquired": "2026-12-03T15:32:29.585803+00:00",
+      "acquisition_seconds": 1949.585803,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against Tenax Therapeutics, Inc. and Certain Officers - TENX",
+      "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-tenax-therapeutics-inc-and-certain-officers--tenx-302956538.html"
+    },
     "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-triller-group-inc-and-certain-officers--illr-302956533.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
       "acquisition_seconds": 147.639754,
@@ -7767,22 +7783,6 @@
       "status": "SCARTARE",
       "title": "SKYDANCE TO PARTICIPATE IN UBS GLOBAL MEDIA AND COMMUNICATIONS CONFERENCE",
       "url": "https://www.prnewswire.com/news-releases/skydance-to-participate-in-ubs-global-media-and-communications-conference-302955476.html"
-    },
-    "https://www.prnewswire.com/news-releases/smartmark-communications-is-recognized-as-finalist-for-the-2026-platts-global-energy-awards-302954157.html": {
-      "acquired": "2026-12-01T15:47:22.503117+00:00",
-      "acquisition_seconds": 982.503117,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-01T15:31:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SmartMark Communications is Recognized as Finalist for the 2026 Platts Global Energy Awards",
-      "url": "https://www.prnewswire.com/news-releases/smartmark-communications-is-recognized-as-finalist-for-the-2026-platts-global-energy-awards-302954157.html"
     },
     "https://www.prnewswire.com/news-releases/smith--howard-advances-women-in-leadership-with-two-new-partner-promotions-302954381.html": {
       "acquired": "2026-12-02T13:17:29.683226+00:00",
