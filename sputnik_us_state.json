@@ -1786,22 +1786,6 @@
       "title": "All I want for Christmas is cash. How can I ask for money without sounding greedy?",
       "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e"
     },
-    "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02": {
-      "acquired": "2026-12-01T20:47:21.033951+00:00",
-      "acquisition_seconds": 561.033951,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-01T20:38:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Amazon turns to a dot-com-era financing move to fund its AI push",
-      "url": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02"
-    },
     "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1": {
       "acquired": "2026-12-03T18:17:27.992332+00:00",
       "acquisition_seconds": 987.992332,
@@ -1913,6 +1897,22 @@
       "status": "SCARTARE",
       "title": "How to invest your retirement account like Warren Buffett",
       "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469"
+    },
+    "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd": {
+      "acquired": "2026-12-03T20:47:28.604562+00:00",
+      "acquisition_seconds": 688.604562,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T20:36:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "How Warren Buffett’s stock-selection strategy can live forever",
+      "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd"
     },
     "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f": {
       "acquired": "2026-12-02T21:47:23.104419+00:00",
@@ -2201,6 +2201,22 @@
       "status": "SCARTARE",
       "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
       "url": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d"
+    },
+    "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04": {
+      "acquired": "2026-12-03T20:47:28.604562+00:00",
+      "acquisition_seconds": 928.604562,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-03T20:32:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Should you worry about AI cracking the encryption on your bank account? Here’s what to know.",
+      "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04"
     },
     "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983": {
       "acquired": "2026-12-02T21:17:25.136745+00:00",
@@ -5353,6 +5369,22 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Custom Pool Experts Danny Franke and Mike Scheck Review Pool Features That Improve Value and Daily Enjoyment in Milton",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-custom-pool-experts-danny-franke-and-mike-scheck-review-pool-features-that-improve-value-and-daily-enjoyment-in-milton-302957142.html"
+    },
+    "https://www.prnewswire.com/news-releases/in-hellonation-insurance-agent-david-stroman-outlines-when-umbrella-insurance-adds-extra-protection-302957321.html": {
+      "acquired": "2026-12-03T20:47:28.588089+00:00",
+      "acquisition_seconds": 448.588089,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T20:40:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Insurance Agent David Stroman Outlines When Umbrella Insurance Adds Extra Protection",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-agent-david-stroman-outlines-when-umbrella-insurance-adds-extra-protection-302957321.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-erica-chouinard-explains-what-buyers-should-know-before-purchasing-a-scottsdale-home-302955731.html": {
       "acquired": "2026-12-02T17:17:24.062515+00:00",
