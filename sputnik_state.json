@@ -1163,7 +1163,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T23:06:09.407303+00:00",
+  "updated_at": "2026-12-03T23:09:15.409107+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1172,6 +1172,29 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "f24ee2d9f4917e19b142ea44": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43801",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117724883736686390",
+      "title": "The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader in the U.S. Military agrees we need immediate Defense Funding, to the max! President DONALD J. TRUMP",
+      "published": "Thu, 03 Dec 2026 23:06:08 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader in the U.S. Military agrees we need immediate Defense Funding, to the max! President DONALD J. TRUMP The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader in the U.S. Military agrees we need immediate Defense Funding, to the max! President DONALD J. TRUMP View image View image",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-03T23:09:15.383211+00:00",
+      "event_id": "f24ee2d9f4917e19b142ea44",
+      "action_reaction": {
+        "event_id": "f24ee2d9f4917e19b142ea44",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "cce3740cc3cb7feecb5de281": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8238,29 +8261,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "bc248f712076ed3d9b314347": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43309",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552489911701263",
-      "title": "Congressman Brad Finstad is a tremendous Representative of Minnesota’s 1st Congressional District! A Fourth Generation Family Farmer, and Senior Member of the House Agriculture Committee, Brad is a strong and effective voice for our amazing Farmers and Ranchers. His opponent, Jake Johnson, is a Radi",
-      "published": "Tue, 03 Nov 2026 12:24:07 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Brad Finstad is a tremendous Representative of Minnesota’s 1st Congressional District! A Fourth Generation Family Farmer, and Senior Member of the House Agriculture Committee, Brad is a strong and effective voice for our amazing Farmers and Ranchers. His opponent, Jake Johnson, is a Radi Congressman Brad Finstad is a tremendous Representative of Minnesota’s 1st Congressional District! A Fourth Generation Family Farmer, and Senior Member of the House Agriculture Committee, Brad is a strong and effective voice for our amazing Farmers and Ranchers. His opponent, Jake Johnson, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Jake Johnson is Reckless, Radical, and Dangerous! On the other hand, in Congress, Brad is working tirelessly to Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Safeguard our Elections, Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, and Protect our always under siege Second Amendment. Brad Finstad has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR BRAD — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/states/min nesota/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.131487+00:00",
-      "event_id": "bc248f712076ed3d9b314347",
-      "action_reaction": {
-        "event_id": "bc248f712076ed3d9b314347",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13458,7 +13458,8 @@
     "56bc3a6eb3940e9a549278d9": "2026-12-01T21:15:10.370953+00:00",
     "a903b5ca2c8ca7cd8dd71ab9": "2026-12-02T04:54:10.043337+00:00",
     "bbc6e657940fe0dc7a276e77": "2026-12-02T19:36:09.939981+00:00",
-    "0ced9ba4ae4d7d29e1c3e239": "2026-12-03T16:27:10.627325+00:00"
+    "0ced9ba4ae4d7d29e1c3e239": "2026-12-03T16:27:10.627325+00:00",
+    "f24ee2d9f4917e19b142ea44": "2026-12-03T23:09:15.383190+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18720,7 +18721,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-03T23:06:09.397501+00:00",
+      "at": "2026-12-03T23:09:15.399325+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43801": {
+      "at": "2026-12-03T23:09:15.399325+00:00",
       "market": false
     }
   },
