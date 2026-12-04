@@ -113,6 +113,7 @@ class TransactionRecord:
     source_kind: str = "FORM4_TRANSACTION"
     issuer: str = ""
     ticker: str = ""
+    cusip: str = ""
 
 
 def local_name(tag: str) -> str:
@@ -328,6 +329,7 @@ def extract_13f_positions(event: FilingEvent, user_agent: str) -> list[Transacti
                     transaction_code="13F",
                     filing_date=event.filed_at,
                     source_kind="13F_POSITION",
+                    cusip=cusip.upper(),
                 )
             )
         return records
@@ -1910,6 +1912,27 @@ def main() -> None:
     alert_urls = {tx.source_url for tx in transactions if tx.event_id in alert_event_ids}
     remembered_moves = sputnik_analyst.remember_moves(state, transactions)
     alert_moves = [move for move in remembered_moves if move.get("url") in alert_urls]
+    # Radar dei grandi: acquisti virtuali da 100 € che copiano Form 4, nuovi 13D/13G e nuove posizioni 13F.
+    try:
+        import sputnik_radar
+        ua = os.getenv("SEC_USER_AGENT", "SPUTNIK document monitor / contact not configured")
+        def latest_13f(cik: str) -> list[TransactionRecord]:
+            found = [e for e in fetch_sec_events(cik, ua, {"13F-HR"})]
+            return extract_13f_positions(found[0], ua) if found else []
+        seeded = sputnik_radar.seed(state, [w.cik for w in sputnik_analyst.watchlist()], latest_13f)
+        if seeded:
+            print(f"SPUTNIK RADAR: base 13F caricata per {seeded} investitori.", flush=True)
+        radar_msgs = sputnik_radar.on_moves(state, alert_moves)
+        radar_msgs += sputnik_radar.on_schedules(state, analyst_alert_events, sputnik_analyst.label_for, ua,
+                                                 fetch_public_document)
+        radar_msgs += sputnik_radar.on_13f(state, transactions, alert_event_ids, sputnik_analyst.label_for)
+        radar_msgs += sputnik_radar.check(state)
+        radar_msgs += sputnik_radar.volume_alerts(state, label=sputnik_analyst.label_for)
+        if radar_msgs:
+            state["analyst_outbox"] = list(state.get("analyst_outbox") or []) + radar_msgs
+        print(f"SPUTNIK RADAR: {len(radar_msgs)} messaggi, {len(state['radar']['open'])} copie aperte.", flush=True)
+    except Exception as exc:  # noqa: BLE001 — il radar in prova non deve fermare Sputnik
+        print(f"SPUTNIK RADAR: non eseguito: {type(exc).__name__}: {exc}", flush=True)
     stage_started = time.monotonic()
     intelligence = intelligence_snapshot(state)
     print(f"SPUTNIK: public intelligence scan={((time.monotonic() - stage_started) * 1000.0):.0f}ms | findings={len(intelligence)}", flush=True)

@@ -43,6 +43,9 @@ WATCHLIST: tuple[Watched, ...] = (
     Watched("0001649339", "Michael Burry · Scion", "SCION", "fondo di Burry"),
     Watched("0001656456", "David Tepper · Appaloosa", "APPALOOSA", "fondo di Tepper"),
     Watched("0001029160", "George Soros · Soros Fund", "SOROS", "fondo di Soros"),
+    Watched("0001061768", "Seth Klarman · Baupost", "BAUPOST", "fondo di Klarman"),
+    Watched("0001040273", "Dan Loeb · Third Point", "THIRD POINT", "investitore attivista"),
+    Watched("0001791786", "Paul Singer · Elliott", "ELLIOTT", "investitore attivista"),
 )
 
 SEC_FORMS = (
@@ -828,6 +831,11 @@ def report_message(state: dict[str, Any], now: datetime | None = None,
         diary = sputnik_journal.week_lines(state, now)
         if diary:
             lines += [""] + diary
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        import sputnik_radar
+        lines += [""] + sputnik_radar.week_lines(state)
     except Exception:  # noqa: BLE001
         pass
     try:
