@@ -1387,15 +1387,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T18:45:10.442452+00:00",
+  "updated_at": "2026-12-04T18:47:16.572429+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "0c7bfabaa44e546ab59057d3",
+    "TRUTH_ARCHIVE": "fbb79b8b31ae932642c438cd",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "fbb79b8b31ae932642c438cd": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AI_TECH",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 4, 2026, 1:41 PM Original Post John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 4, 2026, 1:28 PM Original Post A BIG WIN on The Kennedy Center regarding the much needed closure of the structure — which will allow a Complete and Total Renovation of the Building. Judge Cooper did the right thing, and construction will begin as soon as the Trump Administration, and everyone who worked so hard on this Development, are given recognition for the incredible work they have done in planning, financing, fundraising, future fundraising, and the actual, soon to begin, construction of the Building. This will be, at its com",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T18:47:15.942198+00:00",
+      "event_id": "fbb79b8b31ae932642c438cd",
+      "action_reaction": {
+        "event_id": "fbb79b8b31ae932642c438cd",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "71b97f82e391a46e8a119223": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8520,29 +8543,6 @@
       "action_reaction": {
         "event_id": "515d3c25ddd7d0996669ca50",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "8a621f3b18f8d3a3bbaa3c67": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43298",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552449863366155",
-      "title": "State Senator Randy Maxwell is a Tremendous Champion for the incredible people of Indiana’s 43rd State Senate District! As a very successful Businessman, Randy knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., and",
-      "published": "Tue, 03 Nov 2026 12:13:56 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "State Senator Randy Maxwell is a Tremendous Champion for the incredible people of Indiana’s 43rd State Senate District! As a very successful Businessman, Randy knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., and State Senator Randy Maxwell is a Tremendous Champion for the incredible people of Indiana’s 43rd State Senate District! As a very successful Businessman, Randy knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., and Unleash American Energy DOMINANCE. In the State Senate, he is also fighting tirelessly to Protect “Hoosier” Values, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Randy’s opponent, Byron Holland, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Byron Holland is Reckless, Radical, and Dangerous! Randy Maxwell has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR RANDY — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/indiana/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.139822+00:00",
-      "event_id": "8a621f3b18f8d3a3bbaa3c67",
-      "action_reaction": {
-        "event_id": "8a621f3b18f8d3a3bbaa3c67",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20509,31 +20509,31 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T18:45:10.063962+00:00",
+      "at": "2026-12-04T18:47:16.562651+00:00",
       "market": false
     }
   },
@@ -21870,9 +21870,25 @@
       "0001628280-26-077381",
       "0000932781-26-000057",
       "0002124256-26-000010",
-      "0001174567-26-000005"
+      "0001174567-26-000005",
+      "0001090009-26-000112",
+      "0002111538-26-000007",
+      "0001437749-26-038900"
     ],
-    "queue": [],
+    "queue": [
+      [
+        "1056943",
+        "0001437749-26-038900"
+      ],
+      [
+        "356309",
+        "0002111538-26-000007"
+      ],
+      [
+        "1090009",
+        "0001090009-26-000112"
+      ]
+    ],
     "buys": {
       "NTHI": [
         {
