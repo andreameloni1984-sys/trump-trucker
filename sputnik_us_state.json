@@ -592,6 +592,22 @@
       "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
       "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
     },
+    "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
+      "acquired": "2026-12-04T21:32:28.462940+00:00",
+      "acquisition_seconds": 148.46294,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fed",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fed",
+      "penalized": [],
+      "published": "2026-12-04T21:30:00+00:00",
+      "source": "Federal Reserve",
+      "status": "SCARTARE",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    },
     "https://www.globenewswire.com/news-release/2026/12/03/3414506/0/en/guoyuan-securities-unveils-integrated-research-approach-to-connect-global-capital-with-china-s-emerging-growth-sectors.html": {
       "acquired": "2026-12-03T10:02:35.145441+00:00",
       "acquisition_seconds": 3995.145441,
@@ -2848,22 +2864,6 @@
       "title": "How Warren Buffett’s stock-selection strategy can live forever",
       "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd"
     },
-    "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f": {
-      "acquired": "2026-12-02T21:47:23.104419+00:00",
-      "acquisition_seconds": 1043.104419,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T21:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f"
-    },
     "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191": {
       "acquired": "2026-12-04T15:32:28.286613+00:00",
       "acquisition_seconds": 1048.286613,
@@ -3279,6 +3279,22 @@
       "status": "SCARTARE",
       "title": "The U.S. proposed a definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
       "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de"
+    },
+    "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5": {
+      "acquired": "2026-12-04T21:32:28.503455+00:00",
+      "acquisition_seconds": 688.503455,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-04T21:21:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The winners and losers of November’s job market, in 3 charts",
+      "url": "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5"
     },
     "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283": {
       "acquired": "2026-12-04T15:02:24.841113+00:00",
@@ -6160,22 +6176,6 @@
       "title": "Ledger and Broadridge to Deliver Investor Communications Directly to Ledger Enterprise and Ledger Wallet, Facilitating Governance and Disclosure",
       "url": "https://www.prnewswire.com/news-releases/ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-enterprise-and-ledger-wallet-facilitating-governance-and-disclosure-302953680.html"
     },
-    "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html": {
-      "acquired": "2026-12-02T21:32:26.768194+00:00",
-      "acquisition_seconds": 146.768194,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T21:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Lennar Corporation to Broadcast Its Fourth Quarter 2026 Earnings Call on December 17, 2026",
-      "url": "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html"
-    },
     "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html": {
       "acquired": "2026-12-04T12:02:20.510102+00:00",
       "acquisition_seconds": 140.510102,
@@ -7264,22 +7264,6 @@
       "title": "Simmons First National Corporation Appoints Greg Barnes to Board of Directors",
       "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-appoints-greg-barnes-to-board-of-directors-302957357.html"
     },
-    "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-to-host-investor-day-302955785.html": {
-      "acquired": "2026-12-02T21:32:26.768194+00:00",
-      "acquisition_seconds": 146.768194,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T21:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Simmons First National Corporation to Host Investor Day",
-      "url": "https://www.prnewswire.com/news-releases/simmons-first-national-corporation-to-host-investor-day-302955785.html"
-    },
     "https://www.prnewswire.com/news-releases/simon-to-present-at-the-goldman-sachs-2026-financial-services-conference-302957175.html": {
       "acquired": "2026-12-03T21:17:25.667722+00:00",
       "acquisition_seconds": 445.667722,
@@ -7871,6 +7855,22 @@
       "status": "SCARTARE",
       "title": "Trip.com Group Limited (NASDAQ: TCOM) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
       "url": "https://www.prnewswire.com/news-releases/tripcom-group-limited-nasdaq-tcom-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302952887.html"
+    },
+    "https://www.prnewswire.com/news-releases/tristar-bank-helps-package-opportunity-with-box-printing-sponsorship-for-the-kings-daughters-school-302954632.html": {
+      "acquired": "2026-12-04T21:32:28.567710+00:00",
+      "acquisition_seconds": 448.56771,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T21:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "/C O R R E C T I O N - TriStar Bank/",
+      "url": "https://www.prnewswire.com/news-releases/tristar-bank-helps-package-opportunity-with-box-printing-sponsorship-for-the-kings-daughters-school-302954632.html"
     },
     "https://www.prnewswire.com/news-releases/trust-of-acs-founder-darwin-deason-nominates-five-highly-qualified-director-candidates-for-election-to-conduent-board-302957625.html": {
       "acquired": "2026-12-04T12:32:24.762948+00:00",
