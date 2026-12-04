@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T11:33:08.707825+00:00",
+  "updated_at": "2026-12-04T11:36:11.111162+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1396,6 +1396,29 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "4d955abf6244a16b7a1044aa": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43813",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117727822354142681",
+      "title": "RT @realDonaldTrumpA quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of IC",
+      "published": "Fri, 04 Dec 2026 11:33:28 +0000",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "RT @realDonaldTrumpA quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of IC RT @ realDonaldTrump A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!” Reposted Donald J. Trump A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If yo",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T11:36:11.080031+00:00",
+      "event_id": "4d955abf6244a16b7a1044aa",
+      "action_reaction": {
+        "event_id": "4d955abf6244a16b7a1044aa",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "5359fbb32a4767e1438a96fd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8525,29 +8548,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "dbbb1146d26d3350228e55fc": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43306",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552479771067918",
-      "title": "Congressman Tom Barrett is an incredible Representative for the Wonderful People of Michigan's 7th Congressional District! Tom bravely served our Country as an Army Helicopter Pilot and, in Congress, he is fighting hard to Grow our Economy, Cut Taxes, Keep our Border SECURE, Support Law Enforcement,",
-      "published": "Tue, 03 Nov 2026 12:21:32 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Tom Barrett is an incredible Representative for the Wonderful People of Michigan's 7th Congressional District! Tom bravely served our Country as an Army Helicopter Pilot and, in Congress, he is fighting hard to Grow our Economy, Cut Taxes, Keep our Border SECURE, Support Law Enforcement, Congressman Tom Barrett is an incredible Representative for the Wonderful People of Michigan's 7th Congressional District! Tom bravely served our Country as an Army Helicopter Pilot and, in Congress, he is fighting hard to Grow our Economy, Cut Taxes, Keep our Border SECURE, Support Law Enforcement, Stand with our Military/Vets, and Protect our always under siege Second Amendment. Together, we will ensure PEACE THROUGH STRENGTH. Tom’s opponent, William Lawrence, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. William Lawrence is Reckless, Radical, and Dangerous! Tom Barrett has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR TOM — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/michigan/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.137137+00:00",
-      "event_id": "dbbb1146d26d3350228e55fc",
-      "action_reaction": {
-        "event_id": "dbbb1146d26d3350228e55fc",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13749,7 +13749,8 @@
     "f24ee2d9f4917e19b142ea44": "2026-12-03T23:09:15.383190+00:00",
     "7e6460a11f2ec665dcc4a818": "2026-12-04T00:00:14.246836+00:00",
     "e8da7b489f9eb97f1637db84": "2026-12-04T01:45:10.059031+00:00",
-    "d8271a5c3053171650395c24": "2026-12-04T11:27:08.353449+00:00"
+    "d8271a5c3053171650395c24": "2026-12-04T11:27:08.353449+00:00",
+    "4d955abf6244a16b7a1044aa": "2026-12-04T11:36:11.080016+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20503,23 +20504,27 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-04T11:33:08.691282+00:00",
+      "at": "2026-12-04T11:36:11.097951+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T11:33:08.691282+00:00",
+      "at": "2026-12-04T11:36:11.097951+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T11:33:08.691282+00:00",
+      "at": "2026-12-04T11:36:11.097951+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T11:33:08.691282+00:00",
+      "at": "2026-12-04T11:36:11.097951+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T11:33:08.691282+00:00",
+      "at": "2026-12-04T11:36:11.097951+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43813": {
+      "at": "2026-12-04T11:36:11.097951+00:00",
       "market": false
     }
   },
