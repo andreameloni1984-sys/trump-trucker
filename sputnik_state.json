@@ -252,20 +252,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "036363cde2236f628d8bc338": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-025800",
-      "form": "8-K",
-      "filed_at": "2026-08-05",
-      "primary_document": "djt20260805_8k.htm",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926025800/djt20260805_8k.htm",
-      "event_id": "036363cde2236f628d8bc338",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "3c3971a91c3e1da656c3b08f": {
       "source": "SEC_EDGAR",
       "cik": "0001494730",
@@ -1163,7 +1149,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-03T23:57:14.409369+00:00",
+  "updated_at": "2026-12-04T00:00:14.282929+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1172,6 +1158,37 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "7e6460a11f2ec665dcc4a818": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43802",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117725087987048250",
+      "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th",
+      "published": "Thu, 03 Dec 2026 23:58:04 +0000",
+      "domains": [
+        "SPACE"
+      ],
+      "text": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom, would have much preferred to be hosted in a large, State of the Art Room that could have handled many Guests, instead of the existing space in the White House, which can properly handle not many more than 100. Frankly, it was ridiculous. Each Country was hoping to have 300 to 500 people at their visit, before even counting the Guests of the United States of America. I said to them, \"How about 10?\" I will only have the use of this vitally needed Ballroom, which is being built on time, and under budget, for the last 6 months of my Administration. It is a Gift to America, and the Patriots that contributed",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T00:00:14.246853+00:00",
+      "event_id": "7e6460a11f2ec665dcc4a818",
+      "action_reaction": {
+        "event_id": "7e6460a11f2ec665dcc4a818",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "18a4884bafc2bf78f74aa7b0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8248,29 +8265,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "f1216548f3076142c7d596ef": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43311",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552484360582092",
-      "title": "It is my Great Honor to endorse America First Patriot, Anthony Constantino, who is running to represent the wonderful people of New York’s 21st Congressional District. Anthony has been such a Great Supporter that he actually put up a somewhat “controversial” sign, against strong opposition, in my ho",
-      "published": "Tue, 03 Nov 2026 12:22:42 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Anthony Constantino, who is running to represent the wonderful people of New York’s 21st Congressional District. Anthony has been such a Great Supporter that he actually put up a somewhat “controversial” sign, against strong opposition, in my ho It is my Great Honor to endorse America First Patriot, Anthony Constantino, who is running to represent the wonderful people of New York’s 21st Congressional District. Anthony has been such a Great Supporter that he actually put up a somewhat “controversial” sign, against strong opposition, in my honor. The sign is still there! A Successful Entrepreneur, Businessman, and Professional Boxer, before running for Congress, Anthony is a Proven Leader who has dedicated his life to serving his Community. His opponent, Blake Gendebien, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Blake Gendebien is Reckless, Radical, and Dangerous! On the other hand, in Congress, Anthony will fight tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, Safeguard our Electio",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.132629+00:00",
-      "event_id": "f1216548f3076142c7d596ef",
-      "action_reaction": {
-        "event_id": "f1216548f3076142c7d596ef",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13469,7 +13463,8 @@
     "a903b5ca2c8ca7cd8dd71ab9": "2026-12-02T04:54:10.043337+00:00",
     "bbc6e657940fe0dc7a276e77": "2026-12-02T19:36:09.939981+00:00",
     "0ced9ba4ae4d7d29e1c3e239": "2026-12-03T16:27:10.627325+00:00",
-    "f24ee2d9f4917e19b142ea44": "2026-12-03T23:09:15.383190+00:00"
+    "f24ee2d9f4917e19b142ea44": "2026-12-03T23:09:15.383190+00:00",
+    "7e6460a11f2ec665dcc4a818": "2026-12-04T00:00:14.246836+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18731,11 +18726,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-03T23:57:14.400327+00:00",
+      "at": "2026-12-04T00:00:14.269825+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-03T23:57:14.400327+00:00",
+      "at": "2026-12-04T00:00:14.269825+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43802": {
+      "at": "2026-12-04T00:00:14.269825+00:00",
       "market": false
     }
   },
