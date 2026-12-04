@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T20:17:12.704671+00:00",
+  "updated_at": "2026-12-04T20:17:36.362641+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20510,35 +20510,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-04T20:17:12.695872+00:00",
+      "at": "2026-12-04T20:17:36.351224+00:00",
       "market": false
     }
   },
@@ -21905,7 +21905,8 @@
       "0001602079-26-000004",
       "0001228393-26-000018",
       "0001991703-26-000006",
-      "0001193125-26-488233"
+      "0001193125-26-488233",
+      "0001628280-26-077414"
     ],
     "queue": [],
     "buys": {
