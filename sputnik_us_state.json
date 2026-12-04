@@ -80,22 +80,6 @@
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
     },
-    "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results": {
-      "acquired": "2026-12-02T13:17:29.862430+00:00",
-      "acquisition_seconds": 5549.86243,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "LLY",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-02T11:45:00+00:00",
-      "source": "Eli Lilly Investor Relations",
-      "status": "SCARTARE",
-      "title": "Lilly showcases growing hematology portfolio with new results for Jaypirca (pirtobrutinib) across CLL settings and updated data for first-in-class type II JAK2 inhibitor at 2026 ASH Annual Meeting",
-      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results"
-    },
     "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30": {
       "acquired": "2026-12-02T22:47:23.054574+00:00",
       "acquisition_seconds": 287.054574,
@@ -428,6 +412,23 @@
       "status": "SCARTARE",
       "title": "A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage don",
       "url": "https://truthsocial.com/@realDonaldTrump/117727781789223548"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117727820817813779": {
+      "acquired": "2026-12-04T11:47:29.751733+00:00",
+      "acquisition_seconds": 865.535142,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-04T11:33:04.646000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "These are the real facts, and we WIN!!! President DJT",
+      "url": "https://truthsocial.com/@realDonaldTrump/117727820817813779"
     },
     "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer": {
       "acquired": "2026-12-04T03:20:26.242412+00:00",
@@ -2604,6 +2605,22 @@
       "status": "SCARTARE",
       "title": "Even a government watchdog is worried about the private-equity risks to your 401(k)",
       "url": "https://www.marketwatch.com/story/even-a-government-watchdog-is-worried-about-the-private-equity-risks-to-your-401-k-010808b1"
+    },
+    "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d": {
+      "acquired": "2026-12-04T11:47:29.664243+00:00",
+      "acquisition_seconds": 929.664243,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-04T11:32:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Fortune 500 companies aren’t driving the AI boom, JPMorgan warns. Who’s actually buying is a red flag.",
+      "url": "https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d"
     },
     "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0": {
       "acquired": "2026-12-03T23:02:23.135587+00:00",
@@ -5613,6 +5630,22 @@
       "title": "Grupo Vinte Opens Access Channel for U.S. Investors Through ADR Program",
       "url": "https://www.prnewswire.com/news-releases/grupo-vinte-opens-access-channel-for-us-investors-through-adr-program-302954639.html"
     },
+    "https://www.prnewswire.com/news-releases/guggenheim-strategic-opportunities-fund-nyse-gof-investors-and-ipo-purchasers-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302955369.html": {
+      "acquired": "2026-12-04T11:47:29.699745+00:00",
+      "acquisition_seconds": 149.699745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T11:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Guggenheim Strategic Opportunities Fund (NYSE: GOF) Investors and IPO Purchasers: Class Action Lawsuit Filed - Lead Plaintiff Deadline January 25, 2027 - Contact Bronstein, Gewirtz & Grossman",
+      "url": "https://www.prnewswire.com/news-releases/guggenheim-strategic-opportunities-fund-nyse-gof-investors-and-ipo-purchasers-class-action-lawsuit-filed--lead-plaintiff-deadline-january-25-2027--contact-bronstein-gewirtz--grossman-302955369.html"
+    },
     "https://www.prnewswire.com/news-releases/guidewire-announces-first-quarter-fiscal-year-2027-financial-results-302957253.html": {
       "acquired": "2026-12-03T21:17:25.667722+00:00",
       "acquisition_seconds": 745.667722,
@@ -6876,6 +6909,38 @@
       "status": "SCARTARE",
       "title": "MGI North America Launches Industry-Advancing Leadership Academy as 84% of Accounting Firms Prioritize Succession",
       "url": "https://www.prnewswire.com/news-releases/mgi-north-america-launches-industry-advancing-leadership-academy-as-84-of-accounting-firms-prioritize-succession-302955264.html"
+    },
+    "https://www.prnewswire.com/news-releases/miami-international-holdings-reports-november-2026-trading-results-302957407.html": {
+      "acquired": "2026-12-04T11:47:29.699745+00:00",
+      "acquisition_seconds": 149.699745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T11:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Miami International Holdings Reports November 2026 Trading Results",
+      "url": "https://www.prnewswire.com/news-releases/miami-international-holdings-reports-november-2026-trading-results-302957407.html"
+    },
+    "https://www.prnewswire.com/news-releases/miami-international-holdings-reports-november-2026-trading-results-302957413.html": {
+      "acquired": "2026-12-04T11:47:29.699745+00:00",
+      "acquisition_seconds": 149.699745,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T11:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Miami International Holdings Reports November 2026 Trading Results",
+      "url": "https://www.prnewswire.com/news-releases/miami-international-holdings-reports-november-2026-trading-results-302957413.html"
     },
     "https://www.prnewswire.com/news-releases/millennial-shift-technologies-adds-k2-cyber-to-mshift-marketplace-302957025.html": {
       "acquired": "2026-12-03T15:22:27.063477+00:00",
@@ -8636,22 +8701,6 @@
       "status": "SCARTARE",
       "title": "TOP 20 CITIES FOR STEM JOB GROWTH ANNOUNCED IN RCLCO'S 2026 ANNUAL STEMdex",
       "url": "https://www.prnewswire.com/news-releases/top-20-cities-for-stem-job-growth-announced-in-rclcos-2026-annual-stemdex-302956285.html"
-    },
-    "https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html": {
-      "acquired": "2026-12-02T11:47:24.474714+00:00",
-      "acquisition_seconds": 84.474714,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T11:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Tradr Launches New Triple Threat and Single-Stock Leveraged ETFs",
-      "url": "https://www.prnewswire.com/news-releases/tradr-launches-new-triple-threat-and-single-stock-leveraged-etfs-302954139.html"
     },
     "https://www.prnewswire.com/news-releases/trillium-surveyor-integrates-bruce-markets-data-to-strengthen-oversight-in-overnight-markets-302956588.html": {
       "acquired": "2026-12-03T15:17:23.313707+00:00",
