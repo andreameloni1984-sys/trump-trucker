@@ -1149,15 +1149,48 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T00:15:10.647566+00:00",
+  "updated_at": "2026-12-04T00:17:13.131662+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "b1ad9a0184f6b37ed66edebe",
+    "TRUTH_ARCHIVE": "69f4171f190e1a502746c9fd",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "69f4171f190e1a502746c9fd": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "AI_TECH",
+        "SPACE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 3, 2026, 7:07 PM Original Post Wow! Donald J. Trump @realDonaldTrump · December 3, 2026, 7:06 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:06 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:06 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 6:58 PM Original Post The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom,",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T00:17:12.873952+00:00",
+      "event_id": "69f4171f190e1a502746c9fd",
+      "action_reaction": {
+        "event_id": "69f4171f190e1a502746c9fd",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "b1ad9a0184f6b37ed66edebe": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8247,29 +8280,6 @@
       "event_id": "df251ec515dbebd756bbf28c",
       "action_reaction": {
         "event_id": "df251ec515dbebd756bbf28c",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "1feb7a4ae91dc04cac6f2a07": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43313",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552483404244600",
-      "title": "Congressman Nick Begich is doing an incredible job representing the Great People of Alaska, a State I love, and WON BIG THREE TIMES, in 2016, 2020, and 2024! A very successful Businessman, Nick knows the America First Policies required to Create Great Jobs, Cut Taxes, Strengthen our Economy, and Eli",
-      "published": "Tue, 03 Nov 2026 12:22:28 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Nick Begich is doing an incredible job representing the Great People of Alaska, a State I love, and WON BIG THREE TIMES, in 2016, 2020, and 2024! A very successful Businessman, Nick knows the America First Policies required to Create Great Jobs, Cut Taxes, Strengthen our Economy, and Eli Congressman Nick Begich is doing an incredible job representing the Great People of Alaska, a State I love, and WON BIG THREE TIMES, in 2016, 2020, and 2024! A very successful Businessman, Nick knows the America First Policies required to Create Great Jobs, Cut Taxes, Strengthen our Economy, and Eliminate Government Waste. He will never stop fighting to Secure our Border, Stop Migrant Crime, Halt the Flow of Illegal Drugs, Strengthen our Military/Vets, Champion American Energy DOMINANCE, and Defend our always under siege Second Amendment. Nick’s opponent, Bill Hill, is a Radical Left Lunatic who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Bill Hill is Reckless, Radical, and Dangerous! Nick Begich has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR NICK — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/alaska/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.133688+00:00",
-      "event_id": "1feb7a4ae91dc04cac6f2a07",
-      "action_reaction": {
-        "event_id": "1feb7a4ae91dc04cac6f2a07",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -18736,15 +18746,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-04T00:15:10.634815+00:00",
+      "at": "2026-12-04T00:17:13.119818+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T00:15:10.634815+00:00",
+      "at": "2026-12-04T00:17:13.119818+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T00:15:10.634815+00:00",
+      "at": "2026-12-04T00:17:13.119818+00:00",
       "market": false
     }
   },
