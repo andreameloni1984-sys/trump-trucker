@@ -16,6 +16,22 @@
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26"
     },
+    "https://blogs.nvidia.com/blog/grid-data-centers": {
+      "acquired": "2026-12-04T00:02:21.624562+00:00",
+      "acquisition_seconds": 1228.624562,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-03T23:41:53+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers"
+    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare": {
       "acquired": "2026-12-03T16:17:27.364693+00:00",
       "acquisition_seconds": 1014.364693,
@@ -280,6 +296,23 @@
       "status": "SCARTARE",
       "title": "The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader in the U.S. Military agrees we need immediate Defense Funding, to the max! President DONALD J. TRUMP",
       "url": "https://truthsocial.com/@realDonaldTrump/117724883736686390"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117725087987048250": {
+      "acquired": "2026-12-04T00:02:21.381433+00:00",
+      "acquisition_seconds": 257.413629,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-03T23:58:04.958000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th",
+      "url": "https://truthsocial.com/@realDonaldTrump/117725087987048250"
     },
     "https://www.globenewswire.com/news-release/2026/12/02/3413783/0/en/chaince-digital-holdings-inc-added-to-the-msci-us-small-cap-1750-index-and-msci-us-investable-market-2500-index.html": {
       "acquired": "2026-12-02T13:17:30.633618+00:00",
@@ -6329,22 +6362,6 @@
       "title": "NP Capital Advisors Advises Beach House Group on the Sale of MOON Oral Beauty to DOC Brands",
       "url": "https://www.prnewswire.com/news-releases/np-capital-advisors-advises-beach-house-group-on-the-sale-of-moon-oral-beauty-to-doc-brands-302956902.html"
     },
-    "https://www.prnewswire.com/news-releases/nsv-raises-s70-million-in-first-close-of-inaugural-fund-to-build-next-gen-biotech-companies-302951061.html": {
-      "acquired": "2026-12-02T00:02:23.002741+00:00",
-      "acquisition_seconds": 143.002741,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T00:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NSV raises S$70 million in first close of inaugural fund to build next-gen biotech companies",
-      "url": "https://www.prnewswire.com/news-releases/nsv-raises-s70-million-in-first-close-of-inaugural-fund-to-build-next-gen-biotech-companies-302951061.html"
-    },
     "https://www.prnewswire.com/news-releases/ntt-data-business-solutions-launches-glasswing-for-sap-cloud-erp-302956708.html": {
       "acquired": "2026-12-03T10:47:28.767444+00:00",
       "acquisition_seconds": 988.767444,
@@ -7752,6 +7769,22 @@
       "status": "SCARTARE",
       "title": "Talus Bio Adds $14 Million to Scale Structure-Free AI Drug Discovery Across the Entire Human Proteome",
       "url": "https://www.prnewswire.com/news-releases/talus-bio-adds-14-million-to-scale-structure-free-ai-drug-discovery-across-the-entire-human-proteome-302954610.html"
+    },
+    "https://www.prnewswire.com/news-releases/tanya-j-cote-achieves-prestigious-certified-exchange-specialist-designation-302957445.html": {
+      "acquired": "2026-12-04T00:02:21.423327+00:00",
+      "acquisition_seconds": 981.423327,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-03T23:46:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
+      "url": "https://www.prnewswire.com/news-releases/tanya-j-cote-achieves-prestigious-certified-exchange-specialist-designation-302957445.html"
     },
     "https://www.prnewswire.com/news-releases/tcom-shareholder-alert-shareholder-rights-law-firm-robbins-llp-reminds-investors-of-the-securities-class-action-lawsuit-against-tripcom-group-limited-302954943.html": {
       "acquired": "2026-12-02T08:28:01.444261+00:00",
