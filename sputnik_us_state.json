@@ -64,6 +64,22 @@
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
     },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
+      "acquired": "2026-12-04T00:17:21.962394+00:00",
+      "acquisition_seconds": 1455.962394,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-03T23:53:06+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
+    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
       "acquired": "2026-12-02T01:28:48.948794+00:00",
       "acquisition_seconds": 588.948794,
@@ -313,6 +329,23 @@
       "status": "SCARTARE",
       "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th",
       "url": "https://truthsocial.com/@realDonaldTrump/117725087987048250"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117725123394366779": {
+      "acquired": "2026-12-04T00:17:21.646638+00:00",
+      "acquisition_seconds": 617.940366,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-04T00:07:05.231000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725122468763981 Wow!",
+      "url": "https://truthsocial.com/@realDonaldTrump/117725123394366779"
     },
     "https://www.globenewswire.com/news-release/2026/12/02/3413783/0/en/chaince-digital-holdings-inc-added-to-the-msci-us-small-cap-1750-index-and-msci-us-investable-market-2500-index.html": {
       "acquired": "2026-12-02T13:17:30.633618+00:00",
