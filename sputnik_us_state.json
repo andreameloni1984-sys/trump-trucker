@@ -3120,22 +3120,6 @@
       "title": "Stocks are shrugging off November’s AI scare — but bonds are still stressed out",
       "url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3"
     },
-    "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046": {
-      "acquired": "2026-12-02T19:32:25.463859+00:00",
-      "acquisition_seconds": 805.463859,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T19:19:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
-      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046"
-    },
     "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c": {
       "acquired": "2026-12-03T23:32:25.585232+00:00",
       "acquisition_seconds": 565.585232,
@@ -3439,22 +3423,6 @@
       "status": "SCARTARE",
       "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
       "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68"
-    },
-    "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17": {
-      "acquired": "2026-12-02T19:20:05.164127+00:00",
-      "acquisition_seconds": 125.164127,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T19:18:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "What Warren Buffett can teach families about estate planning",
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17"
     },
     "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e": {
       "acquired": "2026-12-02T20:47:27.912693+00:00",
@@ -4239,6 +4207,22 @@
       "status": "SCARTARE",
       "title": "Cboe Global Markets Reports Trading Volume for November 2026",
       "url": "https://www.prnewswire.com/news-releases/cboe-global-markets-reports-trading-volume-for-november-2026-302957379.html"
+    },
+    "https://www.prnewswire.com/news-releases/celtics-game-play-in-november-is-a-slam-dunk-for-sunlifedunk4diabetes-fundraiser-302958232.html": {
+      "acquired": "2026-12-04T19:32:26.121857+00:00",
+      "acquisition_seconds": 806.121857,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T19:19:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Celtics game play in November is a slam dunk for #SunlifeDunk4Diabetes fundraiser",
+      "url": "https://www.prnewswire.com/news-releases/celtics-game-play-in-november-is-a-slam-dunk-for-sunlifedunk4diabetes-fundraiser-302958232.html"
     },
     "https://www.prnewswire.com/news-releases/chartwell-partners-expands-executive-search-capabilities-with-five-new-hires-302957500.html": {
       "acquired": "2026-12-04T13:47:31.790452+00:00",
@@ -5071,22 +5055,6 @@
       "status": "SCARTARE",
       "title": "Five Security and Software Reports, Five Raised Outlooks This Week",
       "url": "https://www.prnewswire.com/news-releases/five-security-and-software-reports-five-raised-outlooks-this-week-302958017.html"
-    },
-    "https://www.prnewswire.com/news-releases/fofo-signs-non-binding-mou-for-proposed-30-investment-in-xox-technology-limited-a-technology-service-provider-to-a-decentralized-derivatives-platform-302955411.html": {
-      "acquired": "2026-12-02T19:32:25.536819+00:00",
-      "acquisition_seconds": 145.536819,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T19:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "FOFO Signs Non-Binding MOU for Proposed 30% Investment in XOX Technology Limited, a Technology Service Provider to a Decentralized Derivatives Platform",
-      "url": "https://www.prnewswire.com/news-releases/fofo-signs-non-binding-mou-for-proposed-30-investment-in-xox-technology-limited-a-technology-service-provider-to-a-decentralized-derivatives-platform-302955411.html"
     },
     "https://www.prnewswire.com/news-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-board-302955625.html": {
       "acquired": "2026-12-03T13:47:25.746448+00:00",
