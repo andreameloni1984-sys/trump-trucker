@@ -2684,22 +2684,6 @@
       "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
       "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f"
     },
-    "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191": {
-      "acquired": "2026-12-02T10:17:24.309319+00:00",
-      "acquisition_seconds": 144.309319,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T10:15:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191"
-    },
     "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0": {
       "acquired": "2026-12-03T15:22:27.051774+00:00",
       "acquisition_seconds": 4047.051774,
@@ -2843,22 +2827,6 @@
       "status": "SCARTARE",
       "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
       "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e"
-    },
-    "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4": {
-      "acquired": "2026-12-02T10:17:24.309319+00:00",
-      "acquisition_seconds": 684.309319,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T10:06:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
-      "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4"
     },
     "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46": {
       "acquired": "2026-12-02T16:02:24.417706+00:00",
@@ -3403,6 +3371,22 @@
       "status": "SCARTARE",
       "title": "2027 EDDIE Awards Applications Rise Eightfold to a Record 485 Entrepreneurs",
       "url": "https://www.prnewswire.com/news-releases/2027-eddie-awards-applications-rise-eightfold-to-a-record-485-entrepreneurs-302954967.html"
+    },
+    "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html": {
+      "acquired": "2026-12-04T10:17:26.018859+00:00",
+      "acquisition_seconds": 1046.018859,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "2027 Is Primed For A Risk-Reward Reset According To S&P Global Ratings",
+      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
     },
     "https://www.prnewswire.com/news-releases/a-better-approach-to-pricing-service-oversight-302957110.html": {
       "acquired": "2026-12-03T16:47:25.660033+00:00",
@@ -5675,6 +5659,22 @@
       "status": "SCARTARE",
       "title": "Guidewire Announces First Quarter Fiscal Year 2027 Financial Results",
       "url": "https://www.prnewswire.com/news-releases/guidewire-announces-first-quarter-fiscal-year-2027-financial-results-302957253.html"
+    },
+    "https://www.prnewswire.com/news-releases/halfpricesoftcom-is-now-offering-2026-2027-ezpaycheck-bundle-302954359.html": {
+      "acquired": "2026-12-04T10:17:26.018859+00:00",
+      "acquisition_seconds": 1046.018859,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Halfpricesoft.com is Now Offering 2026-2027 ezPaycheck Bundle",
+      "url": "https://www.prnewswire.com/news-releases/halfpricesoftcom-is-now-offering-2026-2027-ezpaycheck-bundle-302954359.html"
     },
     "https://www.prnewswire.com/news-releases/harris--oakmark-lists-an-etf-share-class-oakmark-bond-etf-oakb-302955705.html": {
       "acquired": "2026-12-02T16:32:22.507043+00:00",
