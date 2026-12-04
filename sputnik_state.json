@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T17:45:09.252859+00:00",
+  "updated_at": "2026-12-04T17:47:16.202986+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20506,23 +20506,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T17:45:09.240100+00:00",
+      "at": "2026-12-04T17:47:16.188824+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T17:45:09.240100+00:00",
+      "at": "2026-12-04T17:47:16.188824+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T17:45:09.240100+00:00",
+      "at": "2026-12-04T17:47:16.188824+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T17:45:09.240100+00:00",
+      "at": "2026-12-04T17:47:16.188824+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T17:45:09.240100+00:00",
+      "at": "2026-12-04T17:47:16.188824+00:00",
       "market": false
     }
   },
@@ -21855,7 +21855,9 @@
       "0000789933-26-000239",
       "0000310142-26-000062",
       "0000310142-26-000061",
-      "0000789933-26-000238"
+      "0000789933-26-000238",
+      "0001628280-26-077381",
+      "0000932781-26-000057"
     ],
     "queue": [],
     "buys": {
@@ -21883,6 +21885,54 @@
           "price": 3.0,
           "value": 20250.0,
           "acc": "0001104659-26-134546"
+        }
+      ],
+      "FCCO": [
+        {
+          "ticker": "FCCO",
+          "issuer": "FIRST COMMUNITY CORP /SC/",
+          "owner": "Berry Shell Knox",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 658.0,
+          "price": 30.93,
+          "value": 20351.94,
+          "acc": "0000932781-26-000057"
+        }
+      ],
+      "CWBC": [
+        {
+          "ticker": "CWBC",
+          "issuer": "Community West Bancshares",
+          "owner": "BARTLEIN ROBERT",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 1000.0,
+          "price": 23.4,
+          "value": 23400.0,
+          "acc": "0001628280-26-077381"
+        },
+        {
+          "ticker": "CWBC",
+          "issuer": "Community West Bancshares",
+          "owner": "BARTLEIN ROBERT",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 1000.0,
+          "price": 23.45,
+          "value": 23450.0,
+          "acc": "0001628280-26-077381"
+        },
+        {
+          "ticker": "CWBC",
+          "issuer": "Community West Bancshares",
+          "owner": "BARTLEIN ROBERT",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 2000.0,
+          "price": 23.3,
+          "value": 46600.0,
+          "acc": "0001628280-26-077381"
         }
       ]
     },
