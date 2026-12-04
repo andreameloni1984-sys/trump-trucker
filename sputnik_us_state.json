@@ -2526,22 +2526,6 @@
       "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
       "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221"
     },
-    "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf": {
-      "acquired": "2026-12-02T15:17:26.673241+00:00",
-      "acquisition_seconds": 686.673241,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T15:06:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing",
-      "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf"
-    },
     "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255": {
       "acquired": "2026-12-03T21:32:21.454625+00:00",
       "acquisition_seconds": 381.454625,
@@ -4590,22 +4574,6 @@
       "title": "Credit Union Times Wins Prestigious National Journalism Award for Coverage of NCUA Upheaval",
       "url": "https://www.prnewswire.com/news-releases/credit-union-times-wins-prestigious-national-journalism-award-for-coverage-of-ncua-upheaval-302957987.html"
     },
-    "https://www.prnewswire.com/news-releases/crefc-announces-20262027-class-of-next-gen-cre-financiers-302954276.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 744.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CREFC Announces 2026-2027 Class of Next Gen CRE Financiers",
-      "url": "https://www.prnewswire.com/news-releases/crefc-announces-20262027-class-of-next-gen-cre-financiers-302954276.html"
-    },
     "https://www.prnewswire.com/news-releases/cross-border-innovation-takes-centre-stage-as-eficyent-engages-industry-pioneers-at-sff-2026-302956725.html": {
       "acquired": "2026-12-03T11:02:34.116770+00:00",
       "acquisition_seconds": 814.11677,
@@ -4845,6 +4813,22 @@
       "status": "SCARTARE",
       "title": "EDGE Acquires Hansaloy, Expanding its Food Processing Offering and U.S. Manufacturing Capabilities",
       "url": "https://www.prnewswire.com/news-releases/edge-acquires-hansaloy-expanding-its-food-processing-offering-and-us-manufacturing-capabilities-302956144.html"
+    },
+    "https://www.prnewswire.com/news-releases/edward-jones-turns-big-12-touchdowns-into-opportunity-for-students-302957471.html": {
+      "acquired": "2026-12-04T15:16:56.838477+00:00",
+      "acquisition_seconds": 716.838477,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T15:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Edward Jones Turns Big 12 Touchdowns into Opportunity for Students",
+      "url": "https://www.prnewswire.com/news-releases/edward-jones-turns-big-12-touchdowns-into-opportunity-for-students-302957471.html"
     },
     "https://www.prnewswire.com/news-releases/egan-jones-examines-soft-november-clo-issuance-and-steady-credit-quality-302957259.html": {
       "acquired": "2026-12-03T19:32:34.554857+00:00",
@@ -5582,6 +5566,22 @@
       "title": "Hexis Capital Management Completes NICO ETF Listing Transfer to the Texas Stock Exchange; GTS Named Lead Market Maker",
       "url": "https://www.prnewswire.com/news-releases/hexis-capital-management-completes-nico-etf-listing-transfer-to-the-texas-stock-exchange-gts-named-lead-market-maker-302955966.html"
     },
+    "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html": {
+      "acquired": "2026-12-04T15:16:56.838477+00:00",
+      "acquisition_seconds": 116.838477,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T15:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
+      "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
+    },
     "https://www.prnewswire.com/news-releases/hilco-global-expands-its-retail-real-estate-leasing-advisory-practice-with-the-appointment-of-justin-lushing-as-managing-director-302957167.html": {
       "acquired": "2026-12-03T17:32:24.959492+00:00",
       "acquisition_seconds": 84.959492,
@@ -5597,22 +5597,6 @@
       "status": "SCARTARE",
       "title": "Hilco Global Expands its Retail Real Estate Leasing Advisory Practice with the Appointment of Justin Lushing as Managing Director.",
       "url": "https://www.prnewswire.com/news-releases/hilco-global-expands-its-retail-real-estate-leasing-advisory-practice-with-the-appointment-of-justin-lushing-as-managing-director-302957167.html"
-    },
-    "https://www.prnewswire.com/news-releases/home-repairs-cut-into-retirement-savings-more-than-job-loss-divorce-or-major-medical-events-investors-say-302955602.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 804.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:04:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Home Repairs Cut Into Retirement Savings More Than Job Loss, Divorce or Major Medical Events, Investors Say",
-      "url": "https://www.prnewswire.com/news-releases/home-repairs-cut-into-retirement-savings-more-than-job-loss-divorce-or-major-medical-events-investors-say-302955602.html"
     },
     "https://www.prnewswire.com/news-releases/hometap-named-a-boston-globe-top-place-to-work-for-sixth-consecutive-year-302957212.html": {
       "acquired": "2026-12-03T19:47:22.032375+00:00",
@@ -8109,22 +8093,6 @@
       "status": "SCARTARE",
       "title": "The Specialty Alliance Appoints Jason A. Clemens, CFA, as Chief Financial Officer",
       "url": "https://www.prnewswire.com/news-releases/the-specialty-alliance-appoints-jason-a-clemens-cfa-as-chief-financial-officer-302955719.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-stratos-family-of-companies-enhances-investment-resources-through-strategic-relationship-with-aptus-capital-advisors-302955610.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 144.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Stratos Family of Companies Enhances Investment Resources Through Strategic Relationship with Aptus Capital Advisors",
-      "url": "https://www.prnewswire.com/news-releases/the-stratos-family-of-companies-enhances-investment-resources-through-strategic-relationship-with-aptus-capital-advisors-302955610.html"
     },
     "https://www.prnewswire.com/news-releases/the-year-end-tax-countdown-what-every-taxpayer-should-know-302957352.html": {
       "acquired": "2026-12-04T13:17:23.697875+00:00",
