@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T18:42:09.174970+00:00",
+  "updated_at": "2026-12-04T18:45:10.442452+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1396,6 +1396,29 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "71b97f82e391a46e8a119223": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43820",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117729504743355303",
+      "title": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DON",
+      "published": "Fri, 04 Dec 2026 18:41:19 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DON John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T18:45:10.040089+00:00",
+      "event_id": "71b97f82e391a46e8a119223",
+      "action_reaction": {
+        "event_id": "71b97f82e391a46e8a119223",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "0c7bfabaa44e546ab59057d3": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8524,29 +8547,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "e15a3e86333ac3ab71293162": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43303",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552455337633860",
-      "title": "State Senator Liz Brown is a MAGA Warrior who is doing an incredible job representing Indiana’s 15th State Senate District! A successful Attorney, and Fort Wayne City Council Member, prior to becoming a Highly Respected State Senator, Liz has dedicated her life to serving her Community. In the State",
-      "published": "Tue, 03 Nov 2026 12:15:19 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "State Senator Liz Brown is a MAGA Warrior who is doing an incredible job representing Indiana’s 15th State Senate District! A successful Attorney, and Fort Wayne City Council Member, prior to becoming a Highly Respected State Senator, Liz has dedicated her life to serving her Community. In the State State Senator Liz Brown is a MAGA Warrior who is doing an incredible job representing Indiana’s 15th State Senate District! A successful Attorney, and Fort Wayne City Council Member, prior to becoming a Highly Respected State Senator, Liz has dedicated her life to serving her Community. In the State Senate, she is working tirelessly to Protect “Hoosier” Values, Grow our Economy, Cut Taxes and Regulations, Champion American Energy DOMINANCE, Promote MADE IN THE U.S.A., Stop Migrant Crime, Strengthen our Military/Veterans, Safeguard our Elections, and Defend our always under siege Second Amendment. Liz’s opponent, Julie McGill, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Julie McGill is Reckless, Radical, and Dangerous! Liz Brown has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR LIZ — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/indiana/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.139278+00:00",
-      "event_id": "e15a3e86333ac3ab71293162",
-      "action_reaction": {
-        "event_id": "e15a3e86333ac3ab71293162",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13750,7 +13750,8 @@
     "e8da7b489f9eb97f1637db84": "2026-12-04T01:45:10.059031+00:00",
     "d8271a5c3053171650395c24": "2026-12-04T11:27:08.353449+00:00",
     "4d955abf6244a16b7a1044aa": "2026-12-04T11:36:11.080016+00:00",
-    "6cf1943895896323953bf1d3": "2026-12-04T18:27:15.836502+00:00"
+    "6cf1943895896323953bf1d3": "2026-12-04T18:27:15.836502+00:00",
+    "71b97f82e391a46e8a119223": "2026-12-04T18:45:10.040074+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20408,7 +20409,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 22,
+    "Trump": 23,
     "chiamate al mercato": 0,
     "quote/comunicati": 4,
     "operazioni miliardari": 4
@@ -20508,27 +20509,31 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T18:42:09.162747+00:00",
+      "at": "2026-12-04T18:45:10.063962+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T18:42:09.162747+00:00",
+      "at": "2026-12-04T18:45:10.063962+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T18:42:09.162747+00:00",
+      "at": "2026-12-04T18:45:10.063962+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T18:42:09.162747+00:00",
+      "at": "2026-12-04T18:45:10.063962+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T18:42:09.162747+00:00",
+      "at": "2026-12-04T18:45:10.063962+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T18:42:09.162747+00:00",
+      "at": "2026-12-04T18:45:10.063962+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43820": {
+      "at": "2026-12-04T18:45:10.063962+00:00",
       "market": false
     }
   },
