@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T19:12:10.129006+00:00",
+  "updated_at": "2026-12-04T19:14:13.346130+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20509,31 +20509,31 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T19:12:10.115607+00:00",
+      "at": "2026-12-04T19:14:13.334235+00:00",
       "market": false
     }
   },
@@ -21874,7 +21874,8 @@
       "0001090009-26-000112",
       "0002111538-26-000007",
       "0001437749-26-038900",
-      "0001104659-26-134740"
+      "0001104659-26-134740",
+      "0001464631-26-000012"
     ],
     "queue": [],
     "buys": {
@@ -21976,6 +21977,19 @@
           "price": 20.72,
           "value": 103600.0,
           "acc": "0001104659-26-134740"
+        }
+      ],
+      "EMYB": [
+        {
+          "ticker": "EMYB",
+          "issuer": "Embassy Bancorp, Inc.",
+          "owner": "Lobach David M Jr",
+          "title": "Chairman, President and CEO",
+          "date": "2026-12-04",
+          "shares": 100.0,
+          "price": 20.5,
+          "value": 2050.0,
+          "acc": "0001464631-26-000012"
         }
       ]
     },
