@@ -1387,13 +1387,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T20:45:10.266258+00:00",
+  "updated_at": "2026-12-04T20:47:19.296178+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
     "TRUTH_ARCHIVE": "9700c82396fbc651cf216419",
-    "OGE": "89a794450deb472bf51f1561"
+    "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
     "9700c82396fbc651cf216419": {
@@ -20510,35 +20510,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-04T20:45:10.249038+00:00",
+      "at": "2026-12-04T20:47:19.281174+00:00",
       "market": false
     }
   },
@@ -21910,14 +21910,12 @@
       "0001683168-26-009305",
       "0002119764-26-000045",
       "0002118015-26-000010",
-      "0001314152-26-000249"
+      "0001314152-26-000249",
+      "0000104918-26-000076",
+      "0001628280-26-077419",
+      "0001628280-26-077418"
     ],
-    "queue": [
-      [
-        "1709628",
-        "0001683168-26-009305"
-      ]
-    ],
+    "queue": [],
     "buys": {
       "NTHI": [
         {
