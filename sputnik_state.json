@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T23:15:34.321681+00:00",
+  "updated_at": "2026-12-04T23:17:18.679450+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20514,31 +20514,31 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-04T23:15:34.304662+00:00",
+      "at": "2026-12-04T23:17:18.668167+00:00",
       "market": false
     }
   },
@@ -22299,7 +22299,10 @@
       "0001877426-26-000009",
       "0001628280-26-077520",
       "0001954327-26-000057",
-      "0001406572-26-000005"
+      "0001406572-26-000005",
+      "0001225208-26-009481",
+      "0001104659-26-134888",
+      "0001773152-26-000008"
     ],
     "queue": [],
     "buys": {
