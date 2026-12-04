@@ -1387,15 +1387,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T11:45:09.643222+00:00",
+  "updated_at": "2026-12-04T11:47:20.723242+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "5359fbb32a4767e1438a96fd",
+    "TRUTH_ARCHIVE": "dc798b75967a4f9a82b4bb39",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "dc798b75967a4f9a82b4bb39": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed Donald J. Trump @realDonaldTrump · December 4, 2026, 6:23 AM Original Post A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. W",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T11:47:20.017505+00:00",
+      "event_id": "dc798b75967a4f9a82b4bb39",
+      "action_reaction": {
+        "event_id": "dc798b75967a4f9a82b4bb39",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "4d955abf6244a16b7a1044aa": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8521,29 +8542,6 @@
       "action_reaction": {
         "event_id": "f6bfe488589497298b982d38",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "293eaa0b1bca7f51de927658": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43300",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552457251753833",
-      "title": "It is my Great Honor to endorse Trevor De Vries, an America First Patriot and REAL Republican running to represent the wonderful people of Indiana’s 1st State Senate District! A Successful Businessman, Trevor knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes",
-      "published": "Tue, 03 Nov 2026 12:15:48 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Trevor De Vries, an America First Patriot and REAL Republican running to represent the wonderful people of Indiana’s 1st State Senate District! A Successful Businessman, Trevor knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes It is my Great Honor to endorse Trevor De Vries, an America First Patriot and REAL Republican running to represent the wonderful people of Indiana’s 1st State Senate District! A Successful Businessman, Trevor knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., and Unleash American Energy DOMINANCE. His opponent, Scott Houldieson, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Scott Houldieson is Reckless, Radical, and Dangerous! On the other hand, as your next State Senator, Trevor will fight tirelessly to Protect “Hoosier” Values, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Trevor De Vries has my Complete and Total Endorsement to be the next State Senator from Indiana’s 1st Senate District. GET OUT AND VOTE FOR TREVOR — H",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.137678+00:00",
-      "event_id": "293eaa0b1bca7f51de927658",
-      "action_reaction": {
-        "event_id": "293eaa0b1bca7f51de927658",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20504,27 +20502,27 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-04T11:45:09.627104+00:00",
+      "at": "2026-12-04T11:47:20.712229+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T11:45:09.627104+00:00",
+      "at": "2026-12-04T11:47:20.712229+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T11:45:09.627104+00:00",
+      "at": "2026-12-04T11:47:20.712229+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T11:45:09.627104+00:00",
+      "at": "2026-12-04T11:47:20.712229+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T11:45:09.627104+00:00",
+      "at": "2026-12-04T11:47:20.712229+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T11:45:09.627104+00:00",
+      "at": "2026-12-04T11:47:20.712229+00:00",
       "market": false
     }
   },
