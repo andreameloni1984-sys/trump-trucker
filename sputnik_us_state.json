@@ -412,6 +412,23 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725439579463025",
       "url": "https://truthsocial.com/@realDonaldTrump/117725440250663149"
     },
+    "https://truthsocial.com/@realDonaldTrump/117727781789223548": {
+      "acquired": "2026-12-04T11:32:41.632365+00:00",
+      "acquisition_seconds": 572.839752,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-04T11:23:09.117000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage don",
+      "url": "https://truthsocial.com/@realDonaldTrump/117727781789223548"
+    },
     "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer": {
       "acquired": "2026-12-04T03:20:26.242412+00:00",
       "acquisition_seconds": 40163.242412,
@@ -2524,6 +2541,22 @@
       "title": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning.",
       "url": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255"
     },
+    "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550": {
+      "acquired": "2026-12-04T11:32:41.618571+00:00",
+      "acquisition_seconds": 401.618571,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-04T11:26:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Cybersecurity stock rallied on encryption warnings — but these analysts warn the revenue boost won’t follow",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550"
+    },
     "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d": {
       "acquired": "2026-12-03T09:47:24.384162+00:00",
       "acquisition_seconds": 984.384162,
@@ -2715,22 +2748,6 @@
       "status": "SCARTARE",
       "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
       "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b"
-    },
-    "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6": {
-      "acquired": "2026-12-02T11:32:23.730292+00:00",
-      "acquisition_seconds": 83.730292,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-02T11:31:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Is the AI trade broken? These strategists say booming cloud forecasts and 50% higher GPU prices prove otherwise.",
-      "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6"
     },
     "https://www.marketwatch.com/story/jensen-huang-makes-a-surprise-appearance-on-an-nvidia-panel-in-a-display-of-confidence-3d8b10e9": {
       "acquired": "2026-12-02T19:17:24.123059+00:00",
@@ -6683,22 +6700,6 @@
       "status": "SCARTARE",
       "title": "MAGNETAR SENDS LETTER AND PRESENTATION TO VISTEON BOARD OF DIRECTORS DETAILING STEPS REQUIRED TO ADDRESS PROLONGED SHARE PRICE UNDERPERFORMANCE",
       "url": "https://www.prnewswire.com/news-releases/magnetar-sends-letter-and-presentation-to-visteon-board-of-directors-detailing-steps-required-to-address-prolonged-share-price-underperformance-302954820.html"
-    },
-    "https://www.prnewswire.com/news-releases/majesco-positioned-as-a-leader-in-the-spark-matrix-pc-core-insurance-platforms-and-life-insurance-policy-administration-system-2026-by-qks-group-302955261.html": {
-      "acquired": "2026-12-02T11:32:23.744744+00:00",
-      "acquisition_seconds": 143.744744,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T11:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Majesco positioned as a Leader in the SPARK Matrix™: P&C Core Insurance Platforms and Life Insurance Policy Administration System 2026 by QKS Group",
-      "url": "https://www.prnewswire.com/news-releases/majesco-positioned-as-a-leader-in-the-spark-matrix-pc-core-insurance-platforms-and-life-insurance-policy-administration-system-2026-by-qks-group-302955261.html"
     },
     "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-launches-new-active-international-equity-etf-302955508.html": {
       "acquired": "2026-12-02T14:02:24.613923+00:00",
