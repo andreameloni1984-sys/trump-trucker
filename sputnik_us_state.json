@@ -3872,22 +3872,6 @@
       "title": "Avatar Capital Partners Acquires 1,300-Unit Japan Multifamily Portfolio Backed by Mizuho Bank and Tokyu Land Capital Management Partnership",
       "url": "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html"
     },
-    "https://www.prnewswire.com/news-releases/balance-point-announces-its-investment-in-medford-wellington-302955842.html": {
-      "acquired": "2026-12-02T20:02:31.777320+00:00",
-      "acquisition_seconds": 151.77732,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T20:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Balance Point Announces its Investment in Medford Wellington",
-      "url": "https://www.prnewswire.com/news-releases/balance-point-announces-its-investment-in-medford-wellington-302955842.html"
-    },
     "https://www.prnewswire.com/news-releases/beyond-finance-executive-vanessa-hering-recognized-with-2026-stevie-award-for-women-in-business-302955268.html": {
       "acquired": "2026-12-03T14:02:20.952903+00:00",
       "acquisition_seconds": 620.952903,
@@ -5071,6 +5055,22 @@
       "status": "SCARTARE",
       "title": "Five Security and Software Reports, Five Raised Outlooks This Week",
       "url": "https://www.prnewswire.com/news-releases/five-security-and-software-reports-five-raised-outlooks-this-week-302958017.html"
+    },
+    "https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html": {
+      "acquired": "2026-12-04T20:02:26.420127+00:00",
+      "acquisition_seconds": 146.420127,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T20:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
+      "url": "https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html"
     },
     "https://www.prnewswire.com/news-releases/former-ubs-chairman-and-bundesbank-president-axel-weber-chairs-vivox-ai-advisory-board-302955625.html": {
       "acquired": "2026-12-03T13:47:25.746448+00:00",
@@ -8463,6 +8463,22 @@
       "status": "SCARTARE",
       "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304": {
+      "acquired": "2026-12-04T20:02:26.375912+00:00",
+      "acquisition_seconds": 146.375912,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-04T20:00:00+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "Presidential Message on Hanukkah",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44": {
       "acquired": "2026-12-03T22:47:22.855924+00:00",
