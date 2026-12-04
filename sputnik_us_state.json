@@ -542,22 +542,6 @@
       "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
       "url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer"
     },
-    "https://www.globenewswire.com/news-release/2026/12/02/3414098/0/en/seda-welcomes-talat-khan-a-capital-markets-and-european-equities-expert.html": {
-      "acquired": "2026-12-02T16:24:56.367386+00:00",
-      "acquisition_seconds": 5096.367386,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SEDA Welcomes Talat Khan, a Capital Markets and European Equities Expert",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414098/0/en/seda-welcomes-talat-khan-a-capital-markets-and-european-equities-expert.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/03/3414506/0/en/guoyuan-securities-unveils-integrated-research-approach-to-connect-global-capital-with-china-s-emerging-growth-sectors.html": {
       "acquired": "2026-12-03T10:02:35.145441+00:00",
       "acquisition_seconds": 3995.145441,
@@ -2942,6 +2926,22 @@
       "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
       "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e"
     },
+    "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f": {
+      "acquired": "2026-12-04T15:02:24.841113+00:00",
+      "acquisition_seconds": 204.841113,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-04T14:59:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+    },
     "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c": {
       "acquired": "2026-12-04T13:02:25.680743+00:00",
       "acquisition_seconds": 145.680743,
@@ -3197,6 +3197,22 @@
       "status": "SCARTARE",
       "title": "The S&P 500 faces a bumpy road to 8,300 next year — and cyclicals are ready to take the lead, says Citigroup",
       "url": "https://www.marketwatch.com/story/the-s-p-500-faces-a-bumpy-road-to-8-300-next-year-and-cyclicals-are-ready-to-take-the-lead-says-citigroup-d5b98c98"
+    },
+    "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283": {
+      "acquired": "2026-12-04T15:02:24.841113+00:00",
+      "acquisition_seconds": 924.841113,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-04T14:47:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem",
+      "url": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283"
     },
     "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211": {
       "acquired": "2026-12-03T15:47:24.673565+00:00",
@@ -3550,6 +3566,22 @@
       "title": "Administr and California Broker Magazine Announce Strategic Partnership to Modernize Insurance Agency Operations",
       "url": "https://www.prnewswire.com/news-releases/administr-and-california-broker-magazine-announce-strategic-partnership-to-modernize-insurance-agency-operations-302956346.html"
     },
+    "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html": {
+      "acquired": "2026-12-04T15:02:24.909696+00:00",
+      "acquisition_seconds": 144.909696,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "AEA Completes Combination of Numotion with Hanger, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html"
+    },
     "https://www.prnewswire.com/news-releases/affiliated-advisors-launches-anchored-legacy-a-planning-program-built-to-help-advisors-protect-their-wealth-family-and-practice-302956560.html": {
       "acquired": "2026-12-03T14:24:33.634417+00:00",
       "acquisition_seconds": 1473.634417,
@@ -3613,22 +3645,6 @@
       "status": "SCARTARE",
       "title": "Altair Industries Closes Debut Fund at $650 Million, Above Target and at Hard Cap",
       "url": "https://www.prnewswire.com/news-releases/altair-industries-closes-debut-fund-at-650-million-above-target-and-at-hard-cap-302955943.html"
-    },
-    "https://www.prnewswire.com/news-releases/alvarez--marsal-adds-jeff-goltara-as-managing-director-to-expand-cfo-services-offering-302954955.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Alvarez & Marsal Adds Jeff Goltara as Managing Director to Expand CFO Services Offering",
-      "url": "https://www.prnewswire.com/news-releases/alvarez--marsal-adds-jeff-goltara-as-managing-director-to-expand-cfo-services-offering-302954955.html"
     },
     "https://www.prnewswire.com/news-releases/ambetter-health-adds-amazon-prime-membership-opportunity-to-rewards-for-healthy-activities-302955963.html": {
       "acquired": "2026-12-03T12:32:22.236402+00:00",
@@ -3789,22 +3805,6 @@
       "status": "SCARTARE",
       "title": "As AI Becomes the New Front Door for Advisors, Capital Group Brings Its Leading Insights into Claude",
       "url": "https://www.prnewswire.com/news-releases/as-ai-becomes-the-new-front-door-for-advisors-capital-group-brings-its-leading-insights-into-claude-302955022.html"
-    },
-    "https://www.prnewswire.com/news-releases/avalara-named-category-leader-for-sales-tax-and-vat-compliance-in-g2-winter-2027-grid-report-302955043.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Avalara Named Category Leader for Sales Tax and VAT Compliance in G2 Winter 2027 Grid Report",
-      "url": "https://www.prnewswire.com/news-releases/avalara-named-category-leader-for-sales-tax-and-vat-compliance-in-g2-winter-2027-grid-report-302955043.html"
     },
     "https://www.prnewswire.com/news-releases/avalara-supports-72-billion-in-global-sales-transactions-during-cyber-week-2026-with-100-uptime-302956317.html": {
       "acquired": "2026-12-03T12:32:22.236402+00:00",
@@ -4574,6 +4574,22 @@
       "title": "Credit Cards Are the Most Widely Used Financing Tool for Black, Hispanic and AAPI Small Business Owners, Finds New Harris Poll Survey",
       "url": "https://www.prnewswire.com/news-releases/credit-cards-are-the-most-widely-used-financing-tool-for-black-hispanic-and-aapi-small-business-owners-finds-new-harris-poll-survey-302955278.html"
     },
+    "https://www.prnewswire.com/news-releases/credit-union-times-wins-prestigious-national-journalism-award-for-coverage-of-ncua-upheaval-302957987.html": {
+      "acquired": "2026-12-04T15:02:24.909696+00:00",
+      "acquisition_seconds": 144.909696,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Credit Union Times Wins Prestigious National Journalism Award for Coverage of NCUA Upheaval",
+      "url": "https://www.prnewswire.com/news-releases/credit-union-times-wins-prestigious-national-journalism-award-for-coverage-of-ncua-upheaval-302957987.html"
+    },
     "https://www.prnewswire.com/news-releases/crefc-announces-20262027-class-of-next-gen-cre-financiers-302954276.html": {
       "acquired": "2026-12-02T15:17:24.243129+00:00",
       "acquisition_seconds": 744.243129,
@@ -4685,6 +4701,22 @@
       "status": "SCARTARE",
       "title": "Deloitte's 2027 Technology, Media & Telecommunications Predictions: AI Growth Reshapes the Economics of Competition",
       "url": "https://www.prnewswire.com/news-releases/deloittes-2027-technology-media--telecommunications-predictions-ai-growth-reshapes-the-economics-of-competition-302956940.html"
+    },
+    "https://www.prnewswire.com/news-releases/delta-community-selects-10-metro-atlanta-nonprofits-to-receive-150-000-in-total-grants-302958021.html": {
+      "acquired": "2026-12-04T15:02:24.909696+00:00",
+      "acquisition_seconds": 144.909696,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Delta Community Selects 10 Metro Atlanta Nonprofits to Receive $150,000 in Total Grants",
+      "url": "https://www.prnewswire.com/news-releases/delta-community-selects-10-metro-atlanta-nonprofits-to-receive-150-000-in-total-grants-302958021.html"
     },
     "https://www.prnewswire.com/news-releases/diamondrock-hospitality-declares-fourth-quarter-dividend-302955840.html": {
       "acquired": "2026-12-02T21:17:25.132513+00:00",
@@ -6190,22 +6222,6 @@
       "title": "iReprogram Selects RKCA as Strategic Advisor to Support Its Next Stage of Growth",
       "url": "https://www.prnewswire.com/news-releases/ireprogram-selects-rkca-as-strategic-advisor-to-support-its-next-stage-of-growth-302955651.html"
     },
-    "https://www.prnewswire.com/news-releases/jg-wentworth-expands-corporate-term-loan-with-oconnor-capital-solutions-to-86-million-302955422.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "JG Wentworth Expands Corporate Term Loan with O'Connor Capital Solutions to $86 Million",
-      "url": "https://www.prnewswire.com/news-releases/jg-wentworth-expands-corporate-term-loan-with-oconnor-capital-solutions-to-86-million-302955422.html"
-    },
     "https://www.prnewswire.com/news-releases/jmt-consulting-appoints-dr-john-davidoff-ceo-acquires-davidoff-strategy-and-promotes-dr-stephanie-rose-belcher-to-president-302956335.html": {
       "acquired": "2026-12-03T14:02:20.952903+00:00",
       "acquisition_seconds": 560.952903,
@@ -6397,22 +6413,6 @@
       "status": "SCARTARE",
       "title": "Lennar Corporation to Broadcast Its Fourth Quarter 2026 Earnings Call on December 17, 2026",
       "url": "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html"
-    },
-    "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Letter AI Acquires The Enablement Squad, Investing in the Future of Enablement",
-      "url": "https://www.prnewswire.com/news-releases/letter-ai-acquires-the-enablement-squad-investing-in-the-future-of-enablement-302954776.html"
     },
     "https://www.prnewswire.com/news-releases/liberty-mutual-survey-only-22-of-financed-or-leased-drivers-carry-gap-insurance-302955715.html": {
       "acquired": "2026-12-02T16:47:27.754903+00:00",
@@ -6653,22 +6653,6 @@
       "status": "SCARTARE",
       "title": "Millennial Shift Technologies Adds K2 Cyber to mShift Marketplace",
       "url": "https://www.prnewswire.com/news-releases/millennial-shift-technologies-adds-k2-cyber-to-mshift-marketplace-302957025.html"
-    },
-    "https://www.prnewswire.com/news-releases/mps-appoints-former-info-edge-engineering-leader-ramneek-thukral-as-chief-technology-officer-302955372.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "MPS Appoints Former Info Edge Engineering Leader Ramneek Thukral as Chief Technology Officer",
-      "url": "https://www.prnewswire.com/news-releases/mps-appoints-former-info-edge-engineering-leader-ramneek-thukral-as-chief-technology-officer-302955372.html"
     },
     "https://www.prnewswire.com/news-releases/msig-usa-expands-partnership-with-ifc-to-support-10-8-billion-in-new-lending-across-emerging-markets-302956854.html": {
       "acquired": "2026-12-03T13:17:30.015888+00:00",
@@ -7070,22 +7054,6 @@
       "title": "PaiBox and Thumbtack Partner to Connect Property Managers and Local Pros Through AI",
       "url": "https://www.prnewswire.com/news-releases/paibox-and-thumbtack-partner-to-connect-property-managers-and-local-pros-through-ai-302956480.html"
     },
-    "https://www.prnewswire.com/news-releases/paibox-finalist-for-ai-application-of-the-year-brings-repairs--rehab-on-autopilot-with-your-team-in-control-to-imn-sfr-west-302955048.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "PaiBox, Finalist for AI Application of the Year, Brings \"Repairs & Rehab on Autopilot, With Your Team in Control\" to IMN SFR West",
-      "url": "https://www.prnewswire.com/news-releases/paibox-finalist-for-ai-application-of-the-year-brings-repairs--rehab-on-autopilot-with-your-team-in-control-to-imn-sfr-west-302955048.html"
-    },
     "https://www.prnewswire.com/news-releases/paretohealth-launches-paretou-a-career-development-program-for-employee-benefits-brokers-serving-small-and-midsize-employers-302956267.html": {
       "acquired": "2026-12-03T13:17:30.015888+00:00",
       "acquisition_seconds": 1050.015888,
@@ -7262,22 +7230,6 @@
       "title": "PRG Real Estate Brings Team Members Across Seven States Together for a Companywide Community Service Day",
       "url": "https://www.prnewswire.com/news-releases/prg-real-estate-brings-team-members-across-seven-states-together-for-a-companywide-community-service-day-302956034.html"
     },
-    "https://www.prnewswire.com/news-releases/private-credit-performance-proves-resilient-in-cliffwater-direct-lending-index-data-302954789.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Private Credit Performance Proves Resilient in Cliffwater Direct Lending Index Data",
-      "url": "https://www.prnewswire.com/news-releases/private-credit-performance-proves-resilient-in-cliffwater-direct-lending-index-data-302954789.html"
-    },
     "https://www.prnewswire.com/news-releases/pyxus-announces-early-participation-results-of-its-previously-announced-exchange-offer-and-consent-solicitation-302956845.html": {
       "acquired": "2026-12-03T13:32:26.310128+00:00",
       "acquisition_seconds": 146.310128,
@@ -7438,22 +7390,6 @@
       "title": "Real Estate Expert Robin Raiff Helps Sellers Prepare Their Homes for a Competitive Market",
       "url": "https://www.prnewswire.com/news-releases/real-estate-expert-robin-raiff-helps-sellers-prepare-their-homes-for-a-competitive-market-302955949.html"
     },
-    "https://www.prnewswire.com/news-releases/realtor-stacie-burris-helps-cross-border-relocation-buyers-compare-taxes-and-closing-costs-302955054.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Realtor Stacie Burris Helps Cross-Border Relocation Buyers Compare Taxes and Closing Costs",
-      "url": "https://www.prnewswire.com/news-releases/realtor-stacie-burris-helps-cross-border-relocation-buyers-compare-taxes-and-closing-costs-302955054.html"
-    },
     "https://www.prnewswire.com/news-releases/redfin-reports-home-sale-prices-tick-down-for-fourth-straight-week-302956558.html": {
       "acquired": "2026-12-03T12:47:49.730745+00:00",
       "acquisition_seconds": 169.730745,
@@ -7533,22 +7469,6 @@
       "status": "SCARTARE",
       "title": "Report: S&P 500 Companies Are Turning to Longtime Insiders for CEO Roles",
       "url": "https://www.prnewswire.com/news-releases/report-sp-500-companies-are-turning-to-longtime-insiders-for-ceo-roles-302955000.html"
-    },
-    "https://www.prnewswire.com/news-releases/republic-business-credit-expands-east-coast-team-with-addition-of-daniel-krasna-as-senior-vice-president-business-development-302954868.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Republic Business Credit Expands East Coast Team with Addition of Daniel Krasna as Senior Vice President, Business Development",
-      "url": "https://www.prnewswire.com/news-releases/republic-business-credit-expands-east-coast-team-with-addition-of-daniel-krasna-as-senior-vice-president-business-development-302954868.html"
     },
     "https://www.prnewswire.com/news-releases/rhoads--rhoads-injury-lawyers-secure-1-65-million-settlement-for-daviess-county-man-seriously-injured-in-motor-vehicle-collision-302956594.html": {
       "acquired": "2026-12-03T15:17:23.313707+00:00",
@@ -8046,22 +7966,6 @@
       "title": "The Boston Globe Names Moors & Cabot Investments a Top Place to Work in 2026",
       "url": "https://www.prnewswire.com/news-releases/the-boston-globe-names-moors--cabot-investments-a-top-place-to-work-in-2026-302957346.html"
     },
-    "https://www.prnewswire.com/news-releases/the-conference-board-announces-inaugural-2027-customer-first-honorees-warby-parker-and-revlon-302954980.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Conference Board Announces Inaugural 2027 Customer First Honorees: Warby Parker and Revlon",
-      "url": "https://www.prnewswire.com/news-releases/the-conference-board-announces-inaugural-2027-customer-first-honorees-warby-parker-and-revlon-302954980.html"
-    },
     "https://www.prnewswire.com/news-releases/the-dow-posts-a-seventh-straight-gain-its-longest-run-since-may-2025-302956864.html": {
       "acquired": "2026-12-03T13:17:30.015888+00:00",
       "acquisition_seconds": 750.015888,
@@ -8398,22 +8302,6 @@
       "title": "Untethered Ventures Launches a €40 Million Fund to Back Tech Companies Forging The Future of Human Health",
       "url": "https://www.prnewswire.com/news-releases/untethered-ventures-launches-a-40-million-fund-to-back-tech-companies-forging-the-future-of-human-health-302957017.html"
     },
-    "https://www.prnewswire.com/news-releases/us-news--world-report-announces-winners-of-the-2027-renters-insurance-companies-awards-302954522.html": {
-      "acquired": "2026-12-02T15:17:24.243129+00:00",
-      "acquisition_seconds": 1044.243129,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "U.S. News & World Report Announces Winners of the 2027 Renters Insurance Companies Awards",
-      "url": "https://www.prnewswire.com/news-releases/us-news--world-report-announces-winners-of-the-2027-renters-insurance-companies-awards-302954522.html"
-    },
     "https://www.prnewswire.com/news-releases/us-property-development-launches-fund-for-final-50-million-in-equity-for-640-million-mandarin-oriental-development-in-grand-cayman-302956325.html": {
       "acquired": "2026-12-03T14:02:20.952903+00:00",
       "acquisition_seconds": 80.952903,
@@ -8525,6 +8413,22 @@
       "status": "SCARTARE",
       "title": "Vertafore Advances its Digital Underwriter Vision with Latest Velocity AI Agent to Accelerate MGA Speed to Market and Expand Team Capacity",
       "url": "https://www.prnewswire.com/news-releases/vertafore-advances-its-digital-underwriter-vision-with-latest-velocity-ai-agent-to-accelerate-mga-speed-to-market-and-expand-team-capacity-302957113.html"
+    },
+    "https://www.prnewswire.com/news-releases/vesper-energy-refinances-and-upsizes-corporate-credit-facility-to-235-million-302957098.html": {
+      "acquired": "2026-12-04T15:02:24.909696+00:00",
+      "acquisition_seconds": 144.909696,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Vesper Energy Refinances and Upsizes Corporate Credit Facility to $235 Million",
+      "url": "https://www.prnewswire.com/news-releases/vesper-energy-refinances-and-upsizes-corporate-credit-facility-to-235-million-302957098.html"
     },
     "https://www.prnewswire.com/news-releases/vessel-ai-fund-administration-is-now-available-to-all-us-and-canadian-vc-and-pe-firms-as-the-ai-native-gp-operator-becomes-the-new-standard-302956507.html": {
       "acquired": "2026-12-03T14:24:33.634417+00:00",
