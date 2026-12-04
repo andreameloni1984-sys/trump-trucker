@@ -1149,7 +1149,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T01:42:55.708900+00:00",
+  "updated_at": "2026-12-04T01:45:10.185212+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1158,6 +1158,29 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "e8da7b489f9eb97f1637db84": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+      "primary_url": "",
+      "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
+      "published": "Fri, 04 Dec 2026 01:39:15 +0000",
+      "domains": [
+        "ENERGY"
+      ],
+      "text": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again Today, President Donald J. Trump officially signed the Bipartisan American Affordability and Jobs Act of 2026 into law, delivering the most consequential permitting reform in generations. After decades of talk, President Trump ended the endless reviews, frivolous lawsuits, and bureaucratic paralysis that blocked critical projects, suppressed energy production, and drove up costs for American families. […] The post President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T01:45:10.059045+00:00",
+      "event_id": "e8da7b489f9eb97f1637db84",
+      "action_reaction": {
+        "event_id": "e8da7b489f9eb97f1637db84",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "a017c5b5b533bed48af7f862": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8280,29 +8303,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "aa16f6b317bbe85465f3892a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43316",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552481837716046",
-      "title": "It is my Great Honor to endorse America First Patriot and Highly Respected Jenny Costa Honeycutt, who is running to represent the fantastic people of South Carolina’s 1st Congressional District! A very successful Business Owner, Attorney, Civic Leader, and Loving Wife and Mother, Jenny has dedicated",
-      "published": "Tue, 03 Nov 2026 12:22:04 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot and Highly Respected Jenny Costa Honeycutt, who is running to represent the fantastic people of South Carolina’s 1st Congressional District! A very successful Business Owner, Attorney, Civic Leader, and Loving Wife and Mother, Jenny has dedicated It is my Great Honor to endorse America First Patriot and Highly Respected Jenny Costa Honeycutt, who is running to represent the fantastic people of South Carolina’s 1st Congressional District! A very successful Business Owner, Attorney, Civic Leader, and Loving Wife and Mother, Jenny has dedicated her life to serving her Community. As your next Congresswoman, Jenny will fight tirelessly to Grow our Economy, Cut Taxes and Regulations, Create GREAT Jobs, Keep our Border SECURE, Support our Incredible Military/Veterans, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., and Defend our always under siege Second Amendment. Jenny’s opponent, Nancy Lacore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Nancy Lacore is Reckless, Radical, and Dangerous! Jenny Costa Honeycutt has my Complete and Total Endorsement to be the next Representative from South Carolina’s 1st Congressional District. GET OUT AND VOTE F",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.135458+00:00",
-      "event_id": "aa16f6b317bbe85465f3892a",
-      "action_reaction": {
-        "event_id": "aa16f6b317bbe85465f3892a",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13502,7 +13502,8 @@
     "bbc6e657940fe0dc7a276e77": "2026-12-02T19:36:09.939981+00:00",
     "0ced9ba4ae4d7d29e1c3e239": "2026-12-03T16:27:10.627325+00:00",
     "f24ee2d9f4917e19b142ea44": "2026-12-03T23:09:15.383190+00:00",
-    "7e6460a11f2ec665dcc4a818": "2026-12-04T00:00:14.246836+00:00"
+    "7e6460a11f2ec665dcc4a818": "2026-12-04T00:00:14.246836+00:00",
+    "e8da7b489f9eb97f1637db84": "2026-12-04T01:45:10.059031+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -18764,15 +18765,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-04T01:42:55.696551+00:00",
+      "at": "2026-12-04T01:45:10.173713+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T01:42:55.696551+00:00",
+      "at": "2026-12-04T01:45:10.173713+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T01:42:55.696551+00:00",
+      "at": "2026-12-04T01:45:10.173713+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
+      "at": "2026-12-04T01:45:10.173713+00:00",
       "market": false
     }
   },
