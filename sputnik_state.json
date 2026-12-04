@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T11:24:10.332016+00:00",
+  "updated_at": "2026-12-04T11:27:08.393132+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1396,6 +1396,29 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "d8271a5c3053171650395c24": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43810",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117727781789223548",
+      "title": "A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage don",
+      "published": "Fri, 04 Dec 2026 11:23:09 +0000",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage don A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T11:27:08.353467+00:00",
+      "event_id": "d8271a5c3053171650395c24",
+      "action_reaction": {
+        "event_id": "d8271a5c3053171650395c24",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "e8da7b489f9eb97f1637db84": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8518,29 +8541,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "f7773cf9c0ffe29685eb7798": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43304",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552480855258770",
-      "title": "It is my Great Honor to endorse America First Patriot, Ralph Alvarado, M.D., who is running to represent the incredible people of Kentucky’s 6th Congressional District. A true friend to MAGA, Ralph was a featured Speaker at the 2016 Republican National Convention, and a Member of the National Hispan",
-      "published": "Tue, 03 Nov 2026 12:21:49 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Ralph Alvarado, M.D., who is running to represent the incredible people of Kentucky’s 6th Congressional District. A true friend to MAGA, Ralph was a featured Speaker at the 2016 Republican National Convention, and a Member of the National Hispan It is my Great Honor to endorse America First Patriot, Ralph Alvarado, M.D., who is running to represent the incredible people of Kentucky’s 6th Congressional District. A true friend to MAGA, Ralph was a featured Speaker at the 2016 Republican National Convention, and a Member of the National Hispanic Advisory Council for “TRUMP” – RALPH HAS BEEN WITH US FROM THE VERY BEGINNING! A very successful Family Physician, and former Kentucky State Senator, Ralph has dedicated his life to serving his Community. As your next Congressman, Ralph will fight tirelessly to Grow the Economy, Promote our Amazing Farmers and Ranchers, Unleash American Energy DOMINANCE, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Support our Brave Military/Veterans, and Protect our always under siege Second Amendment. Ralph’s opponent, Zach Dembo, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Zac",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.136060+00:00",
-      "event_id": "f7773cf9c0ffe29685eb7798",
-      "action_reaction": {
-        "event_id": "f7773cf9c0ffe29685eb7798",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13741,7 +13741,8 @@
     "0ced9ba4ae4d7d29e1c3e239": "2026-12-03T16:27:10.627325+00:00",
     "f24ee2d9f4917e19b142ea44": "2026-12-03T23:09:15.383190+00:00",
     "7e6460a11f2ec665dcc4a818": "2026-12-04T00:00:14.246836+00:00",
-    "e8da7b489f9eb97f1637db84": "2026-12-04T01:45:10.059031+00:00"
+    "e8da7b489f9eb97f1637db84": "2026-12-04T01:45:10.059031+00:00",
+    "d8271a5c3053171650395c24": "2026-12-04T11:27:08.353449+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20495,19 +20496,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-04T11:24:10.316030+00:00",
+      "at": "2026-12-04T11:27:08.376920+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T11:24:10.316030+00:00",
+      "at": "2026-12-04T11:27:08.376920+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T11:24:10.316030+00:00",
+      "at": "2026-12-04T11:27:08.376920+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T11:24:10.316030+00:00",
+      "at": "2026-12-04T11:27:08.376920+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43810": {
+      "at": "2026-12-04T11:27:08.376920+00:00",
       "market": false
     }
   },
