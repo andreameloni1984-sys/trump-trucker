@@ -80,22 +80,6 @@
       "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
       "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands"
     },
-    "https://truthsocial.com/@realDonaldTrump/117719157292066823": {
-      "acquired": "2026-12-02T23:47:23.325070+00:00",
-      "acquisition_seconds": 3454.32507,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-02T22:49:49+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 2, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117719157292066823"
-    },
     "https://truthsocial.com/@realDonaldTrump/117719512711697655": {
       "acquired": "2026-12-03T00:32:31.219212+00:00",
       "acquisition_seconds": 739.023292,
@@ -4223,6 +4207,22 @@
       "status": "SCARTARE",
       "title": "Chartwell Partners Expands Executive Search Capabilities with Five New Hires",
       "url": "https://www.prnewswire.com/news-releases/chartwell-partners-expands-executive-search-capabilities-with-five-new-hires-302957500.html"
+    },
+    "https://www.prnewswire.com/news-releases/cheniere-energy-and-roivant-sciences-set-to-join-sp-500-others-to-join-sp-midcap-400-and-sp-smallcap-600-302958354.html": {
+      "acquired": "2026-12-04T23:02:32.037572+00:00",
+      "acquisition_seconds": 212.037572,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T22:59:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cheniere Energy and Roivant Sciences Set to Join S&P 500; Others to Join S&P MidCap 400 and S&P SmallCap 600",
+      "url": "https://www.prnewswire.com/news-releases/cheniere-energy-and-roivant-sciences-set-to-join-sp-500-others-to-join-sp-midcap-400-and-sp-smallcap-600-302958354.html"
     },
     "https://www.prnewswire.com/news-releases/chip-index-holds-a-36-gain-for-2026-as-december-begins-302956989.html": {
       "acquired": "2026-12-03T14:47:29.179245+00:00",
