@@ -7,6 +7,9 @@ Ogni volta che un investitore seguito da Sputnik (Buffett, Ackman, Icahn, Burry,
 il radar "compra" virtualmente 100 € (10% di un capitale virtuale di 1.000 €), annuncia l'acquisto su
 Telegram come se fosse vero e controlla il risultato dopo 1 settimana, 1 mese e 3 mesi (vendita virtuale).
 
+Dal modulo sputnik_insiders arrivano anche gli acquisti dei manager di tutte le società USA
+(più dirigenti insieme, o il capo azienda per almeno 250.000 $).
+
 Inoltre, una volta al giorno dopo la chiusura di Wall Street, avvisa se un titolo posseduto da questi
 investitori ha un volume anomalo. Nessun ordine reale: è una simulazione per misurare se copiare conviene.
 """
@@ -31,7 +34,9 @@ FOOTER = "🧪 Simulazione del radar: nessun ordine vero. Dopo 3 mesi vediamo se
 
 SOURCE_LABEL = {"FORM4": "Form 4 · comunicato entro 2 giorni", "13D": "13D · quota oltre il 5%, intenzioni attive",
                 "13G": "13G · quota oltre il 5%, investimento passivo",
-                "13F": "13F · portafoglio trimestrale, fino a 45 giorni di ritardo"}
+                "13F": "13F · portafoglio trimestrale, fino a 45 giorni di ritardo",
+                "CLUSTER": "Form 4 · più dirigenti della stessa società comprano con soldi propri",
+                "CEO": "Form 4 · il capo dell'azienda compra con soldi propri"}
 
 PriceFn = Callable[[str], "float | None"]
 

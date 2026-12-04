@@ -1926,6 +1926,17 @@ def main() -> None:
         radar_msgs += sputnik_radar.on_schedules(state, analyst_alert_events, sputnik_analyst.label_for, ua,
                                                  fetch_public_document)
         radar_msgs += sputnik_radar.on_13f(state, transactions, alert_event_ids, sputnik_analyst.label_for)
+        try:   # acquisti dei manager di tutte le società USA (cluster e capi azienda)
+            import sputnik_insiders
+
+            def sec_fetch(url: str) -> bytes:
+                time.sleep(0.12)   # sotto il limite SEC di 10 richieste al secondo
+                return fetch_public_document(url, ua)
+            found = sputnik_insiders.poll(state, sec_fetch)
+            radar_msgs += sputnik_insiders.signals(state)
+            print(f"SPUTNIK MANAGER: {found} acquisti di dirigenti letti in questo giro.", flush=True)
+        except Exception as exc:  # noqa: BLE001
+            print(f"SPUTNIK MANAGER: non eseguito: {type(exc).__name__}: {exc}", flush=True)
         radar_msgs += sputnik_radar.check(state)
         radar_msgs += sputnik_radar.volume_alerts(state, label=sputnik_analyst.label_for)
         if radar_msgs:
