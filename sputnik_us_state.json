@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26": {
-      "acquired": "2026-12-02T22:02:26.044111+00:00",
-      "acquisition_seconds": 248.044111,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-02T21:58:18+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26"
-    },
     "https://blogs.nvidia.com/blog/grid-data-centers": {
       "acquired": "2026-12-04T00:02:21.624562+00:00",
       "acquisition_seconds": 1228.624562,
