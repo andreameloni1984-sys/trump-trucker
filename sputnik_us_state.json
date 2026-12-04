@@ -1677,22 +1677,6 @@
       "title": "S. 2357 (ES) - Young Fishermen’s Development Program Reauthorization Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s2357es"
     },
-    "https://www.govinfo.gov/app/details/BILLS-119s2807rs": {
-      "acquired": "2026-12-02T16:47:27.714991+00:00",
-      "acquisition_seconds": 806.714991,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-02T16:34:01+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "S. 2807 (RS) - Restoring the Sanctity of Public Entombments, Cemeteries, and Tributes Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s2807rs"
-    },
     "https://www.govinfo.gov/app/details/BILLS-119s3467rs": {
       "acquired": "2026-12-03T06:02:27.719999+00:00",
       "acquisition_seconds": 564.719999,
@@ -2316,22 +2300,6 @@
       "status": "SCARTARE",
       "title": "S. Res. 978 (IS) - Commemorating and supporting the goals of World AIDS Day.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119sres978is"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-119sres979pcs": {
-      "acquired": "2026-12-02T16:47:27.714991+00:00",
-      "acquisition_seconds": 806.714991,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-02T16:34:01+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "S. Res. 979 (PCS) - Authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119sres979pcs"
     },
     "https://www.govinfo.gov/app/details/BILLS-119sres980ats": {
       "acquired": "2026-12-04T04:47:19.894624+00:00",
@@ -6285,6 +6253,22 @@
       "title": "Las Vegas Regional Economic Partnership to Welcome Matt Adkins as Senior Vice President of Business Development",
       "url": "https://www.prnewswire.com/news-releases/las-vegas-regional-economic-partnership-to-welcome-matt-adkins-as-senior-vice-president-of-business-development-302956788.html"
     },
+    "https://www.prnewswire.com/news-releases/latinohispanic-homebuyers-gain-ground-but-more-work-needed-for-first-generation-first-time-buyers-california-realtors-report-finds-302958118.html": {
+      "acquired": "2026-12-04T16:47:26.478773+00:00",
+      "acquisition_seconds": 386.478773,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T16:41:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Latino/Hispanic Homebuyers Gain Ground, but More Work Needed for First-Generation, First-Time Buyers, CALIFORNIA REALTORS®' Report Finds",
+      "url": "https://www.prnewswire.com/news-releases/latinohispanic-homebuyers-gain-ground-but-more-work-needed-for-first-generation-first-time-buyers-california-realtors-report-finds-302958118.html"
+    },
     "https://www.prnewswire.com/news-releases/ledger-and-broadridge-to-deliver-investor-communications-directly-to-ledger-enterprise-and-ledger-wallet-facilitating-governance-and-disclosure-302953680.html": {
       "acquired": "2026-12-03T11:32:26.134811+00:00",
       "acquisition_seconds": 146.134811,
@@ -6316,22 +6300,6 @@
       "status": "SCARTARE",
       "title": "Lennar Corporation to Broadcast Its Fourth Quarter 2026 Earnings Call on December 17, 2026",
       "url": "https://www.prnewswire.com/news-releases/lennar-corporation-to-broadcast-its-fourth-quarter-2026-earnings-call-on-december-17-2026-302955844.html"
-    },
-    "https://www.prnewswire.com/news-releases/liberty-mutual-survey-only-22-of-financed-or-leased-drivers-carry-gap-insurance-302955715.html": {
-      "acquired": "2026-12-02T16:47:27.754903+00:00",
-      "acquisition_seconds": 687.754903,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-02T16:36:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Liberty Mutual survey: Only 22% of financed or leased drivers carry gap insurance",
-      "url": "https://www.prnewswire.com/news-releases/liberty-mutual-survey-only-22-of-financed-or-leased-drivers-carry-gap-insurance-302955715.html"
     },
     "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html": {
       "acquired": "2026-12-04T12:02:20.510102+00:00",
