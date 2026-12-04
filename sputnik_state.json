@@ -18814,6 +18814,17 @@
         "eur": 6.66,
         "estimated": false,
         "closed_at": "2026-12-03T14:30:56+00:00"
+      },
+      {
+        "name": "Ethereum",
+        "side": -1,
+        "qty": 0.11651781,
+        "entry": 1577.76,
+        "opened_at": "2026-12-03T18:53:52+00:00",
+        "exit": 1570.42,
+        "eur": 0.79,
+        "estimated": false,
+        "closed_at": "2026-12-03T19:51:46+00:00"
       }
     ]
   },
