@@ -1387,15 +1387,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T18:30:10.432456+00:00",
+  "updated_at": "2026-12-04T18:32:16.685593+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "dc798b75967a4f9a82b4bb39",
+    "TRUTH_ARCHIVE": "0c7bfabaa44e546ab59057d3",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "0c7bfabaa44e546ab59057d3": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AI_TECH",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 4, 2026, 1:28 PM Original Post A BIG WIN on The Kennedy Center regarding the much needed closure of the structure — which will allow a Complete and Total Renovation of the Building. Judge Cooper did the right thing, and construction will begin as soon as the Trump Administration, and everyone who worked so hard on this Development, are given recognition for the incredible work they have done in planning, financing, fundraising, future fundraising, and the actual, soon to begin, construction of the Building. This will be, at its completion, among the Finest Performing Arts Facilities, anywhere in the World. It is a very exciting Project, and the Trump Administration looks forward to bringing it to fruition! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 4, 2026, 1:26 PM Original Post Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Ev",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T18:32:15.911509+00:00",
+      "event_id": "0c7bfabaa44e546ab59057d3",
+      "action_reaction": {
+        "event_id": "0c7bfabaa44e546ab59057d3",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "6cf1943895896323953bf1d3": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8520,29 +8543,6 @@
       "action_reaction": {
         "event_id": "e15a3e86333ac3ab71293162",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "eea5e6b3a5c55d0a2e997090": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43302",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552455908881106",
-      "title": "State Senator Tyler Johnson is an America First Patriot who is doing a fantastic job representing Indiana’s 14th State Senate District! A Proven Leader, Tyler serves his Community as a Highly Respected Emergency Room Physician, in addition to being a highly effective State Senator. In the State Sena",
-      "published": "Tue, 03 Nov 2026 12:15:28 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "State Senator Tyler Johnson is an America First Patriot who is doing a fantastic job representing Indiana’s 14th State Senate District! A Proven Leader, Tyler serves his Community as a Highly Respected Emergency Room Physician, in addition to being a highly effective State Senator. In the State Sena State Senator Tyler Johnson is an America First Patriot who is doing a fantastic job representing Indiana’s 14th State Senate District! A Proven Leader, Tyler serves his Community as a Highly Respected Emergency Room Physician, in addition to being a highly effective State Senator. In the State Senate, he is working tirelessly to Protect “Hoosier” Values, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, Promote School Choice, and Defend our always under siege Second Amendment. Tyler’s opponent, Blaine Sefton, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Blaine Sefton is Reckless, Radical, and Dangerous! Dr. Tyler Johnson has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR TYLER — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthev",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.138752+00:00",
-      "event_id": "eea5e6b3a5c55d0a2e997090",
-      "action_reaction": {
-        "event_id": "eea5e6b3a5c55d0a2e997090",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20508,27 +20508,27 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T18:30:10.415858+00:00",
+      "at": "2026-12-04T18:32:16.670644+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T18:30:10.415858+00:00",
+      "at": "2026-12-04T18:32:16.670644+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T18:30:10.415858+00:00",
+      "at": "2026-12-04T18:32:16.670644+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T18:30:10.415858+00:00",
+      "at": "2026-12-04T18:32:16.670644+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T18:30:10.415858+00:00",
+      "at": "2026-12-04T18:32:16.670644+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T18:30:10.415858+00:00",
+      "at": "2026-12-04T18:32:16.670644+00:00",
       "market": false
     }
   },
