@@ -45,6 +45,9 @@ jobs:
       SPUTNIK_BUFFETT_EUR: ${{ vars.SPUTNIK_BUFFETT_EUR }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Il main di adesso, non il commit di quando il giro è stato creato (vedi trump_tracker.yml).
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
