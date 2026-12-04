@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T19:30:12.634389+00:00",
+  "updated_at": "2026-12-04T19:32:19.598961+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20509,31 +20509,31 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T19:30:12.620884+00:00",
+      "at": "2026-12-04T19:32:19.586550+00:00",
       "market": false
     }
   },
@@ -21875,7 +21875,11 @@
       "0002111538-26-000007",
       "0001437749-26-038900",
       "0001104659-26-134740",
-      "0001464631-26-000012"
+      "0001464631-26-000012",
+      "0000896622-26-000198",
+      "0002152042-26-000002",
+      "0001899399-26-000008",
+      "0001214659-26-015090"
     ],
     "queue": [],
     "buys": {
@@ -21990,6 +21994,19 @@
           "price": 20.5,
           "value": 2050.0,
           "acc": "0001464631-26-000012"
+        }
+      ],
+      "OBK": [
+        {
+          "ticker": "OBK",
+          "issuer": "Origin Bancorp, Inc.",
+          "owner": "McGee Derek",
+          "title": "Chief Operating Officer",
+          "date": "2026-12-03",
+          "shares": 55.0,
+          "price": 49.42,
+          "value": 2718.1,
+          "acc": "0001899399-26-000008"
         }
       ]
     },
