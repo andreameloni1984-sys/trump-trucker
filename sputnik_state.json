@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T18:24:08.681224+00:00",
+  "updated_at": "2026-12-04T18:27:16.389488+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1396,6 +1396,30 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "6cf1943895896323953bf1d3": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43818",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117729446464084522",
+      "title": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the United States of America",
+      "published": "Fri, 04 Dec 2026 18:26:30 +0000",
+      "domains": [
+        "AI_TECH",
+        "RATES_MACRO"
+      ],
+      "text": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the United States of America Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the United States of America — Thank you President Trump! American Chipmaking ability has been reduced from almost 100%, many years ago, to almost ZERO, now, but will shortly be a very substantial part of the Market. It is an Honor to be with Chairman and CEO of Taiwan Semiconductor Manufacturing Company, the Great Dr. C.C. Wei, and all of his Executives that so brilliantly help make the Company run. At the conclusion of this meeting, I will be heading to the beautiful Reagan Library where, if people remember, we had one of our original Republican Primary Debates. It obviously worked out very well — I look forward to being there again! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T18:27:15.836519+00:00",
+      "event_id": "6cf1943895896323953bf1d3",
+      "action_reaction": {
+        "event_id": "6cf1943895896323953bf1d3",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "dc798b75967a4f9a82b4bb39": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8523,29 +8547,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "f6bfe488589497298b982d38": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43301",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552456398664456",
-      "title": "It is my Great Honor to endorse Dr. Brian Schmutzler, a MAGA Warrior and REAL Republican running to represent the wonderful people of Indiana’s 11th State Senate District! A Proven Leader, Brian serves his Community as a Highly Respected Anesthesiologist and Medical Director. His opponent, Gabrianna",
-      "published": "Tue, 03 Nov 2026 12:15:35 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Dr. Brian Schmutzler, a MAGA Warrior and REAL Republican running to represent the wonderful people of Indiana’s 11th State Senate District! A Proven Leader, Brian serves his Community as a Highly Respected Anesthesiologist and Medical Director. His opponent, Gabrianna It is my Great Honor to endorse Dr. Brian Schmutzler, a MAGA Warrior and REAL Republican running to represent the wonderful people of Indiana’s 11th State Senate District! A Proven Leader, Brian serves his Community as a Highly Respected Anesthesiologist and Medical Director. His opponent, Gabrianna Gratzol, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Gabrianna Gratzol is Reckless, Radical, and Dangerous! On the other hand, as your next State Senator, Brian will fight tirelessly to Protect “Hoosier” Values, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, Promote School Choice, and Defend our always under siege Second Amendment. Dr. Brian Schmutzler has my Complete and Total Endorsement to be the next State Senator from Indiana’s 11th Senate District. GET OUT AND VOTE FOR",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.138236+00:00",
-      "event_id": "f6bfe488589497298b982d38",
-      "action_reaction": {
-        "event_id": "f6bfe488589497298b982d38",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13748,7 +13749,8 @@
     "7e6460a11f2ec665dcc4a818": "2026-12-04T00:00:14.246836+00:00",
     "e8da7b489f9eb97f1637db84": "2026-12-04T01:45:10.059031+00:00",
     "d8271a5c3053171650395c24": "2026-12-04T11:27:08.353449+00:00",
-    "4d955abf6244a16b7a1044aa": "2026-12-04T11:36:11.080016+00:00"
+    "4d955abf6244a16b7a1044aa": "2026-12-04T11:36:11.080016+00:00",
+    "6cf1943895896323953bf1d3": "2026-12-04T18:27:15.836502+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20406,7 +20408,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 21,
+    "Trump": 22,
     "chiamate al mercato": 0,
     "quote/comunicati": 4,
     "operazioni miliardari": 4
@@ -20506,23 +20508,27 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T18:24:08.667496+00:00",
+      "at": "2026-12-04T18:27:15.853078+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T18:24:08.667496+00:00",
+      "at": "2026-12-04T18:27:15.853078+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T18:24:08.667496+00:00",
+      "at": "2026-12-04T18:27:15.853078+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T18:24:08.667496+00:00",
+      "at": "2026-12-04T18:27:15.853078+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T18:24:08.667496+00:00",
+      "at": "2026-12-04T18:27:15.853078+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43818": {
+      "at": "2026-12-04T18:27:15.853078+00:00",
       "market": false
     }
   },
