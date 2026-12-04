@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T20:00:12.474778+00:00",
+  "updated_at": "2026-12-04T20:02:16.174944+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20510,35 +20510,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-04T20:00:12.459423+00:00",
+      "at": "2026-12-04T20:02:16.162136+00:00",
       "market": false
     }
   },
@@ -21893,9 +21893,18 @@
       "0001968243-26-000060",
       "0001760581-26-000089",
       "0001215315-26-000052",
-      "0000936340-26-000182"
+      "0000936340-26-000182",
+      "0001130144-26-000100",
+      "0000029534-26-000082",
+      "0001193125-26-488229",
+      "0001493152-26-055383"
     ],
-    "queue": [],
+    "queue": [
+      [
+        "1130144",
+        "0001130144-26-000100"
+      ]
+    ],
     "buys": {
       "NTHI": [
         {
