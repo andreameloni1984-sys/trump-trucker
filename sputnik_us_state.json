@@ -128,23 +128,6 @@
       "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
       "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands"
     },
-    "https://truthsocial.com/@realDonaldTrump/117714915643228448": {
-      "acquired": "2026-12-02T05:02:23.391285+00:00",
-      "acquisition_seconds": 676.82339,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "tariffs",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-02T04:51:07.309000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Because of Tariffs, more money is flowing into the U.S.A. than at any time in history. Factories, Industrial Plants, and Businesses are opening up at record numbers and speed because these foreign companies and countries don’t want to pay the Tariffs that I imposed on them. They are instead spending",
-      "url": "https://truthsocial.com/@realDonaldTrump/117714915643228448"
-    },
     "https://truthsocial.com/@realDonaldTrump/117717429641526072": {
       "acquired": "2026-12-02T15:32:23.092477+00:00",
       "acquisition_seconds": 115.986408,
@@ -1196,6 +1179,22 @@
       "status": "SCARTARE",
       "title": "H.R. 11202 (IH) - End Flock Abuse Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11202ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11203ih": {
+      "acquired": "2026-12-04T05:02:23.401672+00:00",
+      "acquisition_seconds": 563.401672,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-04T04:53:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11203 (IH) - Baby Essentials Cost Relief Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11203ih"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11212ih": {
       "acquired": "2026-12-04T04:47:19.894624+00:00",
