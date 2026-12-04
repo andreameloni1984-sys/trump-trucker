@@ -1387,7 +1387,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T19:39:09.247903+00:00",
+  "updated_at": "2026-12-04T19:42:08.716171+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1396,6 +1396,29 @@
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "9408de2b5a232ec044b49e09": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43821",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117729725990745132",
+      "title": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
+      "published": "Fri, 04 Dec 2026 19:37:35 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP 265 Billion Dollars worth of Construction! President DONALD J. TRUMP View image",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T19:42:08.673391+00:00",
+      "event_id": "9408de2b5a232ec044b49e09",
+      "action_reaction": {
+        "event_id": "9408de2b5a232ec044b49e09",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "fbb79b8b31ae932642c438cd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8524,29 +8547,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "515d3c25ddd7d0996669ca50": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43299",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552447440587839",
-      "title": "State Senator Chris Garten is a true MAGA Warrior and America First Patriot for the Great People of Indiana’s 45th State Senate District! A Brave U.S. Marine Corps Veteran, Chris is a Proven Leader who is doing a fantastic job advancing our AMERICA FIRST Agenda. He is working tirelessly to Protect “",
-      "published": "Tue, 03 Nov 2026 12:13:19 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "State Senator Chris Garten is a true MAGA Warrior and America First Patriot for the Great People of Indiana’s 45th State Senate District! A Brave U.S. Marine Corps Veteran, Chris is a Proven Leader who is doing a fantastic job advancing our AMERICA FIRST Agenda. He is working tirelessly to Protect “ State Senator Chris Garten is a true MAGA Warrior and America First Patriot for the Great People of Indiana’s 45th State Senate District! A Brave U.S. Marine Corps Veteran, Chris is a Proven Leader who is doing a fantastic job advancing our AMERICA FIRST Agenda. He is working tirelessly to Protect “Hoosier” Values, Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Stop Migrant Crime, Strengthen our Brave Military/Veterans, Ensure LAW AND ORDER, Safeguard our Elections, and Defend our always under siege Second Amendment. Chris’s opponent, Nick Marshall, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Nick Marshall is Reckless, Radical, and Dangerous! Chris Garten has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR CHRIS — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/indiana/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.140351+00:00",
-      "event_id": "515d3c25ddd7d0996669ca50",
-      "action_reaction": {
-        "event_id": "515d3c25ddd7d0996669ca50",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13751,7 +13751,8 @@
     "d8271a5c3053171650395c24": "2026-12-04T11:27:08.353449+00:00",
     "4d955abf6244a16b7a1044aa": "2026-12-04T11:36:11.080016+00:00",
     "6cf1943895896323953bf1d3": "2026-12-04T18:27:15.836502+00:00",
-    "71b97f82e391a46e8a119223": "2026-12-04T18:45:10.040074+00:00"
+    "71b97f82e391a46e8a119223": "2026-12-04T18:45:10.040074+00:00",
+    "9408de2b5a232ec044b49e09": "2026-12-04T19:42:08.673372+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20509,31 +20510,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T19:39:09.237676+00:00",
+      "at": "2026-12-04T19:42:08.698217+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43821": {
+      "at": "2026-12-04T19:42:08.698217+00:00",
       "market": false
     }
   },
