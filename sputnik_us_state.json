@@ -80,22 +80,6 @@
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
     },
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
-      "acquired": "2026-12-02T01:28:48.948794+00:00",
-      "acquisition_seconds": 588.948794,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "industrial-tech",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-02T01:19:00+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
-    },
     "https://investor.lilly.com/news-releases/news-release-details/lilly-showcases-growing-hematology-portfolio-new-results": {
       "acquired": "2026-12-02T13:17:29.862430+00:00",
       "acquisition_seconds": 5549.86243,
@@ -395,6 +379,23 @@
       "status": "SCARTARE",
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725309521373392",
       "url": "https://truthsocial.com/@realDonaldTrump/117725310501811885"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117725440250663149": {
+      "acquired": "2026-12-04T01:28:31.757375+00:00",
+      "acquisition_seconds": 52.59416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-04T01:27:40.074000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725439579463025",
+      "url": "https://truthsocial.com/@realDonaldTrump/117725440250663149"
     },
     "https://www.globenewswire.com/news-release/2026/12/02/3413783/0/en/chaince-digital-holdings-inc-added-to-the-msci-us-small-cap-1750-index-and-msci-us-investable-market-2500-index.html": {
       "acquired": "2026-12-02T13:17:30.633618+00:00",
