@@ -1149,15 +1149,48 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T01:00:18.421987+00:00",
+  "updated_at": "2026-12-04T01:02:05.047879+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "69f4171f190e1a502746c9fd",
+    "TRUTH_ARCHIVE": "f568fae2f846b87769e7967f",
     "OGE": "89a794450deb472bf51f1561"
   },
   "intelligence_history": {
+    "f568fae2f846b87769e7967f": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "AI_TECH",
+        "SPACE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 3, 2026, 7:54 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:54 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:54 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:07 PM Original Post Wow! Donald J. Trump @realDonaldTrump · December 3, 2026, 7:06 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:06 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 7:06 PM Original Post Donald J. Trump @realDonaldTrump · December 3, 2026, 6:58 PM Original Post The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magni",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-04T01:02:03.950519+00:00",
+      "event_id": "f568fae2f846b87769e7967f",
+      "action_reaction": {
+        "event_id": "f568fae2f846b87769e7967f",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "69f4171f190e1a502746c9fd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8258,29 +8291,6 @@
       "action_reaction": {
         "event_id": "691a3c76fb3e520453f6d6e2",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "df251ec515dbebd756bbf28c": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43314",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552482762738484",
-      "title": "Former Governor Paul LePage will be a tremendous Congressman for the amazing people of Maine’s 2nd Congressional District!A proven America First Fighter, Paul has been with us from the very beginning, helping us, MAKE AMERICA GREAT AGAIN! In Congress, he will work hard to Grow our Economy, Strongly",
-      "published": "Tue, 03 Nov 2026 12:22:18 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Former Governor Paul LePage will be a tremendous Congressman for the amazing people of Maine’s 2nd Congressional District!A proven America First Fighter, Paul has been with us from the very beginning, helping us, MAKE AMERICA GREAT AGAIN! In Congress, he will work hard to Grow our Economy, Strongly Former Governor Paul LePage will be a tremendous Congressman for the amazing people of Maine’s 2nd Congressional District! A proven America First Fighter, Paul has been with us from the very beginning, helping us, MAKE AMERICA GREAT AGAIN! In Congress, he will work hard to Grow our Economy, Strongly Advocate for Maine’s Great Lobstermen, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Safeguard our Elections, Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, and Defend our always under siege Second Amendment. Paul’s opponent, Matt Dunlap, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Matt Dunlap is Reckless, Radical, and Dangerous! Paul LePage has my Complete and Total Endorsement to be the next Representative from Maine’s 2nd Congressional District. GET OUT AND VOTE FOR PAUL — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampth",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T16:52:37.134269+00:00",
-      "event_id": "df251ec515dbebd756bbf28c",
-      "action_reaction": {
-        "event_id": "df251ec515dbebd756bbf28c",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -18746,15 +18756,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43799": {
-      "at": "2026-12-04T01:00:18.412758+00:00",
+      "at": "2026-12-04T01:02:05.036478+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43801": {
-      "at": "2026-12-04T01:00:18.412758+00:00",
+      "at": "2026-12-04T01:02:05.036478+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43802": {
-      "at": "2026-12-04T01:00:18.412758+00:00",
+      "at": "2026-12-04T01:02:05.036478+00:00",
       "market": false
     }
   },
