@@ -112,23 +112,6 @@
       "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
       "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands"
     },
-    "https://truthsocial.com/@realDonaldTrump/117718388201619979": {
-      "acquired": "2026-12-02T19:47:28.260921+00:00",
-      "acquisition_seconds": 794.693505,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-02T19:34:14.346000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "China is spending over 4 Trillion Dollars, including Subsidies, on their Military — A record amount! It is imperative that the U.S. House and Senate approve the 1.5 Trillion Dollars that has been requested by our Military for over a year. This will keep us safe and sound! Without it, we will be plac",
-      "url": "https://truthsocial.com/@realDonaldTrump/117718388201619979"
-    },
     "https://truthsocial.com/@realDonaldTrump/117719157292066823": {
       "acquired": "2026-12-02T23:47:23.325070+00:00",
       "acquisition_seconds": 3454.32507,
@@ -559,6 +542,23 @@
       "status": "SCARTARE",
       "title": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DON",
       "url": "https://truthsocial.com/@realDonaldTrump/117729504743355303"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117729725990745132": {
+      "acquired": "2026-12-04T19:47:46.184516+00:00",
+      "acquisition_seconds": 611.502595,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-04T19:37:35.278000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
+      "url": "https://truthsocial.com/@realDonaldTrump/117729725990745132"
     },
     "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer": {
       "acquired": "2026-12-04T03:20:26.242412+00:00",
@@ -2527,6 +2527,22 @@
       "status": "SCARTARE",
       "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ149"
+    },
+    "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8": {
+      "acquired": "2026-12-04T19:47:46.192435+00:00",
+      "acquisition_seconds": 766.192435,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-04T19:35:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8"
     },
     "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e": {
       "acquired": "2026-12-04T14:32:24.180391+00:00",
@@ -8143,6 +8159,22 @@
       "status": "SCARTARE",
       "title": "Velosio and Ramp Help Microsoft Dynamics 365 Customers Simplify Spend Management",
       "url": "https://www.prnewswire.com/news-releases/velosio-and-ramp-help-microsoft-dynamics-365-customers-simplify-spend-management-302952963.html"
+    },
+    "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html": {
+      "acquired": "2026-12-04T19:47:46.169724+00:00",
+      "acquisition_seconds": 1006.169724,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-04T19:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
+      "url": "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html"
     },
     "https://www.prnewswire.com/news-releases/vertafore-advances-its-digital-underwriter-vision-with-latest-velocity-ai-agent-to-accelerate-mga-speed-to-market-and-expand-team-capacity-302957113.html": {
       "acquired": "2026-12-03T16:47:25.660033+00:00",
