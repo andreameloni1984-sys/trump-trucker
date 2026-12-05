@@ -2718,22 +2718,6 @@
       "title": "How I’m saving $1,300 on my health insurance next year",
       "url": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8"
     },
-    "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469": {
-      "acquired": "2026-12-03T19:02:29.236507+00:00",
-      "acquisition_seconds": 509.236507,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-03T18:54:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "How to invest your retirement account like Warren Buffett",
-      "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469"
-    },
     "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd": {
       "acquired": "2026-12-03T20:47:28.604562+00:00",
       "acquisition_seconds": 688.604562,
@@ -2893,6 +2877,22 @@
       "status": "SCARTARE",
       "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
       "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58"
+    },
+    "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053": {
+      "acquired": "2026-12-05T19:02:24.890280+00:00",
+      "acquisition_seconds": 144.89028,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-05T19:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053"
     },
     "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a": {
       "acquired": "2026-12-04T12:32:24.653121+00:00",
@@ -4269,22 +4269,6 @@
       "status": "SCARTARE",
       "title": "In Money's November 2026 rankings, Accredited Debt Relief Earns Best Customer Reviews",
       "url": "https://www.prnewswire.com/news-releases/in-moneys-november-2026-rankings-accredited-debt-relief-earns-best-customer-reviews-302958026.html"
-    },
-    "https://www.prnewswire.com/news-releases/insurance-agent-ben-jarvis-explains-roof-hail-damage-insurance-claims-302957244.html": {
-      "acquired": "2026-12-03T19:02:29.222954+00:00",
-      "acquisition_seconds": 449.222954,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T18:55:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Insurance Agent Ben Jarvis Explains Roof Hail Damage Insurance Claims",
-      "url": "https://www.prnewswire.com/news-releases/insurance-agent-ben-jarvis-explains-roof-hail-damage-insurance-claims-302957244.html"
     },
     "https://www.prnewswire.com/news-releases/invest-seoul-and-snowflake-wrap-up-eight-month-global-growth-program-for-six-core20-bio-and-digital-healthcare-startups-302956853.html": {
       "acquired": "2026-12-03T23:02:23.072663+00:00",
