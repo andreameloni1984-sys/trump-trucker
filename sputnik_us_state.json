@@ -462,6 +462,23 @@
       "title": "Video post from December 5, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117734631197358331"
     },
+    "https://truthsocial.com/@realDonaldTrump/117735686269185590": {
+      "acquired": "2026-12-05T21:02:23.323348+00:00",
+      "acquisition_seconds": 542.632841,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-05T20:53:21.909000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas. This was an Act of Justice for the 13 beautiful souls who Hasan murdered, including a pregnant woman and her baby, and the 30 others s",
+      "url": "https://truthsocial.com/@realDonaldTrump/117735686269185590"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
       "acquired": "2026-12-04T21:32:28.462940+00:00",
       "acquisition_seconds": 148.46294,
@@ -4398,22 +4415,6 @@
       "title": "Markel Group announces date and location for 2027 Reunion",
       "url": "https://www.prnewswire.com/news-releases/markel-group-announces-date-and-location-for-2027-reunion-302957267.html"
     },
-    "https://www.prnewswire.com/news-releases/mcrae-industries-inc-dividend-declared-302957125.html": {
-      "acquired": "2026-12-03T21:02:34.336388+00:00",
-      "acquisition_seconds": 154.336388,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T21:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "McRae Industries, Inc. Dividend Declared",
-      "url": "https://www.prnewswire.com/news-releases/mcrae-industries-inc-dividend-declared-302957125.html"
-    },
     "https://www.prnewswire.com/news-releases/mercy-ranked-no-1-in-quality-among-us-largest-acos-302958070.html": {
       "acquired": "2026-12-04T15:47:25.228328+00:00",
       "acquisition_seconds": 625.228328,
@@ -4525,22 +4526,6 @@
       "status": "SCARTARE",
       "title": "NOVA 35 Tops Out, Marking a New Milestone in Flushing's Residential Evolution",
       "url": "https://www.prnewswire.com/news-releases/nova-35-tops-out-marking-a-new-milestone-in-flushings-residential-evolution-302957501.html"
-    },
-    "https://www.prnewswire.com/news-releases/oci-announces-net-exchange-ratio-and-convenes-egm-302957329.html": {
-      "acquired": "2026-12-03T21:02:34.336388+00:00",
-      "acquisition_seconds": 874.336388,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T20:48:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "OCI Announces Net Exchange Ratio and Convenes EGM",
-      "url": "https://www.prnewswire.com/news-releases/oci-announces-net-exchange-ratio-and-convenes-egm-302957329.html"
     },
     "https://www.prnewswire.com/news-releases/ohmyswift-limited-completes-name-change-and-redomiciliation-to-the-british-virgin-islands-and-announces-upcoming-nasdaq-ticker-symbol-change-to-omsw-302956500.html": {
       "acquired": "2026-12-04T13:32:23.690282+00:00",
