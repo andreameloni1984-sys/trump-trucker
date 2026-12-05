@@ -1359,15 +1359,77 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T04:15:09.107203+00:00",
+  "updated_at": "2026-12-05T04:17:15.905603+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "8d19819d9797a8f201f6ed84",
+    "TRUTH_ARCHIVE": "9cb6f9fe7f8828cb3a61f293",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "620dc4012babd21126ef493d": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43825",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117731767306603958",
+      "title": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us dri",
+      "published": "Sat, 05 Dec 2026 04:16:43 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us dri I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations. He also served with Distinction and Honor as a Green Beret. Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity. He will be starting on January 1, 2027, as Press Secretary. His replacement at the United Nations wi",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-05T04:17:15.856743+00:00",
+      "event_id": "620dc4012babd21126ef493d",
+      "action_reaction": {
+        "event_id": "620dc4012babd21126ef493d",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
+    "9cb6f9fe7f8828cb3a61f293": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AI_TECH",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 4, 2026, 11:16 PM Original Post I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-05T04:17:14.883802+00:00",
+      "event_id": "9cb6f9fe7f8828cb3a61f293",
+      "action_reaction": {
+        "event_id": "9cb6f9fe7f8828cb3a61f293",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "8d19819d9797a8f201f6ed84": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8481,52 +8543,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "0cf302d775c084b24bdfc52c": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43372",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552708949166415",
-      "title": "It is my Great Honor to endorse MAGA Warrior Mike Mazzei, who is running for Governor in Oklahoma, where I was the ONLY President to win ALL 77 Counties in three straight Elections (Ronald Reagan was second!). Additionally, I won more votes than any Candidate in the State’s History! I LOVE Oklahoma!",
-      "published": "Tue, 03 Nov 2026 13:19:49 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse MAGA Warrior Mike Mazzei, who is running for Governor in Oklahoma, where I was the ONLY President to win ALL 77 Counties in three straight Elections (Ronald Reagan was second!). Additionally, I won more votes than any Candidate in the State’s History! I LOVE Oklahoma! It is my Great Honor to endorse MAGA Warrior Mike Mazzei, who is running for Governor in Oklahoma, where I was the ONLY President to win ALL 77 Counties in three straight Elections (Ronald Reagan was second!). Additionally, I won more votes than any Candidate in the State’s History! I LOVE Oklahoma! Mike’s opponent, Cindy Munson, is a Radical Left Democrat who wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Cindy Munson is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Mike will fight tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, Safeguard our Elections, and Protect our always under siege Second Amendment. Mike Mazzei has my Complete and Total Endorsement to be the next Governor of the Great State of Oklahoma. GET OUT AND VOTE FOR MIKE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/oklahoma/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T19:13:21.414401+00:00",
-      "event_id": "0cf302d775c084b24bdfc52c",
-      "action_reaction": {
-        "event_id": "0cf302d775c084b24bdfc52c",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "54de9bb5221df0d7c7ae9306": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43371",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552709457855737",
-      "title": "Greg Abbott is the strong and highly respected Governor of Texas, a State I love and WON BIG three times, including with 6.4 Million Votes in 2024 (The most Votes in History, BY FAR)! As Governor, Greg is also fighting tirelessly to Champion Texas Values, Grow the Economy, Cut Taxes and Regulations,",
-      "published": "Tue, 03 Nov 2026 13:19:57 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Greg Abbott is the strong and highly respected Governor of Texas, a State I love and WON BIG three times, including with 6.4 Million Votes in 2024 (The most Votes in History, BY FAR)! As Governor, Greg is also fighting tirelessly to Champion Texas Values, Grow the Economy, Cut Taxes and Regulations, Greg Abbott is the strong and highly respected Governor of Texas, a State I love and WON BIG three times, including with 6.4 Million Votes in 2024 (The most Votes in History, BY FAR)! As Governor, Greg is also fighting tirelessly to Champion Texas Values, Grow the Economy, Cut Taxes and Regulations, Support our Amazing Farmers and Ranchers, Advance MADE IN THE U.S.A., Unleash American Energy Dominance, Promote School Choice, Keep our now very Secure Border, SECURE, Stop Migrant Crime, Murderers, and other Criminals from illegally entering our Country, Ensure LAW AND ORDER, Protect our Brave Military, Veterans, and Law Enforcement, and Defend our always under siege Second Amendment. Greg’s opponent, Gina Hinojosa, is a Radical Left Democrat who wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Gina Hinojosa is Reckless, Radical, and Dangerous! Greg Abbott has my Complete and Total Endorsement for Re-Election. He is an exceptional Governor and man. GET OUT AND VOTE FOR GREG — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/texas/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T19:13:21.413980+00:00",
-      "event_id": "54de9bb5221df0d7c7ae9306",
-      "action_reaction": {
-        "event_id": "54de9bb5221df0d7c7ae9306",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13732,7 +13748,8 @@
     "4d955abf6244a16b7a1044aa": "2026-12-04T11:36:11.080016+00:00",
     "6cf1943895896323953bf1d3": "2026-12-04T18:27:15.836502+00:00",
     "71b97f82e391a46e8a119223": "2026-12-04T18:45:10.040074+00:00",
-    "9408de2b5a232ec044b49e09": "2026-12-04T19:42:08.673372+00:00"
+    "9408de2b5a232ec044b49e09": "2026-12-04T19:42:08.673372+00:00",
+    "620dc4012babd21126ef493d": "2026-12-05T04:17:15.856726+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20502,23 +20519,27 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-05T04:15:09.090780+00:00",
+      "at": "2026-12-05T04:17:15.896041+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-05T04:15:09.090780+00:00",
+      "at": "2026-12-05T04:17:15.896041+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-05T04:15:09.090780+00:00",
+      "at": "2026-12-05T04:17:15.896041+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-05T04:15:09.090780+00:00",
+      "at": "2026-12-05T04:17:15.896041+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-05T04:15:09.090780+00:00",
+      "at": "2026-12-05T04:17:15.896041+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43825": {
+      "at": "2026-12-05T04:17:15.896041+00:00",
       "market": false
     }
   },
