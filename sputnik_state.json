@@ -1359,15 +1359,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T21:00:09.533621+00:00",
+  "updated_at": "2026-12-05T21:02:14.909812+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "c7488300fbc8c9983c68234c",
+    "TRUTH_ARCHIVE": "8d495b04706d2fabdee4cf1f",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "8d495b04706d2fabdee4cf1f": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 5, 2026, 3:54 PM Original Post Image Previously posted December 4, 2026 Donald J. Trump @realDonaldTrump · December 5, 2026, 3:53 PM Original Post Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas. This was an Act of Justice for the 13 beautiful souls who Hasan murdered, including a pregnant woman and her baby, and the 30 others so terribly injured, on that horrible day. So much grief and pain, so many families ripped apart by this terrorist’s monstrous actions. Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans. God Bless the victims, and their loved ones, and God Bless the United States of America. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 5, 2026, 11:25 AM Original Post Donald J. Trump @rea",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-05T21:02:14.648618+00:00",
+      "event_id": "8d495b04706d2fabdee4cf1f",
+      "action_reaction": {
+        "event_id": "8d495b04706d2fabdee4cf1f",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "c7488300fbc8c9983c68234c": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8523,29 +8553,6 @@
       "event_id": "eec2628cf0554ca5b2e04fbb",
       "action_reaction": {
         "event_id": "eec2628cf0554ca5b2e04fbb",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "9be6c4a0112c851e3927b101": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43374",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552707844937730",
-      "title": "It is my Great Honor to endorse our Great Senator from Tennessee, Marsha Blackburn, who is running to be the next Governor of the Great State of Tennessee, a State which I won all three times, in Historic Numbers! I know Marsha well, and Tennessee, under her leadership, will go on to set Records in",
-      "published": "Tue, 03 Nov 2026 13:19:32 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse our Great Senator from Tennessee, Marsha Blackburn, who is running to be the next Governor of the Great State of Tennessee, a State which I won all three times, in Historic Numbers! I know Marsha well, and Tennessee, under her leadership, will go on to set Records in It is my Great Honor to endorse our Great Senator from Tennessee, Marsha Blackburn, who is running to be the next Governor of the Great State of Tennessee, a State which I won all three times, in Historic Numbers! I know Marsha well, and Tennessee, under her leadership, will go on to set Records in every category. Her opponent, Jerri Green, is a Radical Left Democrat who wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Jerri Green is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Marsha will fight tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, Safeguard our Elections, and Protect our always under siege Second Amendment. Marsha Blackburn has my Complete and Total Endorsement to be the next Governor of the Great State of Tennessee. GET OUT AND VOTE FOR MARSHA — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/tennessee/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T19:13:21.415215+00:00",
-      "event_id": "9be6c4a0112c851e3927b101",
-      "action_reaction": {
-        "event_id": "9be6c4a0112c851e3927b101",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20547,7 +20554,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43825": {
-      "at": "2026-12-05T21:00:09.524874+00:00",
+      "at": "2026-12-05T21:02:14.900030+00:00",
       "market": false
     }
   },
