@@ -1359,15 +1359,46 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T16:30:18.182991+00:00",
+  "updated_at": "2026-12-05T16:32:13.382034+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "9cb6f9fe7f8828cb3a61f293",
+    "TRUTH_ARCHIVE": "c7488300fbc8c9983c68234c",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "c7488300fbc8c9983c68234c": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AI_TECH",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 5, 2026, 11:25 AM Original Post Donald J. Trump @realDonaldTrump · December 4, 2026, 11:16 PM Original Post I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congres",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-05T16:32:13.035249+00:00",
+      "event_id": "c7488300fbc8c9983c68234c",
+      "action_reaction": {
+        "event_id": "c7488300fbc8c9983c68234c",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "620dc4012babd21126ef493d": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8515,29 +8546,6 @@
       "event_id": "9be6c4a0112c851e3927b101",
       "action_reaction": {
         "event_id": "9be6c4a0112c851e3927b101",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b967f75cc16d8a60fcf0f79f": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43373",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552708387854382",
-      "title": "It is my Great Honor to endorse your current Attorney General, Alan Wilson, who is running to be the next Governor of the Wonderful State of South Carolina! Alan has had an amazing career and has been with me from the beginning. He is MAGA and America First all the way! His opponent, Jermaine Johnso",
-      "published": "Tue, 03 Nov 2026 13:19:41 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse your current Attorney General, Alan Wilson, who is running to be the next Governor of the Wonderful State of South Carolina! Alan has had an amazing career and has been with me from the beginning. He is MAGA and America First all the way! His opponent, Jermaine Johnso It is my Great Honor to endorse your current Attorney General, Alan Wilson, who is running to be the next Governor of the Wonderful State of South Carolina! Alan has had an amazing career and has been with me from the beginning. He is MAGA and America First all the way! His opponent, Jermaine Johnson, is a Radical Left Dumocrat who wants massive Tax Increases, Open Borders, Men playing in Women's Sports, and Transgender Mutilization of your Children. Jermaine Johnson is Reckless, Radical, and Dangerous! On the other hand, as your next Governor, Alan will fight tirelessly to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, Safeguard our Elections, and Protect our always under siege Second Amendment. Alan Wilson has my Complete and Total Endorsement to be the next Governor of the Great State of South Carolina. GET OUT AND VOTE FOR ALAN — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/south-caro lina/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T19:13:21.414798+00:00",
-      "event_id": "b967f75cc16d8a60fcf0f79f",
-      "action_reaction": {
-        "event_id": "b967f75cc16d8a60fcf0f79f",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20527,19 +20535,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-05T16:30:18.168790+00:00",
+      "at": "2026-12-05T16:32:13.370252+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-05T16:30:18.168790+00:00",
+      "at": "2026-12-05T16:32:13.370252+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-05T16:30:18.168790+00:00",
+      "at": "2026-12-05T16:32:13.370252+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43825": {
-      "at": "2026-12-05T16:30:18.168790+00:00",
+      "at": "2026-12-05T16:32:13.370252+00:00",
       "market": false
     }
   },
