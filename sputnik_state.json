@@ -238,20 +238,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "f1f9e2c8f3a84ac1046065dc": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-026265",
-      "form": "8-K",
-      "filed_at": "2026-08-06",
-      "primary_document": "djt20260806_8k.htm",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926026265/djt20260806_8k.htm",
-      "event_id": "f1f9e2c8f3a84ac1046065dc",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "3c3971a91c3e1da656c3b08f": {
       "source": "SEC_EDGAR",
       "cik": "0001494730",
@@ -924,20 +910,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "a5b9f94995bedf3e403e0163": {
-      "source": "SEC_EDGAR",
-      "cik": "0001035674",
-      "accession": "0001013594-26-000824",
-      "form": "4",
-      "filed_at": "2026-08-06",
-      "primary_document": "xslF345X06/form4.xml",
-      "company": "PAULSON & CO. INC.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1035674/000101359426000824/xslF345X06/form4.xml",
-      "event_id": "a5b9f94995bedf3e403e0163",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "ccd614f83ce6f42ba46b8110": {
       "source": "SEC_EDGAR",
       "cik": "0001345471",
@@ -1387,7 +1359,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-04T23:57:08.431814+00:00",
+  "updated_at": "2026-12-05T00:00:09.702992+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20518,27 +20490,27 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-04T23:57:08.422509+00:00",
+      "at": "2026-12-05T00:00:09.682662+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-04T23:57:08.422509+00:00",
+      "at": "2026-12-05T00:00:09.682662+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-04T23:57:08.422509+00:00",
+      "at": "2026-12-05T00:00:09.682662+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-04T23:57:08.422509+00:00",
+      "at": "2026-12-05T00:00:09.682662+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-04T23:57:08.422509+00:00",
+      "at": "2026-12-05T00:00:09.682662+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-04T23:57:08.422509+00:00",
+      "at": "2026-12-05T00:00:09.682662+00:00",
       "market": false
     }
   },
