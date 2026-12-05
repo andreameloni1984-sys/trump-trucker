@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/grid-data-centers": {
-      "acquired": "2026-12-04T00:02:21.624562+00:00",
-      "acquisition_seconds": 1228.624562,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-03T23:41:53+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers"
-    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
       "acquired": "2026-12-04T00:17:21.962394+00:00",
       "acquisition_seconds": 1455.962394,
@@ -653,6 +637,22 @@
       "status": "SCARTARE",
       "title": "Image post from December 5, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117735968946697810"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117736151830056367": {
+      "acquired": "2026-12-05T23:47:23.594547+00:00",
+      "acquisition_seconds": 3338.594547,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-05T22:51:45+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 5, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117736151830056367"
     },
     "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
       "acquired": "2026-12-04T21:32:28.462940+00:00",
@@ -4717,22 +4717,6 @@
       "status": "SCARTARE",
       "title": "Strategy's Michael Saylor to Deliver Digital Assets Keynote at I20 Summit",
       "url": "https://www.prnewswire.com/news-releases/strategys-michael-saylor-to-deliver-digital-assets-keynote-at-i20-summit-302958159.html"
-    },
-    "https://www.prnewswire.com/news-releases/tanya-j-cote-achieves-prestigious-certified-exchange-specialist-designation-302957445.html": {
-      "acquired": "2026-12-04T00:02:21.423327+00:00",
-      "acquisition_seconds": 981.423327,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T23:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Tanya J. Cote Achieves Prestigious Certified Exchange Specialist® Designation",
-      "url": "https://www.prnewswire.com/news-releases/tanya-j-cote-achieves-prestigious-certified-exchange-specialist-designation-302957445.html"
     },
     "https://www.prnewswire.com/news-releases/tech-sell-off-caps-session-but-most-gauges-hold-weekly-gains-302958190.html": {
       "acquired": "2026-12-04T18:32:26.494497+00:00",
