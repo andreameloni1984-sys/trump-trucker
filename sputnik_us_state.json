@@ -560,22 +560,6 @@
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/03/3414719/0/en/guardforce-ai-advances-mgai-development-with-completion-of-muyan-ai-companion-robot-engineering-prototype.html": {
-      "acquired": "2026-12-03T16:02:39.602869+00:00",
-      "acquisition_seconds": 9159.602869,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Guardforce AI Advances MGAI Development with Completion of Muyan AI Companion Robot Engineering Prototype",
-      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414719/0/en/guardforce-ai-advances-mgai-development-with-completion-of-muyan-ai-companion-robot-engineering-prototype.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/03/3414769/0/en/nextnrg-to-acquire-15-mw-of-modular-flex-fuel-turbine-capacity.html": {
       "acquired": "2026-12-03T16:02:39.602869+00:00",
       "acquisition_seconds": 7359.602869,
@@ -3184,6 +3168,22 @@
       "title": "Micron’s stock tends to look cheapest right before a bust. Is this time different?",
       "url": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85"
     },
+    "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58": {
+      "acquired": "2026-12-05T13:32:27.284806+00:00",
+      "acquisition_seconds": 147.284806,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-05T13:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+      "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58"
+    },
     "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a": {
       "acquired": "2026-12-04T12:32:24.653121+00:00",
       "acquisition_seconds": 264.653121,
@@ -3313,8 +3313,8 @@
       "url": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04"
     },
     "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605": {
-      "acquired": "2026-12-03T13:32:26.234586+00:00",
-      "acquisition_seconds": 146.234586,
+      "acquired": "2026-12-05T13:32:27.284806+00:00",
+      "acquisition_seconds": 987.284806,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -3322,7 +3322,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
+      "published": "2026-12-05T13:16:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
@@ -4000,22 +4000,6 @@
       "title": "Beyond Finance Executive Vanessa Hering Recognized with 2026 Stevie® Award for Women in Business",
       "url": "https://www.prnewswire.com/news-releases/beyond-finance-executive-vanessa-hering-recognized-with-2026-stevie-award-for-women-in-business-302955268.html"
     },
-    "https://www.prnewswire.com/news-releases/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near-302956872.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 146.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Biotech ETF Gains 13% in Two Weeks as December's Medical Meetings Near",
-      "url": "https://www.prnewswire.com/news-releases/biotech-etf-gains-13-in-two-weeks-as-decembers-medical-meetings-near-302956872.html"
-    },
     "https://www.prnewswire.com/news-releases/bluerock-private-real-estate-fund-announces-monthly-distribution-for-december-2026-302957522.html": {
       "acquired": "2026-12-04T02:47:25.650888+00:00",
       "acquisition_seconds": 985.650888,
@@ -4175,22 +4159,6 @@
       "status": "SCARTARE",
       "title": "Carter & Hatcher Joins Teakwood Global",
       "url": "https://www.prnewswire.com/news-releases/carter--hatcher-joins-teakwood-global-302957168.html"
-    },
-    "https://www.prnewswire.com/news-releases/cboe-enhances-trading-floor-visitor-experience-with-opening-of-new-state-of-the-art-customer-experience-center-302956856.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 146.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Cboe Enhances Trading Floor Visitor Experience with Opening of New State-of-the-Art Customer Experience Center",
-      "url": "https://www.prnewswire.com/news-releases/cboe-enhances-trading-floor-visitor-experience-with-opening-of-new-state-of-the-art-customer-experience-center-302956856.html"
     },
     "https://www.prnewswire.com/news-releases/cboe-global-markets-announces-election-of-japan-mehta-and-thomas-stoddard-to-board-of-directors-302957377.html": {
       "acquired": "2026-12-03T22:32:25.118058+00:00",
@@ -4672,22 +4640,6 @@
       "title": "Eight Tech Giants Back Post-Quantum Encryption as Security Shares Rally",
       "url": "https://www.prnewswire.com/news-releases/eight-tech-giants-back-post-quantum-encryption-as-security-shares-rally-302958011.html"
     },
-    "https://www.prnewswire.com/news-releases/exchange-traded-concepts-announces-launch-of-kick-cpu-index-etf-nasdaq-xpu-302956822.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 146.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Exchange Traded Concepts Announces Launch of KICK CPU Index ETF (Nasdaq: XPU)",
-      "url": "https://www.prnewswire.com/news-releases/exchange-traded-concepts-announces-launch-of-kick-cpu-index-etf-nasdaq-xpu-302956822.html"
-    },
     "https://www.prnewswire.com/news-releases/financial-expert-jose-f-echeverri-explains-indexed-universal-life-insurance-in-retirement-planning-in-hellonation-302958267.html": {
       "acquired": "2026-12-04T20:32:27.446379+00:00",
       "acquisition_seconds": 627.446379,
@@ -4911,22 +4863,6 @@
       "status": "SCARTARE",
       "title": "GNOMON ALPHA RESEARCH & STRATEGY PERSPECTIVE The Hidden Legends of Crisis Alpha: Beyond the One-Hit Wonder",
       "url": "https://www.prnewswire.com/news-releases/gnomon-alpha-research--strategy-perspective-the-hidden-legends-of-crisis-alpha-beyond-the-one-hit-wonder-302956912.html"
-    },
-    "https://www.prnewswire.com/news-releases/gold-miners-etf-climbs-16-in-under-two-weeks-as-precious-metals-rebound-302956889.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 446.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:25:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
-      "url": "https://www.prnewswire.com/news-releases/gold-miners-etf-climbs-16-in-under-two-weeks-as-precious-metals-rebound-302956889.html"
     },
     "https://www.prnewswire.com/news-releases/golden-1-credit-union-announces-enhanced-branch-and-financial-resource-center-in-stockton-302957504.html": {
       "acquired": "2026-12-04T16:02:25.919518+00:00",
@@ -6416,22 +6352,6 @@
       "title": "Pyramid Federal Credit Union Launches New Website to Expand Community Impact Across Pima County",
       "url": "https://www.prnewswire.com/news-releases/pyramid-federal-credit-union-launches-new-website-to-expand-community-impact-across-pima-county-302958418.html"
     },
-    "https://www.prnewswire.com/news-releases/pyxus-announces-early-participation-results-of-its-previously-announced-exchange-offer-and-consent-solicitation-302956845.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 146.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "già noto",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Pyxus Announces Early Participation Results of its Previously Announced Exchange Offer and Consent Solicitation",
-      "url": "https://www.prnewswire.com/news-releases/pyxus-announces-early-participation-results-of-its-previously-announced-exchange-offer-and-consent-solicitation-302956845.html"
-    },
     "https://www.prnewswire.com/news-releases/quantum-space-celebrates-recent-trading-debut-nyse-content-update-302958004.html": {
       "acquired": "2026-12-04T14:02:24.870079+00:00",
       "acquisition_seconds": 444.870079,
@@ -7008,22 +6928,6 @@
       "title": "The Putt Club Completes Sale-Leaseback with STORE Capital",
       "url": "https://www.prnewswire.com/news-releases/the-putt-club-completes-sale-leaseback-with-store-capital-302956656.html"
     },
-    "https://www.prnewswire.com/news-releases/the-royal-vault-opens-sovereign-crown-vault-unveils-nearly-1-million-holiday-gold--silver-spectacular-to-the-world-302956245.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 26.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:32:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "THE ROYAL VAULT OPENS: Sovereign Crown Vault Unveils Nearly $1 Million Holiday Gold & Silver Spectacular to the World",
-      "url": "https://www.prnewswire.com/news-releases/the-royal-vault-opens-sovereign-crown-vault-unveils-nearly-1-million-holiday-gold--silver-spectacular-to-the-world-302956245.html"
-    },
     "https://www.prnewswire.com/news-releases/the-specialty-alliance-appoints-jason-a-clemens-cfa-as-chief-financial-officer-302955719.html": {
       "acquired": "2026-12-03T15:02:27.639754+00:00",
       "acquisition_seconds": 147.639754,
@@ -7071,22 +6975,6 @@
       "status": "SCARTARE",
       "title": "Threat Point Now Available to Help Enterprises Modernize Encryption for the Post-Quantum Era",
       "url": "https://www.prnewswire.com/news-releases/threat-point-now-available-to-help-enterprises-modernize-encryption-for-the-post-quantum-era-302958013.html"
-    },
-    "https://www.prnewswire.com/news-releases/top-20-cities-for-stem-job-growth-announced-in-rclcos-2026-annual-stemdex-302956285.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 146.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TOP 20 CITIES FOR STEM JOB GROWTH ANNOUNCED IN RCLCO'S 2026 ANNUAL STEMdex",
-      "url": "https://www.prnewswire.com/news-releases/top-20-cities-for-stem-job-growth-announced-in-rclcos-2026-annual-stemdex-302956285.html"
     },
     "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-begins-december-15-property-owners-have-just-over-a-week-to-pay-their-late-taxes-302958186.html": {
       "acquired": "2026-12-05T09:02:24.051496+00:00",
@@ -7391,22 +7279,6 @@
       "status": "SCARTARE",
       "title": "Whitley Penn Launches Capital Projects Advisory Services",
       "url": "https://www.prnewswire.com/news-releases/whitley-penn-launches-capital-projects-advisory-services-302955276.html"
-    },
-    "https://www.prnewswire.com/news-releases/workday-ceo-to-present-at-barclays-24th-annual-global-technology-conference-on-december-10-2026-302956105.html": {
-      "acquired": "2026-12-03T13:32:26.310128+00:00",
-      "acquisition_seconds": 146.310128,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Workday CEO to Present at Barclays' 24th Annual Global Technology Conference on December 10, 2026",
-      "url": "https://www.prnewswire.com/news-releases/workday-ceo-to-present-at-barclays-24th-annual-global-technology-conference-on-december-10-2026-302956105.html"
     },
     "https://www.prnewswire.com/news-releases/yellowai-and-bluerock-acquisition-corp-advance-proposed-business-combination-with-public-filing-of-registration-statement-on-form-s-4-302958001.html": {
       "acquired": "2026-12-04T13:47:31.790452+00:00",
