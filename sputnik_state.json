@@ -1359,15 +1359,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T21:30:08.641984+00:00",
+  "updated_at": "2026-12-05T21:32:14.507686+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "9582a47cd083a6a6bf1e0cf2",
+    "TRUTH_ARCHIVE": "4e3f2a5d79c1f106435dbc12",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "4e3f2a5d79c1f106435dbc12": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 5, 2026, 4:28 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:22 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:20 PM Original Post Image Previously posted December 4, 2026 Donald J. Trump @realDonaldTrump · December 5, 2026, 4:20 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:07 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:06 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:05 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:05 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:04 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 3:54 PM Original Post Image Previously posted December 4, 2026 Results per page 10 25 50 100 Prev. Page Next Page Trump’s Truth is an archive of TRUTH Social posts from President Donald Trump. This si",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-05T21:32:13.895177+00:00",
+      "event_id": "4e3f2a5d79c1f106435dbc12",
+      "action_reaction": {
+        "event_id": "4e3f2a5d79c1f106435dbc12",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "9582a47cd083a6a6bf1e0cf2": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8537,29 +8558,6 @@
       "event_id": "a9dc905e5e053256f7de9d68",
       "action_reaction": {
         "event_id": "a9dc905e5e053256f7de9d68",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b17a05695c08cab9893a845e": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43376",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552692434683701",
-      "title": "Congressman French Hill is doing an incredible job representing the amazing people of Arkansas’ 2nd Congressional District! As the Chairman of the House Financial Services Committee, French knows the America First Policies required to Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE",
-      "published": "Tue, 03 Nov 2026 13:15:37 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman French Hill is doing an incredible job representing the amazing people of Arkansas’ 2nd Congressional District! As the Chairman of the House Financial Services Committee, French knows the America First Policies required to Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE Congressman French Hill is doing an incredible job representing the amazing people of Arkansas’ 2nd Congressional District! As the Chairman of the House Financial Services Committee, French knows the America First Policies required to Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, and Champion our Nation’s Golden Age. He is also fighting tirelessly to Keep our now very Secure Border, SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, and Defend our always under siege Second Amendment. French’s opponent, Chris Jones, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Chris Jones is Reckless, Radical, and Dangerous! French Hill has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR FRENCH — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/arkansas/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T19:13:21.418652+00:00",
-      "event_id": "b17a05695c08cab9893a845e",
-      "action_reaction": {
-        "event_id": "b17a05695c08cab9893a845e",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20561,7 +20559,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43825": {
-      "at": "2026-12-05T21:30:08.630679+00:00",
+      "at": "2026-12-05T21:32:14.496758+00:00",
       "market": false
     }
   },
