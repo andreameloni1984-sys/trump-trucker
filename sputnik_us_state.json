@@ -16,22 +16,6 @@
       "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers"
     },
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare": {
-      "acquired": "2026-12-03T16:17:27.364693+00:00",
-      "acquisition_seconds": 1014.364693,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-03T16:00:33+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare"
-    },
     "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum": {
       "acquired": "2026-12-03T18:02:28.731939+00:00",
       "acquisition_seconds": 1118.731939,
@@ -559,22 +543,6 @@
       "status": "SCARTARE",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
-    },
-    "https://www.globenewswire.com/news-release/2026/12/03/3415028/0/en/national-advertising-division-refers-stingray-holdings-airfare-savings-claims-to-regulatory-authorities-and-platforms-for-review.html": {
-      "acquired": "2026-12-03T16:02:39.602869+00:00",
-      "acquisition_seconds": 159.602869,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T16:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "National Advertising Division Refers Stingray Holdings Airfare Savings Claims to Regulatory Authorities and Platforms for Review",
-      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415028/0/en/national-advertising-division-refers-stingray-holdings-airfare-savings-claims-to-regulatory-authorities-and-platforms-for-review.html"
     },
     "https://www.globenewswire.com/news-release/2026/12/04/3415510/0/en/trust-stamp-announces-a-strategic-partnership-with-merqury-cybersecurity-to-offer-hardware-based-quantum-key-technologies-as-well-as-jointly-developing-software-based-post-quantum-.html": {
       "acquired": "2026-12-04T18:02:29.335528+00:00",
@@ -1872,22 +1840,6 @@
       "title": "H.R. 8463 (EAS) - Pre-Payment Fraud Prevention and Treasury Data Access Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr8463eas"
     },
-    "https://www.govinfo.gov/app/details/BILLS-119hr8495rh": {
-      "acquired": "2026-12-03T16:17:27.138617+00:00",
-      "acquisition_seconds": 927.138617,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-03T16:02:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H.R. 8495 (RH) - Financial Services and General Government Appropriations Act, 2027",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr8495rh"
-    },
     "https://www.govinfo.gov/app/details/BILLS-119hr900rs": {
       "acquired": "2026-12-05T06:23:46.516670+00:00",
       "acquisition_seconds": 466.51667,
@@ -2432,22 +2384,6 @@
       "title": "S.J. Res. 210 (PCS) - Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision",
       "url": "https://www.govinfo.gov/app/details/BILLS-119sjres210pcs"
     },
-    "https://www.govinfo.gov/app/details/BILLS-119sres716is": {
-      "acquired": "2026-12-03T16:02:39.395173+00:00",
-      "acquisition_seconds": 459.395173,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-03T15:55:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "S. Res. 716 (IS) - Expressing the sense of the Senate regarding critical elements of the United States policy towards the People's Republic of China.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119sres716is"
-    },
     "https://www.govinfo.gov/app/details/BILLS-119sres973ats": {
       "acquired": "2026-12-04T04:47:19.894624+00:00",
       "acquisition_seconds": 439.894624,
@@ -2559,22 +2495,6 @@
       "status": "SCARTARE",
       "title": "S. Res. 981 (ATS) - Expressing support for the designation of September 2026 as \"National Prostate Cancer Awareness Month\".",
       "url": "https://www.govinfo.gov/app/details/BILLS-119sres981ats"
-    },
-    "https://www.govinfo.gov/app/details/PLAW-119publ10": {
-      "acquired": "2026-12-03T16:02:39.377610+00:00",
-      "acquisition_seconds": 219.37761,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-03T15:59:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 10 - Joint resolution disapproving the rule submitted by the Bureau of Consumer Financial Protection relating to \"Overdraft Lending: Very Large Financial Institutions\".",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ10"
     },
     "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8": {
       "acquired": "2026-12-04T19:47:46.192435+00:00",
@@ -3680,22 +3600,6 @@
       "title": "ALLIANCEBERNSTEIN GLOBAL HIGH INCOME FUND, INC. MONTHLY AND SPECIAL DISTRIBUTIONS",
       "url": "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-monthly-and-special-distributions-302958193.html"
     },
-    "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html": {
-      "acquired": "2026-12-03T16:02:39.366370+00:00",
-      "acquisition_seconds": 159.36637,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Aprio Acquires Firley, Moran, Freer & Eassa, Expanding Industry Capabilities and Entering Energy Market",
-      "url": "https://www.prnewswire.com/news-releases/aprio-acquires-firley-moran-freer--eassa-expanding-industry-capabilities-and-entering-energy-market-302957074.html"
-    },
     "https://www.prnewswire.com/news-releases/avatar-capital-partners-acquires-1-300-unit-japan-multifamily-portfolio-backed-by-mizuho-bank-and-tokyu-land-capital-management-partnership-302957045.html": {
       "acquired": "2026-12-04T02:02:22.635684+00:00",
       "acquisition_seconds": 142.635684,
@@ -4384,22 +4288,6 @@
       "title": "Golden 1 Credit Union Announces Enhanced Branch and Financial Resource Center in Stockton",
       "url": "https://www.prnewswire.com/news-releases/golden-1-credit-union-announces-enhanced-branch-and-financial-resource-center-in-stockton-302957504.html"
     },
-    "https://www.prnewswire.com/news-releases/gravity-ranked-19-fastest-growing-company-in-north-america-on-the-2026-deloitte-technology-fast-500-302956812.html": {
-      "acquired": "2026-12-03T16:02:39.366370+00:00",
-      "acquisition_seconds": 159.36637,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Gravity Ranked #19 Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500™",
-      "url": "https://www.prnewswire.com/news-releases/gravity-ranked-19-fastest-growing-company-in-north-america-on-the-2026-deloitte-technology-fast-500-302956812.html"
-    },
     "https://www.prnewswire.com/news-releases/grenzuberschreitende-innovation-im-mittelpunkt-eficyent-trifft-branchenpioniere-auf-dem-sff-2026-302957803.html": {
       "acquired": "2026-12-04T07:17:24.966904+00:00",
       "acquisition_seconds": 324.966904,
@@ -4927,22 +4815,6 @@
       "status": "SCARTARE",
       "title": "La innovación transfronteriza cobra protagonismo: EFICYENT conecta con pioneros del sector en SFF 2026",
       "url": "https://www.prnewswire.com/news-releases/la-innovacion-transfronteriza-cobra-protagonismo-eficyent-conecta-con-pioneros-del-sector-en-sff-2026-302957559.html"
-    },
-    "https://www.prnewswire.com/news-releases/las-vegas-regional-economic-partnership-to-welcome-matt-adkins-as-senior-vice-president-of-business-development-302956788.html": {
-      "acquired": "2026-12-03T16:02:39.366370+00:00",
-      "acquisition_seconds": 159.36637,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Las Vegas Regional Economic Partnership to Welcome Matt Adkins as Senior Vice President of Business Development",
-      "url": "https://www.prnewswire.com/news-releases/las-vegas-regional-economic-partnership-to-welcome-matt-adkins-as-senior-vice-president-of-business-development-302956788.html"
     },
     "https://www.prnewswire.com/news-releases/latinohispanic-homebuyers-gain-ground-but-more-work-needed-for-first-generation-first-time-buyers-california-realtors-report-finds-302958118.html": {
       "acquired": "2026-12-04T16:47:26.478773+00:00",
@@ -5823,22 +5695,6 @@
       "status": "SCARTARE",
       "title": "Trust of ACS Founder Darwin Deason Nominates Five Highly Qualified Director Candidates for Election to Conduent Board",
       "url": "https://www.prnewswire.com/news-releases/trust-of-acs-founder-darwin-deason-nominates-five-highly-qualified-director-candidates-for-election-to-conduent-board-302957625.html"
-    },
-    "https://www.prnewswire.com/news-releases/untethered-ventures-launches-a-40-million-fund-to-back-tech-companies-forging-the-future-of-human-health-302957017.html": {
-      "acquired": "2026-12-03T16:02:39.366370+00:00",
-      "acquisition_seconds": 159.36637,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-03T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Untethered Ventures Launches a €40 Million Fund to Back Tech Companies Forging The Future of Human Health",
-      "url": "https://www.prnewswire.com/news-releases/untethered-ventures-launches-a-40-million-fund-to-back-tech-companies-forging-the-future-of-human-health-302957017.html"
     },
     "https://www.prnewswire.com/news-releases/vastadvisor-and-aidentified-partner-to-bring-wealth-intelligence-to-advisor-growth-campaigns-302958012.html": {
       "acquired": "2026-12-04T14:17:25.582350+00:00",
