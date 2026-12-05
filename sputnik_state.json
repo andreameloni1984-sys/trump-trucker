@@ -1359,7 +1359,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T02:15:08.221519+00:00",
+  "updated_at": "2026-12-05T02:17:14.988465+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20494,23 +20494,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-05T02:15:08.211305+00:00",
+      "at": "2026-12-05T02:17:14.976052+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-05T02:15:08.211305+00:00",
+      "at": "2026-12-05T02:17:14.976052+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-05T02:15:08.211305+00:00",
+      "at": "2026-12-05T02:17:14.976052+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-05T02:15:08.211305+00:00",
+      "at": "2026-12-05T02:17:14.976052+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-05T02:15:08.211305+00:00",
+      "at": "2026-12-05T02:17:14.976052+00:00",
       "market": false
     }
   },
@@ -22363,7 +22363,8 @@
       "0001193125-26-488693",
       "0001709164-26-000202",
       "0001193125-26-488695",
-      "0001911039-26-000004"
+      "0001911039-26-000004",
+      "0001193125-26-488701"
     ],
     "queue": [],
     "buys": {
