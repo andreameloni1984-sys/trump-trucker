@@ -1359,15 +1359,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T22:12:12.684378+00:00",
+  "updated_at": "2026-12-05T22:14:23.203346+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "2849b5b0c2f15937a4651ee1",
+    "TRUTH_ARCHIVE": "66660a30632206d5dc93ba64",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "66660a30632206d5dc93ba64": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 5, 2026, 5:05 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:47 PM Original Post Image Previously posted November 21, 2026 Donald J. Trump @realDonaldTrump · December 5, 2026, 4:28 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:22 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:20 PM Original Post Image Previously posted December 4, 2026 Donald J. Trump @realDonaldTrump · December 5, 2026, 4:20 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:07 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:06 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:05 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:05 PM Original Post Results per page 10 25 50 100 Prev. Page Next Page Trump’s Truth is an archive of TRUTH Social posts from President Donald Trump. This s",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-05T22:14:22.217571+00:00",
+      "event_id": "66660a30632206d5dc93ba64",
+      "action_reaction": {
+        "event_id": "66660a30632206d5dc93ba64",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "2849b5b0c2f15937a4651ee1": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8533,29 +8554,6 @@
       "event_id": "3dd94d2708e88bcba3722801",
       "action_reaction": {
         "event_id": "3dd94d2708e88bcba3722801",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "4049fdefae24a9fc94bc5235": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43378",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552691345803289",
-      "title": "Congressman Eli Crane is an America First Patriot who is doing an incredible job representing Arizona’s 2nd Congressional District! A retired Navy SEAL, Eli bravely served our Nation in combat, and is doing a fantastic job in Congress. Eli is fighting tirelessly to Grow our Economy, Cut Taxes and Re",
-      "published": "Tue, 03 Nov 2026 13:15:20 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Eli Crane is an America First Patriot who is doing an incredible job representing Arizona’s 2nd Congressional District! A retired Navy SEAL, Eli bravely served our Nation in combat, and is doing a fantastic job in Congress. Eli is fighting tirelessly to Grow our Economy, Cut Taxes and Re Congressman Eli Crane is an America First Patriot who is doing an incredible job representing Arizona’s 2nd Congressional District! A retired Navy SEAL, Eli bravely served our Nation in combat, and is doing a fantastic job in Congress. Eli is fighting tirelessly to Grow our Economy, Cut Taxes and Regulations, Champion American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our now very Secure Border, SECURE, Stop Migrant Crime, Strengthen our Brave Military/Veterans, Advance Election Integrity, and Protect our always under siege Second Amendment. Eli’s opponent, Jonathan Nez, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Jonathan Nez is Reckless, Radical, and Dangerous! Eli Crane has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR ELI — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/arizona/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.480862+00:00",
-      "event_id": "4049fdefae24a9fc94bc5235",
-      "action_reaction": {
-        "event_id": "4049fdefae24a9fc94bc5235",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20557,7 +20555,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43825": {
-      "at": "2026-12-05T22:12:12.674835+00:00",
+      "at": "2026-12-05T22:14:23.190617+00:00",
       "market": false
     }
   },
