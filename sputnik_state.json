@@ -1359,7 +1359,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-05T00:30:14.615545+00:00",
+  "updated_at": "2026-12-05T00:32:14.255015+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20490,27 +20490,27 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/": {
-      "at": "2026-12-05T00:30:14.603623+00:00",
+      "at": "2026-12-05T00:32:14.239990+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43810": {
-      "at": "2026-12-05T00:30:14.603623+00:00",
+      "at": "2026-12-05T00:32:14.239990+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43813": {
-      "at": "2026-12-05T00:30:14.603623+00:00",
+      "at": "2026-12-05T00:32:14.239990+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43818": {
-      "at": "2026-12-05T00:30:14.603623+00:00",
+      "at": "2026-12-05T00:32:14.239990+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43820": {
-      "at": "2026-12-05T00:30:14.603623+00:00",
+      "at": "2026-12-05T00:32:14.239990+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43821": {
-      "at": "2026-12-05T00:30:14.603623+00:00",
+      "at": "2026-12-05T00:32:14.239990+00:00",
       "market": false
     }
   },
@@ -22314,14 +22314,15 @@
       "0001104659-26-134902",
       "0001510281-26-000507",
       "0001660437-26-000006",
-      "0001104659-26-134901"
+      "0001104659-26-134901",
+      "0001193125-26-488653",
+      "0001510281-26-000510",
+      "0000950142-26-003211",
+      "0001801661-26-000132",
+      "0001104659-26-134905",
+      "0001510281-26-000509"
     ],
-    "queue": [
-      [
-        "65433",
-        "0001510281-26-000508"
-      ]
-    ],
+    "queue": [],
     "buys": {
       "NTHI": [
         {
