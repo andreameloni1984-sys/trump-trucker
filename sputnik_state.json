@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T13:00:08.750999+00:00",
+  "updated_at": "2026-12-06T13:02:15.292632+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "1b4345313cb03f696792bc17",
+    "TRUTH_ARCHIVE": "7eb03e160843dd8ab89cead1",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "7eb03e160843dd8ab89cead1": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 7:49 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:49 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:49 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:15 AM Original Post Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https:// justthenews.com/accountability /political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during justthenews.com Newly declassified memo suggests Obama involved in Russia probe during 2016 election Normally, the FBI conducts criminal investigations without input from a president, seeking to shield its agents from political interference. Donald J. Trump @realDonaldTrump · December 5, 2026, 5:51 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 5:05 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:47",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T13:02:15.072731+00:00",
+      "event_id": "7eb03e160843dd8ab89cead1",
+      "action_reaction": {
+        "event_id": "7eb03e160843dd8ab89cead1",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "1b4345313cb03f696792bc17": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8500,29 +8521,6 @@
       "action_reaction": {
         "event_id": "231a8400c9c08decb031df03",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "c2a8c6ba367b70cb3fdc0dc9": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43382",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552682320206075",
-      "title": "Congresswoman Lauren Boebert is an America First Patriot, who is doing an incredible job representing Colorado’s 4th Congressional District! A MAGA Warrior, who has been with us from the very beginning, Lauren is working hard to Grow our Economy, Cut Taxes and Regulations, Unleash American Energy DO",
-      "published": "Tue, 03 Nov 2026 13:13:03 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congresswoman Lauren Boebert is an America First Patriot, who is doing an incredible job representing Colorado’s 4th Congressional District! A MAGA Warrior, who has been with us from the very beginning, Lauren is working hard to Grow our Economy, Cut Taxes and Regulations, Unleash American Energy DO Congresswoman Lauren Boebert is an America First Patriot, who is doing an incredible job representing Colorado’s 4th Congressional District! A MAGA Warrior, who has been with us from the very beginning, Lauren is working hard to Grow our Economy, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Keep our now very Secure Border, SECURE, Support our Military/Veterans, and Defend our always under siege Second Amendment. Lauren’s opponent, Eileen Laubacher, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Eileen Laubacher is Reckless, Radical, and Dangerous! Lauren Boebert has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR LAUREN — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/colorado/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.482094+00:00",
-      "event_id": "c2a8c6ba367b70cb3fdc0dc9",
-      "action_reaction": {
-        "event_id": "c2a8c6ba367b70cb3fdc0dc9",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20528,7 +20526,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T13:00:08.736533+00:00",
+      "at": "2026-12-06T13:02:15.283565+00:00",
       "market": false
     }
   },
