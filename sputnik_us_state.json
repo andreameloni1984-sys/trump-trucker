@@ -1,38 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117729724166609233": {
-      "acquired": "2026-12-04T20:32:27.500536+00:00",
-      "acquisition_seconds": 3320.500536,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-04T19:37:07+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 4, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117729724166609233"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117729725990745132": {
-      "acquired": "2026-12-04T19:47:46.184516+00:00",
-      "acquisition_seconds": 611.502595,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-04T19:37:35.278000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "265 Billion Dollars worth of Construction! President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117729725990745132"
-    },
     "https://truthsocial.com/@realDonaldTrump/117731380684105690": {
       "acquired": "2026-12-05T02:47:27.243062+00:00",
       "acquisition_seconds": 544.342836,
@@ -1357,22 +1324,6 @@
       "status": "SCARTARE",
       "title": "S.J. Res. 210 (PCS) - Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision",
       "url": "https://www.govinfo.gov/app/details/BILLS-119sjres210pcs"
-    },
-    "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8": {
-      "acquired": "2026-12-04T19:47:46.192435+00:00",
-      "acquisition_seconds": 766.192435,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-04T19:35:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
-      "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8"
     },
     "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3": {
       "acquired": "2026-12-04T20:32:27.411024+00:00",
