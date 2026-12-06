@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117729504743355303": {
-      "acquired": "2026-12-04T18:47:24.947817+00:00",
-      "acquisition_seconds": 366.101555,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-04T18:41:19.310000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DON",
-      "url": "https://truthsocial.com/@realDonaldTrump/117729504743355303"
-    },
     "https://truthsocial.com/@realDonaldTrump/117729724166609233": {
       "acquired": "2026-12-04T20:32:27.500536+00:00",
       "acquisition_seconds": 3320.500536,
@@ -1647,6 +1630,22 @@
       "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053"
     },
+    "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca": {
+      "acquired": "2026-12-06T18:47:23.334320+00:00",
+      "acquisition_seconds": 1043.33432,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-06T18:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+      "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca"
+    },
     "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20": {
       "acquired": "2026-12-04T20:32:27.411024+00:00",
       "acquisition_seconds": 987.411024,
@@ -1710,6 +1709,22 @@
       "status": "SCARTARE",
       "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
       "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4"
+    },
+    "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de": {
+      "acquired": "2026-12-06T18:47:23.334320+00:00",
+      "acquisition_seconds": 503.33432,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-06T18:39:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+      "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de"
     },
     "https://www.marketwatch.com/story/the-winners-and-losers-of-novembers-job-market-in-3-charts-e8d929e5": {
       "acquired": "2026-12-04T21:32:28.503455+00:00",
@@ -1854,22 +1869,6 @@
       "status": "SCARTARE",
       "title": "What Warren Buffett can teach families about estate planning",
       "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17"
-    },
-    "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e": {
-      "acquired": "2026-12-04T18:47:24.847567+00:00",
-      "acquisition_seconds": 744.847567,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-04T18:35:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e"
     },
     "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239": {
       "acquired": "2026-12-05T00:02:30.774963+00:00",
@@ -2094,22 +2093,6 @@
       "status": "SCARTARE",
       "title": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
       "url": "https://www.prnewswire.com/news-releases/nyse-hosts-event-in-hong-kong-to-celebrate-launch-of-extended-trading-hours-302958564.html"
-    },
-    "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html": {
-      "acquired": "2026-12-04T18:47:24.861034+00:00",
-      "acquisition_seconds": 564.861034,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T18:38:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Poetic Acquires Aneta, Builder of a State-of-the-Art Harness for Multiday Deep Research",
-      "url": "https://www.prnewswire.com/news-releases/poetic-acquires-aneta-builder-of-a-state-of-the-art-harness-for-multiday-deep-research-302958206.html"
     },
     "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302956545.html": {
       "acquired": "2026-12-05T15:02:21.372104+00:00",
