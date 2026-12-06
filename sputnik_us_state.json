@@ -1272,6 +1272,22 @@
       "title": "AI isn’t coming for your job. It’s creating new ones instead.",
       "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3"
     },
+    "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263": {
+      "acquired": "2026-12-06T12:02:28.849912+00:00",
+      "acquisition_seconds": 148.849912,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-06T12:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+      "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263"
+    },
     "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58": {
       "acquired": "2026-12-04T12:17:36.230669+00:00",
       "acquisition_seconds": 696.230669,
@@ -2216,22 +2232,6 @@
       "title": "Edward Jones Turns Big 12 Touchdowns into Opportunity for Students",
       "url": "https://www.prnewswire.com/news-releases/edward-jones-turns-big-12-touchdowns-into-opportunity-for-students-302957471.html"
     },
-    "https://www.prnewswire.com/news-releases/eigenq-and-silicon-valley-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-302957441.html": {
-      "acquired": "2026-12-04T12:02:20.510102+00:00",
-      "acquisition_seconds": 140.510102,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T12:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
-      "url": "https://www.prnewswire.com/news-releases/eigenq-and-silicon-valley-acquisition-corp-announce-effectiveness-of-form-s-4-registration-statement-302957441.html"
-    },
     "https://www.prnewswire.com/news-releases/eight-tech-giants-back-post-quantum-encryption-as-security-shares-rally-302958011.html": {
       "acquired": "2026-12-04T14:17:25.582350+00:00",
       "acquisition_seconds": 745.58235,
@@ -2583,22 +2583,6 @@
       "status": "SCARTARE",
       "title": "Latino/Hispanic Homebuyers Gain Ground, but More Work Needed for First-Generation, First-Time Buyers, CALIFORNIA REALTORS®' Report Finds",
       "url": "https://www.prnewswire.com/news-releases/latinohispanic-homebuyers-gain-ground-but-more-work-needed-for-first-generation-first-time-buyers-california-realtors-report-finds-302958118.html"
-    },
-    "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html": {
-      "acquired": "2026-12-04T12:02:20.510102+00:00",
-      "acquisition_seconds": 140.510102,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T12:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "LightInTheBox to Report Third Quarter 2026 Financial Results on Thursday, December 10, 2026",
-      "url": "https://www.prnewswire.com/news-releases/lightinthebox-to-report-third-quarter-2026-financial-results-on-thursday-december-10-2026-302957856.html"
     },
     "https://www.prnewswire.com/news-releases/madison-street-capital-llc-acts-as-exclusive-advisor-to-devine-hydraulics-inc-dhi-on-its-sale-to-mitten-fluidpower-corporation-mfc-302957410.html": {
       "acquired": "2026-12-04T14:17:25.582350+00:00",
