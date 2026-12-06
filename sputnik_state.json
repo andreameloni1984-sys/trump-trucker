@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T23:45:07.998410+00:00",
+  "updated_at": "2026-12-06T23:47:15.533060+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "b25e986146c32ff877dee4cd",
+    "TRUTH_ARCHIVE": "2069ea359b9db0172f4d6012",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "2069ea359b9db0172f4d6012": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 6:40 PM Original Post The United States Government stands ready, willing, and able to help New York City, its once vaunted Subway System, and every other aspect of Culture in that Great Metropolis, GET RID OF CRIME! It will disappear, almost overnight. If Mayor Mamdani would call, we will act, IMMEDIATELY. Two years ago I did this in Washington, D.C., where Violent Crime and Murders were running rampant and completely out of control. Now it’s down to the Lowest Levels Ever Recorded, and we have a Free, Open, and Wonderful Capital once again. It is thriving like never before. I can do the same thing for New York, Chicago, and LA — All they have to do is ask! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 6:39 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 6:39 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 6:39 PM Original Post",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T23:47:14.759677+00:00",
+      "event_id": "2069ea359b9db0172f4d6012",
+      "action_reaction": {
+        "event_id": "2069ea359b9db0172f4d6012",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "b25e986146c32ff877dee4cd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8487,29 +8508,6 @@
       "event_id": "cc3dd0b5f6362c0e8dade618",
       "action_reaction": {
         "event_id": "cc3dd0b5f6362c0e8dade618",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "7ad09ad62b4d402a980de5ce": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43391",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552669292832509",
-      "title": "Congressman Derek Schmidt is an incredible Representative of Kansas’ 2nd Congressional District! A fifth generation Kansan, Derek served as State Attorney General for 12 years prior to becoming a distinguished and Highly Respected Congressman. In Congress, he is fighting tirelessly to Champion our G",
-      "published": "Tue, 03 Nov 2026 13:09:44 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Derek Schmidt is an incredible Representative of Kansas’ 2nd Congressional District! A fifth generation Kansan, Derek served as State Attorney General for 12 years prior to becoming a distinguished and Highly Respected Congressman. In Congress, he is fighting tirelessly to Champion our G Congressman Derek Schmidt is an incredible Representative of Kansas’ 2nd Congressional District! A fifth generation Kansan, Derek served as State Attorney General for 12 years prior to becoming a distinguished and Highly Respected Congressman. In Congress, he is fighting tirelessly to Champion our Great Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, and Defend our always under siege Second Amendment. Derek’s opponent, Don Coover, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Don Coover is Reckless, Radical, and Dangerous! Derek Schmidt has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR DEREK — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/kansas/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.484908+00:00",
-      "event_id": "7ad09ad62b4d402a980de5ce",
-      "action_reaction": {
-        "event_id": "7ad09ad62b4d402a980de5ce",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20538,11 +20536,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T23:45:07.987972+00:00",
+      "at": "2026-12-06T23:47:15.520903+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-06T23:45:07.987972+00:00",
+      "at": "2026-12-06T23:47:15.520903+00:00",
       "market": true
     }
   },
