@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T20:00:14.012862+00:00",
+  "updated_at": "2026-12-06T20:02:14.710766+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "ce936c3cce4661ff51e9ee9d",
+    "TRUTH_ARCHIVE": "395481361f2786537fde66ec",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "395481361f2786537fde66ec": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Floyd is great, and likes TRUMP — A lot! Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:58 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:58 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 1:04 PM Original Post As we remember the December 6, 2019 terrorist attack at NAS Pensacola, where three brave U.S. Navy Sailors were killed by a Jihadist tied to Al‑Qaeda, we honor their Courage, their Service, and the Legacy they left behind. Servicemembers Mohammed Haitham, Joshua Kaleb Watson and Cameron Walters gave everything for this Nation, and we will never forget their sacrifice. Their names remind us that Ameri",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T20:02:14.084401+00:00",
+      "event_id": "395481361f2786537fde66ec",
+      "action_reaction": {
+        "event_id": "395481361f2786537fde66ec",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "ce936c3cce4661ff51e9ee9d": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8491,29 +8512,6 @@
       "event_id": "ef01396ca03d0b1610879a31",
       "action_reaction": {
         "event_id": "ef01396ca03d0b1610879a31",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3759b486eec410f253822ad0": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43389",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552670388886289",
-      "title": "It is my Great Honor to endorse MAGA Patriot, Joe Mitchell, who is running to represent the fantastic people of Iowa’s 2nd Congressional District! As a former Appointee in my Administration at the U.S. Department of Housing and Urban Development and, as the youngest State Legislator in Iowa’s Histor",
-      "published": "Tue, 03 Nov 2026 13:10:01 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse MAGA Patriot, Joe Mitchell, who is running to represent the fantastic people of Iowa’s 2nd Congressional District! As a former Appointee in my Administration at the U.S. Department of Housing and Urban Development and, as the youngest State Legislator in Iowa’s Histor It is my Great Honor to endorse MAGA Patriot, Joe Mitchell, who is running to represent the fantastic people of Iowa’s 2nd Congressional District! As a former Appointee in my Administration at the U.S. Department of Housing and Urban Development and, as the youngest State Legislator in Iowa’s History, Joe has proven he has the Courage and Wisdom to deliver strong results for the incredible people of his wonderful State and Nation. His opponent, Lindsay James, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Lindsay James is Reckless, Radical, and Dangerous! On the other hand, as your next Congressman, Joe will fight tirelessly to Grow our Economy, Cut Taxes and Regulations, Champion our Farmers, Promote MADE IN THE U.S.A., Advance American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Support our Brave Military/Veterans, Safeguard our Elections, and Defend our always under siege Second Amendment. Joe",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.484330+00:00",
-      "event_id": "3759b486eec410f253822ad0",
-      "action_reaction": {
-        "event_id": "3759b486eec410f253822ad0",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20542,11 +20540,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T20:00:14.003027+00:00",
+      "at": "2026-12-06T20:02:14.699336+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-06T20:00:14.003027+00:00",
+      "at": "2026-12-06T20:02:14.699336+00:00",
       "market": true
     }
   },
