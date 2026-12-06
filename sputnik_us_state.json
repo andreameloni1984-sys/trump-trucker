@@ -492,6 +492,23 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117739743447731605",
       "url": "https://truthsocial.com/@realDonaldTrump/117739745147331393"
     },
+    "https://truthsocial.com/@realDonaldTrump/117740018274005457": {
+      "acquired": "2026-12-06T15:17:24.727756+00:00",
+      "acquisition_seconds": 150.317973,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-06T15:15:03.057000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DO",
+      "url": "https://truthsocial.com/@realDonaldTrump/117740018274005457"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
       "acquired": "2026-12-04T21:32:28.462940+00:00",
       "acquisition_seconds": 148.46294,
@@ -1421,8 +1438,8 @@
       "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f"
     },
     "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191": {
-      "acquired": "2026-12-04T15:32:28.286613+00:00",
-      "acquisition_seconds": 1048.286613,
+      "acquired": "2026-12-06T15:17:24.810123+00:00",
+      "acquisition_seconds": 69444.810123,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1430,7 +1447,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-04T15:15:00+00:00",
+      "published": "2026-12-05T20:00:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
@@ -2091,22 +2108,6 @@
       "status": "SCARTARE",
       "title": "$HAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of EagleRock Land, LLC (NYSE: EROK)",
       "url": "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-eaglerock-land-llc-nyse-erok-302958562.html"
-    },
-    "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html": {
-      "acquired": "2026-12-04T15:16:56.838477+00:00",
-      "acquisition_seconds": 116.838477,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T15:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Hilco Global Acquires Approximately 300 Forklifts and Fleet Vehicles, Bringing Multi-State Inventory to Market for Immediate Sale",
-      "url": "https://www.prnewswire.com/news-releases/hilco-global-acquires-approximately-300-forklifts-and-fleet-vehicles-bringing-multi-state-inventory-to-market-for-immediate-sale-302957620.html"
     },
     "https://www.prnewswire.com/news-releases/latinohispanic-homebuyers-gain-ground-but-more-work-needed-for-first-generation-first-time-buyers-california-realtors-report-finds-302958118.html": {
       "acquired": "2026-12-04T16:47:26.478773+00:00",
