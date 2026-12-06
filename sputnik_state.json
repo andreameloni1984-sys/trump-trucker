@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T15:51:08.541236+00:00",
+  "updated_at": "2026-12-06T15:54:08.400332+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20545,11 +20545,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T15:51:08.525826+00:00",
+      "at": "2026-12-06T15:54:08.387766+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-06T15:51:08.525826+00:00",
+      "at": "2026-12-06T15:54:08.387766+00:00",
       "market": true
     }
   },
