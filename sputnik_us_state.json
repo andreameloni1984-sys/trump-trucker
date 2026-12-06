@@ -426,6 +426,22 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117739446411961249",
       "url": "https://truthsocial.com/@realDonaldTrump/117739447077034674"
     },
+    "https://truthsocial.com/@realDonaldTrump/117739737207757937": {
+      "acquired": "2026-12-06T15:02:20.141882+00:00",
+      "acquisition_seconds": 3526.141882,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-06T14:03:34+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 6, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117739737207757937"
+    },
     "https://truthsocial.com/@realDonaldTrump/117739738014092198": {
       "acquired": "2026-12-06T14:15:16.580248+00:00",
       "acquisition_seconds": 698.258993,
@@ -442,6 +458,22 @@
       "status": "SCARTARE",
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117739737207757937",
       "url": "https://truthsocial.com/@realDonaldTrump/117739738014092198"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117739743447731605": {
+      "acquired": "2026-12-06T15:02:20.141882+00:00",
+      "acquisition_seconds": 3431.141882,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-06T14:05:09+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 6, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117739743447731605"
     },
     "https://truthsocial.com/@realDonaldTrump/117739745147331393": {
       "acquired": "2026-12-06T14:15:16.580248+00:00",
@@ -1500,22 +1532,6 @@
       "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053"
     },
-    "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f": {
-      "acquired": "2026-12-04T15:02:24.841113+00:00",
-      "acquisition_seconds": 204.841113,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-04T14:59:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
-    },
     "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20": {
       "acquired": "2026-12-04T20:32:27.411024+00:00",
       "acquisition_seconds": 987.411024,
@@ -1836,22 +1852,6 @@
       "title": "4 in 10 Current Debt Management Plan Enrollees Have Taken On New Debt or Fallen Behind on Other Bills to Keep Up With Payments",
       "url": "https://www.prnewswire.com/news-releases/4-in-10-current-debt-management-plan-enrollees-have-taken-on-new-debt-or-fallen-behind-on-other-bills-to-keep-up-with-payments-302958144.html"
     },
-    "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html": {
-      "acquired": "2026-12-04T15:02:24.909696+00:00",
-      "acquisition_seconds": 144.909696,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "AEA Completes Combination of Numotion with Hanger, Inc.",
-      "url": "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html"
-    },
     "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-monthly-and-special-distributions-302958193.html": {
       "acquired": "2026-12-04T21:15:45.392728+00:00",
       "acquisition_seconds": 585.392728,
@@ -1964,22 +1964,6 @@
       "title": "Corgi Hires Former OCC Director Dave Stankiewicz for Proposed Corgi Bank, N.A.",
       "url": "https://www.prnewswire.com/news-releases/corgi-hires-former-occ-director-dave-stankiewicz-for-proposed-corgi-bank-na-302958264.html"
     },
-    "https://www.prnewswire.com/news-releases/credit-union-times-wins-prestigious-national-journalism-award-for-coverage-of-ncua-upheaval-302957987.html": {
-      "acquired": "2026-12-04T15:02:24.909696+00:00",
-      "acquisition_seconds": 144.909696,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Credit Union Times Wins Prestigious National Journalism Award for Coverage of NCUA Upheaval",
-      "url": "https://www.prnewswire.com/news-releases/credit-union-times-wins-prestigious-national-journalism-award-for-coverage-of-ncua-upheaval-302957987.html"
-    },
     "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html": {
       "acquired": "2026-12-04T21:15:45.392728+00:00",
       "acquisition_seconds": 885.392728,
@@ -2011,22 +1995,6 @@
       "status": "SCARTARE",
       "title": "December 7 Medicare Enrollment Deadline: Seniors Advised to Think Twice Before Jumping into Medicare Advantage",
       "url": "https://www.prnewswire.com/news-releases/december-7-medicare-enrollment-deadline-seniors-advised-to-think-twice-before-jumping-into-medicare-advantage-302958200.html"
-    },
-    "https://www.prnewswire.com/news-releases/delta-community-selects-10-metro-atlanta-nonprofits-to-receive-150-000-in-total-grants-302958021.html": {
-      "acquired": "2026-12-04T15:02:24.909696+00:00",
-      "acquisition_seconds": 144.909696,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Delta Community Selects 10 Metro Atlanta Nonprofits to Receive $150,000 in Total Grants",
-      "url": "https://www.prnewswire.com/news-releases/delta-community-selects-10-metro-atlanta-nonprofits-to-receive-150-000-in-total-grants-302958021.html"
     },
     "https://www.prnewswire.com/news-releases/edward-jones-turns-big-12-touchdowns-into-opportunity-for-students-302957471.html": {
       "acquired": "2026-12-04T15:16:56.838477+00:00",
@@ -2427,22 +2395,6 @@
       "status": "SCARTARE",
       "title": "Veridian Credit Union earns Bankrate's highest rating for mortgage lenders",
       "url": "https://www.prnewswire.com/news-releases/veridian-credit-union-earns-bankrates-highest-rating-for-mortgage-lenders-302958239.html"
-    },
-    "https://www.prnewswire.com/news-releases/vesper-energy-refinances-and-upsizes-corporate-credit-facility-to-235-million-302957098.html": {
-      "acquired": "2026-12-04T15:02:24.909696+00:00",
-      "acquisition_seconds": 144.909696,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Vesper Energy Refinances and Upsizes Corporate Credit Facility to $235 Million",
-      "url": "https://www.prnewswire.com/news-releases/vesper-energy-refinances-and-upsizes-corporate-credit-facility-to-235-million-302957098.html"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304": {
       "acquired": "2026-12-04T20:02:26.375912+00:00",
