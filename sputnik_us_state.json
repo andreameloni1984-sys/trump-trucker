@@ -1,38 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer": {
-      "acquired": "2026-12-04T00:17:21.962394+00:00",
-      "acquisition_seconds": 1455.962394,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-03T23:53:06+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117725087987048250": {
-      "acquired": "2026-12-04T00:02:21.381433+00:00",
-      "acquisition_seconds": 257.413629,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-03T23:58:04.958000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th",
-      "url": "https://truthsocial.com/@realDonaldTrump/117725087987048250"
-    },
     "https://truthsocial.com/@realDonaldTrump/117725121253142999": {
       "acquired": "2026-12-04T01:06:22.233590+00:00",
       "acquisition_seconds": 3590.23359,
