@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T14:12:13.286775+00:00",
+  "updated_at": "2026-12-06T14:15:08.478499+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "7eb03e160843dd8ab89cead1",
+    "TRUTH_ARCHIVE": "cf4ad51a1798ad56895908a0",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "cf4ad51a1798ad56895908a0": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 9:05 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:05 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:05 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:03 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:03 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:03 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:49 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:49 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:49 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 7:15 AM Original Post Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https:// justthenews.com/accountability /political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T14:15:07.427218+00:00",
+      "event_id": "cf4ad51a1798ad56895908a0",
+      "action_reaction": {
+        "event_id": "cf4ad51a1798ad56895908a0",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "7eb03e160843dd8ab89cead1": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8497,29 +8518,6 @@
       "event_id": "1dc4882f777bf753cbe5be2d",
       "action_reaction": {
         "event_id": "1dc4882f777bf753cbe5be2d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "231a8400c9c08decb031df03": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43383",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552680122964812",
-      "title": "Congressman Jeff Crank is doing a truly fantastic job representing the Great People of Colorado’s 5th Congressional District! Jeff is a Fierce Advocate for our America First Agenda. In Congress, he is fighting hard to Grow our Economy, Lower Taxes, Cut Regulations, Promote MADE IN THE U.S.A., Unleas",
-      "published": "Tue, 03 Nov 2026 13:12:29 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Jeff Crank is doing a truly fantastic job representing the Great People of Colorado’s 5th Congressional District! Jeff is a Fierce Advocate for our America First Agenda. In Congress, he is fighting hard to Grow our Economy, Lower Taxes, Cut Regulations, Promote MADE IN THE U.S.A., Unleas Congressman Jeff Crank is doing a truly fantastic job representing the Great People of Colorado’s 5th Congressional District! Jeff is a Fierce Advocate for our America First Agenda. In Congress, he is fighting hard to Grow our Economy, Lower Taxes, Cut Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Champion our Incredible Military/Veterans, and Defend our always under siege Second Amendment. Jeff’s opponent, Jessica Killin, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Jessica Killin is Reckless, Radical, and Dangerous! Jeff Crank has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JEFF — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/colorado/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.482404+00:00",
-      "event_id": "231a8400c9c08decb031df03",
-      "action_reaction": {
-        "event_id": "231a8400c9c08decb031df03",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20526,7 +20524,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T14:12:13.276952+00:00",
+      "at": "2026-12-06T14:15:08.468767+00:00",
       "market": false
     }
   },
