@@ -2,6 +2,32 @@
  "version": 1,
  "trump": [
   {
+   "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE I",
+   "published": "2026-12-06T15:15:03+00:00",
+   "url": "https://www.trumpstruth.org/statuses/43848",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "RATES_MACRO"
+   ],
+   "bias": [
+    {
+     "instrument": "USD",
+     "bias": "SHORT_BIAS",
+     "reason": "lower expected rates may weaken USD and support duration-sensitive assets"
+    },
+    {
+     "instrument": "GOLD",
+     "bias": "LONG_BIAS",
+     "reason": "lower expected rates may weaken USD and support duration-sensitive assets"
+    },
+    {
+     "instrument": "NASDAQ100",
+     "bias": "LONG_BIAS",
+     "reason": "lower expected rates may weaken USD and support duration-sensitive assets"
+    }
+   ]
+  },
+  {
    "title": "President Trump Delivers Historic Investment in American Technological Dominance",
    "published": "2026-12-06T01:55:30+00:00",
    "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
@@ -165,5 +191,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-06T04:17:14.339737+00:00"
+ "updated_at": "2026-12-06T15:17:15.792012+00:00"
 }

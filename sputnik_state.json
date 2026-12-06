@@ -1331,15 +1331,60 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T15:15:08.955113+00:00",
+  "updated_at": "2026-12-06T15:17:16.210234+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "cf4ad51a1798ad56895908a0",
+    "TRUTH_ARCHIVE": "2e3a3cbeaca495e41d95515d",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "51d4f5e3b56eb946ae601daa": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43848",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117740018274005457",
+      "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DO",
+      "published": "Sun, 06 Dec 2026 15:15:03 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DO U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DON’T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE, SO THAT THE MONEY MADE CAN BE USED TO PAY DOWN DEBT, NOT MORE AND MORE INTEREST ACCUMULATION. THE FED MUST ACT QUICKLY. TIME IS OF THE ESSENCE! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T15:17:15.167491+00:00",
+      "event_id": "51d4f5e3b56eb946ae601daa",
+      "action_reaction": {
+        "event_id": "51d4f5e3b56eb946ae601daa",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
+    "2e3a3cbeaca495e41d95515d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 10:15 AM Original Post U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DON’T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE, SO THAT THE MONEY MADE CAN BE USED TO PAY DOWN DEBT, NOT MORE AND MORE INTEREST ACCUMULATION. THE FED MUST ACT QUICKLY. TIME IS OF THE ESSENCE! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 9:05 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:05 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:05 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:03 AM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:03 AM Original Post",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T15:17:14.567757+00:00",
+      "event_id": "2e3a3cbeaca495e41d95515d",
+      "action_reaction": {
+        "event_id": "2e3a3cbeaca495e41d95515d",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "cf4ad51a1798ad56895908a0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8477,52 +8522,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "4e7745b2161267903e192370": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43385",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552678893426821",
-      "title": "It is my Great Honor to endorse America First Patriot, Ryan Elijah, who is running to represent the wonderful people of Florida’s 7th Congressional District! A Highly Respected Former News Anchor, Ryan knows the Wisdom and Courage required to confront the Corrupt Fake News, which seeks to divide and",
-      "published": "Tue, 03 Nov 2026 13:12:10 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Ryan Elijah, who is running to represent the wonderful people of Florida’s 7th Congressional District! A Highly Respected Former News Anchor, Ryan knows the Wisdom and Courage required to confront the Corrupt Fake News, which seeks to divide and It is my Great Honor to endorse America First Patriot, Ryan Elijah, who is running to represent the wonderful people of Florida’s 7th Congressional District! A Highly Respected Former News Anchor, Ryan knows the Wisdom and Courage required to confront the Corrupt Fake News, which seeks to divide and destroy our Great Country. His opponent, Bale Dalton, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Bale Dalton is Reckless, Radical, and Dangerous! On the other hand, as your next Congressman, Ryan will fight tirelessly to Grow our Economy, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Strengthen our Brave Military/Veterans, Keep our Border SECURE, Safeguard our Elections, and Protect our always under siege Second Amendment. Ryan Elijah has my Complete and Total Endorsement to be the next Representative from Florida’s 7th Congressional District. GET OUT AND VOTE FOR RYAN — HE",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.483013+00:00",
-      "event_id": "4e7745b2161267903e192370",
-      "action_reaction": {
-        "event_id": "4e7745b2161267903e192370",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "1dc4882f777bf753cbe5be2d": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43384",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552679591726810",
-      "title": "Congressman Gabe Evans is an America First Patriot who is doing a fantastic job representing Colorado’s 8th Congressional District! A decorated Army Helicopter Pilot and former Police Officer, Gabe has served our Nation with Great Honor and Distinction. In Congress, he is fighting tirelessly to Grow",
-      "published": "Tue, 03 Nov 2026 13:12:21 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Gabe Evans is an America First Patriot who is doing a fantastic job representing Colorado’s 8th Congressional District! A decorated Army Helicopter Pilot and former Police Officer, Gabe has served our Nation with Great Honor and Distinction. In Congress, he is fighting tirelessly to Grow Congressman Gabe Evans is an America First Patriot who is doing a fantastic job representing Colorado’s 8th Congressional District! A decorated Army Helicopter Pilot and former Police Officer, Gabe has served our Nation with Great Honor and Distinction. In Congress, he is fighting tirelessly to Grow the Economy, Cut Taxes, Keep our Border SECURE, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Support our Brave Military, Veterans, and Law Enforcement, and Defend our always under siege Second Amendment. Gabe’s opponent, Manny Rutinel, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Manny Rutinel is Reckless, Radical, and Dangerous! Gabe Evans has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR GABE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/colorado/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.482693+00:00",
-      "event_id": "1dc4882f777bf753cbe5be2d",
-      "action_reaction": {
-        "event_id": "1dc4882f777bf753cbe5be2d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13730,7 +13729,8 @@
     "71b97f82e391a46e8a119223": "2026-12-04T18:45:10.040074+00:00",
     "9408de2b5a232ec044b49e09": "2026-12-04T19:42:08.673372+00:00",
     "620dc4012babd21126ef493d": "2026-12-05T04:17:15.856726+00:00",
-    "094cb9953bbfd374135b85ee": "2026-12-06T02:12:08.246009+00:00"
+    "094cb9953bbfd374135b85ee": "2026-12-06T02:12:08.246009+00:00",
+    "51d4f5e3b56eb946ae601daa": "2026-12-06T15:17:15.167474+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20385,10 +20385,31 @@
       "move": -0.00365,
       "correct": false,
       "checked_at": "2026-11-30T21:21:09.242662+00:00"
+    },
+    "https://www.trumpstruth.org/statuses/43848|USD": {
+      "instrument": "USD",
+      "bias": "SHORT_BIAS",
+      "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUP",
+      "first_seen": "2026-12-06T15:17:15.205759+00:00",
+      "entry": 104.945
+    },
+    "https://www.trumpstruth.org/statuses/43848|GOLD": {
+      "instrument": "GOLD",
+      "bias": "LONG_BIAS",
+      "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUP",
+      "first_seen": "2026-12-06T15:17:15.205759+00:00",
+      "entry": 3783.3
+    },
+    "https://www.trumpstruth.org/statuses/43848|NASDAQ100": {
+      "instrument": "NASDAQ100",
+      "bias": "LONG_BIAS",
+      "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUP",
+      "first_seen": "2026-12-06T15:17:15.205759+00:00",
+      "entry": 26937.75
     }
   },
   "analyst_counts": {
-    "Trump": 23,
+    "Trump": 24,
     "chiamate al mercato": 0,
     "quote/comunicati": 4,
     "operazioni miliardari": 4
@@ -20524,8 +20545,12 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T15:15:08.941227+00:00",
+      "at": "2026-12-06T15:17:15.205759+00:00",
       "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43848": {
+      "at": "2026-12-06T15:17:15.205759+00:00",
+      "market": true
     }
   },
   "user_journal": {
