@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T02:09:07.855878+00:00",
+  "updated_at": "2026-12-06T02:12:08.412821+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "094cb9953bbfd374135b85ee": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+      "primary_url": "",
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+      "published": "Sun, 06 Dec 2026 01:55:30 +0000",
+      "domains": [
+        "AI_TECH"
+      ],
+      "text": "President Trump Delivers Historic Investment in American Technological Dominance President Donald J. Trump, along with business and technology leaders, broke ground on TSMC Arizona’s massive expansion project, securing a future where America is the world leader in making the vital component that powers all modern technologies: the semiconductor chip. Despite inventing this technology, America had almost no domestic chipmaking industry due to many years […] The post President Trump Delivers Historic Investment in American Technological Dominance appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T02:12:08.246026+00:00",
+      "event_id": "094cb9953bbfd374135b85ee",
+      "action_reaction": {
+        "event_id": "094cb9953bbfd374135b85ee",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "b876a7bd3f02b2b23a6da80b": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8506,29 +8529,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "fea809c7bc230694b3f9d1ea": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43380",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552683469958011",
-      "title": "It is my Great Honor to endorse Highly Respected San Diego County Supervisor, Jim Desmond, who is running to represent the tremendous people of California’s 48th Congressional District! A Brave U.S. Navy Veteran, Jim knows the Wisdom and Courage required to Defend our Country, Support our incredible",
-      "published": "Tue, 03 Nov 2026 13:13:20 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Highly Respected San Diego County Supervisor, Jim Desmond, who is running to represent the tremendous people of California’s 48th Congressional District! A Brave U.S. Navy Veteran, Jim knows the Wisdom and Courage required to Defend our Country, Support our incredible It is my Great Honor to endorse Highly Respected San Diego County Supervisor, Jim Desmond, who is running to represent the tremendous people of California’s 48th Congressional District! A Brave U.S. Navy Veteran, Jim knows the Wisdom and Courage required to Defend our Country, Support our incredible Military/Veterans, and Ensure PEACE THROUGH STRENGTH. A Successful Businessman, Pilot, and Highly Respected Mayor of San Marcos, prior to becoming a distinguished San Diego County Supervisor, Jim has dedicated his life to serving his Community. As your next Congressman, Jim will fight hard to Grow our Economy, Cut Taxes and Regulations, Champion American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, and Defend our always under siege Second Amendment. Jim’s opponent, Marni von Wilpert, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Marni von Wilpert is Reckless, Radical, and D",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.481506+00:00",
-      "event_id": "fea809c7bc230694b3f9d1ea",
-      "action_reaction": {
-        "event_id": "fea809c7bc230694b3f9d1ea",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13735,7 +13735,8 @@
     "6cf1943895896323953bf1d3": "2026-12-04T18:27:15.836502+00:00",
     "71b97f82e391a46e8a119223": "2026-12-04T18:45:10.040074+00:00",
     "9408de2b5a232ec044b49e09": "2026-12-04T19:42:08.673372+00:00",
-    "620dc4012babd21126ef493d": "2026-12-05T04:17:15.856726+00:00"
+    "620dc4012babd21126ef493d": "2026-12-05T04:17:15.856726+00:00",
+    "094cb9953bbfd374135b85ee": "2026-12-06T02:12:08.246009+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20525,7 +20526,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43825": {
-      "at": "2026-12-06T02:09:07.844077+00:00",
+      "at": "2026-12-06T02:12:08.403809+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
+      "at": "2026-12-06T02:12:08.403809+00:00",
       "market": false
     }
   },

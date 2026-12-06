@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+   "published": "2026-12-06T01:55:30+00:00",
+   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+   "source": "Casa Bianca",
+   "domains": [
+    "AI_TECH"
+   ],
+   "bias": []
+  },
+  {
    "title": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere ",
    "published": "2026-12-05T04:16:43+00:00",
    "url": "https://www.trumpstruth.org/statuses/43825",
@@ -165,5 +175,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-05T19:39:09.319983+00:00"
+ "updated_at": "2026-12-06T02:12:08.405010+00:00"
 }
