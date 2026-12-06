@@ -393,6 +393,23 @@
       "title": "Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https:// justthenews.com/accountability /political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during",
       "url": "https://truthsocial.com/@realDonaldTrump/117739312180960606"
     },
+    "https://truthsocial.com/@realDonaldTrump/117739447077034674": {
+      "acquired": "2026-12-06T13:02:26.165962+00:00",
+      "acquisition_seconds": 762.16972,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-06T12:49:47.282000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117739446411961249",
+      "url": "https://truthsocial.com/@realDonaldTrump/117739447077034674"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm": {
       "acquired": "2026-12-04T21:32:28.462940+00:00",
       "acquisition_seconds": 148.46294,
@@ -1545,22 +1562,6 @@
       "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
       "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20"
     },
-    "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c": {
-      "acquired": "2026-12-04T13:02:25.680743+00:00",
-      "acquisition_seconds": 145.680743,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-      "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c"
-    },
     "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678": {
       "acquired": "2026-12-04T17:15:58.704845+00:00",
       "acquisition_seconds": 898.704845,
@@ -1721,6 +1722,22 @@
       "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
       "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11"
     },
+    "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d": {
+      "acquired": "2026-12-06T13:02:26.030410+00:00",
+      "acquisition_seconds": 146.03041,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-06T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d"
+    },
     "https://www.marketwatch.com/story/washington-wants-jensen-huang-out-at-nvidia-and-wall-street-is-betting-he-survives-48f80176": {
       "acquired": "2026-12-05T13:02:25.818570+00:00",
       "acquisition_seconds": 145.81857,
@@ -1784,22 +1801,6 @@
       "status": "SCARTARE",
       "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5"
-    },
-    "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68": {
-      "acquired": "2026-12-04T13:02:25.680743+00:00",
-      "acquisition_seconds": 865.680743,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-04T12:48:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-      "url": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68"
     },
     "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17": {
       "acquired": "2026-12-05T13:15:18.235497+00:00",
@@ -1880,22 +1881,6 @@
       "status": "SCARTARE",
       "title": "AEA Completes Combination of Numotion with Hanger, Inc.",
       "url": "https://www.prnewswire.com/news-releases/aea-completes-combination-of-numotion-with-hanger-inc-302958034.html"
-    },
-    "https://www.prnewswire.com/news-releases/air-products-appoints-ben-hussa-chief-financial-officer-302957962.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 145.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Air Products Appoints Ben Hussa Chief Financial Officer",
-      "url": "https://www.prnewswire.com/news-releases/air-products-appoints-ben-hussa-chief-financial-officer-302957962.html"
     },
     "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-monthly-and-special-distributions-302958193.html": {
       "acquired": "2026-12-04T21:15:45.392728+00:00",
@@ -2217,22 +2202,6 @@
       "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
       "url": "https://www.prnewswire.com/news-releases/fofo-enters-embodied-ai-and-robotics-market-with-up-to-us3-0-million-robot-training-data-agreement-302957906.html"
     },
-    "https://www.prnewswire.com/news-releases/gershman-mortgage-launches-new-professionals-program-for-attorneys-and-pilots-302957315.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 145.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Gershman Mortgage Launches New Professionals Program for Attorneys and Pilots",
-      "url": "https://www.prnewswire.com/news-releases/gershman-mortgage-launches-new-professionals-program-for-attorneys-and-pilots-302957315.html"
-    },
     "https://www.prnewswire.com/news-releases/golden-1-credit-union-announces-enhanced-branch-and-financial-resource-center-in-stockton-302957504.html": {
       "acquired": "2026-12-04T16:02:25.919518+00:00",
       "acquisition_seconds": 145.919518,
@@ -2393,38 +2362,6 @@
       "title": "Joint Venture Acquires 340,715-Square-Foot, Two-Building Office Campus in Cerritos, California",
       "url": "https://www.prnewswire.com/news-releases/joint-venture-acquires-340-715-square-foot-two-building-office-campus-in-cerritos-california-302957996.html"
     },
-    "https://www.prnewswire.com/news-releases/kb-home-opens-draper-ranch-new-single-story-homes-from-the-high-300-000s-in-olivehurst-california-302957644.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 145.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "KB HOME OPENS DRAPER RANCH: NEW SINGLE-STORY HOMES FROM THE HIGH $300,000s IN OLIVEHURST, CALIFORNIA",
-      "url": "https://www.prnewswire.com/news-releases/kb-home-opens-draper-ranch-new-single-story-homes-from-the-high-300-000s-in-olivehurst-california-302957644.html"
-    },
-    "https://www.prnewswire.com/news-releases/kb-home-opens-the-charles-villas-new-paired-homes-from-the-low-300-000s-in-caldwell-idaho-302957652.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 145.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "KB HOME OPENS THE CHARLES VILLAS: NEW PAIRED HOMES FROM THE LOW $300,000s IN CALDWELL, IDAHO",
-      "url": "https://www.prnewswire.com/news-releases/kb-home-opens-the-charles-villas-new-paired-homes-from-the-low-300-000s-in-caldwell-idaho-302957652.html"
-    },
     "https://www.prnewswire.com/news-releases/key-investment-services-named-a-winner-of-the-2026-thinkadvisor-luminaries-award-for-broker-dealer-innovation-302957984.html": {
       "acquired": "2026-12-04T14:17:25.582350+00:00",
       "acquisition_seconds": 805.58235,
@@ -2440,22 +2377,6 @@
       "status": "SCARTARE",
       "title": "KEY INVESTMENT SERVICES NAMED A WINNER OF THE 2026 THINKADVISOR LUMINARIES AWARD FOR BROKER-DEALER INNOVATION",
       "url": "https://www.prnewswire.com/news-releases/key-investment-services-named-a-winner-of-the-2026-thinkadvisor-luminaries-award-for-broker-dealer-innovation-302957984.html"
-    },
-    "https://www.prnewswire.com/news-releases/koppers-management-meeting-with-financial-community-in-denver-302957516.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 445.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T12:55:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Koppers Management Meeting with Financial Community in Denver",
-      "url": "https://www.prnewswire.com/news-releases/koppers-management-meeting-with-financial-community-in-denver-302957516.html"
     },
     "https://www.prnewswire.com/news-releases/latinohispanic-homebuyers-gain-ground-but-more-work-needed-for-first-generation-first-time-buyers-california-realtors-report-finds-302958118.html": {
       "acquired": "2026-12-04T16:47:26.478773+00:00",
@@ -2536,22 +2457,6 @@
       "status": "SCARTARE",
       "title": "New America Acquisition I Corp. Chairman & CEO Explains Reason for Extension",
       "url": "https://www.prnewswire.com/news-releases/new-america-acquisition-i-corp-chairman--ceo-explains-reason-for-extension-302958006.html"
-    },
-    "https://www.prnewswire.com/news-releases/nexa-lending-welcomes-mortgage-industry-veterans-john-coats-and-chad-mayer-launching-a-new-chapter-with-life-home-loans-302957281.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 145.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NEXA Lending Welcomes Mortgage Industry Veterans John Coats and Chad Mayer, Launching a New Chapter with Life Home Loans",
-      "url": "https://www.prnewswire.com/news-releases/nexa-lending-welcomes-mortgage-industry-veterans-john-coats-and-chad-mayer-launching-a-new-chapter-with-life-home-loans-302957281.html"
     },
     "https://www.prnewswire.com/news-releases/nova-35-tops-out-marking-a-new-milestone-in-flushings-residential-evolution-302957501.html": {
       "acquired": "2026-12-04T13:47:31.790452+00:00",
@@ -2777,22 +2682,6 @@
       "title": "Real Estate Professionals Bev Best, Hannah Zachman, & Damien Zachman Break Down How Buyers Choose the Right White Mountains of Arizona Neighborhood",
       "url": "https://www.prnewswire.com/news-releases/real-estate-professionals-bev-best-hannah-zachman--damien-zachman-break-down-how-buyers-choose-the-right-white-mountains-of-arizona-neighborhood-302958104.html"
     },
-    "https://www.prnewswire.com/news-releases/sabine-royalty-trust-announces-monthly-cash-distribution-for-december-2026-302957444.html": {
-      "acquired": "2026-12-04T13:02:25.690029+00:00",
-      "acquisition_seconds": 145.690029,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SABINE ROYALTY TRUST ANNOUNCES MONTHLY CASH DISTRIBUTION FOR DECEMBER 2026",
-      "url": "https://www.prnewswire.com/news-releases/sabine-royalty-trust-announces-monthly-cash-distribution-for-december-2026-302957444.html"
-    },
     "https://www.prnewswire.com/news-releases/security-expert-corey-wild-explains-whats-in-a-good-security-contract-302958019.html": {
       "acquired": "2026-12-04T14:32:24.188109+00:00",
       "acquisition_seconds": 324.188109,
@@ -2904,22 +2793,6 @@
       "status": "SCARTARE",
       "title": "The PNC Financial Services Group Announces Fourth Quarter and Full Year 2026 Earnings Conference Call Details",
       "url": "https://www.prnewswire.com/news-releases/the-pnc-financial-services-group-announces-fourth-quarter-and-full-year-2026-earnings-conference-call-details-302957999.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-year-end-tax-countdown-what-every-taxpayer-should-know-302957352.html": {
-      "acquired": "2026-12-04T13:17:23.697875+00:00",
-      "acquisition_seconds": 923.697875,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T13:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "THE YEAR-END TAX COUNTDOWN: WHAT EVERY TAXPAYER SHOULD KNOW",
-      "url": "https://www.prnewswire.com/news-releases/the-year-end-tax-countdown-what-every-taxpayer-should-know-302957352.html"
     },
     "https://www.prnewswire.com/news-releases/threat-point-now-available-to-help-enterprises-modernize-encryption-for-the-post-quantum-era-302958013.html": {
       "acquired": "2026-12-04T14:17:25.582350+00:00",
