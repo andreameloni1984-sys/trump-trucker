@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T12:15:09.830381+00:00",
+  "updated_at": "2026-12-06T12:17:16.453496+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "b876a7bd3f02b2b23a6da80b",
+    "TRUTH_ARCHIVE": "1b4345313cb03f696792bc17",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "1b4345313cb03f696792bc17": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 7:15 AM Original Post Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: https:// justthenews.com/accountability /political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during justthenews.com Newly declassified memo suggests Obama involved in Russia probe during 2016 election Normally, the FBI conducts criminal investigations without input from a president, seeking to shield its agents from political interference. Donald J. Trump @realDonaldTrump · December 5, 2026, 5:51 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 5:05 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:47 PM Original Post Image Previously posted November 21, 2026 Donald J. Trump @realDonaldTrump · December 5, 2026, 4:28 PM Original Post Donald J. Trump @realDonaldTrump · December 5, 2026, 4:22 PM Original Post Donald J. Trump",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T12:17:16.103064+00:00",
+      "event_id": "1b4345313cb03f696792bc17",
+      "action_reaction": {
+        "event_id": "1b4345313cb03f696792bc17",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "094cb9953bbfd374135b85ee": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8502,29 +8523,6 @@
       "action_reaction": {
         "event_id": "c2a8c6ba367b70cb3fdc0dc9",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3933745887b6d5317121c486": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43381",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552682905885705",
-      "title": "Congressman Jeff Hurd is an incredible Representative for the Great People of Colorado’s 3rd Congressional District! Jeff has a strong Record of SUCCESS, and resounding support from his Community. In Congress, he is fighting tirelessly to Keep our Border SECURE, Support our Incredible Military/Veter",
-      "published": "Tue, 03 Nov 2026 13:13:12 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Jeff Hurd is an incredible Representative for the Great People of Colorado’s 3rd Congressional District! Jeff has a strong Record of SUCCESS, and resounding support from his Community. In Congress, he is fighting tirelessly to Keep our Border SECURE, Support our Incredible Military/Veter Congressman Jeff Hurd is an incredible Representative for the Great People of Colorado’s 3rd Congressional District! Jeff has a strong Record of SUCCESS, and resounding support from his Community. In Congress, he is fighting tirelessly to Keep our Border SECURE, Support our Incredible Military/Veterans, Unleash American Energy DOMINANCE, Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Defend our always under siege Second Amendment, and Ensure PEACE THROUGH STRENGTH. Jeff’s opponent, Dwayne Romero, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Dwayne Romero is Reckless, Radical, and Dangerous! Jeff Hurd has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JEFF — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/colorado/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.481812+00:00",
-      "event_id": "3933745887b6d5317121c486",
-      "action_reaction": {
-        "event_id": "3933745887b6d5317121c486",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20530,7 +20528,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T12:15:09.816112+00:00",
+      "at": "2026-12-06T12:17:16.440258+00:00",
       "market": false
     }
   },
