@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T21:30:09.931454+00:00",
+  "updated_at": "2026-12-06T21:32:16.167577+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "395481361f2786537fde66ec",
+    "TRUTH_ARCHIVE": "b25e986146c32ff877dee4cd",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "b25e986146c32ff877dee4cd": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 4:27 PM Original Post Iran’s Top Security Official Warns of Dire Economic Crisis: https://www. nytimes.com/2026/10/04/world/m iddleeast/iran-economy-rial.html Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Floyd is great, and likes TRUMP — A lot! Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:59 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:58 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 2:58 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 1:04 PM Original Post As we remember the December 6, 2019 terrorist attack at NAS Pensacola, where three brave U.S. Navy Sailors were killed by a Jihadist tied to Al‑Qaeda, we honor their Courage, their Service, a",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T21:32:15.287147+00:00",
+      "event_id": "b25e986146c32ff877dee4cd",
+      "action_reaction": {
+        "event_id": "b25e986146c32ff877dee4cd",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "395481361f2786537fde66ec": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8489,29 +8510,6 @@
       "event_id": "7ad09ad62b4d402a980de5ce",
       "action_reaction": {
         "event_id": "7ad09ad62b4d402a980de5ce",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "ef01396ca03d0b1610879a31": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43390",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552669856888598",
-      "title": "Congressman Zach Nunn is a fantastic Representative for the Great People of Iowa’s 3rd Congressional District! A Brave Combat Veteran, Zach is fighting hard to Grow our Economy, Cut Taxes and Regulations, Support our Amazing Farmers and Ranchers, Keep our Border SECURE, Strengthen our Military, Deli",
-      "published": "Tue, 03 Nov 2026 13:09:53 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Zach Nunn is a fantastic Representative for the Great People of Iowa’s 3rd Congressional District! A Brave Combat Veteran, Zach is fighting hard to Grow our Economy, Cut Taxes and Regulations, Support our Amazing Farmers and Ranchers, Keep our Border SECURE, Strengthen our Military, Deli Congressman Zach Nunn is a fantastic Representative for the Great People of Iowa’s 3rd Congressional District! A Brave Combat Veteran, Zach is fighting hard to Grow our Economy, Cut Taxes and Regulations, Support our Amazing Farmers and Ranchers, Keep our Border SECURE, Strengthen our Military, Deliver Quality Care to our Veterans, Ensure PEACE THROUGH STRENGTH, and Defend our always under siege Second Amendment. Zach’s opponent, Sarah Trone Garriott, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Sarah Trone Garriott is Reckless, Radical, and Dangerous! Zach Nunn has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR ZACH — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/iowa/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.484625+00:00",
-      "event_id": "ef01396ca03d0b1610879a31",
-      "action_reaction": {
-        "event_id": "ef01396ca03d0b1610879a31",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20540,11 +20538,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T21:30:09.917155+00:00",
+      "at": "2026-12-06T21:32:16.154852+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-06T21:30:09.917155+00:00",
+      "at": "2026-12-06T21:32:16.154852+00:00",
       "market": true
     }
   },
