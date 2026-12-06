@@ -1,39 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117729446464084522": {
-      "acquired": "2026-12-04T18:32:26.314422+00:00",
-      "acquisition_seconds": 356.979377,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-04T18:26:30.040000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Will soon be landing in Arizona where I will be attending the T.S.M.C. Groundbreaking. This is a Historic Event. The Company is the largest maker of Chips in the World, having close to 100% of the Market, and they are now coming with a 265 Billion Dollar Investment into the United States of America ",
-      "url": "https://truthsocial.com/@realDonaldTrump/117729446464084522"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117729453709730733": {
-      "acquired": "2026-12-04T18:32:26.314422+00:00",
-      "acquisition_seconds": 246.510455,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-04T18:28:20.600000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "A BIG WIN on The Kennedy Center regarding the much needed closure of the structure — which will allow a Complete and Total Renovation of the Building. Judge Cooper did the right thing, and construction will begin as soon as the Trump Administration, and everyone who worked so hard on this Developmen",
-      "url": "https://truthsocial.com/@realDonaldTrump/117729453709730733"
-    },
     "https://truthsocial.com/@realDonaldTrump/117729504743355303": {
       "acquired": "2026-12-04T18:47:24.947817+00:00",
       "acquisition_seconds": 366.101555,
@@ -1649,22 +1615,6 @@
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3"
     },
-    "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589": {
-      "acquired": "2026-12-04T18:32:26.348124+00:00",
-      "acquisition_seconds": 806.348124,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "sec",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-04T18:19:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
-      "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589"
-    },
     "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58": {
       "acquired": "2026-12-05T13:32:27.284806+00:00",
       "acquisition_seconds": 147.284806,
@@ -2065,22 +2015,6 @@
       "title": "Curaleaf Announces Extension of Its Offer to Purchase the Shares of Aurora Cannabis",
       "url": "https://www.prnewswire.com/news-releases/curaleaf-announces-extension-of-its-offer-to-purchase-the-shares-of-aurora-cannabis-302958253.html"
     },
-    "https://www.prnewswire.com/news-releases/december-7-medicare-enrollment-deadline-seniors-advised-to-think-twice-before-jumping-into-medicare-advantage-302958200.html": {
-      "acquired": "2026-12-04T18:32:26.494497+00:00",
-      "acquisition_seconds": 146.494497,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T18:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "December 7 Medicare Enrollment Deadline: Seniors Advised to Think Twice Before Jumping into Medicare Advantage",
-      "url": "https://www.prnewswire.com/news-releases/december-7-medicare-enrollment-deadline-seniors-advised-to-think-twice-before-jumping-into-medicare-advantage-302958200.html"
-    },
     "https://www.prnewswire.com/news-releases/financial-expert-jose-f-echeverri-explains-indexed-universal-life-insurance-in-retirement-planning-in-hellonation-302958267.html": {
       "acquired": "2026-12-04T20:32:27.446379+00:00",
       "acquisition_seconds": 627.446379,
@@ -2240,22 +2174,6 @@
       "status": "SCARTARE",
       "title": "Real Estate Professionals Bev Best, Hannah Zachman, & Damien Zachman Break Down How Buyers Choose the Right White Mountains of Arizona Neighborhood",
       "url": "https://www.prnewswire.com/news-releases/real-estate-professionals-bev-best-hannah-zachman--damien-zachman-break-down-how-buyers-choose-the-right-white-mountains-of-arizona-neighborhood-302958104.html"
-    },
-    "https://www.prnewswire.com/news-releases/tech-sell-off-caps-session-but-most-gauges-hold-weekly-gains-302958190.html": {
-      "acquired": "2026-12-04T18:32:26.494497+00:00",
-      "acquisition_seconds": 806.494497,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-04T18:19:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains",
-      "url": "https://www.prnewswire.com/news-releases/tech-sell-off-caps-session-but-most-gauges-hold-weekly-gains-302958190.html"
     },
     "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-begins-december-15-property-owners-have-just-over-a-week-to-pay-their-late-taxes-302958186.html": {
       "acquired": "2026-12-05T09:02:24.051496+00:00",
