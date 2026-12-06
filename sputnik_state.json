@@ -1331,15 +1331,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-06T18:15:09.148263+00:00",
+  "updated_at": "2026-12-06T18:17:05.828753+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "6fb0b0419185fd2f00f4a821",
+    "TRUTH_ARCHIVE": "ce936c3cce4661ff51e9ee9d",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "ce936c3cce4661ff51e9ee9d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 1:04 PM Original Post As we remember the December 6, 2019 terrorist attack at NAS Pensacola, where three brave U.S. Navy Sailors were killed by a Jihadist tied to Al‑Qaeda, we honor their Courage, their Service, and the Legacy they left behind. Servicemembers Mohammed Haitham, Joshua Kaleb Watson and Cameron Walters gave everything for this Nation, and we will never forget their sacrifice. Their names remind us that America’s Enemies are real, and the cost of Freedom is never abstract. Anyone who tries to attack this Country, Jihadis and Radicals alike, should understand one thing: The American Spirit does not bend to terrorist thugs, our determination to hunt you down never falters, we do retreat. If you try to harm Americans, America’s Fighting Force will always win. WE WILL FIND YOU AND WE WILL KILL YOU. WWFY&WWKY Donald J. Trump @realDonaldTrump · December 6, 2026, 12:22 PM Original Post Donald J. T",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-06T18:17:04.772354+00:00",
+      "event_id": "ce936c3cce4661ff51e9ee9d",
+      "action_reaction": {
+        "event_id": "ce936c3cce4661ff51e9ee9d",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "6fb0b0419185fd2f00f4a821": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8492,29 +8514,6 @@
       "event_id": "3759b486eec410f253822ad0",
       "action_reaction": {
         "event_id": "3759b486eec410f253822ad0",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "24cd19ec92bd5ff8279098a7": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43388",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552670917875156",
-      "title": "Congresswoman Mariannette Miller-Meeks is an incredibly strong advocate for the Great People of Iowa’s 1st Congressional District! A distinguished Medical Doctor and U.S. Army Veteran, Mariannette knows the America First Policies required to Defend our Country, Support our Brave Military/Veterans, a",
-      "published": "Tue, 03 Nov 2026 13:10:09 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congresswoman Mariannette Miller-Meeks is an incredibly strong advocate for the Great People of Iowa’s 1st Congressional District! A distinguished Medical Doctor and U.S. Army Veteran, Mariannette knows the America First Policies required to Defend our Country, Support our Brave Military/Veterans, a Congresswoman Mariannette Miller-Meeks is an incredibly strong advocate for the Great People of Iowa’s 1st Congressional District! A distinguished Medical Doctor and U.S. Army Veteran, Mariannette knows the America First Policies required to Defend our Country, Support our Brave Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, Mariannette is working hard to Grow our Economy, Cut Taxes and Regulations, Advocate for our Amazing Farmers and Ranchers, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, and Defend our always under siege Second Amendment. Mariannette’s opponent, Christina Bohannan, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Christina Bohannan is Reckless, Radical, and Dangerous! Mariannette Miller-Meeks has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR MARIANNETTE — SHE WILL NEVER LET YOU DOWN! Presid",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.483972+00:00",
-      "event_id": "24cd19ec92bd5ff8279098a7",
-      "action_reaction": {
-        "event_id": "24cd19ec92bd5ff8279098a7",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20543,11 +20542,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-06T18:15:09.133816+00:00",
+      "at": "2026-12-06T18:17:05.817724+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-06T18:15:09.133816+00:00",
+      "at": "2026-12-06T18:17:05.817724+00:00",
       "market": true
     }
   },
