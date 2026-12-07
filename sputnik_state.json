@@ -1331,15 +1331,77 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T04:30:11.429288+00:00",
+  "updated_at": "2026-12-07T04:32:15.115284+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "cbce6651a962dd573e27e474",
+    "TRUTH_ARCHIVE": "306eb0d436e3aadbabaa3430",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "7c30b520ff7a9b89d8768dc6": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43881",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117743144889210074",
+      "title": "RT @realDonaldTrumpI am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year",
+      "published": "Mon, 07 Dec 2026 04:30:11 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "RT @realDonaldTrumpI am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year RT @ realDonaldTrump I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations. He also served with Distinction and Honor as a Green Beret. Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity. He will be starting on January 1, 2027, as Press Secretary. His replacement at ",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T04:32:15.038101+00:00",
+      "event_id": "7c30b520ff7a9b89d8768dc6",
+      "action_reaction": {
+        "event_id": "7c30b520ff7a9b89d8768dc6",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
+    "306eb0d436e3aadbabaa3430": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed Donald J. Trump @realDonaldTrump · December 4, 2026, 11:16 PM Original Post I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Adminis",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T04:32:14.466294+00:00",
+      "event_id": "306eb0d436e3aadbabaa3430",
+      "action_reaction": {
+        "event_id": "306eb0d436e3aadbabaa3430",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "190af7c1bc396ebb43b73cd7": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8501,52 +8563,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "480aac876b443c0fe276aba6": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43402",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552662729603121",
-      "title": "Congressman Mike Turner is doing a truly fantastic job representing the wonderful people of Ohio’s 10th Congressional District! As a Senior Member of the POWERFUL House Armed Services Committee, Mike understands the Wisdom and Courage required to Defend our Country, Support our incredible Military/V",
-      "published": "Tue, 03 Nov 2026 13:08:04 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Mike Turner is doing a truly fantastic job representing the wonderful people of Ohio’s 10th Congressional District! As a Senior Member of the POWERFUL House Armed Services Committee, Mike understands the Wisdom and Courage required to Defend our Country, Support our incredible Military/V Congressman Mike Turner is doing a truly fantastic job representing the wonderful people of Ohio’s 10th Congressional District! As a Senior Member of the POWERFUL House Armed Services Committee, Mike understands the Wisdom and Courage required to Defend our Country, Support our incredible Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, he is fighting tirelessly to Keep our now very Secure Border, SECURE, Stop Migrant Crime, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, and Protect our always under siege Second Amendment. Mike’s opponent, Kristina Knickerbocker, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Kristina Knickerbocker is Reckless, Radical, and Dangerous! Mike Turner has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR MIKE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/ohio/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.957352+00:00",
-      "event_id": "480aac876b443c0fe276aba6",
-      "action_reaction": {
-        "event_id": "480aac876b443c0fe276aba6",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "dca7f7dcb0631a5f94570881": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43401",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552663368845656",
-      "title": "It is my Great Honor to endorse America First Patriot, Derek Merrin, who is running to represent the wonderful people of Ohio’s 9th Congressional District! A Highly Successful State Legislator, Waterville City Councilman, and Civic Leader, prior to running for U.S. Congress, Derek has dedicated his",
-      "published": "Tue, 03 Nov 2026 13:08:14 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Derek Merrin, who is running to represent the wonderful people of Ohio’s 9th Congressional District! A Highly Successful State Legislator, Waterville City Councilman, and Civic Leader, prior to running for U.S. Congress, Derek has dedicated his It is my Great Honor to endorse America First Patriot, Derek Merrin, who is running to represent the wonderful people of Ohio’s 9th Congressional District! A Highly Successful State Legislator, Waterville City Councilman, and Civic Leader, prior to running for U.S. Congress, Derek has dedicated his life to serving his Community. His opponent, Marcy Kaptur, voted against NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things would be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender for Everybody. Marcy Kaptur is Reckless, Radical, and Dangerous! On the other hand, as your next Congressman, Derek will fight hard to Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Brave Military/Veterans, Ensure PEACE THROUGH STRENGTH, and Defend our always under siege Second Amendment. Derek Merrin has my Complete and Total Endorsement to be the next Representative from Ohio’s 9th Congressional District. GET OUT AND VOTE FOR DEREK — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP http",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.956658+00:00",
-      "event_id": "dca7f7dcb0631a5f94570881",
-      "action_reaction": {
-        "event_id": "dca7f7dcb0631a5f94570881",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13758,7 +13774,8 @@
     "51d4f5e3b56eb946ae601daa": "2026-12-06T15:17:15.167474+00:00",
     "688de9938044a253c4407152": "2026-12-07T01:54:08.696863+00:00",
     "14ce32f80bd7f7c1cf9d530b": "2026-12-07T02:39:08.314780+00:00",
-    "190af7c1bc396ebb43b73cd7": "2026-12-07T04:30:10.852902+00:00"
+    "190af7c1bc396ebb43b73cd7": "2026-12-07T04:30:10.852902+00:00",
+    "7c30b520ff7a9b89d8768dc6": "2026-12-07T04:32:15.038082+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20577,19 +20594,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T04:30:10.870782+00:00",
+      "at": "2026-12-07T04:32:15.094711+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T04:30:10.870782+00:00",
+      "at": "2026-12-07T04:32:15.094711+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T04:30:10.870782+00:00",
+      "at": "2026-12-07T04:32:15.094711+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T04:30:10.870782+00:00",
+      "at": "2026-12-07T04:32:15.094711+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43881": {
+      "at": "2026-12-07T04:32:15.094711+00:00",
       "market": false
     }
   },
