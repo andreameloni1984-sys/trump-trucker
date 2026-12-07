@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117731767306603958": {
-      "acquired": "2026-12-05T04:17:25.121226+00:00",
-      "acquisition_seconds": 43.030729,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-05T04:16:43.285000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us dri",
-      "url": "https://truthsocial.com/@realDonaldTrump/117731767306603958"
-    },
     "https://truthsocial.com/@realDonaldTrump/117734631197358331": {
       "acquired": "2026-12-05T17:14:00.265829+00:00",
       "acquisition_seconds": 2938.265829,
@@ -2005,6 +1988,22 @@
       "status": "SCARTARE",
       "title": "Breaking into the Global Top 6! Deepcoin's Perpetual Futures Business Achieves 27.6% Growth Against the Market Trend",
       "url": "https://www.prnewswire.com/news-releases/breaking-into-the-global-top-6-deepcoins-perpetual-futures-business-achieves-27-6-growth-against-the-market-trend-302958607.html"
+    },
+    "https://www.prnewswire.com/news-releases/hanwha-finance-to-participate-in-adfw-for-second-consecutive-year-302958811.html": {
+      "acquired": "2026-12-07T04:17:25.600901+00:00",
+      "acquisition_seconds": 685.600901,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T04:06:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hanwha Finance to Participate in ADFW for Second Consecutive Year",
+      "url": "https://www.prnewswire.com/news-releases/hanwha-finance-to-participate-in-adfw-for-second-consecutive-year-302958811.html"
     },
     "https://www.prnewswire.com/news-releases/hareholder-alert-the-ma-class-action-firm-announces-an-investigation-of-eaglerock-land-llc-nyse-erok-302958562.html": {
       "acquired": "2026-12-06T03:47:23.567255+00:00",
