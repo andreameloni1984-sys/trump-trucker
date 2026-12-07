@@ -1,5 +1,37 @@
 {
   "invest_events": {
+    "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline": {
+      "acquired": "2026-12-07T12:32:29.379221+00:00",
+      "acquisition_seconds": 1949.379221,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "LLY",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "Eli Lilly Investor Relations",
+      "status": "SCARTARE",
+      "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline"
+    },
+    "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs": {
+      "acquired": "2026-12-07T12:32:29.379221+00:00",
+      "acquisition_seconds": 3749.379221,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "LLY",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-07T11:30:00+00:00",
+      "source": "Eli Lilly Investor Relations",
+      "status": "SCARTARE",
+      "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
+    },
     "https://truthsocial.com/@realDonaldTrump/117734631197358331": {
       "acquired": "2026-12-05T17:14:00.265829+00:00",
       "acquisition_seconds": 2938.265829,
@@ -967,6 +999,22 @@
       "title": "RT: https://truthsocial.com/users/1776WeThePeople1776Q/statuses/117742109645214051 Great!!!",
       "url": "https://truthsocial.com/@realDonaldTrump/117743183635170489"
     },
+    "https://www.globenewswire.com/news-release/2026/12/07/3416166/0/en/catherine-m-benouis-joins-goranson-bain-ausley-as-partner-in-austin.html": {
+      "acquired": "2026-12-07T12:32:29.448122+00:00",
+      "acquisition_seconds": 1949.448122,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Catherine M. Benouis Joins Goranson Bain Ausley as Partner in Austin",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416166/0/en/catherine-m-benouis-joins-goranson-bain-ausley-as-partner-in-austin.html"
+    },
     "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263": {
       "acquired": "2026-12-06T12:02:28.849912+00:00",
       "acquisition_seconds": 148.849912,
@@ -1014,22 +1062,6 @@
       "status": "SCARTARE",
       "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
       "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9"
-    },
-    "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808": {
-      "acquired": "2026-12-05T12:32:24.045671+00:00",
-      "acquisition_seconds": 144.045671,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T12:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808"
     },
     "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6": {
       "acquired": "2026-12-07T10:47:27.383102+00:00",
@@ -1447,6 +1479,22 @@
       "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
       "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5"
     },
+    "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14": {
+      "acquired": "2026-12-07T12:32:29.165614+00:00",
+      "acquisition_seconds": 569.165614,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-07T12:23:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
+      "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14"
+    },
     "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17": {
       "acquired": "2026-12-05T13:15:18.235497+00:00",
       "acquisition_seconds": 438.235497,
@@ -1527,6 +1575,22 @@
       "title": "Breaking into the Global Top 6! Deepcoin's Perpetual Futures Business Achieves 27.6% Growth Against the Market Trend",
       "url": "https://www.prnewswire.com/news-releases/breaking-into-the-global-top-6-deepcoins-perpetual-futures-business-achieves-27-6-growth-against-the-market-trend-302958607.html"
     },
+    "https://www.prnewswire.com/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-302958977.html": {
+      "acquired": "2026-12-07T12:32:29.213231+00:00",
+      "acquisition_seconds": 149.213231,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T12:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BTQ Technologies' Bitcoin Quantum Completes External Security Audit by Quarkslab, an Airbus Company, and Targets First Quarter 2027 Mainnet Launch",
+      "url": "https://www.prnewswire.com/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-302958977.html"
+    },
     "https://www.prnewswire.com/news-releases/chinaamc-and-ifast-forge-long-term-strategic-partnership-to-advance-china-techs-global-reach-and-connect-asean-capital-302958974.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
       "acquisition_seconds": 322.528394,
@@ -1574,6 +1638,22 @@
       "status": "SCARTARE",
       "title": "DatologyAI Raises $100M Series B at a $1B Valuation to Help Every Business Build and Own Intelligence Powered by Its Own Data",
       "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+    },
+    "https://www.prnewswire.com/news-releases/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities-302958667.html": {
+      "acquired": "2026-12-07T12:32:29.213231+00:00",
+      "acquisition_seconds": 149.213231,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T12:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "DTCC and Broadridge to Enable On-chain Asset Servicing and Governance, Starting with Proxy Voting for DTC-Tokenized Equities",
+      "url": "https://www.prnewswire.com/news-releases/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities-302958667.html"
     },
     "https://www.prnewswire.com/news-releases/eqb-introduces-strategy-to-win-the-everyday-at-2026-investor-day-302958651.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
