@@ -25,6 +25,11 @@ from typing import Any, Callable
 
 CAPITAL_EUR = float(os.getenv("RADAR_CAPITAL_EUR", "1000") or 1000)
 BUY_PCT = float(os.getenv("RADAR_BUY_PCT", "10") or 10)
+# Costi simulati per lato (entrata e uscita). Spread: ipotesi prudente per titoli USA grandi, non misurato.
+# Commissione di cambio EUR→USD: 0,15% sul conto Invest di Trading 212 (documento ufficiale costi).
+SPREAD_PCT = float(os.getenv("RADAR_SPREAD_PCT", "0.10") or 0.10)
+FX_FEE_PCT = float(os.getenv("RADAR_FX_FEE_PCT", "0.15") or 0.15)
+BENCHMARK = "SPY"
 HOLD_DAYS = 90
 CHECKPOINTS = (("1 settimana", 7), ("1 mese", 30), ("3 mesi", HOLD_DAYS))
 TOP_13F_NEW = 3
@@ -184,14 +189,17 @@ def buy(state: dict, *, key: str, who: str, ticker: str, name: str, source: str,
     if not p:
         return None
     eur = CAPITAL_EUR * BUY_PCT / 100
-    shares = eur * rate / p
+    # Entrata: la commissione di cambio riduce i euro investiti, lo spread alza il prezzo pagato.
+    shares = eur * (1 - FX_FEE_PCT / 100) * rate / (p * (1 + SPREAD_PCT / 100))
+    bench = price(BENCHMARK)
     r["open"][key] = {"key": key, "who": who, "ticker": ticker, "name": name, "source": source,
                       "reason": reason[:300], "opened_at": now.isoformat(), "price": p, "eurusd": rate,
-                      "eur": eur, "shares": shares, "checks": {}}
+                      "eur": eur, "shares": shares, "checks": {}, "bench_price": bench}
     lines = ["🛰️ RADAR SPUTNIK — ACQUISTO VIRTUALE", "",
              f"👤 {who} ha comprato {name} ({ticker})",
              f"📄 {SOURCE_LABEL.get(source, source)}",
-             f"💶 Compro {_it(eur, 0)} € di {ticker} a {_it(p)} $ ({_it(shares, 3)} azioni)"]
+             f"💶 Compro {_it(eur, 0)} € di {ticker} a {_it(p)} $ ({_it(shares, 3)} azioni)",
+             f"🧾 Costi simulati: spread {_it(SPREAD_PCT)}% e cambio {_it(FX_FEE_PCT)}%, in entrata e in uscita"]
     if reason:
         lines.append(f"📌 Motivo: {reason[:300]}")
     if url:
@@ -201,8 +209,9 @@ def buy(state: dict, *, key: str, who: str, ticker: str, name: str, source: str,
 
 
 def _value(pos: dict, p: float, rate: float) -> tuple[float, float]:
-    """(valore in €, guadagno in €) a un dato prezzo e cambio."""
-    val = pos["shares"] * p / rate
+    """(valore netto in €, guadagno in €) a un dato prezzo e cambio, dopo spread e cambio in uscita."""
+    proceeds_usd = pos["shares"] * p * (1 - SPREAD_PCT / 100)
+    val = proceeds_usd / rate * (1 - FX_FEE_PCT / 100)
     return val, val - pos["eur"]
 
 
@@ -337,15 +346,21 @@ def check(state: dict, now: datetime | None = None, price: PriceFn = yahoo_price
         for lab, d in due:
             pos["checks"][lab] = round(gain, 2)
         if age >= HOLD_DAYS:
-            pos.update({"closed_at": now.isoformat(), "exit": p, "gain": round(gain, 2)})
+            bench_now = price(BENCHMARK)
+            bench_ret = (bench_now / pos["bench_price"] - 1) if (bench_now and pos.get("bench_price")) else None
+            pos.update({"closed_at": now.isoformat(), "exit": p, "gain": round(gain, 2),
+                        "bench_return": round(bench_ret, 4) if bench_ret is not None else None})
             r["closed"].append(r["open"].pop(key))
             icon = "✅" if gain > 0 else "❌"
-            out.append("\n".join([
+            lines = [
                 "🛰️ RADAR SPUTNIK — VENDITA VIRTUALE DOPO 3 MESI", "",
                 f"{icon} {pos['name']} ({pos['ticker']}), copiato da {pos['who']}",
                 f"Comprato a {_it(pos['price'])} $ · venduto a {_it(p)} $",
-                f"Risultato: {gain:+.2f} € su {_it(pos['eur'], 0)} € ({gain / pos['eur']:+.1%})".replace(".", ","),
-                "", FOOTER]))
+                f"Risultato: {gain:+.2f} € su {_it(pos['eur'], 0)} € ({gain / pos['eur']:+.1%}), costi inclusi".replace(".", ","),
+            ]
+            if bench_ret is not None:
+                lines.append(f"Stesso periodo, S&P 500 (SPY): {bench_ret:+.1%}".replace(".", ","))
+            out.append("\n".join(lines + ["", FOOTER]))
     return out
 
 
