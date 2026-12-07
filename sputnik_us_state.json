@@ -1479,6 +1479,22 @@
       "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
       "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1"
     },
+    "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6": {
+      "acquired": "2026-12-07T17:16:14.841664+00:00",
+      "acquisition_seconds": 974.841664,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-07T17:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6"
+    },
     "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5": {
       "acquired": "2026-12-05T18:02:21.768974+00:00",
       "acquisition_seconds": 141.768974,
@@ -3526,6 +3542,22 @@
       "status": "SCARTARE",
       "title": "ZIEGLER CLOSES $11,090,000 FINANCING FOR PENNSYLVANIA STEAM ACADEMY CHARTER SCHOOL",
       "url": "https://www.prnewswire.com/news-releases/ziegler-closes-11-090-000-financing-for-pennsylvania-steam-academy-charter-school-302957621.html"
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently": {
+      "acquired": "2026-12-07T17:16:14.808892+00:00",
+      "acquisition_seconds": 434.808892,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-07T17:09:00+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
     }
   },
   "pravda": [],
