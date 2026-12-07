@@ -1031,6 +1031,22 @@
       "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
       "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263"
     },
+    "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b": {
+      "acquired": "2026-12-07T14:47:29.780431+00:00",
+      "acquisition_seconds": 629.780431,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-07T14:37:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+      "url": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b"
+    },
     "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9": {
       "acquired": "2026-12-06T17:13:49.634624+00:00",
       "acquisition_seconds": 829.634624,
@@ -1911,6 +1927,22 @@
       "title": "Credit One Bank Declares 2027 the Year of the Credit Comeback, Rewarding Americans with $115,600 Because a Setback is a Setup for Your Next Comeback",
       "url": "https://www.prnewswire.com/news-releases/credit-one-bank-declares-2027-the-year-of-the-credit-comeback-rewarding-americans-with-115-600-because-a-setback-is-a-setup-for-your-next-comeback-302958543.html"
     },
+    "https://www.prnewswire.com/news-releases/custom-ai-silicon-is-moving-beyond-the-clouds-that-designed-it-302959238.html": {
+      "acquired": "2026-12-07T14:47:29.768775+00:00",
+      "acquisition_seconds": 929.768775,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T14:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Custom AI Silicon Is Moving Beyond the Clouds That Designed It",
+      "url": "https://www.prnewswire.com/news-releases/custom-ai-silicon-is-moving-beyond-the-clouds-that-designed-it-302959238.html"
+    },
     "https://www.prnewswire.com/news-releases/dana-launches-1-7-billion-senior-notes-offering-302959138.html": {
       "acquired": "2026-12-07T13:17:25.573143+00:00",
       "acquisition_seconds": 985.573143,
@@ -1926,6 +1958,22 @@
       "status": "SCARTARE",
       "title": "Dana Launches $1.7 Billion Senior Notes Offering",
       "url": "https://www.prnewswire.com/news-releases/dana-launches-1-7-billion-senior-notes-offering-302959138.html"
+    },
+    "https://www.prnewswire.com/news-releases/datasnipper-announces-next-wave-of-agentic-ai-innovation-across-audit-finance-and-advisory-302959256.html": {
+      "acquired": "2026-12-07T14:47:29.768775+00:00",
+      "acquisition_seconds": 89.768775,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T14:46:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "DataSnipper Announces Next Wave of Agentic AI Innovation Across Audit, Finance and Advisory",
+      "url": "https://www.prnewswire.com/news-releases/datasnipper-announces-next-wave-of-agentic-ai-innovation-across-audit-finance-and-advisory-302959256.html"
     },
     "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
@@ -2054,6 +2102,22 @@
       "status": "SCARTARE",
       "title": "FirstService Residential New York's Dee DeGrushe Named a 2026 Power Women of Manhattan Honoree by Schneps Media",
       "url": "https://www.prnewswire.com/news-releases/firstservice-residential-new-yorks-dee-degrushe-named-a-2026-power-women-of-manhattan-honoree-by-schneps-media-302957587.html"
+    },
+    "https://www.prnewswire.com/news-releases/flute-expands-in-person-payments-with-verifone-victa-devices-302958451.html": {
+      "acquired": "2026-12-07T14:47:29.768775+00:00",
+      "acquisition_seconds": 329.768775,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T14:42:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Flute Expands In-Person Payments with Verifone Victa Devices",
+      "url": "https://www.prnewswire.com/news-releases/flute-expands-in-person-payments-with-verifone-victa-devices-302958451.html"
     },
     "https://www.prnewswire.com/news-releases/fofo-begins-due-diligence-on-proposed-30-investment-in-xox-technology-as-xox-completes-quantum-resistant-security-platform-for-bitcoin-ecosystem-trading-302958893.html": {
       "acquired": "2026-12-07T14:32:28.005894+00:00",
@@ -2679,6 +2743,22 @@
       "title": "REALM Acquires Enclave Place, Transocean's U.S. Headquarters in Houston's Energy Corridor",
       "url": "https://www.prnewswire.com/news-releases/realm-acquires-enclave-place-transoceans-us-headquarters-in-houstons-energy-corridor-302958213.html"
     },
+    "https://www.prnewswire.com/news-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-solve-excess-inventory-challenges-302957578.html": {
+      "acquired": "2026-12-07T14:47:29.768775+00:00",
+      "acquisition_seconds": 869.768775,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T14:33:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "REMEX Liquidation Expands K-Beauty Wholesale in California, Helping Beauty Brands Solve Excess Inventory Challenges",
+      "url": "https://www.prnewswire.com/news-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-solve-excess-inventory-challenges-302957578.html"
+    },
     "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 147.926477,
@@ -2870,6 +2950,22 @@
       "status": "SCARTARE",
       "title": "Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience",
       "url": "https://www.prnewswire.com/news-releases/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-302957859.html"
+    },
+    "https://www.prnewswire.com/news-releases/us-stock-trading-now-runs-23-hours-a-day-five-days-a-week-302959255.html": {
+      "acquired": "2026-12-07T14:47:29.768775+00:00",
+      "acquisition_seconds": 149.768775,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T14:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week",
+      "url": "https://www.prnewswire.com/news-releases/us-stock-trading-now-runs-23-hours-a-day-five-days-a-week-302959255.html"
     },
     "https://www.prnewswire.com/news-releases/usdai-sizes-the-compute-middle-market-a-225-billion-ai-credit-market-lenders-are-underserving-302957592.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
