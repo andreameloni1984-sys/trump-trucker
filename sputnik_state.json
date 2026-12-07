@@ -1331,15 +1331,46 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T02:45:09.091265+00:00",
+  "updated_at": "2026-12-07T02:47:14.873118+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "99fb8dda003b8302c7a8f165",
+    "TRUTH_ARCHIVE": "85be18fc939affeb77dbf3fd",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "85be18fc939affeb77dbf3fd": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 9:36 PM Original Post Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT Donald J. Trump @realDonaldTrump · December 6, 2026, 9:24 PM Original Post Different views of The Promenade at The Lincoln Memorial, originally planned in 1902, in order to bridge the roadways, and bring the people down to the Potomac River waterfront, but sadly, was never built. This greatly opens the panoramic vistas, and makes “The Lincoln” even more prominent from the Potomac — The original vision! It is my Great Honor, together with the Department of the Interior, to get this long awaited Project completed! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 9:23 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:23 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 8:50 P",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T02:47:14.500559+00:00",
+      "event_id": "85be18fc939affeb77dbf3fd",
+      "action_reaction": {
+        "event_id": "85be18fc939affeb77dbf3fd",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "14ce32f80bd7f7c1cf9d530b": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8507,37 +8538,6 @@
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
-      }
-    },
-    "541337128b04573fa4278966": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43398",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552665093158018",
-      "title": "It is my Great Honor to endorse U.S. Marine Corps Veteran and former Albuquerque Police Detective, Greg Cunningham, who is running to represent the wonderful people of New Mexico’s 2nd Congressional District! Greg knows the Wisdom and Courage required to Defend our Country, Support our Brave Militar",
-      "published": "Tue, 03 Nov 2026 13:08:40 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse U.S. Marine Corps Veteran and former Albuquerque Police Detective, Greg Cunningham, who is running to represent the wonderful people of New Mexico’s 2nd Congressional District! Greg knows the Wisdom and Courage required to Defend our Country, Support our Brave Militar It is my Great Honor to endorse U.S. Marine Corps Veteran and former Albuquerque Police Detective, Greg Cunningham, who is running to represent the wonderful people of New Mexico’s 2nd Congressional District! Greg knows the Wisdom and Courage required to Defend our Country, Support our Brave Military, Veterans, and Law Enforcement, and Ensure PEACE THROUGH STRENGTH. His opponent, Gabe Vasquez, voted against NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things would be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender for Everybody. Gabe Vasquez is Reckless, Radical, and Dangerous! On the other hand, as your next Congressman, Greg will work tirelessly to Grow the Economy, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, and Defend our always under siege Second Amendment. Greg Cunningham has my Complete and Total Endorsement to be the next Representative from New Mexico’s 2nd Congressional District. GET OUT AND VOTE FOR GREG — HE WILL NEVER LET YOU DOWN! President DONALD ",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.954692+00:00",
-      "event_id": "541337128b04573fa4278966",
-      "action_reaction": {
-        "event_id": "541337128b04573fa4278966",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
       }
     }
   },
@@ -20568,15 +20568,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T02:45:09.080915+00:00",
+      "at": "2026-12-07T02:47:14.859099+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T02:45:09.080915+00:00",
+      "at": "2026-12-07T02:47:14.859099+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T02:45:09.080915+00:00",
+      "at": "2026-12-07T02:47:14.859099+00:00",
       "market": false
     }
   },
