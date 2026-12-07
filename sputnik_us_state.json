@@ -1482,22 +1482,6 @@
       "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
       "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58"
     },
-    "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053": {
-      "acquired": "2026-12-05T19:02:24.890280+00:00",
-      "acquisition_seconds": 144.89028,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T19:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053"
-    },
     "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7": {
       "acquired": "2026-12-07T10:17:48.542658+00:00",
       "acquisition_seconds": 168.542658,
@@ -2121,6 +2105,22 @@
       "status": "SCARTARE",
       "title": "California's ScholarShare 529 Named Among Nation's Best College Savings Plans",
       "url": "https://www.prnewswire.com/news-releases/californias-scholarshare-529-named-among-nations-best-college-savings-plans-302958470.html"
+    },
+    "https://www.prnewswire.com/news-releases/cartagena-colombia-a-strategic-gateway-for-business-expansion-across-the-americas-302959373.html": {
+      "acquired": "2026-12-07T19:02:32.153566+00:00",
+      "acquisition_seconds": 152.153566,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T19:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cartagena, Colombia: A Strategic Gateway for Business Expansion Across the Americas",
+      "url": "https://www.prnewswire.com/news-releases/cartagena-colombia-a-strategic-gateway-for-business-expansion-across-the-americas-302959373.html"
     },
     "https://www.prnewswire.com/news-releases/cboe-strengthens-executive-leadership-team-promoting-megan-goett-and-jj-kinahan-to-executive-vice-presidents-302958710.html": {
       "acquired": "2026-12-07T14:32:28.005894+00:00",
@@ -2825,6 +2825,22 @@
       "status": "SCARTARE",
       "title": "Guardian's \"The Year Ahead\" examines the forces shaping financial planning in 2027",
       "url": "https://www.prnewswire.com/news-releases/guardians-the-year-ahead-examines-the-forces-shaping-financial-planning-in-2027-302958189.html"
+    },
+    "https://www.prnewswire.com/news-releases/guggenheim-brothers-media-establishes-global-headquarters-in-adgm-with-backing-from-the-guggenheim-family-eih-and-yas-holding-302959509.html": {
+      "acquired": "2026-12-07T19:02:32.153566+00:00",
+      "acquisition_seconds": 692.153566,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T18:51:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "GUGGENHEIM BROTHERS MEDIA ESTABLISHES GLOBAL HEADQUARTERS IN ADGM WITH BACKING FROM THE GUGGENHEIM FAMILY, EIH AND YAS HOLDING",
+      "url": "https://www.prnewswire.com/news-releases/guggenheim-brothers-media-establishes-global-headquarters-in-adgm-with-backing-from-the-guggenheim-family-eih-and-yas-holding-302959509.html"
     },
     "https://www.prnewswire.com/news-releases/guidewire-fuhrt-concierge-ein-eine-familie-von-ki-agenten-die-die-schadenaufnahme-auWerhalb-der-geschaftszeiten-und-bei-hohem-volumen-ubernehmen-302958416.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
