@@ -40,32 +40,6 @@
     "DEFENSE"
    ],
    "bias": []
-  },
-  {
-   "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE I",
-   "published": "2026-12-06T15:15:03+00:00",
-   "url": "https://www.trumpstruth.org/statuses/43848",
-   "source": "Truth Social (Trump)",
-   "domains": [
-    "RATES_MACRO"
-   ],
-   "bias": [
-    {
-     "instrument": "USD",
-     "bias": "SHORT_BIAS",
-     "reason": "lower expected rates may weaken USD and support duration-sensitive assets"
-    },
-    {
-     "instrument": "GOLD",
-     "bias": "LONG_BIAS",
-     "reason": "lower expected rates may weaken USD and support duration-sensitive assets"
-    },
-    {
-     "instrument": "NASDAQ100",
-     "bias": "LONG_BIAS",
-     "reason": "lower expected rates may weaken USD and support duration-sensitive assets"
-    }
-   ]
   }
  ],
  "money": [
@@ -221,5 +195,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-07T04:32:15.096893+00:00"
+ "updated_at": "2026-12-07T15:15:25.549210+00:00"
 }
