@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T12:00:09.756487+00:00",
+  "updated_at": "2026-12-07T12:02:14.688901+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T12:00:09.744793+00:00",
+      "at": "2026-12-07T12:02:14.675353+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T12:00:09.744793+00:00",
+      "at": "2026-12-07T12:02:14.675353+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T12:00:09.744793+00:00",
+      "at": "2026-12-07T12:02:14.675353+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T12:00:09.744793+00:00",
+      "at": "2026-12-07T12:02:14.675353+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T12:00:09.744793+00:00",
+      "at": "2026-12-07T12:02:14.675353+00:00",
       "market": false
     }
   },
@@ -22491,7 +22491,11 @@
       "0001193125-26-488828",
       "0001193125-26-488825",
       "0001178913-26-005539",
-      "0001104659-26-134989"
+      "0001104659-26-134989",
+      "0002150506-26-000005",
+      "0001104659-26-135005",
+      "0001493152-26-055501",
+      "0002109337-26-000024"
     ],
     "queue": [],
     "buys": {
@@ -23082,6 +23086,43 @@
           "price": 5.87,
           "value": 587.0,
           "acc": "0001178913-26-005539"
+        }
+      ],
+      "BBCI": [
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-02",
+          "shares": 45000.0,
+          "price": 3.45,
+          "value": 155250.0,
+          "acc": "0001493152-26-055501"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-03",
+          "shares": 24489.0,
+          "price": 3.74,
+          "value": 91588.86,
+          "acc": "0001493152-26-055501"
+        }
+      ],
+      "BHVN": [
+        {
+          "ticker": "BHVN",
+          "issuer": "Biohaven Ltd.",
+          "owner": "Yetimoglu John",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 199827.0,
+          "price": 14.2368,
+          "value": 2844897.0336,
+          "acc": "0002150506-26-000005"
         }
       ]
     },
