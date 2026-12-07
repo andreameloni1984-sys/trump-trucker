@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T18:42:09.685149+00:00",
+  "updated_at": "2026-12-07T18:45:08.933060+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "085d371437c6a0f467bd5740": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43892",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117746495643766092",
+      "title": "Isn’t it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, but is unwilling to give the money and support necessary for the United States of America, and our Great Troops, for the design and building of",
+      "published": "Mon, 07 Dec 2026 18:42:19 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "Isn’t it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, but is unwilling to give the money and support necessary for the United States of America, and our Great Troops, for the design and building of Isn’t it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, but is unwilling to give the money and support necessary for the United States of America, and our Great Troops, for the design and building of our Best and Most Sophisticated Munitions and Military Equipment, and for the protection of our Country? Their priorities are totally misguided! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T18:45:08.904880+00:00",
+      "event_id": "085d371437c6a0f467bd5740",
+      "action_reaction": {
+        "event_id": "085d371437c6a0f467bd5740",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "fc7c303b8aa06bc50fdf07b4": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8561,29 +8584,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "fe768ea5ecd78df5a5b9d053": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43406",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552660276352497",
-      "title": "It is my Great Honor to endorse America First Patriot, Brandon Herrera, who is running to represent the wonderful people of Texas’ 23rd Congressional District! Brandon is strongly supported by many Highly Respected MAGA Warriors in Texas, and Republicans in the U.S. House. As your next Congressman,",
-      "published": "Tue, 03 Nov 2026 13:07:26 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Brandon Herrera, who is running to represent the wonderful people of Texas’ 23rd Congressional District! Brandon is strongly supported by many Highly Respected MAGA Warriors in Texas, and Republicans in the U.S. House. As your next Congressman, It is my Great Honor to endorse America First Patriot, Brandon Herrera, who is running to represent the wonderful people of Texas’ 23rd Congressional District! Brandon is strongly supported by many Highly Respected MAGA Warriors in Texas, and Republicans in the U.S. House. As your next Congressman, he will work tirelessly to advance our MAKE AMERICA GREAT AGAIN Agenda. Brandon will fight hard to Grow the Economy, Cut Taxes and Regulations, Advance MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Safeguard our Elections, Champion School Choice, Keep our Border SECURE, Stop Migrant Crime, Support our Brave Military, Veterans, and Law Enforcement, and Protect our always under siege Second Amendment. Brandon’s opponent, Katy Padilla Stout, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Katy Padilla Stout is Reckless, Radical, and Dangerous! Brandon Herrera has my Complete and Total Endorsement to be the next Repr",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.959763+00:00",
-      "event_id": "fe768ea5ecd78df5a5b9d053",
-      "action_reaction": {
-        "event_id": "fe768ea5ecd78df5a5b9d053",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13796,7 +13796,8 @@
     "688de9938044a253c4407152": "2026-12-07T01:54:08.696863+00:00",
     "14ce32f80bd7f7c1cf9d530b": "2026-12-07T02:39:08.314780+00:00",
     "190af7c1bc396ebb43b73cd7": "2026-12-07T04:30:10.852902+00:00",
-    "7c30b520ff7a9b89d8768dc6": "2026-12-07T04:32:15.038082+00:00"
+    "7c30b520ff7a9b89d8768dc6": "2026-12-07T04:32:15.038082+00:00",
+    "085d371437c6a0f467bd5740": "2026-12-07T18:45:08.904864+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20631,19 +20632,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T18:42:09.674300+00:00",
+      "at": "2026-12-07T18:45:08.921311+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T18:42:09.674300+00:00",
+      "at": "2026-12-07T18:45:08.921311+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T18:42:09.674300+00:00",
+      "at": "2026-12-07T18:45:08.921311+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T18:42:09.674300+00:00",
+      "at": "2026-12-07T18:45:08.921311+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43892": {
+      "at": "2026-12-07T18:45:08.921311+00:00",
       "market": false
     }
   },
