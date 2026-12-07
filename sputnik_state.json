@@ -1331,15 +1331,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T02:00:10.561816+00:00",
+  "updated_at": "2026-12-07T02:02:13.170398+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "1d114cb8dd10ca5db5a291ac",
+    "TRUTH_ARCHIVE": "9574d548860fb27d5317d20a",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "9574d548860fb27d5317d20a": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 8:50 PM Original Post The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C. Hope everybody likes it! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 8:49 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 8:49 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 8:09 PM Original Post Image Previously posted December 5, 2026 Donald J. Trump @realDonaldTrump · December 6, 2026, 8:09 PM Original Post Image Previously posted December 5, 2026 Donald J. Trump @realDonaldTrump · December 6, 2026, 7:05 PM Original Post James Carville, one of the dumbest and most unhinged Lunatics in Politics, and a total embarrassment to the Democrat Party and, indeed, the U.S.A., itself, should be called out for his",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T02:02:12.829068+00:00",
+      "event_id": "9574d548860fb27d5317d20a",
+      "action_reaction": {
+        "event_id": "9574d548860fb27d5317d20a",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "688de9938044a253c4407152": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8497,29 +8527,6 @@
       "event_id": "24a29389da360622de506d8f",
       "action_reaction": {
         "event_id": "24a29389da360622de506d8f",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "fd44a0029afaf273ef07bdec": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43395",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552667167774154",
-      "title": "Congressman Brad Knott is a terrific Representative for the incredible people of North Carolina’s 13th Congressional District! As a former Criminal Prosecutor, Brad knows the Wisdom and Courage necessary to uphold our Constitution, and ensure LAW AND ORDER. A true America First Patriot, Brad is figh",
-      "published": "Tue, 03 Nov 2026 13:09:12 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Brad Knott is a terrific Representative for the incredible people of North Carolina’s 13th Congressional District! As a former Criminal Prosecutor, Brad knows the Wisdom and Courage necessary to uphold our Constitution, and ensure LAW AND ORDER. A true America First Patriot, Brad is figh Congressman Brad Knott is a terrific Representative for the incredible people of North Carolina’s 13th Congressional District! As a former Criminal Prosecutor, Brad knows the Wisdom and Courage necessary to uphold our Constitution, and ensure LAW AND ORDER. A true America First Patriot, Brad is fighting tirelessly to Strengthen our Military, Care for our Brave Veterans, Stand with our Incredible Law Enforcement, Keep our now very Secure Border, SECURE, Stop Migrant Crime, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Advance American Energy DOMINANCE, and Defend our always under siege Second Amendment. Brad’s opponent, Paul Barringer, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Paul Barringer is Reckless, Radical, and Dangerous! Brad Knott has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR BRAD — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swa",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.486186+00:00",
-      "event_id": "fd44a0029afaf273ef07bdec",
-      "action_reaction": {
-        "event_id": "fd44a0029afaf273ef07bdec",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20553,11 +20560,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T02:00:10.547779+00:00",
+      "at": "2026-12-07T02:02:13.159784+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T02:00:10.547779+00:00",
+      "at": "2026-12-07T02:02:13.159784+00:00",
       "market": false
     }
   },
