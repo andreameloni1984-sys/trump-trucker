@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T11:15:22.938482+00:00",
+  "updated_at": "2026-12-07T11:16:18.096674+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T11:15:22.925693+00:00",
+      "at": "2026-12-07T11:16:18.089244+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T11:15:22.925693+00:00",
+      "at": "2026-12-07T11:16:18.089244+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T11:15:22.925693+00:00",
+      "at": "2026-12-07T11:16:18.089244+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T11:15:22.925693+00:00",
+      "at": "2026-12-07T11:16:18.089244+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T11:15:22.925693+00:00",
+      "at": "2026-12-07T11:16:18.089244+00:00",
       "market": false
     }
   },
@@ -22485,7 +22485,12 @@
       "0001193125-26-488717",
       "0001193125-26-488725",
       "0001560814-26-000022",
-      "0001628280-26-077465"
+      "0001628280-26-077465",
+      "0001193125-26-488844",
+      "0001178913-26-005542",
+      "0001193125-26-488828",
+      "0001193125-26-488825",
+      "0001178913-26-005539"
     ],
     "queue": [],
     "buys": {
@@ -23052,6 +23057,30 @@
           "price": 90800.0,
           "value": 2441248.8,
           "acc": "0002022936-26-000021"
+        }
+      ],
+      "ELTK": [
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 2200.0,
+          "price": 5.7672,
+          "value": 12687.84,
+          "acc": "0001178913-26-005539"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 100.0,
+          "price": 5.87,
+          "value": 587.0,
+          "acc": "0001178913-26-005539"
         }
       ]
     },
