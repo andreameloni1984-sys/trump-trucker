@@ -1031,22 +1031,6 @@
       "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
       "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263"
     },
-    "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2": {
-      "acquired": "2026-12-05T13:15:18.235497+00:00",
-      "acquisition_seconds": 438.235497,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T13:08:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-      "url": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2"
-    },
     "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9": {
       "acquired": "2026-12-06T17:13:49.634624+00:00",
       "acquisition_seconds": 829.634624,
@@ -1143,22 +1127,6 @@
       "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191"
     },
-    "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a": {
-      "acquired": "2026-12-05T13:15:18.235497+00:00",
-      "acquisition_seconds": 498.235497,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T13:07:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I’m 73 and have $88,000 in required minimum distributions coming next year. How can I keep my taxes low?",
-      "url": "https://www.marketwatch.com/story/im-73-and-have-88-000-in-required-minimum-distributions-coming-next-year-how-can-i-keep-my-taxes-low-10a2bf0a"
-    },
     "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b": {
       "acquired": "2026-12-06T17:02:23.462995+00:00",
       "acquisition_seconds": 1043.462995,
@@ -1206,6 +1174,22 @@
       "status": "SCARTARE",
       "title": "Kanye West lists posh Calabasas condo for $2.75 million amid foreclosure lawsuit",
       "url": "https://www.marketwatch.com/story/kanye-west-lists-posh-calabasas-condo-for-2-75-million-amid-foreclosure-lawsuit-3ab97691"
+    },
+    "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365": {
+      "acquired": "2026-12-07T13:17:25.509712+00:00",
+      "acquisition_seconds": 265.509712,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-07T13:13:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365"
     },
     "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5": {
       "acquired": "2026-12-07T02:47:22.276597+00:00",
@@ -1318,22 +1302,6 @@
       "status": "SCARTARE",
       "title": "Plus-size clothing sales are falling as GLP-1 use grows: ‘This is a real turning point.’",
       "url": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74"
-    },
-    "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605": {
-      "acquired": "2026-12-05T13:32:27.284806+00:00",
-      "acquisition_seconds": 987.284806,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T13:16:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-      "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605"
     },
     "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c": {
       "acquired": "2026-12-06T14:02:43.815383+00:00",
@@ -1479,22 +1447,6 @@
       "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
       "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14"
     },
-    "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17": {
-      "acquired": "2026-12-05T13:15:18.235497+00:00",
-      "acquisition_seconds": 438.235497,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T13:08:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "What Warren Buffett can teach families about estate planning",
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17"
-    },
     "https://www.prnewswire.com/news-releases/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report-302958270.html": {
       "acquired": "2026-12-07T11:02:25.126314+00:00",
       "acquisition_seconds": 145.126314,
@@ -1575,6 +1527,22 @@
       "title": "ANUU and ANDD Lead on Assets: Leverage Shares by Themes Anthropic (ANT) ETFs Hold $143.9 Million, the Most of Any Issuer",
       "url": "https://www.prnewswire.com/news-releases/anuu-and-andd-lead-on-assets-leverage-shares-by-themes-anthropic-ant-etfs-hold-143-9-million-the-most-of-any-issuer-302959076.html"
     },
+    "https://www.prnewswire.com/news-releases/biggerpockets-brings-off-market-deals-on-investment-properties-to-more-than-3-million-investors-with-pocket-listings-302958440.html": {
+      "acquired": "2026-12-07T13:17:25.573143+00:00",
+      "acquisition_seconds": 565.573143,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T13:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BiggerPockets brings off-market deals on investment properties to more than 3 million investors with Pocket Listings",
+      "url": "https://www.prnewswire.com/news-releases/biggerpockets-brings-off-market-deals-on-investment-properties-to-more-than-3-million-investors-with-pocket-listings-302958440.html"
+    },
     "https://www.prnewswire.com/news-releases/breaking-into-the-global-top-6-deepcoins-perpetual-futures-business-achieves-27-6-growth-against-the-market-trend-302958607.html": {
       "acquired": "2026-12-06T11:02:22.160096+00:00",
       "acquisition_seconds": 442.160096,
@@ -1638,6 +1606,22 @@
       "status": "SCARTARE",
       "title": "Coldstream Completes Strong Internally Focused Year, Reaching $16.6 Billion in Assets Under Advisement",
       "url": "https://www.prnewswire.com/news-releases/coldstream-completes-strong-internally-focused-year-reaching-16-6-billion-in-assets-under-advisement-302958422.html"
+    },
+    "https://www.prnewswire.com/news-releases/dana-launches-1-7-billion-senior-notes-offering-302959138.html": {
+      "acquired": "2026-12-07T13:17:25.573143+00:00",
+      "acquisition_seconds": 985.573143,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T13:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Dana Launches $1.7 Billion Senior Notes Offering",
+      "url": "https://www.prnewswire.com/news-releases/dana-launches-1-7-billion-senior-notes-offering-302959138.html"
     },
     "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
