@@ -1145,6 +1145,22 @@
       "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
       "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35"
     },
+    "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa": {
+      "acquired": "2026-12-07T23:15:35.172024+00:00",
+      "acquisition_seconds": 575.172024,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-07T23:06:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa"
+    },
     "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125": {
       "acquired": "2026-12-07T17:47:30.494636+00:00",
       "acquisition_seconds": 810.494636,
@@ -3352,6 +3368,38 @@
       "status": "SCARTARE",
       "title": "Koppers Announces New $100 Million Share Repurchase Program",
       "url": "https://www.prnewswire.com/news-releases/koppers-announces-new-100-million-share-repurchase-program-302958844.html"
+    },
+    "https://www.prnewswire.com/news-releases/korn-ferry-eroffnet-abu-dhabi-headquarters-im-adgm-und-bekraftigt-damit-sein-engagement-fur-den-aufstieg-des-emirats-zu-einem-globalen-zentrum-fur-wirtschaft-und-talente-302959698.html": {
+      "acquired": "2026-12-07T23:15:35.077869+00:00",
+      "acquisition_seconds": 695.077869,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T23:04:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Korn Ferry eröffnet Abu Dhabi Headquarters im ADGM und bekräftigt damit sein Engagement für den Aufstieg des Emirats zu einem globalen Zentrum für Wirtschaft und Talente",
+      "url": "https://www.prnewswire.com/news-releases/korn-ferry-eroffnet-abu-dhabi-headquarters-im-adgm-und-bekraftigt-damit-sein-engagement-fur-den-aufstieg-des-emirats-zu-einem-globalen-zentrum-fur-wirtschaft-und-talente-302959698.html"
+    },
+    "https://www.prnewswire.com/news-releases/korn-ferry-inaugure-son-abu-dhabi-headquarters-a-abou-dhabi-dans-ladgm-renforcant-ainsi-son-engagement-envers-lessor-de-lemirat-en-tant-que-pole-mondial-des-affaires-et-des-talents-302959696.html": {
+      "acquired": "2026-12-07T23:15:35.077869+00:00",
+      "acquisition_seconds": 815.077869,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T23:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Korn Ferry inaugure son Abu Dhabi Headquarters à Abou Dhabi, dans l'ADGM, renforçant ainsi son engagement envers l'essor de l'émirat en tant que pôle mondial des affaires et des talents",
+      "url": "https://www.prnewswire.com/news-releases/korn-ferry-inaugure-son-abu-dhabi-headquarters-a-abou-dhabi-dans-ladgm-renforcant-ainsi-son-engagement-envers-lessor-de-lemirat-en-tant-que-pole-mondial-des-affaires-et-des-talents-302959696.html"
     },
     "https://www.prnewswire.com/news-releases/korn-ferry-opens-abu-dhabi-headquarters-in-adgm-deepening-its-commitment-to-the-emirates-rise-as-a-global-hub-for-business-and-talent-302959610.html": {
       "acquired": "2026-12-07T21:15:26.312043+00:00",
