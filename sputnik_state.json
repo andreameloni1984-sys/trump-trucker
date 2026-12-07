@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T14:30:46.992477+00:00",
+  "updated_at": "2026-12-07T14:32:15.970250+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T14:30:46.981311+00:00",
+      "at": "2026-12-07T14:32:15.959027+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T14:30:46.981311+00:00",
+      "at": "2026-12-07T14:32:15.959027+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T14:30:46.981311+00:00",
+      "at": "2026-12-07T14:32:15.959027+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T14:30:46.981311+00:00",
+      "at": "2026-12-07T14:32:15.959027+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T14:30:46.981311+00:00",
+      "at": "2026-12-07T14:32:15.959027+00:00",
       "market": false
     }
   },
@@ -22523,7 +22523,9 @@
       "0001214659-26-015119",
       "0002117129-26-000004",
       "0001207179-26-000018",
-      "0001207179-26-000016"
+      "0001207179-26-000016",
+      "0001505732-26-000118",
+      "0000935596-26-000035"
     ],
     "queue": [],
     "buys": {
@@ -23214,6 +23216,19 @@
           "price": 4.26,
           "value": 99803.28,
           "acc": "0001628280-26-077551"
+        }
+      ],
+      "BWFG": [
+        {
+          "ticker": "BWFG",
+          "issuer": "Bankwell Financial Group, Inc.",
+          "owner": "Dunne Jeffrey R",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 258.0,
+          "price": 67.99,
+          "value": 17541.42,
+          "acc": "0001505732-26-000118"
         }
       ]
     },
