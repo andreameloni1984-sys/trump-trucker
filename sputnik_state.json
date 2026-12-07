@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T16:45:22.656442+00:00",
+  "updated_at": "2026-12-07T16:47:18.115156+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20617,19 +20617,19 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T16:45:22.647578+00:00",
+      "at": "2026-12-07T16:47:18.104458+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T16:45:22.647578+00:00",
+      "at": "2026-12-07T16:47:18.104458+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T16:45:22.647578+00:00",
+      "at": "2026-12-07T16:47:18.104458+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T16:45:22.647578+00:00",
+      "at": "2026-12-07T16:47:18.104458+00:00",
       "market": false
     }
   },
@@ -22553,7 +22553,8 @@
       "0001225208-26-009489",
       "0001628280-26-077627",
       "0001477932-26-007435",
-      "0000313927-26-000375"
+      "0000313927-26-000375",
+      "0002048966-26-000004"
     ],
     "queue": [],
     "buys": {
@@ -23338,6 +23339,19 @@
           "price": 3.02,
           "value": 71999.82,
           "acc": "0001477932-26-007435"
+        }
+      ],
+      "NRIM": [
+        {
+          "ticker": "NRIM",
+          "issuer": "NORTHRIM BANCORP INC",
+          "owner": "HEGNA SHAUNA",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 47.0,
+          "price": 23.096,
+          "value": 1085.512,
+          "acc": "0002048966-26-000004"
         }
       ]
     },
