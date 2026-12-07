@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T20:15:09.505415+00:00",
+  "updated_at": "2026-12-07T20:16:27.821595+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T20:15:09.490992+00:00",
+      "at": "2026-12-07T20:16:27.807688+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T20:15:09.490992+00:00",
+      "at": "2026-12-07T20:16:27.807688+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T20:15:09.490992+00:00",
+      "at": "2026-12-07T20:16:27.807688+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T20:15:09.490992+00:00",
+      "at": "2026-12-07T20:16:27.807688+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-07T20:15:09.490992+00:00",
+      "at": "2026-12-07T20:16:27.807688+00:00",
       "market": false
     }
   },
@@ -22645,7 +22645,8 @@
       "0000029644-26-000138",
       "0000029644-26-000136",
       "0002141866-26-000008",
-      "0001225208-26-009496"
+      "0001225208-26-009496",
+      "0001437749-26-039029"
     ],
     "queue": [],
     "buys": {
@@ -23640,6 +23641,19 @@
           "price": 24.83,
           "value": 148980.0,
           "acc": "0002141866-26-000008"
+        }
+      ],
+      "CBKM": [
+        {
+          "ticker": "CBKM",
+          "issuer": "CONSUMERS BANCORP INC /OH/",
+          "owner": "Lober Ralph J II",
+          "title": "CEO & President",
+          "date": "2026-12-04",
+          "shares": 300.0,
+          "price": 31.28,
+          "value": 9384.0,
+          "acc": "0001437749-26-039029"
         }
       ]
     },
