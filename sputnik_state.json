@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T15:00:21.678913+00:00",
+  "updated_at": "2026-12-07T15:02:18.783040+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T15:00:21.666715+00:00",
+      "at": "2026-12-07T15:02:18.773717+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T15:00:21.666715+00:00",
+      "at": "2026-12-07T15:02:18.773717+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T15:00:21.666715+00:00",
+      "at": "2026-12-07T15:02:18.773717+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T15:00:21.666715+00:00",
+      "at": "2026-12-07T15:02:18.773717+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T15:00:21.666715+00:00",
+      "at": "2026-12-07T15:02:18.773717+00:00",
       "market": false
     }
   },
@@ -22530,7 +22530,9 @@
       "0001505732-26-000124",
       "0001026081-26-000028",
       "0001505732-26-000122",
-      "0001505732-26-000120"
+      "0001505732-26-000120",
+      "0001828128-26-000002",
+      "0001193125-26-489020"
     ],
     "queue": [],
     "buys": {
@@ -23289,6 +23291,19 @@
           "price": 67.99,
           "value": 22028.76,
           "acc": "0001505732-26-000124"
+        }
+      ],
+      "FCPT": [
+        {
+          "ticker": "FCPT",
+          "issuer": "Four Corners Property Trust, Inc.",
+          "owner": "Lenehan William H",
+          "title": "President and CEO",
+          "date": "2026-12-04",
+          "shares": 4322.0,
+          "price": 23.1371,
+          "value": 99998.5462,
+          "acc": "0001193125-26-489020"
         }
       ]
     },
