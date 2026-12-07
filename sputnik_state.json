@@ -1331,15 +1331,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T02:30:08.965304+00:00",
+  "updated_at": "2026-12-07T02:32:15.363086+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "9574d548860fb27d5317d20a",
+    "TRUTH_ARCHIVE": "99fb8dda003b8302c7a8f165",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "99fb8dda003b8302c7a8f165": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 9:24 PM Original Post Different views of The Promenade at The Lincoln Memorial, originally planned in 1902, in order to bridge the roadways, and bring the people down to the Potomac River waterfront, but sadly, was never built. This greatly opens the panoramic vistas, and makes “The Lincoln” even more prominent from the Potomac — The original vision! It is my Great Honor, together with the Department of the Interior, to get this long awaited Project completed! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 9:23 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 9:23 PM Original Post Donald J. Trump @realDonaldTrump · December 6, 2026, 8:50 PM Original Post The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T02:32:14.573091+00:00",
+      "event_id": "99fb8dda003b8302c7a8f165",
+      "action_reaction": {
+        "event_id": "99fb8dda003b8302c7a8f165",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "9574d548860fb27d5317d20a": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8504,29 +8534,6 @@
       "event_id": "cb4663da11585f71da3e3aad",
       "action_reaction": {
         "event_id": "cb4663da11585f71da3e3aad",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "24a29389da360622de506d8f": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43396",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552666273392641",
-      "title": "Congressman Mike Flood is doing a fantastic job representing Nebraska’s 1st Congressional District! A very successful Businessman, Civic Leader, and Highly Respected Speaker of the Nebraska Legislature, prior to becoming a very distinguished U.S. Congressman, Mike has dedicated his life to serving h",
-      "published": "Tue, 03 Nov 2026 13:08:58 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Mike Flood is doing a fantastic job representing Nebraska’s 1st Congressional District! A very successful Businessman, Civic Leader, and Highly Respected Speaker of the Nebraska Legislature, prior to becoming a very distinguished U.S. Congressman, Mike has dedicated his life to serving h Congressman Mike Flood is doing a fantastic job representing Nebraska’s 1st Congressional District! A very successful Businessman, Civic Leader, and Highly Respected Speaker of the Nebraska Legislature, prior to becoming a very distinguished U.S. Congressman, Mike has dedicated his life to serving his Community. In Congress, he is fighting tirelessly to Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Keep our now very Secure Border, SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Strengthen our Military/Veterans, and Protect our always under siege Second Amendment. Mike’s opponent, Chris Backemeyer, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Chris Backemeyer is Reckless, Radical, and Dangerous! Mike Flood has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR MIKE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// s",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.486494+00:00",
-      "event_id": "24a29389da360622de506d8f",
-      "action_reaction": {
-        "event_id": "24a29389da360622de506d8f",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20560,11 +20567,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T02:30:08.956484+00:00",
+      "at": "2026-12-07T02:32:15.354290+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T02:30:08.956484+00:00",
+      "at": "2026-12-07T02:32:15.354290+00:00",
       "market": false
     }
   },
