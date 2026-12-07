@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T01:51:09.624210+00:00",
+  "updated_at": "2026-12-07T01:54:08.723738+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "688de9938044a253c4407152": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43872",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117742518256650983",
+      "title": "The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C. Hope everybody likes it! President DONALD J. TRUMP",
+      "published": "Mon, 07 Dec 2026 01:50:49 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C. Hope everybody likes it! President DONALD J. TRUMP RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742511828851594 The columns are starting to rise on the Magnificent Ballroom/Military Complex at our beautiful, and now fully renovated, White House. It is the Number One picture being taken in all of Washington, D.C. Hope everybody likes it! President DONALD J. TRUMP View image View image View image Quoted Donald J. Trump View image View image View image View image",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T01:54:08.696878+00:00",
+      "event_id": "688de9938044a253c4407152",
+      "action_reaction": {
+        "event_id": "688de9938044a253c4407152",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "1d114cb8dd10ca5db5a291ac": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8502,29 +8525,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "cb02faced0cabbed7cfcc2d2": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43394",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552667677698494",
-      "title": "It is my Great Honor to endorse America First Patriot, Jennifer Balkcom, who is running to represent the wonderful people of North Carolina’s 11th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Jennifer has dedi",
-      "published": "Tue, 03 Nov 2026 13:09:19 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse America First Patriot, Jennifer Balkcom, who is running to represent the wonderful people of North Carolina’s 11th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Jennifer has dedi It is my Great Honor to endorse America First Patriot, Jennifer Balkcom, who is running to represent the wonderful people of North Carolina’s 11th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Jennifer has dedicated her life to serving her Community. Her opponent, Jamie Ager, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Jamie Ager is Reckless, Radical, and Dangerous! On the other hand, as your next Congresswoman, Jennifer will fight tirelessly to Grow our Economy, Champion our Amazing Farmers and Ranchers, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Strengthen our Brave Military/Veterans, Keep our Border SECURE, Safeguard our Elections, and Protect our always under siege Second Amendment. Jennifer Balkcom has my Complete and Total Endorsement to be the next Representative from Nor",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-03T22:10:11.485834+00:00",
-      "event_id": "cb02faced0cabbed7cfcc2d2",
-      "action_reaction": {
-        "event_id": "cb02faced0cabbed7cfcc2d2",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13733,7 +13733,8 @@
     "9408de2b5a232ec044b49e09": "2026-12-04T19:42:08.673372+00:00",
     "620dc4012babd21126ef493d": "2026-12-05T04:17:15.856726+00:00",
     "094cb9953bbfd374135b85ee": "2026-12-06T02:12:08.246009+00:00",
-    "51d4f5e3b56eb946ae601daa": "2026-12-06T15:17:15.167474+00:00"
+    "51d4f5e3b56eb946ae601daa": "2026-12-06T15:17:15.167474+00:00",
+    "688de9938044a253c4407152": "2026-12-07T01:54:08.696863+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20548,12 +20549,16 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
-      "at": "2026-12-07T01:51:09.612635+00:00",
+      "at": "2026-12-07T01:54:08.711762+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T01:51:09.612635+00:00",
+      "at": "2026-12-07T01:54:08.711762+00:00",
       "market": true
+    },
+    "https://www.trumpstruth.org/statuses/43872": {
+      "at": "2026-12-07T01:54:08.711762+00:00",
+      "market": false
     }
   },
   "user_journal": {
