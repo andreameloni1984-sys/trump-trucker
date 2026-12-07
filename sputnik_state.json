@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T02:36:08.930437+00:00",
+  "updated_at": "2026-12-07T02:39:08.337799+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "14ce32f80bd7f7c1cf9d530b": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43875",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117742698372771293",
+      "title": "Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT",
+      "published": "Mon, 07 Dec 2026 02:36:38 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T02:39:08.314795+00:00",
+      "event_id": "14ce32f80bd7f7c1cf9d530b",
+      "action_reaction": {
+        "event_id": "14ce32f80bd7f7c1cf9d530b",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "99fb8dda003b8302c7a8f165": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8516,29 +8539,6 @@
         },
         "evidence": "HISTORICAL_ANALOGUE"
       }
-    },
-    "cb4663da11585f71da3e3aad": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43397",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552665686441284",
-      "title": "Congressman Tom Kean is a Great Representative for the People of New Jersey’s 7th Congressional District! A Tremendous Advocate of our America First Agenda, Tom is working tirelessly to Keep our Border SECURE, Stop Migrant Crime, Grow our Economy, Cut Taxes and Regulations, Champion Small Business,",
-      "published": "Tue, 03 Nov 2026 13:08:49 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Tom Kean is a Great Representative for the People of New Jersey’s 7th Congressional District! A Tremendous Advocate of our America First Agenda, Tom is working tirelessly to Keep our Border SECURE, Stop Migrant Crime, Grow our Economy, Cut Taxes and Regulations, Champion Small Business, Congressman Tom Kean is a Great Representative for the People of New Jersey’s 7th Congressional District! A Tremendous Advocate of our America First Agenda, Tom is working tirelessly to Keep our Border SECURE, Stop Migrant Crime, Grow our Economy, Cut Taxes and Regulations, Champion Small Business, Unleash American Energy DOMINANCE, Support our Brave Military and Veterans, and Protect our always under siege Second Amendment. Tom’s opponent, Rebecca Bennett, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Rebecca Bennett is Reckless, Radical, and Dangerous! Tom Kean has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR TOM — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/new-jersey /",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.954009+00:00",
-      "event_id": "cb4663da11585f71da3e3aad",
-      "action_reaction": {
-        "event_id": "cb4663da11585f71da3e3aad",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13748,7 +13748,8 @@
     "620dc4012babd21126ef493d": "2026-12-05T04:17:15.856726+00:00",
     "094cb9953bbfd374135b85ee": "2026-12-06T02:12:08.246009+00:00",
     "51d4f5e3b56eb946ae601daa": "2026-12-06T15:17:15.167474+00:00",
-    "688de9938044a253c4407152": "2026-12-07T01:54:08.696863+00:00"
+    "688de9938044a253c4407152": "2026-12-07T01:54:08.696863+00:00",
+    "14ce32f80bd7f7c1cf9d530b": "2026-12-07T02:39:08.314780+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20567,11 +20568,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T02:36:08.910258+00:00",
+      "at": "2026-12-07T02:39:08.327144+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T02:36:08.910258+00:00",
+      "at": "2026-12-07T02:39:08.327144+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43875": {
+      "at": "2026-12-07T02:39:08.327144+00:00",
       "market": false
     }
   },
