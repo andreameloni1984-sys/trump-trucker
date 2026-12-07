@@ -1331,15 +1331,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T18:15:11.019786+00:00",
+  "updated_at": "2026-12-07T18:17:20.673339+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "b57179829835b2a504ce76b4",
+    "TRUTH_ARCHIVE": "7f5d2614c1b8b98bca943b6a",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "7f5d2614c1b8b98bca943b6a": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 7, 2026, 1:03 PM Original Post Today marks 85 years since the vicious attack on Pearl Harbor. We honor all of those who lost their lives, and the families who have had to suffer for so many years. We will never forget! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 11:40 PM Original Post Great!!! 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 6, 2026, 7:06 PM Original Post LOSER Donald J. Trump ReTruthed 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 6, 2026, 9:39 PM Original Post Donald J. Trump ReTruthed HBTX8 🍊🇨🇱🇺🇸🇮🇱💚 @HBTX8 · December 4, 2026, 10:18 AM Original Post Donald J. Trump ReTruthed joe ™ @joemccuiston · December 4, 2026, 6:31 AM Original Post Donald J. Trump ReTruthed Donald J. Trump @realDonaldTrump · December 4, 2026, 11:16 PM Original Post I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations,",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T18:17:20.229491+00:00",
+      "event_id": "7f5d2614c1b8b98bca943b6a",
+      "action_reaction": {
+        "event_id": "7f5d2614c1b8b98bca943b6a",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "b57179829835b2a504ce76b4": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8542,29 +8572,6 @@
       "event_id": "bac0e2db42b4f5853e2a41ba",
       "action_reaction": {
         "event_id": "bac0e2db42b4f5853e2a41ba",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "08f06e9c08b87f8bb3312d9b": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43404",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552661486120628",
-      "title": "Congressman Ryan Mackenzie is an America First Patriot, who is doing an incredible job representing the Great People of Pennsylvania’s 7th Congressional District! In Congress, Ryan is fighting tirelessly to Grow the Economy, Create Jobs, Cut Taxes and Regulations, Keep our Border SECURE, Stop Migran",
-      "published": "Tue, 03 Nov 2026 13:07:45 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Ryan Mackenzie is an America First Patriot, who is doing an incredible job representing the Great People of Pennsylvania’s 7th Congressional District! In Congress, Ryan is fighting tirelessly to Grow the Economy, Create Jobs, Cut Taxes and Regulations, Keep our Border SECURE, Stop Migran Congressman Ryan Mackenzie is an America First Patriot, who is doing an incredible job representing the Great People of Pennsylvania’s 7th Congressional District! In Congress, Ryan is fighting tirelessly to Grow the Economy, Create Jobs, Cut Taxes and Regulations, Keep our Border SECURE, Stop Migrant Crime, Support our Incredible Military/Vets, Champion American Energy DOMINANCE, and Protect our always under siege Second Amendment. Ryan’s opponent, Bob Brooks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Bob Brooks is Reckless, Radical, and Dangerous! Ryan Mackenzie has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR RYAN — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/pennsylvan ia/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.958543+00:00",
-      "event_id": "08f06e9c08b87f8bb3312d9b",
-      "action_reaction": {
-        "event_id": "08f06e9c08b87f8bb3312d9b",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20617,19 +20624,19 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T18:15:11.008839+00:00",
+      "at": "2026-12-07T18:17:20.665050+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T18:15:11.008839+00:00",
+      "at": "2026-12-07T18:17:20.665050+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T18:15:11.008839+00:00",
+      "at": "2026-12-07T18:17:20.665050+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T18:15:11.008839+00:00",
+      "at": "2026-12-07T18:17:20.665050+00:00",
       "market": false
     }
   },
@@ -22593,7 +22600,12 @@
       "0001419945-26-000078",
       "0001419945-26-000077",
       "0001178913-26-005562",
-      "0001419945-26-000081"
+      "0001419945-26-000081",
+      "0001976408-26-001031",
+      "0001976408-26-001030",
+      "0001976408-26-001029",
+      "0001976408-26-001028",
+      "0001976408-26-001027"
     ],
     "queue": [],
     "buys": {
