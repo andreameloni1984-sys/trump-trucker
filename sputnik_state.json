@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T14:45:17.467777+00:00",
+  "updated_at": "2026-12-07T14:47:19.675149+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T14:45:17.457015+00:00",
+      "at": "2026-12-07T14:47:19.667988+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T14:45:17.457015+00:00",
+      "at": "2026-12-07T14:47:19.667988+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T14:45:17.457015+00:00",
+      "at": "2026-12-07T14:47:19.667988+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T14:45:17.457015+00:00",
+      "at": "2026-12-07T14:47:19.667988+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T14:45:17.457015+00:00",
+      "at": "2026-12-07T14:47:19.667988+00:00",
       "market": false
     }
   },
@@ -22525,7 +22525,12 @@
       "0001207179-26-000018",
       "0001207179-26-000016",
       "0001505732-26-000118",
-      "0000935596-26-000035"
+      "0000935596-26-000035",
+      "0001374339-26-000012",
+      "0001505732-26-000124",
+      "0001026081-26-000028",
+      "0001505732-26-000122",
+      "0001505732-26-000120"
     ],
     "queue": [],
     "buys": {
@@ -23229,6 +23234,61 @@
           "price": 67.99,
           "value": 17541.42,
           "acc": "0001505732-26-000118"
+        },
+        {
+          "ticker": "BWFG",
+          "issuer": "Bankwell Financial Group, Inc.",
+          "owner": "Drexler Blake S",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 114.0,
+          "price": 67.99,
+          "value": 7750.86,
+          "acc": "0001505732-26-000120"
+        },
+        {
+          "ticker": "BWFG",
+          "issuer": "Bankwell Financial Group, Inc.",
+          "owner": "Dale Eric J",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 526.0,
+          "price": 67.99,
+          "value": 35762.74,
+          "acc": "0001505732-26-000122"
+        },
+        {
+          "ticker": "BWFG",
+          "issuer": "Bankwell Financial Group, Inc.",
+          "owner": "SEIDMAN LAWRENCE B",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 263.0,
+          "price": 67.99,
+          "value": 17881.37,
+          "acc": "0001026081-26-000028"
+        },
+        {
+          "ticker": "BWFG",
+          "issuer": "Bankwell Financial Group, Inc.",
+          "owner": "SEIDMAN LAWRENCE B",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 96.0,
+          "price": 68.09,
+          "value": 6536.64,
+          "acc": "0001026081-26-000028"
+        },
+        {
+          "ticker": "BWFG",
+          "issuer": "Bankwell Financial Group, Inc.",
+          "owner": "Porto Carl M",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 324.0,
+          "price": 67.99,
+          "value": 22028.76,
+          "acc": "0001505732-26-000124"
         }
       ]
     },
