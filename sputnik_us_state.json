@@ -1208,8 +1208,8 @@
       "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b"
     },
     "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3": {
-      "acquired": "2026-12-05T18:02:21.768974+00:00",
-      "acquisition_seconds": 81.768974,
+      "acquired": "2026-12-07T18:02:35.246515+00:00",
+      "acquisition_seconds": 7355.246515,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1217,7 +1217,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-05T18:01:00+00:00",
+      "published": "2026-12-07T16:00:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
@@ -1511,22 +1511,6 @@
       "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
       "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6"
     },
-    "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5": {
-      "acquired": "2026-12-05T18:02:21.768974+00:00",
-      "acquisition_seconds": 141.768974,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-05T18:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5"
-    },
     "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14": {
       "acquired": "2026-12-07T12:32:29.165614+00:00",
       "acquisition_seconds": 569.165614,
@@ -1638,6 +1622,22 @@
       "status": "SCARTARE",
       "title": "Abode Parent, LLC Expects Successful Consents and Announces Extension of Expiration Time and Amended Terms for Consent Solicitations Relating to The ADT Security Corporation's Notes",
       "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-expects-successful-consents-and-announces-extension-of-expiration-time-and-amended-terms-for-consent-solicitations-relating-to-the-adt-security-corporations-notes-302958813.html"
+    },
+    "https://www.prnewswire.com/news-releases/adgm-extends-its-lead-as-the-regions-largest-international-financial-centre-by-active-licences-with-strong-q3-2026-growth-302959447.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 575.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T17:53:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADGM Extends Its Lead as the Region's Largest International Financial Centre by Active Licences, with Strong Q3 2026 Growth",
+      "url": "https://www.prnewswire.com/news-releases/adgm-extends-its-lead-as-the-regions-largest-international-financial-centre-by-active-licences-with-strong-q3-2026-growth-302959447.html"
     },
     "https://www.prnewswire.com/news-releases/alexandria-real-estate-equities-inc-declares-cash-dividend-of-0-72-per-common-share-for-4q26--302958654.html": {
       "acquired": "2026-12-07T13:32:27.421749+00:00",
@@ -1863,6 +1863,22 @@
       "title": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,10 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-6-10-millionen-token-erreicht-hat-und-sich-der-gesamtbestand-an-kryptowahrungen-sowie-an-barmitteln-und-marktfahigen-wertpapieren-auf-9-5-milliarden-us-dolla-302959026.html"
     },
+    "https://www.prnewswire.com/news-releases/bofa-awards-500-000-grant-to-agricultural-institute-of-marin-to-support-small-mid-size-agribusinesses-and-create-permanent-home-for-farmers-and-ranchers-302959227.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 155.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T18:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BofA Awards $500,000 Grant to Agricultural Institute of Marin to Support Small, Mid-Size Agribusinesses and Create Permanent Home for Farmers and Ranchers",
+      "url": "https://www.prnewswire.com/news-releases/bofa-awards-500-000-grant-to-agricultural-institute-of-marin-to-support-small-mid-size-agribusinesses-and-create-permanent-home-for-farmers-and-ranchers-302959227.html"
+    },
     "https://www.prnewswire.com/news-releases/breaking-into-the-global-top-6-deepcoins-perpetual-futures-business-achieves-27-6-growth-against-the-market-trend-302958607.html": {
       "acquired": "2026-12-06T11:02:22.160096+00:00",
       "acquisition_seconds": 442.160096,
@@ -1958,6 +1974,38 @@
       "status": "SCARTARE",
       "title": "Closed Loop Private Equity-Backed Sage Sustainable Electronics Acquires Global Asset, Expanding National IT Asset Disposition Platform Into Texas",
       "url": "https://www.prnewswire.com/news-releases/closed-loop-private-equity-backed-sage-sustainable-electronics-acquires-global-asset-expanding-national-it-asset-disposition-platform-into-texas-302958834.html"
+    },
+    "https://www.prnewswire.com/news-releases/cme-group-announces-worlds-first-trades-of-tungsten-futures-302959404.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 155.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T18:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CME Group Announces World's First Trades of Tungsten Futures",
+      "url": "https://www.prnewswire.com/news-releases/cme-group-announces-worlds-first-trades-of-tungsten-futures-302959404.html"
+    },
+    "https://www.prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 95.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T18:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CME Group Launches CME Securities Clearing Ahead of Central Clearing Mandate for U.S. Treasury Market",
+      "url": "https://www.prnewswire.com/news-releases/cme-group-launches-cme-securities-clearing-ahead-of-central-clearing-mandate-for-us-treasury-market-302959456.html"
     },
     "https://www.prnewswire.com/news-releases/cohen--co-expandiert-nach-irland-um-vermogensverwalter-weltweit-zu-bedienen-302959289.html": {
       "acquired": "2026-12-07T15:17:26.238670+00:00",
@@ -2327,6 +2375,22 @@
       "title": "FOFO Begins Due Diligence on Proposed 30% Investment in XOX Technology as XOX Completes Quantum-Resistant Security Platform for Bitcoin-Ecosystem Trading",
       "url": "https://www.prnewswire.com/news-releases/fofo-begins-due-diligence-on-proposed-30-investment-in-xox-technology-as-xox-completes-quantum-resistant-security-platform-for-bitcoin-ecosystem-trading-302958893.html"
     },
+    "https://www.prnewswire.com/news-releases/foundation-future-industries-strengthens-board-and-defense-advisory-bench-302959354.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 155.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T18:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Foundation Future Industries Strengthens Board and Defense Advisory Bench",
+      "url": "https://www.prnewswire.com/news-releases/foundation-future-industries-strengthens-board-and-defense-advisory-bench-302959354.html"
+    },
     "https://www.prnewswire.com/news-releases/four-of-canadas-big-banks-raise-dividends-as-the-bank-of-canada-prepares-its-final-2026-rate-call-302959292.html": {
       "acquired": "2026-12-07T15:17:26.238670+00:00",
       "acquisition_seconds": 326.23867,
@@ -2422,6 +2486,22 @@
       "status": "SCARTARE",
       "title": "Gramercy Funds Management LLC Advances Its Middle East Presence with In-Principle Approval in Abu Dhabi",
       "url": "https://www.prnewswire.com/news-releases/gramercy-funds-management-llc-advances-its-middle-east-presence-with-in-principle-approval-in-abu-dhabi-302958108.html"
+    },
+    "https://www.prnewswire.com/news-releases/gramercy-funds-management-llc-advances-its-middle-east-presence-with-in-principle-approval-in-abu-dhabi-302959445.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 755.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T17:50:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Gramercy Funds Management LLC Advances Its Middle East Presence with In-Principle Approval in Abu Dhabi",
+      "url": "https://www.prnewswire.com/news-releases/gramercy-funds-management-llc-advances-its-middle-east-presence-with-in-principle-approval-in-abu-dhabi-302959445.html"
     },
     "https://www.prnewswire.com/news-releases/gramercy-funds-management-llc-renforce-sa-presence-au-moyen-orient-avec-un-accord-de-principe-a-abou-dabi-302958528.html": {
       "acquired": "2026-12-07T13:02:32.080062+00:00",
@@ -2663,6 +2743,22 @@
       "title": "Hye Springs Ranch, Shovel-Ready Residential Development Along Texas Hill Country Wine Trail Hits Market with Hilco Real Estate, LLC",
       "url": "https://www.prnewswire.com/news-releases/hye-springs-ranch-shovel-ready-residential-development-along-texas-hill-country-wine-trail-hits-market-with-hilco-real-estate-llc-302957649.html"
     },
+    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-brendan-ellis-details-gifting-real-estate-in-pennsylvania-302959452.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 275.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T17:58:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Real Estate Expert Brendan Ellis Details Gifting Real Estate in Pennsylvania",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-brendan-ellis-details-gifting-real-estate-in-pennsylvania-302959452.html"
+    },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-heidi-robinson-explains-what-to-check-before-buying-vacant-land-302959417.html": {
       "acquired": "2026-12-07T17:32:32.249140+00:00",
       "acquisition_seconds": 872.24914,
@@ -2886,6 +2982,22 @@
       "status": "SCARTARE",
       "title": "NameSilo Technologies Announces Expansion of SewerVUE's Hardware-as-a-Service Program",
       "url": "https://www.prnewswire.com/news-releases/namesilo-technologies-announces-expansion-of-sewervues-hardware-as-a-service-program-302958760.html"
+    },
+    "https://www.prnewswire.com/news-releases/nasb-financial-inc-declares-cash-dividends-on-common-stock-302959446.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 635.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T17:52:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "NASB Financial, Inc. Declares Cash Dividends on Common Stock",
+      "url": "https://www.prnewswire.com/news-releases/nasb-financial-inc-declares-cash-dividends-on-common-stock-302959446.html"
     },
     "https://www.prnewswire.com/news-releases/newly-pending-listings-were-down-16-in-november-but-the-worst-of-the-dip-may-be-in-the-rearview-302958551.html": {
       "acquired": "2026-12-07T13:02:32.080062+00:00",
@@ -3159,6 +3271,22 @@
       "title": "Securitize and Hanwha Asset Management Sign Tokenization MOU",
       "url": "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html"
     },
+    "https://www.prnewswire.com/news-releases/sedgwick-expands-marine-cargo-theft-capabilities-through-assessments-investigations-and-mitigation-strategies-aims-302959257.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 155.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T18:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Sedgwick Expands Marine Cargo Theft Capabilities Through Assessments, Investigations, and Mitigation Strategies (AIMS)",
+      "url": "https://www.prnewswire.com/news-releases/sedgwick-expands-marine-cargo-theft-capabilities-through-assessments-investigations-and-mitigation-strategies-aims-302959257.html"
+    },
     "https://www.prnewswire.com/news-releases/select-registry-ceo-mark-reichle-honored-with-prestigious-stafford-smith-award-302957126.html": {
       "acquired": "2026-12-07T16:02:30.791288+00:00",
       "acquisition_seconds": 150.791288,
@@ -3270,6 +3398,22 @@
       "status": "SCARTARE",
       "title": "The Dominion Group Named a Baltimore Sun Top Workplace for the Third Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/the-dominion-group-named-a-baltimore-sun-top-workplace-for-the-third-consecutive-year-302959391.html"
+    },
+    "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-ric-carroll-as-a-pinnacle-professional-of-the-year-302959342.html": {
+      "acquired": "2026-12-07T18:02:35.322035+00:00",
+      "acquisition_seconds": 275.322035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-07T17:58:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The Inner Circle acknowledges Ric Carroll, as a Pinnacle Professional of The Year",
+      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-ric-carroll-as-a-pinnacle-professional-of-the-year-302959342.html"
     },
     "https://www.prnewswire.com/news-releases/the-w-group-real-estate-wins-platinum-founder-micaela-wall-named-top-pick-in-2026-communityvotes-winston-salem-awards-302958688.html": {
       "acquired": "2026-12-06T23:47:25.386479+00:00",
@@ -3622,6 +3766,22 @@
       "status": "SCARTARE",
       "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme": {
+      "acquired": "2026-12-07T18:02:35.215249+00:00",
+      "acquisition_seconds": 275.215249,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-07T17:58:00+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
     }
   },
   "pravda": [],
