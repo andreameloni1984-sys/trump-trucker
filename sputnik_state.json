@@ -1331,15 +1331,46 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T03:45:13.946942+00:00",
+  "updated_at": "2026-12-07T03:47:13.032942+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "85be18fc939affeb77dbf3fd",
+    "TRUTH_ARCHIVE": "cbce6651a962dd573e27e474",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "cbce6651a962dd573e27e474": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 6, 2026, 10:38 PM Original Post Europe copies Trump's baby-investor playbook, seeing babies as future investors, not just taxpayers: https:// justthenews.com/government/whi te-house/trump-accounts-go-global-europe-copies-trumps-baby-investor-playbook justthenews.com Europe copies Trump's baby-investor playbook, seeing babies as future investors, not just taxpayers European elites constantly trash Trump, but at the same time they see value in his policies. Trump Accounts are turning into a policy other countries are copying, but no copy so far comes close to the billions America's private donors have put in. Capitalism isn't so bad, after all, it seems. Donald J. Trump @realDonaldTrump · December 6, 2026, 9:36 PM Original Post Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT Donald J. Trump @realDonaldTrump · December 6, 2",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T03:47:12.764696+00:00",
+      "event_id": "cbce6651a962dd573e27e474",
+      "action_reaction": {
+        "event_id": "cbce6651a962dd573e27e474",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "85be18fc939affeb77dbf3fd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8511,29 +8542,6 @@
       "event_id": "6fb6fa79d751bf1800aa883b",
       "action_reaction": {
         "event_id": "6fb6fa79d751bf1800aa883b",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "bfa75c5ba17556a77f4b2549": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43399",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552664503113646",
-      "title": "Congressman Mike Lawler is a Strong Champion, and Highly Effective Representative, for the Great People of New York’s 17th Congressional District! A true America First Patriot, Mike is fighting hard to Grow our Economy, Create Jobs, Lower Taxes, Promote American Energy DOMINANCE, Keep our Border SEC",
-      "published": "Tue, 03 Nov 2026 13:08:31 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Mike Lawler is a Strong Champion, and Highly Effective Representative, for the Great People of New York’s 17th Congressional District! A true America First Patriot, Mike is fighting hard to Grow our Economy, Create Jobs, Lower Taxes, Promote American Energy DOMINANCE, Keep our Border SEC Congressman Mike Lawler is a Strong Champion, and Highly Effective Representative, for the Great People of New York’s 17th Congressional District! A true America First Patriot, Mike is fighting hard to Grow our Economy, Create Jobs, Lower Taxes, Promote American Energy DOMINANCE, Keep our Border SECURE, Support our Brave Military/Veterans and Law Enforcement, and Defend our always under siege Second Amendment. Additionally, he worked tirelessly to successfully increase the SALT deduction for the Working Men and Women of the Great State of New York! Mike is doing an outstanding job representing the Hudson Valley, and all of New York. Mike’s opponent, Cait Conley, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Cait Conley is Reckless, Radical, and Dangerous! Mike Lawler has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR MIKE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// sw",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.955384+00:00",
-      "event_id": "bfa75c5ba17556a77f4b2549",
-      "action_reaction": {
-        "event_id": "bfa75c5ba17556a77f4b2549",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20568,15 +20576,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T03:45:13.936409+00:00",
+      "at": "2026-12-07T03:47:13.019147+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T03:45:13.936409+00:00",
+      "at": "2026-12-07T03:47:13.019147+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T03:45:13.936409+00:00",
+      "at": "2026-12-07T03:47:13.019147+00:00",
       "market": false
     }
   },
