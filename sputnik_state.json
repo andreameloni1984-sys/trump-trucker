@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T20:45:10.809980+00:00",
+  "updated_at": "2026-12-07T20:47:16.926413+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T20:45:10.787496+00:00",
+      "at": "2026-12-07T20:47:16.916743+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T20:45:10.787496+00:00",
+      "at": "2026-12-07T20:47:16.916743+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T20:45:10.787496+00:00",
+      "at": "2026-12-07T20:47:16.916743+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T20:45:10.787496+00:00",
+      "at": "2026-12-07T20:47:16.916743+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-07T20:45:10.787496+00:00",
+      "at": "2026-12-07T20:47:16.916743+00:00",
       "market": false
     }
   },
@@ -22648,7 +22648,9 @@
       "0001225208-26-009496",
       "0001437749-26-039029",
       "0001527678-26-000008",
-      "0002109043-26-000003"
+      "0002109043-26-000003",
+      "0001338283-26-000012",
+      "0001193125-26-489628"
     ],
     "queue": [],
     "buys": {
@@ -23656,6 +23658,19 @@
           "price": 31.28,
           "value": 9384.0,
           "acc": "0001437749-26-039029"
+        }
+      ],
+      "PBHC": [
+        {
+          "ticker": "PBHC",
+          "issuer": "Pathfinder Bancorp, Inc.",
+          "owner": "Dowd James A.",
+          "title": "President and CEO",
+          "date": "2026-12-03",
+          "shares": 325.0,
+          "price": 17.8,
+          "value": 5785.0,
+          "acc": "0001193125-26-489628"
         }
       ]
     },
