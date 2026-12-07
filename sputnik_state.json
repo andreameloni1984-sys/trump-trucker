@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T04:27:09.467964+00:00",
+  "updated_at": "2026-12-07T04:30:11.429288+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "190af7c1bc396ebb43b73cd7": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43878",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117743137110228804",
+      "title": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRI",
+      "published": "Mon, 07 Dec 2026 04:28:12 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "RT @realDonaldTrumpU.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRI RT @ realDonaldTrump U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DON’T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE, SO THAT THE MONEY MADE CAN BE USED TO PAY DOWN DEBT, NOT MORE AND MORE INTEREST ACCUMULATION. THE FED MUST ACT QUICKLY. TIME IS OF THE ESSENCE! President DONALD J. TRUMP Reposted Donald J. Trump U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DON’T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE, SO THAT THE MONEY MADE CAN BE USED TO PAY DOWN DEBT, NOT MORE AND MORE INTEREST ACCUMULATION. THE FED MUST ACT QUICKLY. TIME IS OF THE ESSENCE! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T04:30:10.852922+00:00",
+      "event_id": "190af7c1bc396ebb43b73cd7",
+      "action_reaction": {
+        "event_id": "190af7c1bc396ebb43b73cd7",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "cbce6651a962dd573e27e474": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8524,29 +8547,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "6fb6fa79d751bf1800aa883b": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43400",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552663922005966",
-      "title": "Congressman Max Miller is a fantastic Champion for the Great People of Ohio’s 7th Congressional District! Max bravely served our Country in the U.S. Marine Corps and, during my First Administration, worked hard to advance our AMERICA FIRST Agenda. In Congress, Max continues to fight tirelessly to Ke",
-      "published": "Tue, 03 Nov 2026 13:08:22 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Max Miller is a fantastic Champion for the Great People of Ohio’s 7th Congressional District! Max bravely served our Country in the U.S. Marine Corps and, during my First Administration, worked hard to advance our AMERICA FIRST Agenda. In Congress, Max continues to fight tirelessly to Ke Congressman Max Miller is a fantastic Champion for the Great People of Ohio’s 7th Congressional District! Max bravely served our Country in the U.S. Marine Corps and, during my First Administration, worked hard to advance our AMERICA FIRST Agenda. In Congress, Max continues to fight tirelessly to Keep our now very Secure Border, SECURE, Stop Migrant Crime, Strengthen our Great Military/Veterans, Cut Taxes and Regulations, Support our Incredible Farmers, Champion American Energy DOMINANCE, and Defend our always under siege Second Amendment. Max’s opponent, Brian Poindexter, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Brian Poindexter is Reckless, Radical, and Dangerous! Max Miller has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR MAX — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/ohio/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.956043+00:00",
-      "event_id": "6fb6fa79d751bf1800aa883b",
-      "action_reaction": {
-        "event_id": "6fb6fa79d751bf1800aa883b",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13757,7 +13757,8 @@
     "094cb9953bbfd374135b85ee": "2026-12-06T02:12:08.246009+00:00",
     "51d4f5e3b56eb946ae601daa": "2026-12-06T15:17:15.167474+00:00",
     "688de9938044a253c4407152": "2026-12-07T01:54:08.696863+00:00",
-    "14ce32f80bd7f7c1cf9d530b": "2026-12-07T02:39:08.314780+00:00"
+    "14ce32f80bd7f7c1cf9d530b": "2026-12-07T02:39:08.314780+00:00",
+    "190af7c1bc396ebb43b73cd7": "2026-12-07T04:30:10.852902+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20436,7 +20437,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 24,
+    "Trump": 25,
     "chiamate al mercato": 0,
     "quote/comunicati": 4,
     "operazioni miliardari": 4
@@ -20576,15 +20577,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T04:27:09.452714+00:00",
+      "at": "2026-12-07T04:30:10.870782+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T04:27:09.452714+00:00",
+      "at": "2026-12-07T04:30:10.870782+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T04:27:09.452714+00:00",
+      "at": "2026-12-07T04:30:10.870782+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43878": {
+      "at": "2026-12-07T04:30:10.870782+00:00",
       "market": false
     }
   },
