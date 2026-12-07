@@ -1331,15 +1331,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T18:30:10.310717+00:00",
+  "updated_at": "2026-12-07T18:32:16.721650+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "7f5d2614c1b8b98bca943b6a",
+    "TRUTH_ARCHIVE": "fc7c303b8aa06bc50fdf07b4",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "fc7c303b8aa06bc50fdf07b4": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 7, 2026, 1:23 PM Original Post If the Democrats force a Shutdown, we will be forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World. In addition, we will not be in a position to give any further Foreign Aid, including to Ukraine. Likewise, no money will be available for Aid to people who have entered our Country illegally, including 100% of the Somalian population, 98% of whom are on Taxpayer funded Welfare. Thank you for your attention to this matter! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 7, 2026, 1:03 PM Original Post Today marks 85 years since the vicious attack on Pearl Harbor. We honor all of those who lost their lives, and the families who have had to suffer for so many years. We will never forget! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 6, 2026, 11:40 PM Original Post Great!!! 1776WeThePeo",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-07T18:32:16.008999+00:00",
+      "event_id": "fc7c303b8aa06bc50fdf07b4",
+      "action_reaction": {
+        "event_id": "fc7c303b8aa06bc50fdf07b4",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "7f5d2614c1b8b98bca943b6a": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8550,29 +8580,6 @@
       "action_reaction": {
         "event_id": "fe768ea5ecd78df5a5b9d053",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "bac0e2db42b4f5853e2a41ba": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43405",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552660956499673",
-      "title": "Congressman Rob Bresnahan is a terrific Representative of Pennsylvania’s 8th Congressional District! A Highly Successful Businessman, Rob is working hard to Create Jobs, Cut Taxes and Regulations, and Unleash the American Dream. In Congress, Rob is fighting tirelessly to Keep our Border SECURE, Stop",
-      "published": "Tue, 03 Nov 2026 13:07:37 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Rob Bresnahan is a terrific Representative of Pennsylvania’s 8th Congressional District! A Highly Successful Businessman, Rob is working hard to Create Jobs, Cut Taxes and Regulations, and Unleash the American Dream. In Congress, Rob is fighting tirelessly to Keep our Border SECURE, Stop Congressman Rob Bresnahan is a terrific Representative of Pennsylvania’s 8th Congressional District! A Highly Successful Businessman, Rob is working hard to Create Jobs, Cut Taxes and Regulations, and Unleash the American Dream. In Congress, Rob is fighting tirelessly to Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military, Support our Veterans, and Protect our always under siege Second Amendment. Rob’s opponent, Paige Cognetti, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Paige Cognetti is Reckless, Radical, and Dangerous! Rob Bresnahan has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR ROB — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/pennsylvan ia/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.959135+00:00",
-      "event_id": "bac0e2db42b4f5853e2a41ba",
-      "action_reaction": {
-        "event_id": "bac0e2db42b4f5853e2a41ba",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20624,19 +20631,19 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T18:30:10.296519+00:00",
+      "at": "2026-12-07T18:32:16.714137+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T18:30:10.296519+00:00",
+      "at": "2026-12-07T18:32:16.714137+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T18:30:10.296519+00:00",
+      "at": "2026-12-07T18:32:16.714137+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T18:30:10.296519+00:00",
+      "at": "2026-12-07T18:32:16.714137+00:00",
       "market": false
     }
   },
@@ -22605,7 +22612,11 @@
       "0001976408-26-001030",
       "0001976408-26-001029",
       "0001976408-26-001028",
-      "0001976408-26-001027"
+      "0001976408-26-001027",
+      "0001182944-26-000010",
+      "0001703359-26-000008",
+      "0002014240-26-000008",
+      "0001437749-26-039017"
     ],
     "queue": [],
     "buys": {
@@ -23453,6 +23464,19 @@
           "price": 32.6998,
           "value": 32699.800000000003,
           "acc": "0001557321-26-000008"
+        }
+      ],
+      "USCB": [
+        {
+          "ticker": "USCB",
+          "issuer": "USCB FINANCIAL HOLDINGS, INC.",
+          "owner": "Rodriguez Ramon M.",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 2400.0,
+          "price": 18.9,
+          "value": 45360.0,
+          "acc": "0001437749-26-039017"
         }
       ]
     },
