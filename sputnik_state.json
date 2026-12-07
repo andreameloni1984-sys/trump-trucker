@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T13:15:25.023583+00:00",
+  "updated_at": "2026-12-07T13:17:16.319565+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T13:15:25.013260+00:00",
+      "at": "2026-12-07T13:17:16.308106+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T13:15:25.013260+00:00",
+      "at": "2026-12-07T13:17:16.308106+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T13:15:25.013260+00:00",
+      "at": "2026-12-07T13:17:16.308106+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T13:15:25.013260+00:00",
+      "at": "2026-12-07T13:17:16.308106+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T13:15:25.013260+00:00",
+      "at": "2026-12-07T13:17:16.308106+00:00",
       "market": false
     }
   },
@@ -22499,7 +22499,10 @@
       "0001493152-26-055505",
       "0001193125-26-488916",
       "0001493152-26-055512",
-      "0001199552-26-000004"
+      "0001199552-26-000004",
+      "0001976408-26-001022",
+      "0000018926-26-000082",
+      "0001772921-26-000061"
     ],
     "queue": [],
     "buys": {
@@ -23127,6 +23130,32 @@
           "price": 14.2368,
           "value": 2844897.0336,
           "acc": "0002150506-26-000005"
+        }
+      ],
+      "ONEW": [
+        {
+          "ticker": "ONEW",
+          "issuer": "OneWater Marine Inc.",
+          "owner": "Singleton Philip Austin Jr.",
+          "title": "Executive Chairman",
+          "date": "2026-12-03",
+          "shares": 7230.0,
+          "price": 8.46,
+          "value": 61165.8,
+          "acc": "0001772921-26-000061"
+        }
+      ],
+      "LUMN": [
+        {
+          "ticker": "LUMN",
+          "issuer": "Lumen Technologies, Inc.",
+          "owner": "Fowler James",
+          "title": "EVP, Chief Tech & Product Off.",
+          "date": "2026-12-04",
+          "shares": 25773.195,
+          "price": 3.8789,
+          "value": 99971.64608549999,
+          "acc": "0000018926-26-000082"
         }
       ]
     },
