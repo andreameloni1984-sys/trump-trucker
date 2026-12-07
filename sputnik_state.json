@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T06:00:10.432727+00:00",
+  "updated_at": "2026-12-07T06:02:21.440652+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20414,7 +20414,7 @@
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
   "analyst_outbox": [],
-  "analyst_brief_date": "2026-12-06",
+  "analyst_brief_date": "2026-12-07",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
       "instrument": "NASDAQ100",
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T06:00:10.417848+00:00",
+      "at": "2026-12-07T06:02:20.892592+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T06:00:10.417848+00:00",
+      "at": "2026-12-07T06:02:20.892592+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T06:00:10.417848+00:00",
+      "at": "2026-12-07T06:02:20.892592+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T06:00:10.417848+00:00",
+      "at": "2026-12-07T06:02:20.892592+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T06:00:10.417848+00:00",
+      "at": "2026-12-07T06:02:20.892592+00:00",
       "market": false
     }
   },
