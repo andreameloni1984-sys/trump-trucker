@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T13:45:09.027285+00:00",
+  "updated_at": "2026-12-07T13:47:15.182843+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20601,23 +20601,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43848": {
-      "at": "2026-12-07T13:45:09.015072+00:00",
+      "at": "2026-12-07T13:47:15.169820+00:00",
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T13:45:09.015072+00:00",
+      "at": "2026-12-07T13:47:15.169820+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T13:45:09.015072+00:00",
+      "at": "2026-12-07T13:47:15.169820+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T13:45:09.015072+00:00",
+      "at": "2026-12-07T13:47:15.169820+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T13:45:09.015072+00:00",
+      "at": "2026-12-07T13:47:15.169820+00:00",
       "market": false
     }
   },
@@ -22506,7 +22506,9 @@
       "0001135278-26-000004",
       "0001655341-26-000003",
       "0001463193-26-000006",
-      "0001654954-26-010388"
+      "0001654954-26-010388",
+      "0002118024-26-000002",
+      "0001628280-26-077551"
     ],
     "queue": [],
     "buys": {
@@ -23173,6 +23175,30 @@
           "price": 9.5,
           "value": 19000.0,
           "acc": "0001654954-26-010388"
+        }
+      ],
+      "TMS": [
+        {
+          "ticker": "TMS",
+          "issuer": "Teamshares Inc",
+          "owner": "Brown Michael Ashby Sutherland",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-03",
+          "shares": 26572.0,
+          "price": 3.57,
+          "value": 94862.04,
+          "acc": "0001628280-26-077551"
+        },
+        {
+          "ticker": "TMS",
+          "issuer": "Teamshares Inc",
+          "owner": "Brown Michael Ashby Sutherland",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-04",
+          "shares": 23428.0,
+          "price": 4.26,
+          "value": 99803.28,
+          "acc": "0001628280-26-077551"
         }
       ]
     },
