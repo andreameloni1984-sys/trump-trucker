@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117731380684105690": {
-      "acquired": "2026-12-05T02:47:27.243062+00:00",
-      "acquisition_seconds": 544.342836,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-05T02:38:23.894000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you will be extremely proud of your decision. President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117731380684105690"
-    },
     "https://truthsocial.com/@realDonaldTrump/117731648885154683": {
       "acquired": "2026-12-05T03:47:35.814742+00:00",
       "acquisition_seconds": 60.085063,
@@ -772,6 +755,22 @@
       "title": "Image post from December 7, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117742354982016285"
     },
+    "https://truthsocial.com/@realDonaldTrump/117742511828851594": {
+      "acquired": "2026-12-07T02:47:22.340250+00:00",
+      "acquisition_seconds": 3491.34025,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-07T01:49:11+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 7, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117742511828851594"
+    },
     "https://truthsocial.com/@realDonaldTrump/117742518256650983": {
       "acquired": "2026-12-07T02:02:21.130318+00:00",
       "acquisition_seconds": 692.127176,
@@ -805,6 +804,23 @@
       "status": "SCARTARE",
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742648528826842 Different views of The Promenade at The Lincoln Memorial, originally planned in 1902, in order to bridge the roadways, and bring the people down to the Potomac River waterfront, but sadly, was never built. This greatly ope",
       "url": "https://truthsocial.com/@realDonaldTrump/117742651239748736"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117742698372771293": {
+      "acquired": "2026-12-07T02:47:22.340250+00:00",
+      "acquisition_seconds": 644.4648,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-07T02:36:38.118000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record. Congratulations to ALL! President DJT",
+      "url": "https://truthsocial.com/@realDonaldTrump/117742698372771293"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hjres223ih": {
       "acquired": "2026-12-05T06:23:46.516670+00:00",
@@ -1701,6 +1717,22 @@
       "status": "SCARTARE",
       "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
       "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3"
+    },
+    "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5": {
+      "acquired": "2026-12-07T02:47:22.276597+00:00",
+      "acquisition_seconds": 622.276597,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "industrial-tech",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-07T02:37:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5"
     },
     "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58": {
       "acquired": "2026-12-05T13:32:27.284806+00:00",
