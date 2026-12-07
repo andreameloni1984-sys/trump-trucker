@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T21:00:15.587595+00:00",
+  "updated_at": "2026-12-07T21:02:25.400398+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T21:00:15.576956+00:00",
+      "at": "2026-12-07T21:02:25.389876+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T21:00:15.576956+00:00",
+      "at": "2026-12-07T21:02:25.389876+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T21:00:15.576956+00:00",
+      "at": "2026-12-07T21:02:25.389876+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T21:00:15.576956+00:00",
+      "at": "2026-12-07T21:02:25.389876+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-07T21:00:15.576956+00:00",
+      "at": "2026-12-07T21:02:25.389876+00:00",
       "market": false
     }
   },
@@ -21914,7 +21914,7 @@
       "0001040273",
       "0001791786"
     ],
-    "vol_date": "2026-12-04",
+    "vol_date": "2026-12-07",
     "cusip_tickers": {
       "037833100": "AAPL",
       "025816109": "AXP",
@@ -22650,7 +22650,16 @@
       "0001527678-26-000008",
       "0002109043-26-000003",
       "0001338283-26-000012",
-      "0001193125-26-489628"
+      "0001193125-26-489628",
+      "0000891839-26-000541",
+      "0001403161-26-000171",
+      "0000891839-26-000540",
+      "0000891839-26-000539",
+      "0001214659-26-015141",
+      "0000891839-26-000538",
+      "0001019966-26-000010",
+      "0001225208-26-009497",
+      "0001398344-26-021490"
     ],
     "queue": [],
     "buys": {
@@ -23671,6 +23680,43 @@
           "price": 17.8,
           "value": 5785.0,
           "acc": "0001193125-26-489628"
+        }
+      ],
+      "BPRE": [
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 74309.0,
+          "price": 11.8205,
+          "value": 878369.5345,
+          "acc": "0001398344-26-021490"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 90500.0,
+          "price": 11.7362,
+          "value": 1062126.1,
+          "acc": "0001398344-26-021490"
+        }
+      ],
+      "CCB": [
+        {
+          "ticker": "CCB",
+          "issuer": "COASTAL FINANCIAL CORP",
+          "owner": "HOVDE STEVEN D",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 187.0,
+          "price": 35.97,
+          "value": 6726.389999999999,
+          "acc": "0001019966-26-000010"
         }
       ]
     },
