@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T15:15:25.558652+00:00",
+  "updated_at": "2026-12-07T15:17:17.624957+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20443,21 +20443,33 @@
       "bias": "SHORT_BIAS",
       "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUP",
       "first_seen": "2026-12-06T15:17:15.205759+00:00",
-      "entry": 104.945
+      "entry": 104.945,
+      "exit": 104.731,
+      "move": -0.00204,
+      "correct": true,
+      "checked_at": "2026-12-07T15:17:17.405223+00:00"
     },
     "https://www.trumpstruth.org/statuses/43848|GOLD": {
       "instrument": "GOLD",
       "bias": "LONG_BIAS",
       "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUP",
       "first_seen": "2026-12-06T15:17:15.205759+00:00",
-      "entry": 3783.3
+      "entry": 3783.3,
+      "exit": 3801.5,
+      "move": 0.00481,
+      "correct": true,
+      "checked_at": "2026-12-07T15:17:17.405223+00:00"
     },
     "https://www.trumpstruth.org/statuses/43848|NASDAQ100": {
       "instrument": "NASDAQ100",
       "bias": "LONG_BIAS",
       "title": "U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUP",
       "first_seen": "2026-12-06T15:17:15.205759+00:00",
-      "entry": 26937.75
+      "entry": 26937.75,
+      "exit": 26626.0,
+      "move": -0.01157,
+      "correct": false,
+      "checked_at": "2026-12-07T15:17:17.405223+00:00"
     }
   },
   "analyst_counts": {
@@ -20605,19 +20617,19 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T15:15:25.547863+00:00",
+      "at": "2026-12-07T15:17:17.405223+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T15:15:25.547863+00:00",
+      "at": "2026-12-07T15:17:17.405223+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T15:15:25.547863+00:00",
+      "at": "2026-12-07T15:17:17.405223+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T15:15:25.547863+00:00",
+      "at": "2026-12-07T15:17:17.405223+00:00",
       "market": false
     }
   },
@@ -22532,7 +22544,9 @@
       "0001505732-26-000122",
       "0001505732-26-000120",
       "0001828128-26-000002",
-      "0001193125-26-489020"
+      "0001193125-26-489020",
+      "0001104659-26-135070",
+      "0001859690-26-000200"
     ],
     "queue": [],
     "buys": {
