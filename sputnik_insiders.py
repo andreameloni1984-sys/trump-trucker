@@ -132,6 +132,18 @@ def poll(state: dict, fetch: Fetch, now: datetime | None = None) -> int:
     return found
 
 
+def _role(title: str) -> str:
+    """Ruolo come lo scrive il Form 4: CEO, CFO, presidente o dirigente generico."""
+    t = (title or "").lower()
+    if "chief executive" in t or re.search(r"\bceo\b", t):
+        return "CEO"
+    if "chief financial" in t or re.search(r"\bcfo\b", t):
+        return "CFO"
+    if "president" in t:
+        return "presidente"
+    return "dirigente"
+
+
 def _money(v: float) -> str:
     return f"{v / 1e6:.1f} mln $".replace(".", ",") if v >= 1e6 else f"{v / 1e3:.0f} mila $"
 
@@ -163,7 +175,12 @@ def signals(state: dict, now: datetime | None = None, **kw) -> list[str]:
         s["signals"][ticker] = today.isoformat()
         who_txt = ", ".join(f"{p['title']} {_money(p['value'])}" for p in sorted(per.values(), key=lambda p: -p["value"])[:4])
         issuer = recent[-1]["issuer"].title()
-        msg = sputnik_radar.buy(state, key=f"{kind}|{ticker}|{today.isoformat()}", who=f"Manager di {issuer}",
+        if kind == "CEO":
+            top = max(per.values(), key=lambda p: p["value"])
+            who = f"{_role(top['title'])} di {issuer}"
+        else:
+            who = f"{len(per)} dirigenti di {issuer}"
+        msg = sputnik_radar.buy(state, key=f"{kind}|{ticker}|{today.isoformat()}", who=who,
                                 ticker=ticker, name=issuer, source=kind,
                                 reason=f"{len(per)} {'dirigenti' if len(per) > 1 else 'dirigente'} con soldi propri: {who_txt}",
                                 now=now, **kw)
