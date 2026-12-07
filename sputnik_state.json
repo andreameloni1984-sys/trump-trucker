@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-07T17:30:14.548576+00:00",
+  "updated_at": "2026-12-07T17:32:20.624714+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20617,19 +20617,19 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-07T17:30:14.537942+00:00",
+      "at": "2026-12-07T17:32:20.611696+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-07T17:30:14.537942+00:00",
+      "at": "2026-12-07T17:32:20.611696+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-07T17:30:14.537942+00:00",
+      "at": "2026-12-07T17:32:20.611696+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-07T17:30:14.537942+00:00",
+      "at": "2026-12-07T17:32:20.611696+00:00",
       "market": false
     }
   },
@@ -22578,7 +22578,12 @@
       "0001178913-26-005554",
       "0001193125-26-489205",
       "0001749894-26-000009",
-      "0001624433-26-000009"
+      "0001624433-26-000009",
+      "0001419945-26-000074",
+      "0001741547-26-000012",
+      "0001667211-26-000034",
+      "0001870473-26-000036",
+      "0000922147-26-000033"
     ],
     "queue": [],
     "buys": {
@@ -23389,6 +23394,30 @@
           "price": 71.969,
           "value": 359844.99999999994,
           "acc": "0001749894-26-000009"
+        }
+      ],
+      "CZNC": [
+        {
+          "ticker": "CZNC",
+          "issuer": "CITIZENS & NORTHERN CORP",
+          "owner": "Shattuck Katherine W",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 8.0,
+          "price": 26.5161,
+          "value": 212.1288,
+          "acc": "0001870473-26-000036"
+        },
+        {
+          "ticker": "CZNC",
+          "issuer": "CITIZENS & NORTHERN CORP",
+          "owner": "Pellegrino Frank G",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 175.0,
+          "price": 26.5161,
+          "value": 4640.3175,
+          "acc": "0001667211-26-000034"
         }
       ]
     },
