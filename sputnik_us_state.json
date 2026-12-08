@@ -1823,6 +1823,22 @@
       "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
       "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9"
     },
+    "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726": {
+      "acquired": "2026-12-08T13:17:25.577511+00:00",
+      "acquisition_seconds": 1045.577511,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Elon Musk’s Tesla-SpaceX merger is dead. A resurrection isn’t off the table.",
+      "url": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726"
+    },
     "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6": {
       "acquired": "2026-12-07T10:47:27.383102+00:00",
       "acquisition_seconds": 567.383102,
@@ -2014,6 +2030,22 @@
       "status": "SCARTARE",
       "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
       "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365"
+    },
+    "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908": {
+      "acquired": "2026-12-08T13:17:25.577511+00:00",
+      "acquisition_seconds": 685.577511,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T13:06:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘McMansion’ maker’s surprise earnings miss signals even million-dollar home buyers are pulling back",
+      "url": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908"
     },
     "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3": {
       "acquired": "2026-12-07T13:32:27.387122+00:00",
@@ -2623,6 +2655,22 @@
       "title": "ADGM Extends Its Lead as the Region's Largest International Financial Centre by Active Licences, with Strong Q3 2026 Growth",
       "url": "https://www.prnewswire.com/news-releases/adgm-extends-its-lead-as-the-regions-largest-international-financial-centre-by-active-licences-with-strong-q3-2026-growth-302959447.html"
     },
+    "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-21-2026-302959650.html": {
+      "acquired": "2026-12-08T13:17:25.615575+00:00",
+      "acquisition_seconds": 145.615575,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADP National Employment Report Preliminary Estimate for November 21, 2026",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-21-2026-302959650.html"
+    },
     "https://www.prnewswire.com/news-releases/aimco-and-ardian-partner-to-invest-in-ewe-one-of-germany-s-leading-integrated-energy-utilities-820767613.html": {
       "acquired": "2026-12-07T22:32:36.309526+00:00",
       "acquisition_seconds": 156.309526,
@@ -2815,6 +2863,22 @@
       "title": "As Personal AI Agents Enter Insurance, LexisNexis Risk Solutions Helps Insurers Know Who and What to Trust",
       "url": "https://www.prnewswire.com/news-releases/as-personal-ai-agents-enter-insurance-lexisnexis-risk-solutions-helps-insurers-know-who-and-what-to-trust-302959314.html"
     },
+    "https://www.prnewswire.com/news-releases/as-the-pharmacy-landscape-shifts-sharx-introduces-stormproof-to-give-employers-even-more-sourcing-flexibility-302960150.html": {
+      "acquired": "2026-12-08T13:17:25.615575+00:00",
+      "acquisition_seconds": 745.615575,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "As the Pharmacy Landscape Shifts, SHARx Introduces Stormproof to Give Employers Even More Sourcing Flexibility",
+      "url": "https://www.prnewswire.com/news-releases/as-the-pharmacy-landscape-shifts-sharx-introduces-stormproof-to-give-employers-even-more-sourcing-flexibility-302960150.html"
+    },
     "https://www.prnewswire.com/news-releases/association-of-asset-management-professionals-names-maura-abad-executive-director-302958080.html": {
       "acquired": "2026-12-07T13:47:23.872037+00:00",
       "acquisition_seconds": 383.872037,
@@ -2974,6 +3038,22 @@
       "status": "SCARTARE",
       "title": "BiggerPockets brings off-market deals on investment properties to more than 3 million investors with Pocket Listings",
       "url": "https://www.prnewswire.com/news-releases/biggerpockets-brings-off-market-deals-on-investment-properties-to-more-than-3-million-investors-with-pocket-listings-302958440.html"
+    },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-10-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302960563.html": {
+      "acquired": "2026-12-08T13:17:25.615575+00:00",
+      "acquisition_seconds": 385.615575,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:11:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,10 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars.",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-10-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302960563.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-10-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302958908.html": {
       "acquired": "2026-12-07T13:32:27.421749+00:00",
@@ -4767,6 +4847,22 @@
       "title": "KuCoin Takes Its Australian Event Series to Melbourne, Bringing \"Built To Last\" to Life",
       "url": "https://www.prnewswire.com/news-releases/kucoin-takes-its-australian-event-series-to-melbourne-bringing-built-to-last-to-life-302959894.html"
     },
+    "https://www.prnewswire.com/news-releases/lawsuit-alert-duolingo-inc-nasdaq-duol-shareholders-who-still-hold-their-shares-should-contact-the-shareholders-foundation-302959963.html": {
+      "acquired": "2026-12-08T13:17:25.615575+00:00",
+      "acquisition_seconds": 745.615575,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "LAWSUIT ALERT: Duolingo, Inc. (NASDAQ: DUOL) Shareholders Who Still Hold Their Shares Should Contact the Shareholders Foundation",
+      "url": "https://www.prnewswire.com/news-releases/lawsuit-alert-duolingo-inc-nasdaq-duol-shareholders-who-still-hold-their-shares-should-contact-the-shareholders-foundation-302959963.html"
+    },
     "https://www.prnewswire.com/news-releases/lazard-reports-november-2026-assets-under-management-302959987.html": {
       "acquired": "2026-12-08T11:47:25.841166+00:00",
       "acquisition_seconds": 145.841166,
@@ -5070,6 +5166,22 @@
       "status": "SCARTARE",
       "title": "North Carolina Fulfillment Company Stampede Changes Hands as Founders Exit and an Acquisition Entrepreneur Steps In",
       "url": "https://www.prnewswire.com/news-releases/north-carolina-fulfillment-company-stampede-changes-hands-as-founders-exit-and-an-acquisition-entrepreneur-steps-in-302959523.html"
+    },
+    "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html": {
+      "acquired": "2026-12-08T13:17:25.615575+00:00",
+      "acquisition_seconds": 925.615575,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ODNB Financial Corporation Completes Merger and Rebrands as National Capital Bancorp, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/odnb-financial-corporation-completes-merger-and-rebrands-as-national-capital-bancorp-inc-302959872.html"
     },
     "https://www.prnewswire.com/news-releases/ohio-launches-americas-first-statewide-collegiate-entrepreneurship-league-302960030.html": {
       "acquired": "2026-12-08T13:02:26.777388+00:00",
