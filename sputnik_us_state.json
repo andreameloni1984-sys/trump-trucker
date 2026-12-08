@@ -758,6 +758,23 @@
       "title": "Image post from December 8, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117752168457844108"
     },
+    "https://truthsocial.com/@realDonaldTrump/117752493091325753": {
+      "acquired": "2026-12-08T20:17:14.139249+00:00",
+      "acquisition_seconds": 580.655698,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-08T20:07:33.663000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, which includes the bab",
+      "url": "https://truthsocial.com/@realDonaldTrump/117752493091325753"
+    },
     "https://www.globenewswire.com/news-release/2026/12/07/3416166/0/en/catherine-m-benouis-joins-goranson-bain-ausley-as-partner-in-austin.html": {
       "acquired": "2026-12-07T12:32:29.448122+00:00",
       "acquisition_seconds": 1949.448122,
@@ -7285,6 +7302,22 @@
       "status": "SCARTARE",
       "title": "Resonance Consultancy przejmuje globalny dział doradztwa turystycznego JLL, stając się liderem doradztwa w zakresie rozwoju i promocji miejsc turystycznych w Ameryce Północnej",
       "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-przejmuje-globalny-dzia-doradztwa-turystycznego-jll-stajc-si-liderem-doradztwa-w-zakresie-rozwoju-i-promocji-miejsc-turystycznych-w-ameryce-ponocnej-302960509.html"
+    },
+    "https://www.prnewswire.com/news-releases/resonance-consultancy-ubernimmt-den-geschaftsbereich-global-tourism--destination-advisory-von-jll-und-bildet-damit-nordamerikas-fuhrendes-beratungsunternehmen-fur-reiseziele-302961036.html": {
+      "acquired": "2026-12-08T20:17:14.009494+00:00",
+      "acquisition_seconds": 554.009494,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T20:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Resonance Consultancy übernimmt den Geschäftsbereich „Global Tourism & Destination Advisory\" von JLL und bildet damit Nordamerikas führendes Beratungsunternehmen für Reiseziele",
+      "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-ubernimmt-den-geschaftsbereich-global-tourism--destination-advisory-von-jll-und-bildet-damit-nordamerikas-fuhrendes-beratungsunternehmen-fur-reiseziele-302961036.html"
     },
     "https://www.prnewswire.com/news-releases/resonance-consultancy-ziskava-globalnu-diviziu-poradenstva-v-oblasti-cestovneho-ruchu-a-destinacii-spolonosti-jll-a-vytvara-tak-poprednu-severoamericku-poradensku-firmu-v-oblasti-destinacii-302960715.html": {
       "acquired": "2026-12-08T15:17:17.855930+00:00",
