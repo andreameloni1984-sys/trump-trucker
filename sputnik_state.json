@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T20:45:10.271892+00:00",
+  "updated_at": "2026-12-08T20:47:18.296834+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20704,7 +20704,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-08T20:45:10.262944+00:00",
+      "at": "2026-12-08T20:47:18.287692+00:00",
       "market": false
     }
   },
@@ -23346,7 +23346,8 @@
       "0001126328-26-000231",
       "0001126328-26-000230",
       "0001917558-26-000008",
-      "0001703388-26-000030"
+      "0001703388-26-000030",
+      "0001628280-26-077908"
     ],
     "queue": [],
     "buys": {
@@ -23422,6 +23423,17 @@
           "price": 23.3,
           "value": 46600.0,
           "acc": "0001628280-26-077381"
+        },
+        {
+          "ticker": "CWBC",
+          "issuer": "Community West Bancshares",
+          "owner": "BARTLEIN ROBERT",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 2000.0,
+          "price": 23.035,
+          "value": 46070.0,
+          "acc": "0001628280-26-077908"
         }
       ],
       "PFIS": [
