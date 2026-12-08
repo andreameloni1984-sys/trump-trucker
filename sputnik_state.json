@@ -1331,15 +1331,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T11:30:26.329311+00:00",
+  "updated_at": "2026-12-08T11:32:15.841081+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "61b231255eab24e4f40d83d2",
+    "TRUTH_ARCHIVE": "1635f696363219394767537a",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "1635f696363219394767537a": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 6, 2026, 9:37 PM Original Post TRUTH Donald J. Trump @realDonaldTrump · December 8, 2026, 6:30 AM Original Post Great to see Senator Ted Cruz pushing back on Senators who are doing such damage to “a Transformational Company, Nvidia. We are in a race for Super intelligence, and Nvidia is (was!) perhaps the most important company in the world.” A very sad story! Donald J. Trump @realDonaldTrump · December 8, 2026, 5:51 AM Original Post Obama huddled with top aides over ‘Crossfire Hurricane’ effort to tie Trump to Russia: https://www. washingtontimes.com/news/2026/ dec/7/obama-huddled-top-aides-crossfire-hurricane-effort-tie-trump-russia/ www.washingtontimes.com Obama huddled with top aides over ‘Crossfire Hurricane’ effort to tie Trump to Russia The White House has declassified a new memo that shows President Obama huddled with top officials over the FBI investigation into the ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-08T11:32:15.086572+00:00",
+      "event_id": "1635f696363219394767537a",
+      "action_reaction": {
+        "event_id": "1635f696363219394767537a",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "61b231255eab24e4f40d83d2": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8573,29 +8595,6 @@
       "action_reaction": {
         "event_id": "c1c8af80856aac8d60195d66",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "0ef9912a6e28370285d8304d": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43409",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552658536926719",
-      "title": "Congresswoman Jen Kiggans is a Tremendous Advocate for the Great People of Virginia’s 2nd Congressional District! A former Navy helicopter pilot, Jen knows how to Defend our Country, Support our Brave Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, Jen is working hard to Grow the",
-      "published": "Tue, 03 Nov 2026 13:07:00 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congresswoman Jen Kiggans is a Tremendous Advocate for the Great People of Virginia’s 2nd Congressional District! A former Navy helicopter pilot, Jen knows how to Defend our Country, Support our Brave Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, Jen is working hard to Grow the Congresswoman Jen Kiggans is a Tremendous Advocate for the Great People of Virginia’s 2nd Congressional District! A former Navy helicopter pilot, Jen knows how to Defend our Country, Support our Brave Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, Jen is working hard to Grow the Economy, Cut Taxes and Regulations, Keep our Border SECURE, Unleash American Energy DOMINANCE, and Protect our always under siege Second Amendment. Jen’s opponent, Elaine Luria, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Elaine Luria is Reckless, Radical, and Dangerous! Jen Kiggans has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JEN — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/virginia/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.961643+00:00",
-      "event_id": "0ef9912a6e28370285d8304d",
-      "action_reaction": {
-        "event_id": "0ef9912a6e28370285d8304d",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20664,7 +20663,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T11:30:26.319412+00:00",
+      "at": "2026-12-08T11:32:15.828002+00:00",
       "market": false
     }
   },
@@ -23189,7 +23188,8 @@
       "0002060058-26-000002",
       "0001493152-26-055748",
       "0001104659-26-135391",
-      "0001213900-26-127428"
+      "0001213900-26-127428",
+      "0001193125-26-490214"
     ],
     "queue": [],
     "buys": {
