@@ -1913,6 +1913,22 @@
       "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
       "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca"
     },
+    "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508": {
+      "acquired": "2026-12-08T09:17:30.766544+00:00",
+      "acquisition_seconds": 690.766544,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T09:06:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+      "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508"
+    },
     "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab": {
       "acquired": "2026-12-07T12:47:22.969179+00:00",
       "acquisition_seconds": 982.969179,
@@ -4216,6 +4232,22 @@
       "status": "SCARTARE",
       "title": "NASB Financial, Inc. Declares Cash Dividends on Common Stock",
       "url": "https://www.prnewswire.com/news-releases/nasb-financial-inc-declares-cash-dividends-on-common-stock-302959446.html"
+    },
+    "https://www.prnewswire.com/news-releases/new-york-london-and-singapore-lead-2026-cities-of-finance-benchmark-as-scores-rise-across-58-of-61-cities-302960286.html": {
+      "acquired": "2026-12-08T09:17:30.835657+00:00",
+      "acquisition_seconds": 270.835657,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T09:13:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New York, London, and Singapore lead 2026 Cities of Finance Benchmark as scores rise across 58 of 61 cities",
+      "url": "https://www.prnewswire.com/news-releases/new-york-london-and-singapore-lead-2026-cities-of-finance-benchmark-as-scores-rise-across-58-of-61-cities-302960286.html"
     },
     "https://www.prnewswire.com/news-releases/newly-pending-listings-were-down-16-in-november-but-the-worst-of-the-dip-may-be-in-the-rearview-302958551.html": {
       "acquired": "2026-12-07T13:02:32.080062+00:00",
