@@ -1331,15 +1331,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T20:15:08.642240+00:00",
+  "updated_at": "2026-12-08T20:17:05.671365+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "ddc8de05d8360bde02c04561",
+    "TRUTH_ARCHIVE": "b24777f9a7f37ece5621e5d3",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "b24777f9a7f37ece5621e5d3": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "SPACE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 8, 2026, 3:07 PM Original Post I am pleased to inform the loved ones of those killed by Nidal Hasan that, for numerous reasons, and at the request of many, I am hereby declaring his violent and vicious attack to be an Act of Terrorism, and that the number of people killed will be, from this point forth, 14, which includes the baby of Francheska Velez. Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 8, 2026, 1:45 PM Original Post Image Previously posted November 15, 2026 Donald J. Trump @realDonaldTrump · December 8, 2026, 1:44 PM Original Post Image Previously posted November 15, 2026 Donald J. Trump @realDonaldTrump · December 8, 2026, 7:04 AM Original Post The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-08T20:17:04.776634+00:00",
+      "event_id": "b24777f9a7f37ece5621e5d3",
+      "action_reaction": {
+        "event_id": "b24777f9a7f37ece5621e5d3",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "ddc8de05d8360bde02c04561": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8600,29 +8630,6 @@
       "event_id": "bc7c9873cf16a0462dcf5c21",
       "action_reaction": {
         "event_id": "bc7c9873cf16a0462dcf5c21",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "5ee8e8b16ca7c0f010743c28": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43484",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117556376518256698",
-      "title": "Why does FoxNews have Bill de Blasio, the Worst Mayor in the History of New York City, on air, ranting and raving like a Lunatic? He left the City in disgrace, and the damage he caused was incalculable — It has never been the same, and now he’s telling us how to run America. FoxNews bears responsibi",
-      "published": "Wed, 04 Nov 2026 04:52:32 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Why does FoxNews have Bill de Blasio, the Worst Mayor in the History of New York City, on air, ranting and raving like a Lunatic? He left the City in disgrace, and the damage he caused was incalculable — It has never been the same, and now he’s telling us how to run America. FoxNews bears responsibi Why does FoxNews have Bill de Blasio, the Worst Mayor in the History of New York City, on air, ranting and raving like a Lunatic? He left the City in disgrace, and the damage he caused was incalculable — It has never been the same, and now he’s telling us how to run America. FoxNews bears responsibility for these losses by constantly and consistently putting on the Dumocrat opposition, and worse. GOD BLESS AMERICA! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.985628+00:00",
-      "event_id": "5ee8e8b16ca7c0f010743c28",
-      "action_reaction": {
-        "event_id": "5ee8e8b16ca7c0f010743c28",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20697,7 +20704,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-08T20:15:08.631685+00:00",
+      "at": "2026-12-08T20:17:05.662702+00:00",
       "market": false
     }
   },
@@ -23326,7 +23333,12 @@
       "0001193125-26-490853",
       "0001193125-26-490845",
       "0001225208-26-009503",
-      "0000025475-26-000096"
+      "0000025475-26-000096",
+      "0001757747-26-000007",
+      "0001193125-26-490884",
+      "0001578060-26-000007",
+      "0001035422-26-000023",
+      "0001213900-26-127614"
     ],
     "queue": [],
     "buys": {
