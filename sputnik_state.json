@@ -1331,15 +1331,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T11:45:18.060959+00:00",
+  "updated_at": "2026-12-08T11:47:17.481809+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "1635f696363219394767537a",
+    "TRUTH_ARCHIVE": "d8c1fad1a6032f50da6de486",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "d8c1fad1a6032f50da6de486": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 8, 2026, 6:40 AM Original Post The Senate must get All of my Judges approved, IMMEDIATELY. They are great, will be there for many years, and this is our last chance! President DJT Donald J. Trump ReTruthed 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 4, 2026, 1:43 PM Original Post GOOD Donald J. Trump @realDonaldTrump · December 8, 2026, 6:35 AM Original Post Thank you! President DJT 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 6, 2026, 11:29 PM Original Post Donald J. Trump ReTruthed 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 6, 2026, 11:29 PM Original Post Donald J. Trump @realDonaldTrump · December 8, 2026, 6:32 AM Original Post https:// truthsocial.com/@1776WeThePeop le1776Q/117742708759065999 truthsocial.com 1776WeThePeople1776 ™ (@1776WeThePeople1776Q) Donald J. Trump ReTruthed 1776WeThePeople1776 ™ @1776WeThePeople1776Q · December 6, 2026, 9:38 PM Original Post Donald J. Tr",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-08T11:47:16.728901+00:00",
+      "event_id": "d8c1fad1a6032f50da6de486",
+      "action_reaction": {
+        "event_id": "d8c1fad1a6032f50da6de486",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "1635f696363219394767537a": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8572,29 +8594,6 @@
       "action_reaction": {
         "event_id": "a2baf97e677556a1d36726fa",
         "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "c1c8af80856aac8d60195d66": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43410",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552657951349925",
-      "title": "Congressman John McGuire is an America First Warrior for Virginia’s 5th Congressional District! John bravely served our Great Country as a U.S. Navy SEAL, and is doing an incredible job fighting for the people of Rural Virginia. He is working hard to Grow our Economy, Create GREAT Jobs, Unleash Amer",
-      "published": "Tue, 03 Nov 2026 13:06:51 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman John McGuire is an America First Warrior for Virginia’s 5th Congressional District! John bravely served our Great Country as a U.S. Navy SEAL, and is doing an incredible job fighting for the people of Rural Virginia. He is working hard to Grow our Economy, Create GREAT Jobs, Unleash Amer Congressman John McGuire is an America First Warrior for Virginia’s 5th Congressional District! John bravely served our Great Country as a U.S. Navy SEAL, and is doing an incredible job fighting for the people of Rural Virginia. He is working hard to Grow our Economy, Create GREAT Jobs, Unleash American Energy DOMINANCE, Keep our Border SECURE, Strengthen our Military/Veterans, Defend our always under siege Second Amendment, and Ensure PEACE THROUGH STRENGTH. John is MAGA all the way, and has been with us from the very beginning. John’s opponent, Tom Perriello, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if he and the Dumocrats ever got in, all of these things will be terminated. He wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Tom Perriello is Reckless, Radical, and Dangerous! John McGuire has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JOHN — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/virginia/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.962254+00:00",
-      "event_id": "c1c8af80856aac8d60195d66",
-      "action_reaction": {
-        "event_id": "c1c8af80856aac8d60195d66",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20663,7 +20662,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T11:45:18.046392+00:00",
+      "at": "2026-12-08T11:47:17.468592+00:00",
       "market": false
     }
   },
