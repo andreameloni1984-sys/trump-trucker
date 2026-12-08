@@ -1331,15 +1331,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T18:45:09.323692+00:00",
+  "updated_at": "2026-12-08T18:47:15.482396+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "98900e1774240b4dbdc11d4f",
+    "TRUTH_ARCHIVE": "ed615cbb67c73dbd6791db31",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "ed615cbb67c73dbd6791db31": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "SPACE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 8, 2026, 1:45 PM Original Post Donald J. Trump @realDonaldTrump · December 8, 2026, 1:44 PM Original Post Donald J. Trump @realDonaldTrump · December 8, 2026, 7:04 AM Original Post The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom, would have much preferred to be hosted in a large, State of the Art Room that could have handled many Guests, instead of the existing space in the White H",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-08T18:47:14.560627+00:00",
+      "event_id": "ed615cbb67c73dbd6791db31",
+      "action_reaction": {
+        "event_id": "ed615cbb67c73dbd6791db31",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "98900e1774240b4dbdc11d4f": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8586,29 +8616,6 @@
       "action_reaction": {
         "event_id": "830a5dbaea8e5f51aed5f0b9",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b5204320a7cb95636b9701a2": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43413",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552656200866149",
-      "title": "Congressman Derrick Van Orden is an America First Warrior for Wisconsin’s 3rd Congressional District! A retired Navy SEAL, Derrick bravely served our Country in combat, and brings that same Fighting Spirit to Congress. Derrick is working hard to Champion our Great Farmers and American Agriculture, S",
-      "published": "Tue, 03 Nov 2026 13:06:24 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Congressman Derrick Van Orden is an America First Warrior for Wisconsin’s 3rd Congressional District! A retired Navy SEAL, Derrick bravely served our Country in combat, and brings that same Fighting Spirit to Congress. Derrick is working hard to Champion our Great Farmers and American Agriculture, S Congressman Derrick Van Orden is an America First Warrior for Wisconsin’s 3rd Congressional District! A retired Navy SEAL, Derrick bravely served our Country in combat, and brings that same Fighting Spirit to Congress. Derrick is working hard to Champion our Great Farmers and American Agriculture, Stop Illegal Immigration and Migrant Crime, Strengthen our Incredible Military and Veterans, and Protect our always under siege Second Amendment. Derrick’s opponent, Rebecca Cooke, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Rebecca Cooke is Reckless, Radical, and Dangerous! Derrick Van Orden has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR DERRICK — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP https:// swampthevoteusa.com/wisconsin/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.963953+00:00",
-      "event_id": "b5204320a7cb95636b9701a2",
-      "action_reaction": {
-        "event_id": "b5204320a7cb95636b9701a2",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20682,7 +20689,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-08T18:45:09.311927+00:00",
+      "at": "2026-12-08T18:47:15.474889+00:00",
       "market": false
     }
   },
@@ -23281,7 +23288,9 @@
       "0001213900-26-127545",
       "0001193125-26-490709",
       "0001174947-26-001031",
-      "0000354647-26-000126"
+      "0000354647-26-000126",
+      "0001619964-26-000039",
+      "0001096906-26-001941"
     ],
     "queue": [],
     "buys": {
@@ -24894,6 +24903,30 @@
           "price": 20.6326,
           "value": 499804.1024,
           "acc": "0000354647-26-000126"
+        }
+      ],
+      "CNOB": [
+        {
+          "ticker": "CNOB",
+          "issuer": "ConnectOne Bancorp, Inc.",
+          "owner": "Boswell Stephen T.",
+          "title": "consigliere",
+          "date": "2026-11-05",
+          "shares": 4200.0,
+          "price": 33.32,
+          "value": 139944.0,
+          "acc": "0001619964-26-000039"
+        },
+        {
+          "ticker": "CNOB",
+          "issuer": "ConnectOne Bancorp, Inc.",
+          "owner": "Boswell Stephen T.",
+          "title": "consigliere",
+          "date": "2026-11-05",
+          "shares": 2300.0,
+          "price": 33.33,
+          "value": 76659.0,
+          "acc": "0001619964-26-000039"
         }
       ]
     },
