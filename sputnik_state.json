@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T18:18:08.752091+00:00",
+  "updated_at": "2026-12-08T18:20:14.834710+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20678,11 +20678,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T18:18:08.740131+00:00",
+      "at": "2026-12-08T18:20:14.821989+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-08T18:18:08.740131+00:00",
+      "at": "2026-12-08T18:20:14.821989+00:00",
       "market": false
     }
   },
@@ -23278,7 +23278,8 @@
       "0001233683-26-000003",
       "0001984784-26-000039",
       "0001174947-26-001029",
-      "0001213900-26-127545"
+      "0001213900-26-127545",
+      "0001193125-26-490709"
     ],
     "queue": [],
     "buys": {
@@ -23452,6 +23453,17 @@
           "price": 13.19,
           "value": 3825.1,
           "acc": "0001193125-26-490572"
+        },
+        {
+          "ticker": "FRST",
+          "issuer": "Primis Financial Corp.",
+          "owner": "Saunders Jason Brock",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 500.0,
+          "price": 13.16,
+          "value": 6580.0,
+          "acc": "0001193125-26-490709"
         }
       ],
       "ECVT": [
