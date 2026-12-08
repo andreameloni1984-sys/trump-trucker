@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T01:45:09.690123+00:00",
+  "updated_at": "2026-12-08T01:47:19.431831+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-08T01:45:09.678738+00:00",
+      "at": "2026-12-08T01:47:19.421833+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-08T01:45:09.678738+00:00",
+      "at": "2026-12-08T01:47:19.421833+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-08T01:45:09.678738+00:00",
+      "at": "2026-12-08T01:47:19.421833+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-08T01:45:09.678738+00:00",
+      "at": "2026-12-08T01:47:19.421833+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T01:45:09.678738+00:00",
+      "at": "2026-12-08T01:47:19.421833+00:00",
       "market": false
     }
   },
@@ -23122,7 +23122,21 @@
       "0001140361-26-047258",
       "0001024478-26-000051",
       "0001193125-26-490030",
-      "0001493152-26-055727"
+      "0001493152-26-055727",
+      "0001493152-26-055731",
+      "0001193125-26-490042",
+      "0001193125-26-490041",
+      "0001772921-26-000077",
+      "0001867860-26-000007",
+      "0001772921-26-000076",
+      "0001772921-26-000075",
+      "0001772921-26-000074",
+      "0001772921-26-000073",
+      "0001772921-26-000072",
+      "0001772921-26-000071",
+      "0001772921-26-000070",
+      "0001628280-26-077780",
+      "0000919574-26-008383"
     ],
     "queue": [],
     "buys": {
@@ -24571,6 +24585,54 @@
           "price": 7.4799,
           "value": 373995.0,
           "acc": "0001045434-26-000011"
+        }
+      ],
+      "LAB": [
+        {
+          "ticker": "LAB",
+          "issuer": "STANDARD BIOTOOLS INC.",
+          "owner": "Casdin Partners Master Fund, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 30000.0,
+          "price": 19.9373,
+          "value": 598119.0,
+          "acc": "0000919574-26-008383"
+        },
+        {
+          "ticker": "LAB",
+          "issuer": "STANDARD BIOTOOLS INC.",
+          "owner": "Casdin Partners Master Fund, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 19716.0,
+          "price": 20.1554,
+          "value": 397383.8664,
+          "acc": "0000919574-26-008383"
+        },
+        {
+          "ticker": "LAB",
+          "issuer": "STANDARD BIOTOOLS INC.",
+          "owner": "Casdin Partners Master Fund, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 30000.0,
+          "price": 20.0806,
+          "value": 602418.0,
+          "acc": "0000919574-26-008383"
+        }
+      ],
+      "FSBC": [
+        {
+          "ticker": "FSBC",
+          "issuer": "FIVE STAR BANCORP",
+          "owner": "Perry-Smith Robert Truxtun",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 5000.0,
+          "price": 39.69,
+          "value": 198450.0,
+          "acc": "0001628280-26-077780"
         }
       ]
     },
