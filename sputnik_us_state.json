@@ -1916,22 +1916,6 @@
       "title": "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
       "url": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813"
     },
-    "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9": {
-      "acquired": "2026-12-06T17:13:49.634624+00:00",
-      "acquisition_seconds": 829.634624,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-06T17:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
-      "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9"
-    },
     "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726": {
       "acquired": "2026-12-08T13:17:25.577511+00:00",
       "acquisition_seconds": 1045.577511,
@@ -3292,6 +3276,22 @@
       "title": "Baltimore Children & Youth Fund (BCYF) Announces $3.675 Million in Multi-Year Grants for Grassroots and Community-Rooted Youth Organizations",
       "url": "https://www.prnewswire.com/news-releases/baltimore-children--youth-fund-bcyf-announces-3-675-million-in-multi-year-grants-for-grassroots-and-community-rooted-youth-organizations-302958729.html"
     },
+    "https://www.prnewswire.com/news-releases/bank-of-america-hosts-2-700-scaminars-in-2026--will-expand-nationwide-scam-and-fraud-education-program-in-2027--302960832.html": {
+      "acquired": "2026-12-08T17:02:28.968124+00:00",
+      "acquisition_seconds": 148.968124,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bank of America Hosts 2,700 \"Scaminars\" in 2026, Will Expand Nationwide Scam and Fraud Education Program in 2027",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-hosts-2-700-scaminars-in-2026--will-expand-nationwide-scam-and-fraud-education-program-in-2027--302960832.html"
+    },
     "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html": {
       "acquired": "2026-12-08T11:02:29.562265+00:00",
       "acquisition_seconds": 149.562265,
@@ -3563,6 +3563,22 @@
       "status": "SCARTARE",
       "title": "Brightshore Capital and TD Asset Management Announce Strategic Investment in San Francisco Multifamily Properties as Market Recovers",
       "url": "https://www.prnewswire.com/news-releases/brightshore-capital-and-td-asset-management-announce-strategic-investment-in-san-francisco-multifamily-properties-as-market-recovers-302960561.html"
+    },
+    "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html": {
+      "acquired": "2026-12-08T17:02:28.968124+00:00",
+      "acquisition_seconds": 148.968124,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Broadridge Becomes First S&P 500 Company to Tokenize its Shares",
+      "url": "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html"
     },
     "https://www.prnewswire.com/news-releases/broadridge-investor-day-2026-highlights-clear-path-for-long-term-growth-and-shareholder-value-302959999.html": {
       "acquired": "2026-12-08T12:02:25.362413+00:00",
