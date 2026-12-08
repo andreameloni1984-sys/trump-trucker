@@ -1981,6 +1981,22 @@
       "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191"
     },
+    "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578": {
+      "acquired": "2026-12-08T15:02:23.407126+00:00",
+      "acquisition_seconds": 563.407126,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T14:53:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+      "url": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578"
+    },
     "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8": {
       "acquired": "2026-12-08T14:02:26.494392+00:00",
       "acquisition_seconds": 446.494392,
@@ -1996,6 +2012,22 @@
       "status": "SCARTARE",
       "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
       "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8"
+    },
+    "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074": {
+      "acquired": "2026-12-08T15:02:23.407126+00:00",
+      "acquisition_seconds": 143.407126,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+      "url": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074"
     },
     "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b": {
       "acquired": "2026-12-06T17:02:23.462995+00:00",
@@ -2509,6 +2541,22 @@
       "title": "What bitcoin’s worst two-day loss on record signals for the S&P 500’s next move",
       "url": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14"
     },
+    "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39": {
+      "acquired": "2026-12-08T15:02:23.407126+00:00",
+      "acquisition_seconds": 203.407126,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T14:59:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why AT&T’s stock is falling in the wake of new financial projections",
+      "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39"
+    },
     "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c": {
       "acquired": "2026-12-07T20:02:24.904124+00:00",
       "acquisition_seconds": 444.904124,
@@ -2572,6 +2620,22 @@
       "status": "SCARTARE",
       "title": "20 Global Corporations Extend Investment in Closed Loop Partners' Catalytic Capital & Private Credit Strategy and Unlock Additional Capital Focused on Building the Circular Economy",
       "url": "https://www.prnewswire.com/news-releases/20-global-corporations-extend-investment-in-closed-loop-partners-catalytic-capital--private-credit-strategy-and-unlock-additional-capital-focused-on-building-the-circular-economy-302959884.html"
+    },
+    "https://www.prnewswire.com/news-releases/2026-bank-of-america-chicago-marathon-sets-new-charity-record-with-nearly-60-million-raised-302960612.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 143.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "2026 Bank of America Chicago Marathon Sets New Charity Record With Nearly $60 Million Raised",
+      "url": "https://www.prnewswire.com/news-releases/2026-bank-of-america-chicago-marathon-sets-new-charity-record-with-nearly-60-million-raised-302960612.html"
     },
     "https://www.prnewswire.com/news-releases/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report-302958270.html": {
       "acquired": "2026-12-07T11:02:25.126314+00:00",
@@ -2685,6 +2749,22 @@
       "title": "ADGM baut seine Führungsposition als größtes internationales Finanzzentrum der Region gemessen an der Anzahl aktiver Lizenzen aus und verzeichnet im dritten Quartal 2026 ein starkes Wachstum",
       "url": "https://www.prnewswire.com/news-releases/adgm-baut-seine-fuhrungsposition-als-groWtes-internationales-finanzzentrum-der-region-gemessen-an-der-anzahl-aktiver-lizenzen-aus-und-verzeichnet-im-dritten-quartal-2026-ein-starkes-wachstum-302959682.html"
     },
+    "https://www.prnewswire.com/news-releases/adgm-consolida-su-liderazgo-como-el-mayor-centro-financiero-internacional-de-la-region-302960702.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 743.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:50:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADGM consolida su liderazgo como el mayor centro financiero internacional de la región",
+      "url": "https://www.prnewswire.com/news-releases/adgm-consolida-su-liderazgo-como-el-mayor-centro-financiero-internacional-de-la-region-302960702.html"
+    },
     "https://www.prnewswire.com/news-releases/adgm-extends-its-lead-as-the-regions-largest-international-financial-centre-by-active-licences-with-strong-q3-2026-growth-302959447.html": {
       "acquired": "2026-12-07T18:02:35.322035+00:00",
       "acquisition_seconds": 575.322035,
@@ -2700,6 +2780,22 @@
       "status": "SCARTARE",
       "title": "ADGM Extends Its Lead as the Region's Largest International Financial Centre by Active Licences, with Strong Q3 2026 Growth",
       "url": "https://www.prnewswire.com/news-releases/adgm-extends-its-lead-as-the-regions-largest-international-financial-centre-by-active-licences-with-strong-q3-2026-growth-302959447.html"
+    },
+    "https://www.prnewswire.com/news-releases/adgm-renforce-sa-position-de-premier-centre-financier-international-de-la-region-en-termes-de-licences-actives-avec-une-forte-croissance-au-troisieme-trimestre-2026-302960709.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 383.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:56:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADGM renforce sa position de premier centre financier international de la région en termes de licences actives, avec une forte croissance au troisième trimestre 2026",
+      "url": "https://www.prnewswire.com/news-releases/adgm-renforce-sa-position-de-premier-centre-financier-international-de-la-region-en-termes-de-licences-actives-avec-une-forte-croissance-au-troisieme-trimestre-2026-302960709.html"
     },
     "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-21-2026-302959650.html": {
       "acquired": "2026-12-08T13:17:25.615575+00:00",
@@ -5485,6 +5581,22 @@
       "title": "Mesirow Again Named One of the Best Places to Work in Money Management by Pensions & Investments",
       "url": "https://www.prnewswire.com/news-releases/mesirow-again-named-one-of-the-best-places-to-work-in-money-management-by-pensions--investments-302958706.html"
     },
+    "https://www.prnewswire.com/news-releases/mighty-capital-expands-senior-leadership-team-as-firm-reaches-institutional-inflection-point-302960697.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 863.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:48:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mighty Capital Expands Senior Leadership Team as Firm Reaches Institutional Inflection Point",
+      "url": "https://www.prnewswire.com/news-releases/mighty-capital-expands-senior-leadership-team-as-firm-reaches-institutional-inflection-point-302960697.html"
+    },
     "https://www.prnewswire.com/news-releases/miss-dig-811-announces-former-blue-angels-flight-leader-to-keynote-2027-great-lakes-damage-prevention-conference--expo-302957601.html": {
       "acquired": "2026-12-08T12:02:25.362413+00:00",
       "acquisition_seconds": 145.362413,
@@ -6173,6 +6285,22 @@
       "title": "Record 195M Trades Executed and Cleared by Connamara Technologies' EP3® in November 2026",
       "url": "https://www.prnewswire.com/news-releases/record-195m-trades-executed-and-cleared-by-connamara-technologies-ep3-in-november-2026-302959750.html"
     },
+    "https://www.prnewswire.com/news-releases/red-oak-takes-compliance-grade-ai-deeper-into-communications-governance-as-firms-adopt-more-ai-in-everyday-work-302959457.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 143.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Red Oak takes Compliance-Grade AI deeper into communications governance as firms adopt more AI in everyday work",
+      "url": "https://www.prnewswire.com/news-releases/red-oak-takes-compliance-grade-ai-deeper-into-communications-governance-as-firms-adopt-more-ai-in-everyday-work-302959457.html"
+    },
     "https://www.prnewswire.com/news-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-solve-excess-inventory-challenges-302957578.html": {
       "acquired": "2026-12-07T14:47:29.768775+00:00",
       "acquisition_seconds": 869.768775,
@@ -6445,6 +6573,22 @@
       "title": "SELECT REGISTRY CEO MARK REICHLE HONORED WITH PRESTIGIOUS STAFFORD SMITH AWARD",
       "url": "https://www.prnewswire.com/news-releases/select-registry-ceo-mark-reichle-honored-with-prestigious-stafford-smith-award-302957126.html"
     },
+    "https://www.prnewswire.com/news-releases/sensiba-grows-revenue-20-as-it-expands-internationally-and-doubles-down-on-independent-ownership-302959432.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 143.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Sensiba Grows Revenue 20% as it Expands Internationally and Doubles Down on Independent Ownership",
+      "url": "https://www.prnewswire.com/news-releases/sensiba-grows-revenue-20-as-it-expands-internationally-and-doubles-down-on-independent-ownership-302959432.html"
+    },
     "https://www.prnewswire.com/news-releases/simplicity-group-expands-proprietary-kai-zen-platform-with-addition-of-symetras-flagship-accumulator-ascent-iul-302957502.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 267.926477,
@@ -6476,6 +6620,22 @@
       "status": "SCARTARE",
       "title": "Southern Nevada Companies Announce Expansions Expected to Create 41 New Jobs and More Than $10 Million in Capital Investment",
       "url": "https://www.prnewswire.com/news-releases/southern-nevada-companies-announce-expansions-expected-to-create-41-new-jobs-and-more-than-10-million-in-capital-investment-302959586.html"
+    },
+    "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-kalshi-launch-first-indices-based-on-kalshi-basketball-event-contracts-powered-by-databricks-302960661.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 143.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "S&P Dow Jones Indices and Kalshi Launch First Indices Based on Kalshi Basketball Event Contracts, Powered by Databricks",
+      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-kalshi-launch-first-indices-based-on-kalshi-basketball-event-contracts-powered-by-databricks-302960661.html"
     },
     "https://www.prnewswire.com/news-releases/sp-global-ratings-wins-rating-agency-of-the-year-at-the-2026-dealcatalyst-specialist-lender-finance-european-awards-302957656.html": {
       "acquired": "2026-12-07T08:02:24.003815+00:00",
@@ -6972,6 +7132,22 @@
       "status": "SCARTARE",
       "title": "Verifone Petro Index: Giving at Verifone-Powered Fuel and Convenience Sites Grows 50% since September, Producing 3.1 Million Donations",
       "url": "https://www.prnewswire.com/news-releases/verifone-petro-index-giving-at-verifone-powered-fuel-and-convenience-sites-grows-50-since-september-producing-3-1-million-donations-302958659.html"
+    },
+    "https://www.prnewswire.com/news-releases/vertafore-and-netvu-announce-accelerate-2027-education-lineup-to-help-insurance-professionals-turn-ai-into-impact-302959308.html": {
+      "acquired": "2026-12-08T15:02:23.410714+00:00",
+      "acquisition_seconds": 143.410714,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Vertafore and NetVU Announce Accelerate 2027 Education Lineup to Help Insurance Professionals Turn AI into Impact",
+      "url": "https://www.prnewswire.com/news-releases/vertafore-and-netvu-announce-accelerate-2027-education-lineup-to-help-insurance-professionals-turn-ai-into-impact-302959308.html"
     },
     "https://www.prnewswire.com/news-releases/waterorg-group-launches-blue-access-a-global-coalition-to-bring-bottom-up-financing-for-water-and-sanitation-into-the-mainstream-302960493.html": {
       "acquired": "2026-12-08T14:02:26.541459+00:00",
