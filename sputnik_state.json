@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T02:00:09.318100+00:00",
+  "updated_at": "2026-12-08T02:02:14.721799+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20644,19 +20644,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-08T02:00:09.308799+00:00",
+      "at": "2026-12-08T02:02:14.711131+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-08T02:00:09.308799+00:00",
+      "at": "2026-12-08T02:02:14.711131+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-08T02:00:09.308799+00:00",
+      "at": "2026-12-08T02:02:14.711131+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T02:00:09.308799+00:00",
+      "at": "2026-12-08T02:02:14.711131+00:00",
       "market": false
     }
   },
@@ -23136,7 +23136,13 @@
       "0001772921-26-000071",
       "0001772921-26-000070",
       "0001628280-26-077780",
-      "0000919574-26-008383"
+      "0000919574-26-008383",
+      "0001193125-26-490050",
+      "0001193125-26-490049",
+      "0001394412-26-000007",
+      "0001628280-26-077790",
+      "0001628280-26-077789",
+      "0001628280-26-077787"
     ],
     "queue": [],
     "buys": {
@@ -24633,6 +24639,30 @@
           "price": 39.69,
           "value": 198450.0,
           "acc": "0001628280-26-077780"
+        }
+      ],
+      "ABTC": [
+        {
+          "ticker": "ABTC",
+          "issuer": "American Bitcoin Corp.",
+          "owner": "Mateen Justin",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 395000.0,
+          "price": 5.0643,
+          "value": 2000398.5,
+          "acc": "0001193125-26-490050"
+        },
+        {
+          "ticker": "ABTC",
+          "issuer": "American Bitcoin Corp.",
+          "owner": "Mateen Justin",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 25000.0,
+          "price": 4.7448,
+          "value": 118619.99999999999,
+          "acc": "0001193125-26-490050"
         }
       ]
     },
