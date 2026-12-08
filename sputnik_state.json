@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T18:32:09.207587+00:00",
+  "updated_at": "2026-12-08T18:32:24.556416+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20678,11 +20678,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T18:32:09.197175+00:00",
+      "at": "2026-12-08T18:32:24.549414+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-08T18:32:09.197175+00:00",
+      "at": "2026-12-08T18:32:24.549414+00:00",
       "market": false
     }
   },
@@ -23279,7 +23279,9 @@
       "0001984784-26-000039",
       "0001174947-26-001029",
       "0001213900-26-127545",
-      "0001193125-26-490709"
+      "0001193125-26-490709",
+      "0001174947-26-001031",
+      "0000354647-26-000126"
     ],
     "queue": [],
     "buys": {
@@ -24879,6 +24881,19 @@
           "price": 221.24,
           "value": 12831.92,
           "acc": "0001783201-26-000008"
+        }
+      ],
+      "CVBF": [
+        {
+          "ticker": "CVBF",
+          "issuer": "CVB FINANCIAL CORP",
+          "owner": "Borba George A Jr",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 24224.0,
+          "price": 20.6326,
+          "value": 499804.1024,
+          "acc": "0000354647-26-000126"
         }
       ]
     },
