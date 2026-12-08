@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T19:15:09.380029+00:00",
+  "updated_at": "2026-12-08T19:17:15.368643+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20697,7 +20697,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-08T19:15:09.370672+00:00",
+      "at": "2026-12-08T19:17:15.355040+00:00",
       "market": false
     }
   },
@@ -23319,7 +23319,9 @@
       "0001213900-26-127582",
       "0001213900-26-127580",
       "0001213900-26-127578",
-      "0002117905-26-000060"
+      "0002117905-26-000060",
+      "0001437749-26-039128",
+      "0001250425-26-000008"
     ],
     "queue": [],
     "buys": {
@@ -24967,6 +24969,30 @@
           "price": 33.33,
           "value": 76659.0,
           "acc": "0001619964-26-000039"
+        }
+      ],
+      "URSB": [
+        {
+          "ticker": "URSB",
+          "issuer": "URSB Bancorp, Inc.",
+          "owner": "Kwasnik John F.",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 200.0,
+          "price": 14.59,
+          "value": 2918.0,
+          "acc": "0001437749-26-039128"
+        },
+        {
+          "ticker": "URSB",
+          "issuer": "URSB Bancorp, Inc.",
+          "owner": "Kwasnik John F.",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 300.0,
+          "price": 14.92,
+          "value": 4476.0,
+          "acc": "0001437749-26-039128"
         }
       ]
     },
