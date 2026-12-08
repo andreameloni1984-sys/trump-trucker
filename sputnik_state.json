@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T12:03:10.414656+00:00",
+  "updated_at": "2026-12-08T12:06:08.806603+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,37 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "0ba56776042dcbd4f7662772": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43909",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117750595489259961",
+      "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th",
+      "published": "Tue, 08 Dec 2026 12:04:58 +0000",
+      "domains": [
+        "SPACE"
+      ],
+      "text": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for th The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom, would have much preferred to be hosted in a large, State of the Art Room that could have handled many Guests, instead of the existing space in the White House, which can properly handle not many more than 100. Frankly, it was ridiculous. Each Country was hoping to have 300 to 500 people at their visit, before even counting the Guests of the United States of America. I said to them, \"How about 10?\" I will only have the use of this vitally needed Ballroom, which is being built on time, and under budget, for the last 6 months of my Administration. It is a Gift to America, and the Patriots that contributed",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-08T12:06:08.774757+00:00",
+      "event_id": "0ba56776042dcbd4f7662772",
+      "action_reaction": {
+        "event_id": "0ba56776042dcbd4f7662772",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "d8c1fad1a6032f50da6de486": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8575,29 +8606,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "a2baf97e677556a1d36726fa": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43411",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552657355663287",
-      "title": "It is my Great Honor to endorse Highly Respected State Senator, and brave U.S. Navy Veteran, John Braun, who is running to represent the amazing people of Washington’s 3rd Congressional District! John fights tirelessly to Advance Pro Growth Policies, Unleash American Energy DOMINANCE, and Prioritize",
-      "published": "Tue, 03 Nov 2026 13:06:42 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "It is my Great Honor to endorse Highly Respected State Senator, and brave U.S. Navy Veteran, John Braun, who is running to represent the amazing people of Washington’s 3rd Congressional District! John fights tirelessly to Advance Pro Growth Policies, Unleash American Energy DOMINANCE, and Prioritize It is my Great Honor to endorse Highly Respected State Senator, and brave U.S. Navy Veteran, John Braun, who is running to represent the amazing people of Washington’s 3rd Congressional District! John fights tirelessly to Advance Pro Growth Policies, Unleash American Energy DOMINANCE, and Prioritize CLEAN AIR, CLEAN WATER, AND CLEAN SOIL FOR ALL WASHINGTONIANS. His opponent, Marie Gluesenkamp Perez, voted against NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things would be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender for Everybody. Marie Gluesenkamp Perez is Reckless, Radical, and Dangerous! On the other hand, as your next Congressman, John will work hard to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Support our Great Military/Veterans, and Defend our always under siege Second Amendment. John Braun has my Complete and Total Endorsement to be the next Representative from Washington’s 3rd Congressional District. GET OUT AND VOTE FOR JOHN — HE WILL NEVER LET YOU DOWN! Preside",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T02:20:22.962819+00:00",
-      "event_id": "a2baf97e677556a1d36726fa",
-      "action_reaction": {
-        "event_id": "a2baf97e677556a1d36726fa",
-        "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13811,7 +13819,8 @@
     "14ce32f80bd7f7c1cf9d530b": "2026-12-07T02:39:08.314780+00:00",
     "190af7c1bc396ebb43b73cd7": "2026-12-07T04:30:10.852902+00:00",
     "7c30b520ff7a9b89d8768dc6": "2026-12-07T04:32:15.038082+00:00",
-    "085d371437c6a0f467bd5740": "2026-12-07T18:45:08.904864+00:00"
+    "085d371437c6a0f467bd5740": "2026-12-07T18:45:08.904864+00:00",
+    "0ba56776042dcbd4f7662772": "2026-12-08T12:06:08.774740+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20662,7 +20671,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T12:03:10.403341+00:00",
+      "at": "2026-12-08T12:06:08.792378+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43909": {
+      "at": "2026-12-08T12:06:08.792378+00:00",
       "market": false
     }
   },
