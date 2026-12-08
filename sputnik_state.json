@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T00:00:10.476897+00:00",
+  "updated_at": "2026-12-08T00:02:21.839192+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-08T00:00:10.463934+00:00",
+      "at": "2026-12-08T00:02:20.215537+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-08T00:00:10.463934+00:00",
+      "at": "2026-12-08T00:02:20.215537+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-08T00:00:10.463934+00:00",
+      "at": "2026-12-08T00:02:20.215537+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-08T00:00:10.463934+00:00",
+      "at": "2026-12-08T00:02:20.215537+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T00:00:10.463934+00:00",
+      "at": "2026-12-08T00:02:20.215537+00:00",
       "market": false
     }
   },
@@ -20743,7 +20743,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-07"
+    "checked": "2026-12-08"
   },
   "radar": {
     "open": {
@@ -20803,6 +20803,21 @@
         "shares": 3.0174866869357695,
         "checks": {},
         "bench_price": 721.19
+      },
+      "CEO|BH|2026-12-08": {
+        "key": "CEO|BH|2026-12-08",
+        "who": "CEO di Biglari Holdings Inc.",
+        "ticker": "BH",
+        "name": "Biglari Holdings Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chairman and CEO 683 mila $",
+        "opened_at": "2026-12-08T00:02:19.290406+00:00",
+        "price": 405.91,
+        "eurusd": 1.0878,
+        "eur": 100.0,
+        "shares": 0.26732113443453404,
+        "checks": {},
+        "bench_price": 721.14
       }
     },
     "closed": [],
@@ -23017,7 +23032,17 @@
       "0001493152-26-055715",
       "0001493152-26-055714",
       "0001493152-26-055713",
-      "0001510281-26-000517"
+      "0001510281-26-000517",
+      "0001242648-26-000075",
+      "0001242648-26-000074",
+      "0001242648-26-000073",
+      "0001242648-26-000072",
+      "0001242648-26-000071",
+      "0001140361-26-047252",
+      "0001283699-26-000136",
+      "0001283699-26-000134",
+      "0000040417-26-000059",
+      "0000921895-26-003323"
     ],
     "queue": [],
     "buys": {
@@ -24380,16 +24405,54 @@
           "value": 5162.15,
           "acc": "0001193125-26-489936"
         }
+      ],
+      "BH": [
+        {
+          "ticker": "BH",
+          "issuer": "Biglari Holdings Inc.",
+          "owner": "BIGLARI, SARDAR",
+          "title": "Chairman and CEO",
+          "date": "2026-12-03",
+          "shares": 40.0,
+          "price": 369.99,
+          "value": 14799.6,
+          "acc": "0000921895-26-003323"
+        },
+        {
+          "ticker": "BH",
+          "issuer": "Biglari Holdings Inc.",
+          "owner": "BIGLARI, SARDAR",
+          "title": "Chairman and CEO",
+          "date": "2026-12-03",
+          "shares": 363.0,
+          "price": 1839.86,
+          "value": 667869.1799999999,
+          "acc": "0000921895-26-003323"
+        }
+      ],
+      "GAM": [
+        {
+          "ticker": "GAM",
+          "issuer": "GENERAL AMERICAN INVESTORS CO INC",
+          "owner": "Stark Eugene S",
+          "title": "VP Administration",
+          "date": "2026-12-07",
+          "shares": 10000.0,
+          "price": 21.65,
+          "value": 216500.0,
+          "acc": "0000040417-26-000059"
+        }
       ]
     },
     "signals": {
       "TEAM": "2026-12-04",
       "XRN": "2026-12-04",
       "CUBI": "2026-12-07",
-      "FRME": "2026-12-07"
+      "FRME": "2026-12-07",
+      "BH": "2026-12-08"
     },
     "msg_day": {
-      "2026-12-07": 2
+      "2026-12-08": 1
     }
   }
 }
