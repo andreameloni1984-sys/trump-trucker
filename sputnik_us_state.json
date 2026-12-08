@@ -64,39 +64,6 @@
       "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
       "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
     },
-    "https://truthsocial.com/@realDonaldTrump/117739446411961249": {
-      "acquired": "2026-12-06T13:47:24.902999+00:00",
-      "acquisition_seconds": 3467.902999,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-06T12:49:37+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 6, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117739446411961249"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117739447077034674": {
-      "acquired": "2026-12-06T13:02:26.165962+00:00",
-      "acquisition_seconds": 762.16972,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-06T12:49:47.282000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117739446411961249",
-      "url": "https://truthsocial.com/@realDonaldTrump/117739447077034674"
-    },
     "https://truthsocial.com/@realDonaldTrump/117739737207757937": {
       "acquired": "2026-12-06T15:02:20.141882+00:00",
       "acquisition_seconds": 3526.141882,
@@ -2176,6 +2143,22 @@
       "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
       "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab"
     },
+    "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd": {
+      "acquired": "2026-12-08T13:02:26.816053+00:00",
+      "acquisition_seconds": 146.816053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia’s Jensen Huang will be back in the hot seat on Thursday — this time, in a classified setting",
+      "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd"
+    },
     "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36": {
       "acquired": "2026-12-07T15:47:26.662390+00:00",
       "acquisition_seconds": 506.66239,
@@ -2239,6 +2222,22 @@
       "status": "SCARTARE",
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
       "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
+    },
+    "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26": {
+      "acquired": "2026-12-08T13:02:26.816053+00:00",
+      "acquisition_seconds": 626.816053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T12:52:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
+      "url": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26"
     },
     "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69": {
       "acquired": "2026-12-08T12:32:23.379780+00:00",
@@ -2304,6 +2303,22 @@
       "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
       "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f"
     },
+    "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673": {
+      "acquired": "2026-12-08T13:02:26.816053+00:00",
+      "acquisition_seconds": 146.816053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
+      "url": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673"
+    },
     "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de": {
       "acquired": "2026-12-06T18:47:23.334320+00:00",
       "acquisition_seconds": 503.33432,
@@ -2351,22 +2366,6 @@
       "status": "SCARTARE",
       "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
       "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642"
-    },
-    "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d": {
-      "acquired": "2026-12-06T13:02:26.030410+00:00",
-      "acquisition_seconds": 146.03041,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-06T13:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-      "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d"
     },
     "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0": {
       "acquired": "2026-12-07T19:35:07.992768+00:00",
@@ -2687,6 +2686,22 @@
       "status": "SCARTARE",
       "title": "Alexandria Real Estate Equities, Inc. Refreshes and Extends Its $500 Million Common Stock Repurchase Program",
       "url": "https://www.prnewswire.com/news-releases/alexandria-real-estate-equities-inc-refreshes-and-extends-its-500-million-common-stock-repurchase-program-302958653.html"
+    },
+    "https://www.prnewswire.com/news-releases/alexandria-venture-investments-reinforces-commitment-to-ensuring-us-leadership-in-biomedical-innovation-through-its-longstanding-strategic-relationship-with-the-reagan-udall-foundation-for-the-fda-302959703.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fda",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Alexandria Venture Investments Reinforces Commitment to Ensuring U.S. Leadership in Biomedical Innovation Through Its Longstanding Strategic Relationship with the Reagan-Udall Foundation for the FDA",
+      "url": "https://www.prnewswire.com/news-releases/alexandria-venture-investments-reinforces-commitment-to-ensuring-us-leadership-in-biomedical-innovation-through-its-longstanding-strategic-relationship-with-the-reagan-udall-foundation-for-the-fda-302959703.html"
     },
     "https://www.prnewswire.com/news-releases/all-memorialcare-hospitals-named-2027-high-performing-hospitals-for-maternity-care-by-us-news--world-report-302959969.html": {
       "acquired": "2026-12-08T10:32:32.434419+00:00",
@@ -3552,6 +3567,22 @@
       "title": "DTCC and Broadridge to Enable On-chain Asset Servicing and Governance, Starting with Proxy Voting for DTC-Tokenized Equities",
       "url": "https://www.prnewswire.com/news-releases/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities-302958667.html"
     },
+    "https://www.prnewswire.com/news-releases/duck-creek-ranked-first-for-claims-and-billing-satisfaction-in-everest-group-report-302959881.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Duck Creek Ranked First for Claims and Billing Satisfaction in Everest Group Report",
+      "url": "https://www.prnewswire.com/news-releases/duck-creek-ranked-first-for-claims-and-billing-satisfaction-in-everest-group-report-302959881.html"
+    },
     "https://www.prnewswire.com/news-releases/ea-series-trust-and-empowered-funds-llc-announce-exchange-listing-transfer-for-the-rainwater-equity-etf-302958188.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 147.926477,
@@ -3679,6 +3710,22 @@
       "status": "SCARTARE",
       "title": "Experienced Employee Benefits Partner Joins Latham & Watkins in Chicago",
       "url": "https://www.prnewswire.com/news-releases/experienced-employee-benefits-partner-joins-latham--watkins-in-chicago-302959546.html"
+    },
+    "https://www.prnewswire.com/news-releases/falkon-partners-appoints-billy-ayers-as-co-president-launches-falkon-search-302960529.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Falkon Partners Appoints Billy Ayers as Co-President, Launches Falkon Search",
+      "url": "https://www.prnewswire.com/news-releases/falkon-partners-appoints-billy-ayers-as-co-president-launches-falkon-search-302960529.html"
     },
     "https://www.prnewswire.com/news-releases/farmer-mac-announces-results-of-tender-offer-for-certain-farm-certificates-302958712.html": {
       "acquired": "2026-12-07T13:47:23.872037+00:00",
@@ -3855,6 +3902,22 @@
       "status": "SCARTARE",
       "title": "Friday Selloff Scrambles Scoreboard While Weekly Index Levels Stay Mixed",
       "url": "https://www.prnewswire.com/news-releases/friday-selloff-scrambles-scoreboard-while-weekly-index-levels-stay-mixed-302959214.html"
+    },
+    "https://www.prnewswire.com/news-releases/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement-302959753.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory Engagement",
+      "url": "https://www.prnewswire.com/news-releases/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement-302959753.html"
     },
     "https://www.prnewswire.com/news-releases/gcg-advisory-partners-secures-credit-facility-from-ares-to-accelerate-growth-after-tripling-in-size-over-past-year-to-5-billion-in-aua-302958650.html": {
       "acquired": "2026-12-07T13:02:32.080062+00:00",
@@ -4303,6 +4366,22 @@
       "status": "SCARTARE",
       "title": "Highstreet Insurance Partners Ignites The Firefly Effect Through Nationwide Day of Giving",
       "url": "https://www.prnewswire.com/news-releases/highstreet-insurance-partners-ignites-the-firefly-effect-through-nationwide-day-of-giving-302959245.html"
+    },
+    "https://www.prnewswire.com/news-releases/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade-302959984.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
+      "url": "https://www.prnewswire.com/news-releases/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade-302959984.html"
     },
     "https://www.prnewswire.com/news-releases/housecanary-completes-reorganization-and-emerges-from-chapter-11-302959651.html": {
       "acquired": "2026-12-07T22:16:20.087067+00:00",
@@ -4848,6 +4927,22 @@
       "title": "Mission Wealth Celebrates Three Wins at the 2026 ThinkAdvisor LUMINARIES Awards",
       "url": "https://www.prnewswire.com/news-releases/mission-wealth-celebrates-three-wins-at-the-2026-thinkadvisor-luminaries-awards-302959287.html"
     },
+    "https://www.prnewswire.com/news-releases/monark-markets-and-ark-invest-embed-private-market-investing-within-traditional-brokerage-and-wealth-platforms-through-monarks-omnibus-api-platform-302959623.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Monark Markets and ARK Invest Embed Private Market Investing Within Traditional Brokerage and Wealth Platforms Through Monark's Omnibus API Platform",
+      "url": "https://www.prnewswire.com/news-releases/monark-markets-and-ark-invest-embed-private-market-investing-within-traditional-brokerage-and-wealth-platforms-through-monarks-omnibus-api-platform-302959623.html"
+    },
     "https://www.prnewswire.com/news-releases/namesilo-technologies-announces-expansion-of-sewervues-hardware-as-a-service-program-302958760.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
       "acquisition_seconds": 142.528394,
@@ -4912,6 +5007,22 @@
       "title": "Newly pending listings were down 16% in November, but the worst of the dip may be in the rearview",
       "url": "https://www.prnewswire.com/news-releases/newly-pending-listings-were-down-16-in-november-but-the-worst-of-the-dip-may-be-in-the-rearview-302958551.html"
     },
+    "https://www.prnewswire.com/news-releases/nexa-lending-welcomes-adaxa-expanding-its-reach-in-direct-to-consumer-mortgage-origination-302959946.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "NEXA Lending Welcomes ADAXA, Expanding Its Reach in Direct-to-Consumer Mortgage Origination",
+      "url": "https://www.prnewswire.com/news-releases/nexa-lending-welcomes-adaxa-expanding-its-reach-in-direct-to-consumer-mortgage-origination-302959946.html"
+    },
     "https://www.prnewswire.com/news-releases/nexpoint-is-named-one-of-the-2026-best-places-to-work-in-money-management-by-pensions--investments-302958664.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 147.926477,
@@ -4959,6 +5070,22 @@
       "status": "SCARTARE",
       "title": "North Carolina Fulfillment Company Stampede Changes Hands as Founders Exit and an Acquisition Entrepreneur Steps In",
       "url": "https://www.prnewswire.com/news-releases/north-carolina-fulfillment-company-stampede-changes-hands-as-founders-exit-and-an-acquisition-entrepreneur-steps-in-302959523.html"
+    },
+    "https://www.prnewswire.com/news-releases/ohio-launches-americas-first-statewide-collegiate-entrepreneurship-league-302960030.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "OHIO LAUNCHES AMERICA'S FIRST STATEWIDE COLLEGIATE ENTREPRENEURSHIP LEAGUE",
+      "url": "https://www.prnewswire.com/news-releases/ohio-launches-americas-first-statewide-collegiate-entrepreneurship-league-302960030.html"
     },
     "https://www.prnewswire.com/news-releases/on-the-85th-anniversary-of-the-attack-on-pearl-harbor-pearl-harbor-aviation-museum-marks-20-years-of-preserving-americas-world-war-ii-aviation-battlefield-302958853.html": {
       "acquired": "2026-12-07T15:17:26.238670+00:00",
@@ -5103,6 +5230,22 @@
       "status": "SCARTARE",
       "title": "Qfin Holdings, Inc.'s Vietnam Subsidiary Signs Digital Finance MoU at APEC Sideline Forum",
       "url": "https://www.prnewswire.com/news-releases/qfin-holdings-incs-vietnam-subsidiary-signs-digital-finance-mou-at-apec-sideline-forum-302960372.html"
+    },
+    "https://www.prnewswire.com/news-releases/quatrefoil-data-services-truflation-and-trufnetwork-bring-cesr-and-csr-sol-to-a-247-prediction-market-302960547.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 446.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Quatrefoil Data Services, Truflation, and TRUF.NETWORK Bring CESR and CSR-SOL to a 24/7 Prediction Market",
+      "url": "https://www.prnewswire.com/news-releases/quatrefoil-data-services-truflation-and-trufnetwork-bring-cesr-and-csr-sol-to-a-247-prediction-market-302960547.html"
     },
     "https://www.prnewswire.com/news-releases/quinn-residences-celebrates-delivery-of-4-000th-home-marking-major-portfolio-milestone-302958456.html": {
       "acquired": "2026-12-07T13:32:27.421749+00:00",
@@ -5343,6 +5486,22 @@
       "status": "SCARTARE",
       "title": "Resonance Consultancy przejmuje globalny dział doradztwa turystycznego JLL, stając się liderem doradztwa w zakresie rozwoju i promocji miejsc turystycznych w Ameryce Północnej",
       "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-przejmuje-globalny-dzia-doradztwa-turystycznego-jll-stajc-si-liderem-doradztwa-w-zakresie-rozwoju-i-promocji-miejsc-turystycznych-w-ameryce-ponocnej-302960509.html"
+    },
+    "https://www.prnewswire.com/news-releases/revelstoke-capital-partners-makes-significant-investment-in-solomon-family-dentistry-302960536.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 146.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Revelstoke Capital Partners Makes Significant Investment in Solomon Family Dentistry",
+      "url": "https://www.prnewswire.com/news-releases/revelstoke-capital-partners-makes-significant-investment-in-solomon-family-dentistry-302960536.html"
     },
     "https://www.prnewswire.com/news-releases/rtw-investments-amplia-su-presencia-internacional-con-una-nueva-oficina-en-abu-dabi-302960448.html": {
       "acquired": "2026-12-08T11:32:25.421817+00:00",
@@ -5951,6 +6110,22 @@
       "status": "SCARTARE",
       "title": "YeePay y Airpaz se asocian para ampliar la oferta de aerolíneas chinas",
       "url": "https://www.prnewswire.com/news-releases/yeepay-y-airpaz-se-asocian-para-ampliar-la-oferta-de-aerolineas-chinas-302957967.html"
+    },
+    "https://www.prnewswire.com/news-releases/youlife-group-inc-announces-plan-to-implement-ads-ratio-change-302960535.html": {
+      "acquired": "2026-12-08T13:02:26.777388+00:00",
+      "acquisition_seconds": 986.777388,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:46:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Youlife Group Inc. Announces Plan to Implement ADS Ratio Change",
+      "url": "https://www.prnewswire.com/news-releases/youlife-group-inc-announces-plan-to-implement-ads-ratio-change-302960535.html"
     },
     "https://www.prnewswire.com/news-releases/yyforce-targets-more-than-thb-100-million-in-thailand-revenue-in-2027-302960192.html": {
       "acquired": "2026-12-08T12:17:27.768348+00:00",
