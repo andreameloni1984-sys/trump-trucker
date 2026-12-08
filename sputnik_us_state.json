@@ -1678,22 +1678,6 @@
       "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ149"
     },
-    "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263": {
-      "acquired": "2026-12-06T12:02:28.849912+00:00",
-      "acquisition_seconds": 148.849912,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-06T12:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
-      "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263"
-    },
     "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd": {
       "acquired": "2026-12-07T22:02:37.498463+00:00",
       "acquisition_seconds": 697.498463,
@@ -1997,6 +1981,22 @@
       "status": "SCARTARE",
       "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
       "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58"
+    },
+    "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304": {
+      "acquired": "2026-12-08T12:02:25.322252+00:00",
+      "acquisition_seconds": 1045.322252,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T11:45:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My brother stole $550,000 from my mother when she was dying in her hospital bed. Don’t let this happen to you.",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304"
     },
     "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7": {
       "acquired": "2026-12-07T10:17:48.542658+00:00",
@@ -2350,6 +2350,22 @@
       "title": "$1B+ Fiduciary Firm Tempo Wealth Names Mike Aquilino Partner to Expand Planning for Corporate Executives",
       "url": "https://www.prnewswire.com/news-releases/1b-fiduciary-firm-tempo-wealth-names-mike-aquilino-partner-to-expand-planning-for-corporate-executives-302957210.html"
     },
+    "https://www.prnewswire.com/news-releases/20-global-corporations-extend-investment-in-closed-loop-partners-catalytic-capital--private-credit-strategy-and-unlock-additional-capital-focused-on-building-the-circular-economy-302959884.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "20 Global Corporations Extend Investment in Closed Loop Partners' Catalytic Capital & Private Credit Strategy and Unlock Additional Capital Focused on Building the Circular Economy",
+      "url": "https://www.prnewswire.com/news-releases/20-global-corporations-extend-investment-in-closed-loop-partners-catalytic-capital--private-credit-strategy-and-unlock-additional-capital-focused-on-building-the-circular-economy-302959884.html"
+    },
     "https://www.prnewswire.com/news-releases/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report-302958270.html": {
       "acquired": "2026-12-07T11:02:25.126314+00:00",
       "acquisition_seconds": 145.126314,
@@ -2702,6 +2718,22 @@
       "title": "Aurelion Provides Risk Management Technology for XAUE and DCS Co-Branded Card",
       "url": "https://www.prnewswire.com/news-releases/aurelion-provides-risk-management-technology-for-xaue-and-dcs-co-branded-card-302960416.html"
     },
+    "https://www.prnewswire.com/news-releases/aurelion-reports-fourth-quarter-and-fiscal-year-2026-financial-results-302960469.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 565.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T11:53:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Aurelion Reports Fourth Quarter and Fiscal Year 2026 Financial Results",
+      "url": "https://www.prnewswire.com/news-releases/aurelion-reports-fourth-quarter-and-fiscal-year-2026-financial-results-302960469.html"
+    },
     "https://www.prnewswire.com/news-releases/avalara-appoints-itai-jeczmien-as-chief-product-officer-to-accelerate-customer-value-302958695.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 147.926477,
@@ -2893,6 +2925,22 @@
       "status": "SCARTARE",
       "title": "BRC Group Holdings, Inc. Publicly Files Registration Statement for Proposed Exchange Offers for Its 6.00% Senior Notes due January 2028 (Nasdaq: RILYT) and 5.25% Senior Notes due August 2028 (Nasdaq: RILYZ)",
       "url": "https://www.prnewswire.com/news-releases/brc-group-holdings-inc-publicly-files-registration-statement-for-proposed-exchange-offers-for-its-6-00-senior-notes-due-january-2028-nasdaq-rilyt-and-5-25-senior-notes-due-august-2028-nasdaq-rilyz-302959627.html"
+    },
+    "https://www.prnewswire.com/news-releases/broadridge-investor-day-2026-highlights-clear-path-for-long-term-growth-and-shareholder-value-302959999.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Broadridge Investor Day 2026 Highlights Clear Path for Long-term Growth and Shareholder Value",
+      "url": "https://www.prnewswire.com/news-releases/broadridge-investor-day-2026-highlights-clear-path-for-long-term-growth-and-shareholder-value-302959999.html"
     },
     "https://www.prnewswire.com/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-302958977.html": {
       "acquired": "2026-12-07T12:32:29.213231+00:00",
@@ -3390,6 +3438,22 @@
       "title": "Earnest Appoints Brent Dann as Chief Accounting Officer to Strengthen Financial Infrastructure and Support Growth Strategy",
       "url": "https://www.prnewswire.com/news-releases/earnest-appoints-brent-dann-as-chief-accounting-officer-to-strengthen-financial-infrastructure-and-support-growth-strategy-302959250.html"
     },
+    "https://www.prnewswire.com/news-releases/el-al-israel-airlines-and-freightos-expand-partnership-to-unlock-direct-digital-payments-and-scale-non-iata-forwarder-access-302960325.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "EL AL ISRAEL AIRLINES and Freightos Expand Partnership to Unlock Direct Digital Payments and Scale Non-IATA Forwarder Access",
+      "url": "https://www.prnewswire.com/news-releases/el-al-israel-airlines-and-freightos-expand-partnership-to-unlock-direct-digital-payments-and-scale-non-iata-forwarder-access-302960325.html"
+    },
     "https://www.prnewswire.com/news-releases/eqb-introduces-strategy-to-win-the-everyday-at-2026-investor-day-302958651.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
       "acquisition_seconds": 142.528394,
@@ -3645,6 +3709,22 @@
       "status": "SCARTARE",
       "title": "GCG Advisory Partners Secures Credit Facility from Ares to Accelerate Growth After Tripling in Size Over Past Year to $5 Billion in AUA",
       "url": "https://www.prnewswire.com/news-releases/gcg-advisory-partners-secures-credit-facility-from-ares-to-accelerate-growth-after-tripling-in-size-over-past-year-to-5-billion-in-aua-302958650.html"
+    },
+    "https://www.prnewswire.com/news-releases/genuine-parts-company-to-present-growth-strategy-and-financial-framework-at-investor-day-302959921.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Genuine Parts Company to Present Growth Strategy and Financial Framework at Investor Day",
+      "url": "https://www.prnewswire.com/news-releases/genuine-parts-company-to-present-growth-strategy-and-financial-framework-at-investor-day-302959921.html"
     },
     "https://www.prnewswire.com/news-releases/getting-to-the-heart-of-money-decisions-brightplans-ai-coach-turns-questions-into-outcomes-302958699.html": {
       "acquired": "2026-12-07T14:17:36.655286+00:00",
@@ -4190,6 +4270,22 @@
       "title": "Inspire Investing Earns Great Place To Work Certification™ for Fourth Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/inspire-investing-earns-great-place-to-work-certification-for-fourth-consecutive-year-302959699.html"
     },
+    "https://www.prnewswire.com/news-releases/invesco-ltd-announces-november-30-2026-assets-under-management-302959737.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 445.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T11:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Invesco Ltd. Announces November 30, 2026 Assets Under Management",
+      "url": "https://www.prnewswire.com/news-releases/invesco-ltd-announces-november-30-2026-assets-under-management-302959737.html"
+    },
     "https://www.prnewswire.com/news-releases/investor-group-led-by-683-capital-announces-commencement-of-distribution-of-proxy-statement-and-blue-proxy-card-to-knop-unitholders-302958868.html": {
       "acquired": "2026-12-07T13:32:27.421749+00:00",
       "acquisition_seconds": 147.421749,
@@ -4269,6 +4365,22 @@
       "status": "SCARTARE",
       "title": "Justin Delaney to become CEO of Farmers Insurance®; Raul Vargas to become CEO of Europe and Head of Global Retail at Zurich",
       "url": "https://www.prnewswire.com/news-releases/justin-delaney-to-become-ceo-of-farmers-insurance-raul-vargas-to-become-ceo-of-europe-and-head-of-global-retail-at-zurich-302959577.html"
+    },
+    "https://www.prnewswire.com/news-releases/kapitus-closes-500-million-asset-backed-securitization-its-largest-to-date-302959991.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Kapitus Closes $500 Million Asset-Backed Securitization, Its Largest to Date",
+      "url": "https://www.prnewswire.com/news-releases/kapitus-closes-500-million-asset-backed-securitization-its-largest-to-date-302959991.html"
     },
     "https://www.prnewswire.com/news-releases/keystone-capital-closes-origins-fund-i-above-target-building-on-its-independent-sponsor-roots-302958644.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
@@ -4509,6 +4621,22 @@
       "status": "SCARTARE",
       "title": "Mesirow Again Named One of the Best Places to Work in Money Management by Pensions & Investments",
       "url": "https://www.prnewswire.com/news-releases/mesirow-again-named-one-of-the-best-places-to-work-in-money-management-by-pensions--investments-302958706.html"
+    },
+    "https://www.prnewswire.com/news-releases/miss-dig-811-announces-former-blue-angels-flight-leader-to-keynote-2027-great-lakes-damage-prevention-conference--expo-302957601.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MISS DIG 811 Announces Former Blue Angels Flight Leader to Keynote 2027 Great Lakes Damage Prevention Conference & Expo",
+      "url": "https://www.prnewswire.com/news-releases/miss-dig-811-announces-former-blue-angels-flight-leader-to-keynote-2027-great-lakes-damage-prevention-conference--expo-302957601.html"
     },
     "https://www.prnewswire.com/news-releases/mission-wealth-celebrates-three-wins-at-the-2026-thinkadvisor-luminaries-awards-302959287.html": {
       "acquired": "2026-12-07T15:17:26.238670+00:00",
@@ -4813,6 +4941,22 @@
       "status": "SCARTARE",
       "title": "Quobly erweitert Serie-A-Finanzierung auf 140 Millionen Euro (152 Millionen US-Dollar), um die Kommerzialisierung seiner Quantencomputer auf Siliziumbasis voranzutreiben",
       "url": "https://www.prnewswire.com/news-releases/quobly-erweitert-serie-a-finanzierung-auf-140-millionen-euro-152-millionen-us-dollar-um-die-kommerzialisierung-seiner-quantencomputer-auf-siliziumbasis-voranzutreiben-302959668.html"
+    },
+    "https://www.prnewswire.com/news-releases/quobly-expands-series-a-to-140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computers-302959297.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Quobly Expands Series A to €140 Million ($152 Million) to Accelerate Commercialization of Its Silicon-Based Quantum Computers",
+      "url": "https://www.prnewswire.com/news-releases/quobly-expands-series-a-to-140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computers-302959297.html"
     },
     "https://www.prnewswire.com/news-releases/quobly-expands-series-a-to-140-million-152-million-to-accelerate-commercialization-of-its-silicon-based-quantum-computers-302959322.html": {
       "acquired": "2026-12-08T07:02:24.783885+00:00",
@@ -5357,6 +5501,22 @@
       "status": "SCARTARE",
       "title": "Transamerica Enhances Long-Term Care Rider and Adds New Caregiving Support Solution",
       "url": "https://www.prnewswire.com/news-releases/transamerica-enhances-long-term-care-rider-and-adds-new-caregiving-support-solution-302958700.html"
+    },
+    "https://www.prnewswire.com/news-releases/trendline-labs-taps-benzinga-news-api-to-power-its-prediction-market-hedging-platform-302959409.html": {
+      "acquired": "2026-12-08T12:02:25.362413+00:00",
+      "acquisition_seconds": 145.362413,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trendline Labs Taps Benzinga News API to Power Its Prediction Market Hedging Platform",
+      "url": "https://www.prnewswire.com/news-releases/trendline-labs-taps-benzinga-news-api-to-power-its-prediction-market-hedging-platform-302959409.html"
     },
     "https://www.prnewswire.com/news-releases/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-302957859.html": {
       "acquired": "2026-12-06T21:02:25.909053+00:00",
