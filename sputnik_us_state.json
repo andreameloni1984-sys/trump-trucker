@@ -2224,6 +2224,22 @@
       "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
       "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
     },
+    "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69": {
+      "acquired": "2026-12-08T12:32:23.379780+00:00",
+      "acquisition_seconds": 443.37978,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T12:25:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+      "url": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69"
+    },
     "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a": {
       "acquired": "2026-12-07T12:17:26.345850+00:00",
       "acquisition_seconds": 386.34585,
@@ -3103,6 +3119,22 @@
       "status": "SCARTARE",
       "title": "Cboe Strengthens Executive Leadership Team, Promoting Megan Goett and JJ Kinahan to Executive Vice Presidents",
       "url": "https://www.prnewswire.com/news-releases/cboe-strengthens-executive-leadership-team-promoting-megan-goett-and-jj-kinahan-to-executive-vice-presidents-302958710.html"
+    },
+    "https://www.prnewswire.com/news-releases/cedars-kora-platform-surpasses-1-million-patient-billing-calls-as-keck-medicine-of-usc-and-napa-go-live-302959834.html": {
+      "acquired": "2026-12-08T12:32:23.466998+00:00",
+      "acquisition_seconds": 143.466998,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cedar's Kora Platform Surpasses 1 Million Patient Billing Calls as Keck Medicine of USC and NAPA Go Live",
+      "url": "https://www.prnewswire.com/news-releases/cedars-kora-platform-surpasses-1-million-patient-billing-calls-as-keck-medicine-of-usc-and-napa-go-live-302959834.html"
     },
     "https://www.prnewswire.com/news-releases/chinaamc-and-ifast-forge-long-term-strategic-partnership-to-advance-china-techs-global-reach-and-connect-asean-capital-302958974.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
@@ -5231,6 +5263,38 @@
       "status": "SCARTARE",
       "title": "Resonance Consultancy Acquires JLL's Global Tourism & Destination Advisory Practice, Forming North America's Leading Destination Advisory Firm",
       "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-acquires-jlls-global-tourism--destination-advisory-practice-forming-north-americas-leading-destination-advisory-firm-302959810.html"
+    },
+    "https://www.prnewswire.com/news-releases/resonance-consultancy-adquiere-la-division-global-de-consultoria-turistica-y-de-destinos-de-jll-302960505.html": {
+      "acquired": "2026-12-08T12:32:23.466998+00:00",
+      "acquisition_seconds": 563.466998,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:23:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Resonance Consultancy adquiere la división global de consultoría turística y de destinos de JLL",
+      "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-adquiere-la-division-global-de-consultoria-turistica-y-de-destinos-de-jll-302960505.html"
+    },
+    "https://www.prnewswire.com/news-releases/resonance-consultancy-przejmuje-globalny-dzia-doradztwa-turystycznego-jll-stajc-si-liderem-doradztwa-w-zakresie-rozwoju-i-promocji-miejsc-turystycznych-w-ameryce-ponocnej-302960509.html": {
+      "acquired": "2026-12-08T12:32:23.466998+00:00",
+      "acquisition_seconds": 263.466998,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T12:28:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Resonance Consultancy przejmuje globalny dział doradztwa turystycznego JLL, stając się liderem doradztwa w zakresie rozwoju i promocji miejsc turystycznych w Ameryce Północnej",
+      "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-przejmuje-globalny-dzia-doradztwa-turystycznego-jll-stajc-si-liderem-doradztwa-w-zakresie-rozwoju-i-promocji-miejsc-turystycznych-w-ameryce-ponocnej-302960509.html"
     },
     "https://www.prnewswire.com/news-releases/rtw-investments-amplia-su-presencia-internacional-con-una-nueva-oficina-en-abu-dabi-302960448.html": {
       "acquired": "2026-12-08T11:32:25.421817+00:00",
