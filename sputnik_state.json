@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T00:30:10.880500+00:00",
+  "updated_at": "2026-12-08T00:32:24.478357+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-08T00:30:10.869378+00:00",
+      "at": "2026-12-08T00:32:24.012211+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-08T00:30:10.869378+00:00",
+      "at": "2026-12-08T00:32:24.012211+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-08T00:30:10.869378+00:00",
+      "at": "2026-12-08T00:32:24.012211+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-08T00:30:10.869378+00:00",
+      "at": "2026-12-08T00:32:24.012211+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T00:30:10.869378+00:00",
+      "at": "2026-12-08T00:32:24.012211+00:00",
       "market": false
     }
   },
@@ -20831,6 +20831,21 @@
         "eurusd": 1.0878,
         "eur": 100.0,
         "shares": 10.949376556843765,
+        "checks": {},
+        "bench_price": 721.14
+      },
+      "CEO|API|2026-12-08": {
+        "key": "CEO|API|2026-12-08",
+        "who": "CEO di Agora, Inc.",
+        "ticker": "API",
+        "name": "Agora, Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Executive Officer 259 mila $",
+        "opened_at": "2026-12-08T00:32:22.782804+00:00",
+        "price": 3.295,
+        "eurusd": 1.0875,
+        "eur": 100.0,
+        "shares": 32.92212340012037,
         "checks": {},
         "bench_price": 721.14
       }
@@ -23066,7 +23081,11 @@
       "0001596532-26-000321",
       "0001266824-26-000268",
       "0001380615-26-000022",
-      "0001266824-26-000267"
+      "0001266824-26-000267",
+      "0001140361-26-047254",
+      "0001628280-26-077771",
+      "0001045434-26-000011",
+      "0001193125-26-489991"
     ],
     "queue": [],
     "buys": {
@@ -24479,6 +24498,43 @@
           "value": 2003840.0,
           "acc": "0001380615-26-000022"
         }
+      ],
+      "API": [
+        {
+          "ticker": "API",
+          "issuer": "Agora, Inc.",
+          "owner": "Zhao Bin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-04",
+          "shares": 39673.0,
+          "price": 3.3589,
+          "value": 133257.6397,
+          "acc": "0001193125-26-489991"
+        },
+        {
+          "ticker": "API",
+          "issuer": "Agora, Inc.",
+          "owner": "Zhao Bin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-07",
+          "shares": 37741.0,
+          "price": 3.3215,
+          "value": 125356.7315,
+          "acc": "0001193125-26-489991"
+        }
+      ],
+      "AMPX": [
+        {
+          "ticker": "AMPX",
+          "issuer": "Amprius Technologies, Inc.",
+          "owner": "DIXON DONALD R",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 50000.0,
+          "price": 7.4799,
+          "value": 373995.0,
+          "acc": "0001045434-26-000011"
+        }
       ]
     },
     "signals": {
@@ -24487,10 +24543,11 @@
       "CUBI": "2026-12-07",
       "FRME": "2026-12-07",
       "BH": "2026-12-08",
-      "GLXY": "2026-12-08"
+      "GLXY": "2026-12-08",
+      "API": "2026-12-08"
     },
     "msg_day": {
-      "2026-12-08": 2
+      "2026-12-08": 3
     }
   }
 }
