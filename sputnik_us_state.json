@@ -2108,22 +2108,6 @@
       "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
       "url": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074"
     },
-    "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b": {
-      "acquired": "2026-12-06T17:02:23.462995+00:00",
-      "acquisition_seconds": 1043.462995,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-06T16:45:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b"
-    },
     "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682": {
       "acquired": "2026-12-08T15:32:26.951249+00:00",
       "acquisition_seconds": 866.951249,
@@ -2779,6 +2763,22 @@
       "status": "SCARTARE",
       "title": "A Milestone for Business Debt Relief: Delancey Street Becomes First Business Debt Restructuring Company Approved for the Claude Connectors Directory",
       "url": "https://www.prnewswire.com/news-releases/a-milestone-for-business-debt-relief-delancey-street-becomes-first-business-debt-restructuring-company-approved-for-the-claude-connectors-directory-302958697.html"
+    },
+    "https://www.prnewswire.com/news-releases/a-payment-application-can-add-up-and-still-not-match-the-contract-fort-hill-logix-publishes-issue-1-of-the-logix-assurance-monitor-302960826.html": {
+      "acquired": "2026-12-08T16:47:34.210545+00:00",
+      "acquisition_seconds": 694.210545,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "contract",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T16:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "A Payment Application Can Add Up and Still Not Match the Contract: Fort Hill LogiX Publishes Issue 1 of the LogiX Assurance Monitor",
+      "url": "https://www.prnewswire.com/news-releases/a-payment-application-can-add-up-and-still-not-match-the-contract-fort-hill-logix-publishes-issue-1-of-the-logix-assurance-monitor-302960826.html"
     },
     "https://www.prnewswire.com/news-releases/abode-parent-llc-expects-successful-consents-and-announces-extension-of-expiration-time-and-amended-terms-for-consent-solicitations-relating-to-the-adt-security-corporations-notes-302958813.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
@@ -4220,6 +4220,22 @@
       "title": "Die ADFW 2026 eröffnet mit einem Fokus auf Abu Dhabis wirtschaftliche Dynamik und Einfluss",
       "url": "https://www.prnewswire.com/news-releases/die-adfw-2026-eroffnet-mit-einem-fokus-auf-abu-dhabis-wirtschaftliche-dynamik-und-einfluss-302959685.html"
     },
+    "https://www.prnewswire.com/news-releases/dol-expands-401k-investment-choice-adopts-key-ici-recommendations-302960834.html": {
+      "acquired": "2026-12-08T16:47:34.210545+00:00",
+      "acquisition_seconds": 334.210545,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T16:42:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "DOL Expands 401(k) Investment Choice, Adopts Key ICI Recommendations",
+      "url": "https://www.prnewswire.com/news-releases/dol-expands-401k-investment-choice-adopts-key-ici-recommendations-302960834.html"
+    },
     "https://www.prnewswire.com/news-releases/dominion-financial-announces-0-25-dscr-rate-decrease-inviting-real-estate-investors-to-test-drive-greenlight-302960645.html": {
       "acquired": "2026-12-08T14:17:25.792678+00:00",
       "acquisition_seconds": 565.792678,
@@ -5164,6 +5180,22 @@
       "title": "Hawaii Study Finds Ocean Views Cost 21% More, but Guests Are More Satisfied",
       "url": "https://www.prnewswire.com/news-releases/hawaii-study-finds-ocean-views-cost-21-more-but-guests-are-more-satisfied-302959392.html"
     },
+    "https://www.prnewswire.com/news-releases/heffernan-insurance-brokers-promotes-kelly-planeta-to-chief-operating-officer-302960224.html": {
+      "acquired": "2026-12-08T16:47:34.210545+00:00",
+      "acquisition_seconds": 154.210545,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T16:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Heffernan Insurance Brokers Promotes Kelly Planeta to Chief Operating Officer",
+      "url": "https://www.prnewswire.com/news-releases/heffernan-insurance-brokers-promotes-kelly-planeta-to-chief-operating-officer-302960224.html"
+    },
     "https://www.prnewswire.com/news-releases/hellonation-article-examines-midland-tx-new-construction-homes-featuring-expert-home-builder-chilton-mcknight-302922553.html": {
       "acquired": "2026-12-07T22:02:37.511602+00:00",
       "acquisition_seconds": 877.511602,
@@ -5995,6 +6027,22 @@
       "status": "SCARTARE",
       "title": "MARRIOTT INTERNATIONAL PRESIDENT AND CEO ANTHONY G. CAPUANO TO HEADLINE BHARAT SHAH LEADERSHIP SPEAKER SERIES AT 2027 HUNTER CONFERENCE",
       "url": "https://www.prnewswire.com/news-releases/marriott-international-president-and-ceo-anthony-g-capuano-to-headline-bharat-shah-leadership-speaker-series-at-2027-hunter-conference-302960518.html"
+    },
+    "https://www.prnewswire.com/news-releases/masspay-moves-client-connections-to-post-quantum-encryption-302960828.html": {
+      "acquired": "2026-12-08T16:47:34.210545+00:00",
+      "acquisition_seconds": 694.210545,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T16:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MassPay Moves Client Connections to Post-Quantum Encryption",
+      "url": "https://www.prnewswire.com/news-releases/masspay-moves-client-connections-to-post-quantum-encryption-302960828.html"
     },
     "https://www.prnewswire.com/news-releases/maximus-partners-names-craig-carra-managing-director-302960798.html": {
       "acquired": "2026-12-08T16:02:26.723387+00:00",
