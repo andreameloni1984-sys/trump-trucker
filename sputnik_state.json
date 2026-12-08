@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-08T00:15:10.211489+00:00",
+  "updated_at": "2026-12-08T00:17:19.179128+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20640,23 +20640,23 @@
       "market": true
     },
     "https://www.trumpstruth.org/statuses/43872": {
-      "at": "2026-12-08T00:15:10.199765+00:00",
+      "at": "2026-12-08T00:17:18.740538+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43875": {
-      "at": "2026-12-08T00:15:10.199765+00:00",
+      "at": "2026-12-08T00:17:18.740538+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43878": {
-      "at": "2026-12-08T00:15:10.199765+00:00",
+      "at": "2026-12-08T00:17:18.740538+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43881": {
-      "at": "2026-12-08T00:15:10.199765+00:00",
+      "at": "2026-12-08T00:17:18.740538+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43892": {
-      "at": "2026-12-08T00:15:10.199765+00:00",
+      "at": "2026-12-08T00:17:18.740538+00:00",
       "market": false
     }
   },
@@ -20816,6 +20816,21 @@
         "eurusd": 1.0878,
         "eur": 100.0,
         "shares": 0.26732113443453404,
+        "checks": {},
+        "bench_price": 721.14
+      },
+      "CEO|GLXY|2026-12-08": {
+        "key": "CEO|GLXY|2026-12-08",
+        "who": "CEO di Galaxy Digital Inc.",
+        "ticker": "GLXY",
+        "name": "Galaxy Digital Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Executive Officer 2,0 mln $",
+        "opened_at": "2026-12-08T00:17:17.168500+00:00",
+        "price": 9.91,
+        "eurusd": 1.0878,
+        "eur": 100.0,
+        "shares": 10.949376556843765,
         "checks": {},
         "bench_price": 721.14
       }
@@ -23042,7 +23057,16 @@
       "0001283699-26-000136",
       "0001283699-26-000134",
       "0000040417-26-000059",
-      "0000921895-26-003323"
+      "0000921895-26-003323",
+      "0002168130-26-000006",
+      "0001596532-26-000324",
+      "0001596532-26-000323",
+      "0001596532-26-000322",
+      "0001266824-26-000269",
+      "0001596532-26-000321",
+      "0001266824-26-000268",
+      "0001380615-26-000022",
+      "0001266824-26-000267"
     ],
     "queue": [],
     "buys": {
@@ -24442,6 +24466,19 @@
           "value": 216500.0,
           "acc": "0000040417-26-000059"
         }
+      ],
+      "GLXY": [
+        {
+          "ticker": "GLXY",
+          "issuer": "Galaxy Digital Inc.",
+          "owner": "Novogratz Michael",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-07",
+          "shares": 202000.0,
+          "price": 9.92,
+          "value": 2003840.0,
+          "acc": "0001380615-26-000022"
+        }
       ]
     },
     "signals": {
@@ -24449,10 +24486,11 @@
       "XRN": "2026-12-04",
       "CUBI": "2026-12-07",
       "FRME": "2026-12-07",
-      "BH": "2026-12-08"
+      "BH": "2026-12-08",
+      "GLXY": "2026-12-08"
     },
     "msg_day": {
-      "2026-12-08": 1
+      "2026-12-08": 2
     }
   }
 }
