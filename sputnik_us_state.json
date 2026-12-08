@@ -1951,6 +1951,22 @@
       "title": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191"
     },
+    "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8": {
+      "acquired": "2026-12-08T14:02:26.494392+00:00",
+      "acquisition_seconds": 446.494392,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-08T13:55:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "IBM’s stock is sitting in the sweet spot of Washington’s cybersecurity overhaul, analysts say",
+      "url": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8"
+    },
     "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b": {
       "acquired": "2026-12-06T17:02:23.462995+00:00",
       "acquisition_seconds": 1043.462995,
@@ -2254,22 +2270,6 @@
       "status": "SCARTARE",
       "title": "Standard of living drops in retirement as emergency savings lag and costs climb",
       "url": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da"
-    },
-    "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c": {
-      "acquired": "2026-12-06T14:02:43.815383+00:00",
-      "acquisition_seconds": 163.815383,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-06T14:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-      "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c"
     },
     "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26": {
       "acquired": "2026-12-08T13:02:26.816053+00:00",
@@ -2782,6 +2782,22 @@
       "status": "SCARTARE",
       "title": "All MemorialCare Hospitals Named 2027 High Performing Hospitals for Maternity Care by U.S. News & World Report",
       "url": "https://www.prnewswire.com/news-releases/all-memorialcare-hospitals-named-2027-high-performing-hospitals-for-maternity-care-by-us-news--world-report-302959969.html"
+    },
+    "https://www.prnewswire.com/news-releases/allworth-financial-recognized-for-growth-culture-and-leadership-across-14-national-awards-and-rankings-in-2026-302959816.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Allworth Financial Recognized for Growth, Culture and Leadership Across 14 National Awards and Rankings in 2026",
+      "url": "https://www.prnewswire.com/news-releases/allworth-financial-recognized-for-growth-culture-and-leadership-across-14-national-awards-and-rankings-in-2026-302959816.html"
     },
     "https://www.prnewswire.com/news-releases/ambetter-health-community-health-fair-connects-hundreds-of-tampa-area-residents-with-free-health-services-and-resources-302958483.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
@@ -3503,6 +3519,22 @@
       "title": "Coldstream Completes Strong Internally Focused Year, Reaching $16.6 Billion in Assets Under Advisement",
       "url": "https://www.prnewswire.com/news-releases/coldstream-completes-strong-internally-focused-year-reaching-16-6-billion-in-assets-under-advisement-302958422.html"
     },
+    "https://www.prnewswire.com/news-releases/community-health-plans-cite-system-integration-challenges-as-they-plan-for-growth-softheon-and-acap-survey-finds-302959844.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Community Health Plans Cite System Integration Challenges as They Plan for Growth, Softheon and ACAP Survey Finds",
+      "url": "https://www.prnewswire.com/news-releases/community-health-plans-cite-system-integration-challenges-as-they-plan-for-growth-softheon-and-acap-survey-finds-302959844.html"
+    },
     "https://www.prnewswire.com/news-releases/consello-announces-sports-legends-dawn-staley-and-annika-sorenstam-as-senior-advisors-302959196.html": {
       "acquired": "2026-12-07T14:17:36.655286+00:00",
       "acquisition_seconds": 816.655286,
@@ -3886,6 +3918,22 @@
       "status": "SCARTARE",
       "title": "Experienced Employee Benefits Partner Joins Latham & Watkins in Chicago",
       "url": "https://www.prnewswire.com/news-releases/experienced-employee-benefits-partner-joins-latham--watkins-in-chicago-302959546.html"
+    },
+    "https://www.prnewswire.com/news-releases/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed-302959661.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed",
+      "url": "https://www.prnewswire.com/news-releases/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed-302959661.html"
     },
     "https://www.prnewswire.com/news-releases/falkon-partners-appoints-billy-ayers-as-co-president-launches-falkon-search-302960529.html": {
       "acquired": "2026-12-08T13:02:26.777388+00:00",
@@ -4703,6 +4751,54 @@
       "title": "IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier Evaluation Process in a European Country Following Successful Demonstrations",
       "url": "https://www.prnewswire.com/news-releases/im-cannabis-announces-sdi-advances-into-formal-defense-sole-supplier-evaluation-process-in-a-european-country-following-successful-demonstrations-302960531.html"
     },
+    "https://www.prnewswire.com/news-releases/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it-302957443.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Immuta Introduces Autonomous Authorization to Give AI Agents the Right Data, for the Right Person, at the Moment They Need It",
+      "url": "https://www.prnewswire.com/news-releases/immuta-introduces-autonomous-authorization-to-give-ai-agents-the-right-data-for-the-right-person-at-the-moment-they-need-it-302957443.html"
+    },
+    "https://www.prnewswire.com/news-releases/immuta-lance-autonomous-authorization--les-bonnes-donnees-pour-la-bonne-personne-au-moment-ou-les-agents-ia-en-ont-besoin-302958405.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Immuta lance Autonomous Authorization: les bonnes données, pour la bonne personne, au moment où les agents IA en ont besoin",
+      "url": "https://www.prnewswire.com/news-releases/immuta-lance-autonomous-authorization--les-bonnes-donnees-pour-la-bonne-personne-au-moment-ou-les-agents-ia-en-ont-besoin-302958405.html"
+    },
+    "https://www.prnewswire.com/news-releases/immuta-presenta-la-autorizacion-autonoma-para-proporcionar-a-los-agentes-de-ia-los-datos-adecuados-302957913.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Immuta presenta la Autorización Autónoma para proporcionar a los agentes de IA los datos adecuados",
+      "url": "https://www.prnewswire.com/news-releases/immuta-presenta-la-autorizacion-autonoma-para-proporcionar-a-los-agentes-de-ia-los-datos-adecuados-302957913.html"
+    },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-brendan-ellis-details-gifting-real-estate-in-pennsylvania-302959452.html": {
       "acquired": "2026-12-07T18:02:35.322035+00:00",
       "acquisition_seconds": 275.322035,
@@ -4734,6 +4830,22 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Real Estate Expert Heidi Robinson Explains What to Check Before Buying Vacant Land",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-heidi-robinson-explains-what-to-check-before-buying-vacant-land-302959417.html"
+    },
+    "https://www.prnewswire.com/news-releases/in-revenue-capital-closes-2026-strong-with-portfolio-growth-second-exit-in-under-three-years-302960071.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In Revenue Capital Closes 2026 Strong with Portfolio Growth, Second Exit in Under Three Years",
+      "url": "https://www.prnewswire.com/news-releases/in-revenue-capital-closes-2026-strong-with-portfolio-growth-second-exit-in-under-three-years-302960071.html"
     },
     "https://www.prnewswire.com/news-releases/inspire-advisors-earns-five-star-rating-on-newsweeks-americas-top-financial-advisory-firms-2027-list-for-second-consecutive-year-302958356.html": {
       "acquired": "2026-12-07T10:32:25.103379+00:00",
@@ -5151,6 +5263,22 @@
       "title": "M&A Source® Announces Key Takeaways from 2026 Fall Conference & Deal Market",
       "url": "https://www.prnewswire.com/news-releases/ma-source-announces-key-takeaways-from-2026-fall-conference--deal-market-302956744.html"
     },
+    "https://www.prnewswire.com/news-releases/marriott-international-president-and-ceo-anthony-g-capuano-to-headline-bharat-shah-leadership-speaker-series-at-2027-hunter-conference-302960518.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MARRIOTT INTERNATIONAL PRESIDENT AND CEO ANTHONY G. CAPUANO TO HEADLINE BHARAT SHAH LEADERSHIP SPEAKER SERIES AT 2027 HUNTER CONFERENCE",
+      "url": "https://www.prnewswire.com/news-releases/marriott-international-president-and-ceo-anthony-g-capuano-to-headline-bharat-shah-leadership-speaker-series-at-2027-hunter-conference-302960518.html"
+    },
     "https://www.prnewswire.com/news-releases/mesirow-again-named-one-of-the-best-places-to-work-in-money-management-by-pensions--investments-302958706.html": {
       "acquired": "2026-12-07T16:02:30.791288+00:00",
       "acquisition_seconds": 150.791288,
@@ -5214,6 +5342,54 @@
       "status": "SCARTARE",
       "title": "Monark Markets and ARK Invest Embed Private Market Investing Within Traditional Brokerage and Wealth Platforms Through Monark's Omnibus API Platform",
       "url": "https://www.prnewswire.com/news-releases/monark-markets-and-ark-invest-embed-private-market-investing-within-traditional-brokerage-and-wealth-platforms-through-monarks-omnibus-api-platform-302959623.html"
+    },
+    "https://www.prnewswire.com/news-releases/moneygram-moves-100-to-the-cloud-302960543.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 26.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MoneyGram Moves 100% to the Cloud",
+      "url": "https://www.prnewswire.com/news-releases/moneygram-moves-100-to-the-cloud-302960543.html"
+    },
+    "https://www.prnewswire.com/news-releases/mullen-coughlin-llc-welcomes-experienced-cyber-insurance-claims-attorney-christine-mapes-as-senior-partner-in-incident-response-practice-group-302959904.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mullen Coughlin LLC Welcomes Experienced Cyber Insurance Claims Attorney Christine Mapes as Senior Partner in Incident Response Practice Group",
+      "url": "https://www.prnewswire.com/news-releases/mullen-coughlin-llc-welcomes-experienced-cyber-insurance-claims-attorney-christine-mapes-as-senior-partner-in-incident-response-practice-group-302959904.html"
+    },
+    "https://www.prnewswire.com/news-releases/mvp-health-care-completes-affiliation-with-independent-health-marking-new-chapter-for-community-based-health-care-302960576.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MVP Health Care Completes Affiliation with Independent Health, Marking New Chapter for Community-Based Health Care",
+      "url": "https://www.prnewswire.com/news-releases/mvp-health-care-completes-affiliation-with-independent-health-marking-new-chapter-for-community-based-health-care-302960576.html"
     },
     "https://www.prnewswire.com/news-releases/namesilo-technologies-announces-expansion-of-sewervues-hardware-as-a-service-program-302958760.html": {
       "acquired": "2026-12-07T12:02:22.528394+00:00",
@@ -5310,6 +5486,22 @@
       "status": "SCARTARE",
       "title": "NexPoint Is Named One of the 2026 Best Places to Work in Money Management by Pensions & Investments",
       "url": "https://www.prnewswire.com/news-releases/nexpoint-is-named-one-of-the-2026-best-places-to-work-in-money-management-by-pensions--investments-302958664.html"
+    },
+    "https://www.prnewswire.com/news-releases/nickolas-asset-management-acquires-american-tool--molds-clearwater-tooling-facility-plans-20-million-investment-302960002.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Nickolas Asset Management Acquires American Tool & Mold's Clearwater Tooling Facility, Plans $20 Million Investment",
+      "url": "https://www.prnewswire.com/news-releases/nickolas-asset-management-acquires-american-tool--molds-clearwater-tooling-facility-plans-20-million-investment-302960002.html"
     },
     "https://www.prnewswire.com/news-releases/ninjatrader-launches-single-stock-perpetual-futures-302959194.html": {
       "acquired": "2026-12-07T14:17:36.655286+00:00",
@@ -5519,6 +5711,22 @@
       "title": "Phase 3 Blood Cancer Data Take Center Stage as ASH 2026 Opens Saturday in New Orleans",
       "url": "https://www.prnewswire.com/news-releases/phase-3-blood-cancer-data-take-center-stage-as-ash-2026-opens-saturday-in-new-orleans-302959265.html"
     },
+    "https://www.prnewswire.com/news-releases/picklemans-gourmet-cafe-redefines-franchise-growth-with-flexible-real-estate-strategy-and-industry-leading-franchisee-reinvestment-302960061.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pickleman's Gourmet Cafe Redefines Franchise Growth with Flexible Real Estate Strategy and Industry-Leading Franchisee Reinvestment",
+      "url": "https://www.prnewswire.com/news-releases/picklemans-gourmet-cafe-redefines-franchise-growth-with-flexible-real-estate-strategy-and-industry-leading-franchisee-reinvestment-302960061.html"
+    },
     "https://www.prnewswire.com/news-releases/premia-advisors-and-copilot-networks-partner-to-test-fiber-investment-assumptions-in-the-field-302960146.html": {
       "acquired": "2026-12-08T13:47:28.882270+00:00",
       "acquisition_seconds": 448.88227,
@@ -5647,6 +5855,22 @@
       "title": "Quobly porte sa Série A à 140 millions d'euros pour accélérer la commercialisation de ses ordinateurs quantiques sur silicium",
       "url": "https://www.prnewswire.com/news-releases/quobly-porte-sa-serie-a-a-140-millions-deuros-pour-accelerer-la-commercialisation-de-ses-ordinateurs-quantiques-sur-silicium-302959268.html"
     },
+    "https://www.prnewswire.com/news-releases/rbc-global-asset-management-strengthens-us-business-with-six-hires-amid-growth-in-us-intermediary-investor-market-302959961.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 86.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "RBC Global Asset Management Strengthens U.S. Business with Six Hires Amid Growth in U.S. Intermediary Investor Market",
+      "url": "https://www.prnewswire.com/news-releases/rbc-global-asset-management-strengthens-us-business-with-six-hires-amid-growth-in-us-intermediary-investor-market-302959961.html"
+    },
     "https://www.prnewswire.com/news-releases/rbc-global-asset-management-us-earns-best-place-to-work-recognition-for-fourth-straight-year-302958404.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 87.926477,
@@ -5711,6 +5935,22 @@
       "title": "REALM Acquires Enclave Place, Transocean's U.S. Headquarters in Houston's Energy Corridor",
       "url": "https://www.prnewswire.com/news-releases/realm-acquires-enclave-place-transoceans-us-headquarters-in-houstons-energy-corridor-302958213.html"
     },
+    "https://www.prnewswire.com/news-releases/record-195m-trades-executed-and-cleared-by-connamara-technologies-ep3-in-november-2026-302959750.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Record 195M Trades Executed and Cleared by Connamara Technologies' EP3® in November 2026",
+      "url": "https://www.prnewswire.com/news-releases/record-195m-trades-executed-and-cleared-by-connamara-technologies-ep3-in-november-2026-302959750.html"
+    },
     "https://www.prnewswire.com/news-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-solve-excess-inventory-challenges-302957578.html": {
       "acquired": "2026-12-07T14:47:29.768775+00:00",
       "acquisition_seconds": 869.768775,
@@ -5726,6 +5966,22 @@
       "status": "SCARTARE",
       "title": "REMEX Liquidation Expands K-Beauty Wholesale in California, Helping Beauty Brands Solve Excess Inventory Challenges",
       "url": "https://www.prnewswire.com/news-releases/remex-liquidation-expands-k-beauty-wholesale-in-california-helping-beauty-brands-solve-excess-inventory-challenges-302957578.html"
+    },
+    "https://www.prnewswire.com/news-releases/rentspree-and-san-diego-mls-partner-to-bring-rental-tools-to-nearly-10-000-real-estate-professionals-302960068.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "RentSpree and San Diego MLS Partner to Bring Rental Tools to Nearly 10,000 Real Estate Professionals",
+      "url": "https://www.prnewswire.com/news-releases/rentspree-and-san-diego-mls-partner-to-bring-rental-tools-to-nearly-10-000-real-estate-professionals-302960068.html"
     },
     "https://www.prnewswire.com/news-releases/report-nearly-8-in-10-workers-prefer-employers-that-prioritize-inclusion--diversity-302959537.html": {
       "acquired": "2026-12-07T19:35:08.005615+00:00",
@@ -5886,6 +6142,22 @@
       "status": "SCARTARE",
       "title": "RTW Investments Expands International Footprint with New Abu Dhabi Office",
       "url": "https://www.prnewswire.com/news-releases/rtw-investments-expands-international-footprint-with-new-abu-dhabi-office-302959433.html"
+    },
+    "https://www.prnewswire.com/news-releases/seasons-greetings-from-across-the-pond-with-the-top-european-holiday-destinations-for-2026-302959813.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Season's Greetings from Across the Pond with the Top European Holiday Destinations for 2026",
+      "url": "https://www.prnewswire.com/news-releases/seasons-greetings-from-across-the-pond-with-the-top-european-holiday-destinations-for-2026-302959813.html"
     },
     "https://www.prnewswire.com/news-releases/securitize-and-hanwha-asset-management-sign-tokenization-mou-302958636.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
@@ -6078,6 +6350,22 @@
       "status": "SCARTARE",
       "title": "TCW Steel City Serves as Administrative Agent on Acquisition Financing for EPIC Piping LLC",
       "url": "https://www.prnewswire.com/news-releases/tcw-steel-city-serves-as-administrative-agent-on-acquisition-financing-for-epic-piping-llc-302958488.html"
+    },
+    "https://www.prnewswire.com/news-releases/the-conference-board-announces-senior-advisory-board-for-canada-302960135.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The Conference Board Announces Senior Advisory Board for Canada",
+      "url": "https://www.prnewswire.com/news-releases/the-conference-board-announces-senior-advisory-board-for-canada-302960135.html"
     },
     "https://www.prnewswire.com/news-releases/the-conference-board-employment-trends-index-eti-rebounded-in-november-302959247.html": {
       "acquired": "2026-12-07T15:02:27.841004+00:00",
@@ -6335,6 +6623,22 @@
       "title": "Tyro Selects Cognizant to Unify Data Platform and Deploy Agentic AI to Transform the Merchant Experience",
       "url": "https://www.prnewswire.com/news-releases/tyro-selects-cognizant-to-unify-data-platform-and-deploy-agentic-ai-to-transform-the-merchant-experience-302957859.html"
     },
+    "https://www.prnewswire.com/news-releases/upstream-academy-joins-sorren-expanding-leadership-development-and-advisory-resources-for-the-accounting-profession-302959719.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 146.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Upstream Academy Joins Sorren, Expanding Leadership Development and Advisory Resources for the Accounting Profession",
+      "url": "https://www.prnewswire.com/news-releases/upstream-academy-joins-sorren-expanding-leadership-development-and-advisory-resources-for-the-accounting-profession-302959719.html"
+    },
     "https://www.prnewswire.com/news-releases/us-stock-trading-now-runs-23-hours-a-day-five-days-a-week-302959255.html": {
       "acquired": "2026-12-07T14:47:29.768775+00:00",
       "acquisition_seconds": 149.768775,
@@ -6398,6 +6702,22 @@
       "status": "SCARTARE",
       "title": "Verifone Petro Index: Giving at Verifone-Powered Fuel and Convenience Sites Grows 50% since September, Producing 3.1 Million Donations",
       "url": "https://www.prnewswire.com/news-releases/verifone-petro-index-giving-at-verifone-powered-fuel-and-convenience-sites-grows-50-since-september-producing-3-1-million-donations-302958659.html"
+    },
+    "https://www.prnewswire.com/news-releases/waterorg-group-launches-blue-access-a-global-coalition-to-bring-bottom-up-financing-for-water-and-sanitation-into-the-mainstream-302960493.html": {
+      "acquired": "2026-12-08T14:02:26.541459+00:00",
+      "acquisition_seconds": 86.541459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-08T14:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Water.org Group Launches Blue Access, a Global Coalition to Bring Bottom-Up Financing for Water and Sanitation into the Mainstream",
+      "url": "https://www.prnewswire.com/news-releases/waterorg-group-launches-blue-access-a-global-coalition-to-bring-bottom-up-financing-for-water-and-sanitation-into-the-mainstream-302960493.html"
     },
     "https://www.prnewswire.com/news-releases/workday-expands-in-saudi-arabia-appoints-feras-nagadi-to-lead-next-phase-of-growth-and-enterprise-ai-adoption-302959058.html": {
       "acquired": "2026-12-07T11:02:25.126314+00:00",
