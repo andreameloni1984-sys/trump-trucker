@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T13:00:10.554964+00:00",
+  "updated_at": "2026-12-09T13:02:28.928202+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20781,7 +20781,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T13:00:10.543197+00:00",
+      "at": "2026-12-09T13:02:28.916820+00:00",
       "market": false
     }
   },
@@ -24002,7 +24002,11 @@
       "0001493152-26-055939",
       "0002122411-26-000004",
       "0001976408-26-001037",
-      "0002109337-26-000025"
+      "0002109337-26-000025",
+      "0001628280-26-078031",
+      "0001493152-26-055944",
+      "0000929638-26-004586",
+      "0001493152-26-055943"
     ],
     "queue": [],
     "buys": {
@@ -26704,6 +26708,52 @@
           "price": 70.14,
           "value": 3016.02,
           "acc": "0001046179-26-000868"
+        }
+      ],
+      "FRHC": [
+        {
+          "ticker": "FRHC",
+          "issuer": "Freedom Holding Corp.",
+          "owner": "Lukyanov Sergey",
+          "title": "*See Remarks",
+          "date": "2026-12-07",
+          "shares": 4800.0,
+          "price": 135.83,
+          "value": 651984.0000000001,
+          "acc": "0000929638-26-004586"
+        },
+        {
+          "ticker": "FRHC",
+          "issuer": "Freedom Holding Corp.",
+          "owner": "Lukyanov Sergey",
+          "title": "*See Remarks",
+          "date": "2026-12-07",
+          "shares": 3000.0,
+          "price": 136.12,
+          "value": 408360.0,
+          "acc": "0000929638-26-004586"
+        },
+        {
+          "ticker": "FRHC",
+          "issuer": "Freedom Holding Corp.",
+          "owner": "Lukyanov Sergey",
+          "title": "*See Remarks",
+          "date": "2026-12-07",
+          "shares": 1150.0,
+          "price": 138.86,
+          "value": 159689.00000000003,
+          "acc": "0000929638-26-004586"
+        },
+        {
+          "ticker": "FRHC",
+          "issuer": "Freedom Holding Corp.",
+          "owner": "Lukyanov Sergey",
+          "title": "*See Remarks",
+          "date": "2026-12-07",
+          "shares": 3050.0,
+          "price": 139.63,
+          "value": 425871.5,
+          "acc": "0000929638-26-004586"
         }
       ]
     },
