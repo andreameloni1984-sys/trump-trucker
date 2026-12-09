@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T11:15:19.367369+00:00",
+  "updated_at": "2026-12-09T11:17:18.007883+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20777,11 +20777,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T11:15:19.355899+00:00",
+      "at": "2026-12-09T11:17:17.510788+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T11:15:19.355899+00:00",
+      "at": "2026-12-09T11:17:17.510788+00:00",
       "market": false
     }
   },
@@ -21016,6 +21016,21 @@
         "eurusd": 1.0867,
         "eur": 100.0,
         "shares": 27.865963085757432,
+        "checks": {},
+        "bench_price": 724.36
+      },
+      "CEO|BBCI|2026-12-09": {
+        "key": "CEO|BBCI|2026-12-09",
+        "who": "CEO di Bradbury Capital Inc.",
+        "ticker": "BBCI",
+        "name": "Bradbury Capital Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Executive Officer 397 mila $",
+        "opened_at": "2026-12-09T11:17:16.459601+00:00",
+        "price": 4.26,
+        "eurusd": 1.0865,
+        "eur": 100.0,
+        "shares": 25.440996796630607,
         "checks": {},
         "bench_price": 724.36
       }
@@ -23946,7 +23961,11 @@
       "0001104659-26-135696",
       "0001104659-26-135705",
       "0001104659-26-135704",
-      "0001104659-26-135703"
+      "0001104659-26-135703",
+      "0001493152-26-055922",
+      "0001178913-26-005600",
+      "0001628280-26-078017",
+      "0001193125-26-491420"
     ],
     "queue": [],
     "buys": {
@@ -24845,6 +24864,28 @@
           "price": 5.87,
           "value": 587.0,
           "acc": "0001178913-26-005539"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 542.0,
+          "price": 5.6,
+          "value": 3035.2,
+          "acc": "0001178913-26-005600"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-04",
+          "shares": 164.0,
+          "price": 5.5559,
+          "value": 911.1676,
+          "acc": "0001178913-26-005600"
         }
       ],
       "BBCI": [
@@ -24869,6 +24910,28 @@
           "price": 3.74,
           "value": 91588.86,
           "acc": "0001493152-26-055501"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-04",
+          "shares": 21450.0,
+          "price": 4.05,
+          "value": 86872.5,
+          "acc": "0001493152-26-055922"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-07",
+          "shares": 14000.0,
+          "price": 4.49,
+          "value": 62860.0,
+          "acc": "0001493152-26-055922"
         }
       ],
       "BHVN": [
@@ -26241,10 +26304,11 @@
       "API": "2026-12-08",
       "AUGO": "2026-12-08",
       "CTRN": "2026-12-08",
-      "TMS": "2026-12-08"
+      "TMS": "2026-12-08",
+      "BBCI": "2026-12-09"
     },
     "msg_day": {
-      "2026-12-08": 6
+      "2026-12-09": 1
     }
   }
 }
