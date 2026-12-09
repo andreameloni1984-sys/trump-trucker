@@ -1303,15 +1303,46 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T01:00:11.731086+00:00",
+  "updated_at": "2026-12-09T01:02:14.796786+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "f505e7517ff7f8a23adf1eac",
+    "TRUTH_ARCHIVE": "0b639c2003bdbe6eeb29be23",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "0b639c2003bdbe6eeb29be23": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "SPACE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 8, 2026, 7:48 PM Original Post Steven Cheung, a man who has contributed so much Talent and Good to the Trump Administration, will be leaving Public Service at the end of the month in order to pursue what will be, without question, a very successful career in the Private Sector. Steven is highly talented, and will be greatly missed but, will always be nearby when the Trump Administration asks for advice on subjects big and small. Steven Cheung is, quite simply, outstanding! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 8, 2026, 7:47 PM Original Post Matt Brasseaux, my White House Political Director, is one of the brightest political minds in the Country, and has done a tremendous job serving in my Administration. Matt was great for me in the 2024 Presidential Race when we won in record numbers, obtaining seven out of seven Swing States, 86% of American Counties, 2700 to 525, the first Repu",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T01:02:14.357760+00:00",
+      "event_id": "0b639c2003bdbe6eeb29be23",
+      "action_reaction": {
+        "event_id": "0b639c2003bdbe6eeb29be23",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "f505e7517ff7f8a23adf1eac": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8587,29 +8618,6 @@
       "event_id": "48e271c8fd9298286d940040",
       "action_reaction": {
         "event_id": "48e271c8fd9298286d940040",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "20669c0802192adb9f68dfcc": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43446",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117554563852726181",
-      "title": "Quote post from November 3, 2026",
-      "published": "Tue, 03 Nov 2026 21:11:33 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 3, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117554562841729326 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.986689+00:00",
-      "event_id": "20669c0802192adb9f68dfcc",
-      "action_reaction": {
-        "event_id": "20669c0802192adb9f68dfcc",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20685,11 +20693,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T01:00:11.719238+00:00",
+      "at": "2026-12-09T01:02:14.786593+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T01:00:11.719238+00:00",
+      "at": "2026-12-09T01:02:14.786593+00:00",
       "market": false
     }
   },
@@ -23814,7 +23822,17 @@
       "0001723433-26-000048",
       "0000950103-26-019011",
       "0000950103-26-019010",
-      "0001510281-26-000521"
+      "0001510281-26-000521",
+      "0001104659-26-135681",
+      "0000950103-26-019014",
+      "0001778564-26-000225",
+      "0001509282-26-000010",
+      "0001831608-26-000006",
+      "0001666669-26-000011",
+      "0000950103-26-019013",
+      "0001830843-26-000011",
+      "0001772837-26-000009",
+      "0001510281-26-000522"
     ],
     "queue": [],
     "buys": {
