@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T13:15:19.610829+00:00",
+  "updated_at": "2026-12-09T13:17:25.831627+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20781,7 +20781,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T13:15:19.600953+00:00",
+      "at": "2026-12-09T13:17:25.223491+00:00",
       "market": false
     }
   },
@@ -21031,6 +21031,21 @@
         "eurusd": 1.0865,
         "eur": 100.0,
         "shares": 25.440996796630607,
+        "checks": {},
+        "bench_price": 724.36
+      },
+      "CLUSTER|LUMN|2026-12-09": {
+        "key": "CLUSTER|LUMN|2026-12-09",
+        "who": "2 dirigenti di Lumen Technologies, Inc.",
+        "ticker": "LUMN",
+        "name": "Lumen Technologies, Inc.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: Chief Executive Officer 201 mila $, EVP, Chief Tech & Product Off. 100 mila $",
+        "opened_at": "2026-12-09T13:17:23.789750+00:00",
+        "price": 4.27,
+        "eurusd": 1.0885,
+        "eur": 100.0,
+        "shares": 25.42813743633417,
         "checks": {},
         "bench_price": 724.36
       }
@@ -24006,7 +24021,11 @@
       "0001628280-26-078031",
       "0001493152-26-055944",
       "0000929638-26-004586",
-      "0001493152-26-055943"
+      "0001493152-26-055943",
+      "0001236030-26-000010",
+      "0001683168-26-009372",
+      "0001831269-26-000005",
+      "0001976408-26-001038"
     ],
     "queue": [],
     "buys": {
@@ -25056,6 +25075,17 @@
           "price": 3.8789,
           "value": 99971.64608549999,
           "acc": "0000018926-26-000082"
+        },
+        {
+          "ticker": "LUMN",
+          "issuer": "Lumen Technologies, Inc.",
+          "owner": "Johnson Kathleen E",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-08",
+          "shares": 52800.0,
+          "price": 3.8108,
+          "value": 201210.24,
+          "acc": "0001831269-26-000005"
         }
       ],
       "PED": [
@@ -26768,10 +26798,11 @@
       "AUGO": "2026-12-08",
       "CTRN": "2026-12-08",
       "TMS": "2026-12-08",
-      "BBCI": "2026-12-09"
+      "BBCI": "2026-12-09",
+      "LUMN": "2026-12-09"
     },
     "msg_day": {
-      "2026-12-09": 1
+      "2026-12-09": 2
     }
   }
 }
