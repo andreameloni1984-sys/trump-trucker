@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T19:45:10.312002+00:00",
+  "updated_at": "2026-12-09T19:47:25.250065+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20800,15 +20800,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T19:45:10.296804+00:00",
+      "at": "2026-12-09T19:47:25.240254+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T19:45:10.296804+00:00",
+      "at": "2026-12-09T19:47:25.240254+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T19:45:10.296804+00:00",
+      "at": "2026-12-09T19:47:25.240254+00:00",
       "market": false
     }
   },
@@ -24134,7 +24134,10 @@
       "0000833444-26-000136",
       "0000833444-26-000134",
       "0000833444-26-000132",
-      "0001300111-26-000009"
+      "0001300111-26-000009",
+      "0001628280-26-078101",
+      "0002132891-26-000002",
+      "0001976329-26-000006"
     ],
     "queue": [],
     "buys": {
@@ -27085,6 +27088,30 @@
           "price": 3.68,
           "value": 46000.0,
           "acc": "0001628280-26-078095"
+        }
+      ],
+      "EQBK": [
+        {
+          "ticker": "EQBK",
+          "issuer": "EQUITY BANCSHARES INC",
+          "owner": "Sems Richard M",
+          "title": "Chief Executive Officer, Bank",
+          "date": "2026-12-09",
+          "shares": 110.0,
+          "price": 43.64,
+          "value": 4800.4,
+          "acc": "0001976329-26-000006"
+        },
+        {
+          "ticker": "EQBK",
+          "issuer": "EQUITY BANCSHARES INC",
+          "owner": "Sems Richard M",
+          "title": "Chief Executive Officer, Bank",
+          "date": "2026-12-09",
+          "shares": 570.0,
+          "price": 43.66,
+          "value": 24886.199999999997,
+          "acc": "0001976329-26-000006"
         }
       ]
     },
