@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T18:18:09.941930+00:00",
+  "updated_at": "2026-12-09T18:20:45.299164+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20800,15 +20800,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T18:18:09.930166+00:00",
+      "at": "2026-12-09T18:20:45.287908+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T18:18:09.930166+00:00",
+      "at": "2026-12-09T18:20:45.287908+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T18:18:09.930166+00:00",
+      "at": "2026-12-09T18:20:45.287908+00:00",
       "market": false
     }
   },
@@ -24111,7 +24111,8 @@
       "0001466848-26-000007",
       "0001635669-26-000010",
       "0001724873-26-000007",
-      "0001608347-26-000022"
+      "0001608347-26-000022",
+      "0001193125-26-491874"
     ],
     "queue": [],
     "buys": {
@@ -24458,6 +24459,39 @@
           "price": 13.85,
           "value": 13019.0,
           "acc": "0001193125-26-488347"
+        },
+        {
+          "ticker": "WSBK",
+          "issuer": "Winchester Bancorp, Inc./MD/",
+          "owner": "Snow John Ingalls III",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 940.0,
+          "price": 13.92,
+          "value": 13084.8,
+          "acc": "0001193125-26-491874"
+        },
+        {
+          "ticker": "WSBK",
+          "issuer": "Winchester Bancorp, Inc./MD/",
+          "owner": "Snow John Ingalls III",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 940.0,
+          "price": 14.28,
+          "value": 13423.199999999999,
+          "acc": "0001193125-26-491874"
+        },
+        {
+          "ticker": "WSBK",
+          "issuer": "Winchester Bancorp, Inc./MD/",
+          "owner": "Snow John Ingalls III",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 940.0,
+          "price": 14.51,
+          "value": 13639.4,
+          "acc": "0001193125-26-491874"
         }
       ],
       "HSIC": [
