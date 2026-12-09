@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T18:00:16.227302+00:00",
+  "updated_at": "2026-12-09T18:02:28.981161+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20800,15 +20800,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T18:00:16.216746+00:00",
+      "at": "2026-12-09T18:02:25.976288+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T18:00:16.216746+00:00",
+      "at": "2026-12-09T18:02:25.976288+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T18:00:16.216746+00:00",
+      "at": "2026-12-09T18:02:25.976288+00:00",
       "market": false
     }
   },
@@ -21075,6 +21075,21 @@
         "shares": 25.42813743633417,
         "checks": {},
         "bench_price": 724.36
+      },
+      "CEO|BULL|2026-12-09": {
+        "key": "CEO|BULL|2026-12-09",
+        "who": "CEO di Webull Corp",
+        "ticker": "BULL",
+        "name": "Webull Corp",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Executive Officer 778 mila $",
+        "opened_at": "2026-12-09T18:02:23.344879+00:00",
+        "price": 4.055,
+        "eurusd": 1.0874,
+        "eur": 100.0,
+        "shares": 26.749302485430732,
+        "checks": {},
+        "bench_price": 722.87
       }
     },
     "closed": [],
@@ -24086,7 +24101,9 @@
       "0002137182-26-000007",
       "0001096906-26-001953",
       "0002047774-26-000009",
-      "0002100449-26-000010"
+      "0002100449-26-000010",
+      "0001437749-26-039217",
+      "0002061858-26-000009"
     ],
     "queue": [],
     "buys": {
@@ -25545,6 +25562,28 @@
           "price": 31.28,
           "value": 9384.0,
           "acc": "0001437749-26-039029"
+        },
+        {
+          "ticker": "CBKM",
+          "issuer": "CONSUMERS BANCORP INC /OH/",
+          "owner": "Bickerton David R",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 50.0,
+          "price": 31.1075,
+          "value": 1555.375,
+          "acc": "0001437749-26-039217"
+        },
+        {
+          "ticker": "CBKM",
+          "issuer": "CONSUMERS BANCORP INC /OH/",
+          "owner": "Bickerton David R",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 100.0,
+          "price": 31.1899,
+          "value": 3118.9900000000002,
+          "acc": "0001437749-26-039217"
         }
       ],
       "PBHC": [
@@ -26933,6 +26972,19 @@
           "value": 21362.64,
           "acc": "0002047774-26-000009"
         }
+      ],
+      "BULL": [
+        {
+          "ticker": "BULL",
+          "issuer": "Webull Corp",
+          "owner": "Wang Anquan",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-09",
+          "shares": 200000.0,
+          "price": 3.8875,
+          "value": 777500.0,
+          "acc": "0002061858-26-000009"
+        }
       ]
     },
     "signals": {
@@ -26947,10 +26999,11 @@
       "CTRN": "2026-12-08",
       "TMS": "2026-12-08",
       "BBCI": "2026-12-09",
-      "LUMN": "2026-12-09"
+      "LUMN": "2026-12-09",
+      "BULL": "2026-12-09"
     },
     "msg_day": {
-      "2026-12-09": 2
+      "2026-12-09": 3
     }
   }
 }
