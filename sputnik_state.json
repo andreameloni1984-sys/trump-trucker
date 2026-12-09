@@ -1303,15 +1303,46 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T00:30:11.064418+00:00",
+  "updated_at": "2026-12-09T00:32:18.004815+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "b24777f9a7f37ece5621e5d3",
+    "TRUTH_ARCHIVE": "f505e7517ff7f8a23adf1eac",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "f505e7517ff7f8a23adf1eac": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "SPACE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 8, 2026, 7:26 PM Original Post To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be out of business. Their surpluses would disappear. The United States should pay the Lowest Interest Rate of any Country in the World, which used to be the case. Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate. It should be the opposite. When we do well, we become a better Credit, and the Rates should go down, not up. That alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt. Under present day Policy, our Success is immediately nullified. There is",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T00:32:17.010009+00:00",
+      "event_id": "f505e7517ff7f8a23adf1eac",
+      "action_reaction": {
+        "event_id": "f505e7517ff7f8a23adf1eac",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "72e29f02f468a6dea12c6458": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8579,29 +8610,6 @@
       "event_id": "20669c0802192adb9f68dfcc",
       "action_reaction": {
         "event_id": "20669c0802192adb9f68dfcc",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "7bb50dd166258ad5ac5b930a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43443",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117554852721008421",
-      "title": "Watching the Pre-Election Results on FoxNews, but I can't stand Jessica Tarlov's voice — DUMB AS A ROCK, but it's the voice that gets me. Have to go somewhere else until that LOSER is off the air — I'll be back later! President DONALD J. TRUMP",
-      "published": "Tue, 03 Nov 2026 22:25:00 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Watching the Pre-Election Results on FoxNews, but I can't stand Jessica Tarlov's voice — DUMB AS A ROCK, but it's the voice that gets me. Have to go somewhere else until that LOSER is off the air — I'll be back later! President DONALD J. TRUMP Watching the Pre-Election Results on FoxNews, but I can't stand Jessica Tarlov's voice — DUMB AS A ROCK, but it's the voice that gets me. Have to go somewhere else until that LOSER is off the air — I'll be back later! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.986537+00:00",
-      "event_id": "7bb50dd166258ad5ac5b930a",
-      "action_reaction": {
-        "event_id": "7bb50dd166258ad5ac5b930a",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20677,11 +20685,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T00:30:10.555573+00:00",
+      "at": "2026-12-09T00:32:17.994989+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T00:30:10.555573+00:00",
+      "at": "2026-12-09T00:32:17.994989+00:00",
       "market": false
     }
   },
@@ -23790,14 +23798,17 @@
       "0001601099-26-000080",
       "0001653242-26-000186",
       "0001510281-26-000519",
-      "0001899771-26-000010"
+      "0001899771-26-000010",
+      "0002111492-26-000012",
+      "0001885848-26-000005",
+      "0001193125-26-491235",
+      "0001019966-26-000012",
+      "0001110803-26-000223",
+      "0001628280-26-077994",
+      "0001628280-26-077992",
+      "0001510281-26-000520"
     ],
-    "queue": [
-      [
-        "1320350",
-        "0001193125-26-491230"
-      ]
-    ],
+    "queue": [],
     "buys": {
       "NTHI": [
         {
@@ -25216,6 +25227,17 @@
           "price": 35.97,
           "value": 6726.389999999999,
           "acc": "0001019966-26-000010"
+        },
+        {
+          "ticker": "CCB",
+          "issuer": "COASTAL FINANCIAL CORP",
+          "owner": "HOVDE STEVEN D",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 3313.0,
+          "price": 36.0,
+          "value": 119268.0,
+          "acc": "0001019966-26-000012"
         }
       ],
       "SPE": [
