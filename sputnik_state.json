@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T11:30:19.961911+00:00",
+  "updated_at": "2026-12-09T11:32:15.768411+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20777,11 +20777,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T11:30:19.946439+00:00",
+      "at": "2026-12-09T11:32:15.754127+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T11:30:19.946439+00:00",
+      "at": "2026-12-09T11:32:15.754127+00:00",
       "market": false
     }
   },
@@ -23965,7 +23965,16 @@
       "0001493152-26-055922",
       "0001178913-26-005600",
       "0001628280-26-078017",
-      "0001193125-26-491420"
+      "0001193125-26-491420",
+      "0001046179-26-000824",
+      "0001046179-26-000823",
+      "0001046179-26-000822",
+      "0001046179-26-000821",
+      "0002115263-26-000002",
+      "0001046179-26-000816",
+      "0001104659-26-135737",
+      "0001046179-26-000815",
+      "0001046179-26-000814"
     ],
     "queue": [],
     "buys": {
@@ -23993,6 +24002,28 @@
           "price": 3.0,
           "value": 20250.0,
           "acc": "0001104659-26-134546"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Wu Junhua",
+          "title": "Chief Strategy Officer",
+          "date": "2026-12-07",
+          "shares": 10000.0,
+          "price": 3.03,
+          "value": 30299.999999999996,
+          "acc": "0001104659-26-135737"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Wu Junhua",
+          "title": "Chief Strategy Officer",
+          "date": "2026-12-08",
+          "shares": 10000.0,
+          "price": 3.21,
+          "value": 32100.0,
+          "acc": "0001104659-26-135737"
         }
       ],
       "FCCO": [
@@ -26291,6 +26322,96 @@
           "price": 456.01,
           "value": 16459.680949999998,
           "acc": "0001225208-26-009524"
+        }
+      ],
+      "TSM": [
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Chuang Tzu-Sou",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 50.0,
+          "price": 70.14,
+          "value": 3507.0,
+          "acc": "0001046179-26-000814"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Cao Min",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 58.0,
+          "price": 70.14,
+          "value": 4068.12,
+          "acc": "0001046179-26-000815"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Chin Yung-Pei",
+          "title": "EVP and Co-COO",
+          "date": "2026-12-07",
+          "shares": 74.0,
+          "price": 70.14,
+          "value": 5190.36,
+          "acc": "0001046179-26-000816"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Zhang Kevin Xiaoqiang",
+          "title": "SVP and Deputy Co-COO",
+          "date": "2026-12-07",
+          "shares": 64.0,
+          "price": 70.14,
+          "value": 4488.96,
+          "acc": "0002115263-26-000002"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Chen Pei-Hung",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 48.0,
+          "price": 70.14,
+          "value": 3366.7200000000003,
+          "acc": "0001046179-26-000821"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Chuang Juiping",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 51.0,
+          "price": 70.14,
+          "value": 3577.14,
+          "acc": "0001046179-26-000822"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Chen Chih-Ho",
+          "title": "Controller",
+          "date": "2026-12-07",
+          "shares": 33.0,
+          "price": 70.14,
+          "value": 2314.62,
+          "acc": "0001046179-26-000823"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Chang Tzonz-Sheng",
+          "title": "SVP",
+          "date": "2026-12-07",
+          "shares": 55.0,
+          "price": 70.14,
+          "value": 3857.7,
+          "acc": "0001046179-26-000824"
         }
       ]
     },
