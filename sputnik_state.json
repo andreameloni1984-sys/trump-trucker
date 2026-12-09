@@ -1301,9 +1301,51 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "f9f82da49c68074069356831": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003274",
+      "form": "SCHEDULE 13D/A",
+      "filed_at": "2026-12-08",
+      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003274/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "event_id": "f9f82da49c68074069356831",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "241cb5c68986305e8aa60127": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003272",
+      "form": "SCHEDULE 13D/A",
+      "filed_at": "2026-12-08",
+      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003272/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "event_id": "241cb5c68986305e8aa60127",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "052bb4efd2ee9e190ee56674": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003273",
+      "form": "4",
+      "filed_at": "2026-12-08",
+      "primary_document": "xslF345X06/ownership.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003273/xslF345X06/ownership.xml",
+      "event_id": "052bb4efd2ee9e190ee56674",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T02:30:09.932229+00:00",
+  "updated_at": "2026-12-09T02:32:26.565479+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13025,6 +13067,27 @@
       "source_kind": "FORM4_TRANSACTION",
       "issuer": "Centuri Holdings, Inc.",
       "ticker": "CTRI"
+    },
+    "da5f88a482aea3cd226313bc": {
+      "event_id": "052bb4efd2ee9e190ee56674",
+      "cik": "0000921669",
+      "company": "ICAHN CARL C",
+      "form": "4",
+      "action": "VENDUTO",
+      "security": "Common Stock, $0.01 par value per share",
+      "shares": "2800000",
+      "price": "7.00",
+      "transaction_date": "2026-12-04",
+      "reporting_owner": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003273/xslF345X06/ownership.xml",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_code": "S",
+      "filing_date": "2026-12-08",
+      "source_kind": "FORM4_TRANSACTION",
+      "issuer": "MONRO, INC.",
+      "ticker": "MNRO",
+      "cusip": ""
     }
   },
   "morning_brief_date": "2026-12-09",
@@ -20030,7 +20093,10 @@
     "f2df4ec96833c494c568cd54": "2026-12-04T06:49:52.488754+00:00",
     "bf52559b24f9a8e67b1be48f": "2026-12-04T06:49:52.488754+00:00",
     "364edcee933c97540a6bbf0d": "2026-12-04T06:49:52.488754+00:00",
-    "688e5eced2499be92a6d916a": "2026-12-04T06:49:52.488754+00:00"
+    "688e5eced2499be92a6d916a": "2026-12-04T06:49:52.488754+00:00",
+    "f9f82da49c68074069356831": "2026-12-09T02:32:20.546086+00:00",
+    "241cb5c68986305e8aa60127": "2026-12-09T02:32:20.546086+00:00",
+    "052bb4efd2ee9e190ee56674": "2026-12-09T02:32:20.546086+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -20466,6 +20532,24 @@
       "themes": [],
       "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003145/xslF345X06/ownership.xml",
       "seen_at": "2026-12-03T02:32:13.044949+00:00"
+    },
+    "052bb4efd2ee9e190ee56674|Common Stock, $0.01 par value per share|2800000|7.00|2026-12-04|S": {
+      "kind": "TRADE",
+      "cik": "0000921669",
+      "who": "Carl Icahn",
+      "insider": false,
+      "owner": "ICAHN CARL C",
+      "action": "VENDUTO",
+      "security": "Common Stock",
+      "issuer": "MONRO, INC. (MNRO)",
+      "shares": 2800000.0,
+      "price": 7.0,
+      "value": 19600000.0,
+      "date": "2026-12-04",
+      "filed": "2026-12-08",
+      "themes": [],
+      "url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003273/xslF345X06/ownership.xml",
+      "seen_at": "2026-12-09T02:32:21.676016+00:00"
     }
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
@@ -20531,8 +20615,8 @@
   "analyst_counts": {
     "Trump": 26,
     "chiamate al mercato": 0,
-    "quote/comunicati": 4,
-    "operazioni miliardari": 4
+    "quote/comunicati": 6,
+    "operazioni miliardari": 5
   },
   "analyst_report_week": "2026-W49",
   "analyst_posts_seen": {
@@ -20693,11 +20777,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T02:30:09.917629+00:00",
+      "at": "2026-12-09T02:32:24.867007+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T02:30:09.917629+00:00",
+      "at": "2026-12-09T02:32:24.867007+00:00",
       "market": false
     }
   },
@@ -23849,7 +23933,11 @@
       "0001673358-26-000173",
       "0001214659-26-015259",
       "0001855612-26-000164",
-      "0001012975-26-001156"
+      "0001012975-26-001156",
+      "0001539497-26-003273",
+      "0001794156-26-000040",
+      "0001794156-26-000039",
+      "0002161365-26-000014"
     ],
     "queue": [],
     "buys": {

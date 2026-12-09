@@ -26,6 +26,16 @@
   {
    "kind": "TRADE",
    "who": "Carl Icahn",
+   "filed": "2026-12-08",
+   "themes": [],
+   "action": "VENDUTO",
+   "security": "Common Stock",
+   "issuer": "MONRO, INC. (MNRO)",
+   "value": 19600000.0
+  },
+  {
+   "kind": "TRADE",
+   "who": "Carl Icahn",
    "filed": "2026-12-02",
    "themes": [],
    "action": "VENDUTO",
@@ -175,5 +185,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-09T00:30:10.557280+00:00"
+ "updated_at": "2026-12-09T02:32:24.868174+00:00"
 }
