@@ -1303,7 +1303,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T00:27:08.405192+00:00",
+  "updated_at": "2026-12-09T00:30:11.064418+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1312,6 +1312,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "72e29f02f468a6dea12c6458": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43913",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117753510317091760",
+      "title": "To Members of the Federal Reserve Board:These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be",
+      "published": "Wed, 09 Dec 2026 00:26:15 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "To Members of the Federal Reserve Board:These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be out of business. Their surpluses would disappear. The United States should pay the Lowest Interest Rate of any Country in the World, which used to be the case. Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate. It should be the opposite. When we do well, we become a better Credit, and the Rates should go down, not up. That alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt. Under present day Policy, our Success is immediately nullified. There is no Inflation and, even if there is, we shouldn’t stifle our Growth. GDP of 4.3% is good to many, but not to me. We should have a GDP of 20, and even 25%, and low Interest Rates will let us do that. We will be the Financial Wonder of the World, again, and that’s what we should be striving for. Every poin",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T00:30:10.539447+00:00",
+      "event_id": "72e29f02f468a6dea12c6458",
+      "action_reaction": {
+        "event_id": "72e29f02f468a6dea12c6458",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "b24777f9a7f37ece5621e5d3": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8584,29 +8607,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "bc7c9873cf16a0462dcf5c21": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43438",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117555228889927200",
-      "title": "FoxNews Ratings are way down (27%!) because they’re spending too much time covering the Trump Deranged Dumocrats! All of those people who used to watch Fox, and no longer do, get it. It’s them, not me — My numbers are better than they have ever been. The new CNN Poll stated that “TRUMP” is at 99% am",
-      "published": "Wed, 04 Nov 2026 00:00:40 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "FoxNews Ratings are way down (27%!) because they’re spending too much time covering the Trump Deranged Dumocrats! All of those people who used to watch Fox, and no longer do, get it. It’s them, not me — My numbers are better than they have ever been. The new CNN Poll stated that “TRUMP” is at 99% am FoxNews Ratings are way down (27%!) because they’re spending too much time covering the Trump Deranged Dumocrats! All of those people who used to watch Fox, and no longer do, get it. It’s them, not me — My numbers are better than they have ever been. The new CNN Poll stated that “TRUMP” is at 99% among Republicans and, among Republican Presidents, “TRUMP” is at 53%, compared to Ronald Reagan at 18%, and Abraham Lincoln at 8%! Fox knows this, and so does everyone else! Also, why is Fox Corp. spending so much money donating to the Worst of the Worst, including Hakeem Jeffries, Jamie Raskin, Ted Lieu, Pete Aguilar, the California Dumocratic Party, the Dumocratic Congressional Campaign Committee, the Dumocratic Senatorial Campaign Committee, the Congressional Black Caucus PAC, the CHC Bold PAC, and the New Dumocrat Coalition Action Fund, among others? No wonder FoxNews Ratings are collapsing, and they’re going to go down a lot further. They’re way down, not because of me, but because they are AGAINST me! This happened once before, and Fox almost collapsed. It’s happening again! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.986137+00:00",
-      "event_id": "bc7c9873cf16a0462dcf5c21",
-      "action_reaction": {
-        "event_id": "bc7c9873cf16a0462dcf5c21",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13821,7 +13821,8 @@
     "190af7c1bc396ebb43b73cd7": "2026-12-07T04:30:10.852902+00:00",
     "7c30b520ff7a9b89d8768dc6": "2026-12-07T04:32:15.038082+00:00",
     "085d371437c6a0f467bd5740": "2026-12-07T18:45:08.904864+00:00",
-    "0ba56776042dcbd4f7662772": "2026-12-08T12:06:08.774740+00:00"
+    "0ba56776042dcbd4f7662772": "2026-12-08T12:06:08.774740+00:00",
+    "72e29f02f468a6dea12c6458": "2026-12-09T00:30:10.539428+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20512,7 +20513,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 25,
+    "Trump": 26,
     "chiamate al mercato": 0,
     "quote/comunicati": 4,
     "operazioni miliardari": 4
@@ -20676,7 +20677,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T00:27:08.392498+00:00",
+      "at": "2026-12-09T00:30:10.555573+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43913": {
+      "at": "2026-12-09T00:30:10.555573+00:00",
       "market": false
     }
   },
