@@ -1345,15 +1345,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T14:00:12.058047+00:00",
+  "updated_at": "2026-12-09T14:02:15.316008+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "f0cd393913d28e73c6f5b056",
+    "TRUTH_ARCHIVE": "99cc36105ec40d0173d8a1c6",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "99cc36105ec40d0173d8a1c6": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 9, 2026, 8:47 AM Original Post It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Gabe’s opponent, Pat Moore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T14:02:14.581325+00:00",
+      "event_id": "99cc36105ec40d0173d8a1c6",
+      "action_reaction": {
+        "event_id": "99cc36105ec40d0173d8a1c6",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "5236659aa169e420fc636464": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8642,29 +8671,6 @@
       "event_id": "57ca4302b7afb69d6e9331e6",
       "action_reaction": {
         "event_id": "57ca4302b7afb69d6e9331e6",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "a1942c9913ab7bc35db4f22b": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43451",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117553613220175280",
-      "title": "Trump’s Midterm Travel Runs Circles Around Obama, Biden:",
-      "published": "Tue, 03 Nov 2026 17:09:47 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Trump’s Midterm Travel Runs Circles Around Obama, Biden: Trump’s Midterm Travel Runs Circles Around Obama, Biden: https://www. dailysignal.com/2026/11/03/tru mps-midterm-travel-blitz-surpasses-predecessors/",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.987640+00:00",
-      "event_id": "a1942c9913ab7bc35db4f22b",
-      "action_reaction": {
-        "event_id": "a1942c9913ab7bc35db4f22b",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20788,15 +20794,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T14:00:12.046464+00:00",
+      "at": "2026-12-09T14:02:15.306895+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T14:00:12.046464+00:00",
+      "at": "2026-12-09T14:02:15.306895+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T14:00:12.046464+00:00",
+      "at": "2026-12-09T14:02:15.306895+00:00",
       "market": false
     }
   },
@@ -24043,7 +24049,9 @@
       "0001976408-26-001038",
       "0002119764-26-000049",
       "0002119764-26-000047",
-      "0001235110-26-000068"
+      "0001235110-26-000068",
+      "0001828057-26-000024",
+      "0000935596-26-000036"
     ],
     "queue": [],
     "buys": {
