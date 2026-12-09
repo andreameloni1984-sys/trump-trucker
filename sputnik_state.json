@@ -1345,15 +1345,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T17:45:09.385955+00:00",
+  "updated_at": "2026-12-09T17:47:14.566017+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "99cc36105ec40d0173d8a1c6",
+    "TRUTH_ARCHIVE": "78d8914e74680bc24bd7aadb",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "78d8914e74680bc24bd7aadb": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 9, 2026, 12:40 PM Original Post “99% APPROVAL RATING IN THE REPUBLICAN PARTY!” Thank you. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 9, 2026, 8:47 AM Original Post It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Gabe’s opponent, Pat Moore, is a Radic",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T17:47:14.135146+00:00",
+      "event_id": "78d8914e74680bc24bd7aadb",
+      "action_reaction": {
+        "event_id": "78d8914e74680bc24bd7aadb",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "99cc36105ec40d0173d8a1c6": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8648,29 +8677,6 @@
       "event_id": "646d43f961feef3be3b06468",
       "action_reaction": {
         "event_id": "646d43f961feef3be3b06468",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "57ca4302b7afb69d6e9331e6": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43455",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552846369178812",
-      "title": "TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE FOR: – Barry Moore for U.S. Senate– Tommy Tuberville for Governor– John Wahl for Lieutenant Governor– Katherine Robertson for Attorney General– Jerry Carl for U.S. Congress (AL-01)– Rhett Marques for U.S. Congress (AL-02)– Mike Rogers for U.S. Congres",
-      "published": "Tue, 03 Nov 2026 13:54:46 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE FOR: – Barry Moore for U.S. Senate– Tommy Tuberville for Governor– John Wahl for Lieutenant Governor– Katherine Robertson for Attorney General– Jerry Carl for U.S. Congress (AL-01)– Rhett Marques for U.S. Congress (AL-02)– Mike Rogers for U.S. Congres TO THE GREAT PEOPLE OF ALABAMA, GET OUT AND VOTE FOR: – Barry Moore for U.S. Senate – Tommy Tuberville for Governor – John Wahl for Lieutenant Governor – Katherine Robertson for Attorney General – Jerry Carl for U.S. Congress (AL-01) – Rhett Marques for U.S. Congress (AL-02) – Mike Rogers for U.S. Congress (AL-03) – Robert Aderholt for U.S. Congress (AL-04) – Dale Strong for U.S. Congress (AL-05) – Gary Palmer for U.S. Congress (AL-06) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/alabama/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.988251+00:00",
-      "event_id": "57ca4302b7afb69d6e9331e6",
-      "action_reaction": {
-        "event_id": "57ca4302b7afb69d6e9331e6",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20794,15 +20800,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T17:45:09.376769+00:00",
+      "at": "2026-12-09T17:47:14.551439+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T17:45:09.376769+00:00",
+      "at": "2026-12-09T17:47:14.551439+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T17:45:09.376769+00:00",
+      "at": "2026-12-09T17:47:14.551439+00:00",
       "market": false
     }
   },
@@ -24076,7 +24082,11 @@
       "0001225208-26-009536",
       "0001189422-26-000037",
       "0002137182-26-000006",
-      "0001104659-26-135857"
+      "0001104659-26-135857",
+      "0002137182-26-000007",
+      "0001096906-26-001953",
+      "0002047774-26-000009",
+      "0002100449-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -26909,6 +26919,19 @@
           "price": 55.5999,
           "value": 277999.5,
           "acc": "0001189422-26-000037"
+        }
+      ],
+      "BLBD": [
+        {
+          "ticker": "BLBD",
+          "issuer": "Blue Bird Corp",
+          "owner": "Thau Daniel Mark",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 501.0,
+          "price": 42.64,
+          "value": 21362.64,
+          "acc": "0002047774-26-000009"
         }
       ]
     },
