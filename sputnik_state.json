@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T15:15:21.247186+00:00",
+  "updated_at": "2026-12-09T15:17:14.939988+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20794,15 +20794,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T15:15:21.235564+00:00",
+      "at": "2026-12-09T15:17:14.925432+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T15:15:21.235564+00:00",
+      "at": "2026-12-09T15:17:14.925432+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T15:15:21.235564+00:00",
+      "at": "2026-12-09T15:17:14.925432+00:00",
       "market": false
     }
   },
@@ -24058,7 +24058,8 @@
       "0000004977-26-000109",
       "0001096906-26-001951",
       "0001822492-26-000163",
-      "0001104659-26-135816"
+      "0001104659-26-135816",
+      "0001978033-26-000004"
     ],
     "queue": [],
     "buys": {
@@ -26854,6 +26855,19 @@
           "price": 20.2807,
           "value": 243368.4,
           "acc": "0001235110-26-000068"
+        }
+      ],
+      "BY": [
+        {
+          "ticker": "BY",
+          "issuer": "BYLINE BANCORP, INC.",
+          "owner": "Stewart Pamela C",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 1835.0,
+          "price": 35.515,
+          "value": 65170.025,
+          "acc": "0001978033-26-000004"
         }
       ]
     },
