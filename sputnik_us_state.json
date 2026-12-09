@@ -3167,22 +3167,6 @@
       "title": "Why AT&T’s stock is falling in the wake of new financial projections",
       "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39"
     },
-    "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c": {
-      "acquired": "2026-12-07T20:02:24.904124+00:00",
-      "acquisition_seconds": 444.904124,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-07T19:55:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c"
-    },
     "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e": {
       "acquired": "2026-12-09T12:32:33.190097+00:00",
       "acquisition_seconds": 333.190097,
@@ -3502,6 +3486,22 @@
       "status": "SCARTARE",
       "title": "ADGM Unveils Global Family Office Programme to Serve Growing Demand from Family Offices and HNWIs",
       "url": "https://www.prnewswire.com/news-releases/adgm-unveils-global-family-office-programme-to-serve-growing-demand-from-family-offices-and-hnwis-302960889.html"
+    },
+    "https://www.prnewswire.com/news-releases/adgt-advances-uae-owned-payments-technology-with-abu-dhabi-expansion-and-manufacturing-plans-302962417.html": {
+      "acquired": "2026-12-09T20:02:27.475816+00:00",
+      "acquisition_seconds": 267.475816,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T19:58:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADGT Advances UAE-Owned Payments Technology with Abu Dhabi Expansion and Manufacturing Plans",
+      "url": "https://www.prnewswire.com/news-releases/adgt-advances-uae-owned-payments-technology-with-abu-dhabi-expansion-and-manufacturing-plans-302962417.html"
     },
     "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-21-2026-302959650.html": {
       "acquired": "2026-12-08T13:17:25.615575+00:00",
@@ -5311,6 +5311,22 @@
       "title": "Erebor Bank Expands New York City Office Sixfold",
       "url": "https://www.prnewswire.com/news-releases/erebor-bank-expands-new-york-city-office-sixfold-302960914.html"
     },
+    "https://www.prnewswire.com/news-releases/erebor-bank-partners-with-cincinnatis-warsaw-federal-to-bring-capital-to-underserved-communities-302962415.html": {
+      "acquired": "2026-12-09T20:02:27.475816+00:00",
+      "acquisition_seconds": 147.475816,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Erebor Bank Partners With Cincinnati's Warsaw Federal to Bring Capital to Underserved Communities",
+      "url": "https://www.prnewswire.com/news-releases/erebor-bank-partners-with-cincinnatis-warsaw-federal-to-bring-capital-to-underserved-communities-302962415.html"
+    },
     "https://www.prnewswire.com/news-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-302959601.html": {
       "acquired": "2026-12-07T22:32:36.309526+00:00",
       "acquisition_seconds": 156.309526,
@@ -5390,22 +5406,6 @@
       "status": "SCARTARE",
       "title": "Executive Search and Advisory Firm Lauraniel Rebrands as BHTB Partners; Daniel Richards and Richard Draper to Lead Its Next Phase of Growth",
       "url": "https://www.prnewswire.com/news-releases/executive-search-and-advisory-firm-lauraniel-rebrands-as-bhtb-partners-daniel-richards-and-richard-draper-to-lead-its-next-phase-of-growth-302961437.html"
-    },
-    "https://www.prnewswire.com/news-releases/experienced-employee-benefits-partner-joins-latham--watkins-in-chicago-302959546.html": {
-      "acquired": "2026-12-07T20:02:24.925752+00:00",
-      "acquisition_seconds": 864.925752,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T19:48:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Experienced Employee Benefits Partner Joins Latham & Watkins in Chicago",
-      "url": "https://www.prnewswire.com/news-releases/experienced-employee-benefits-partner-joins-latham--watkins-in-chicago-302959546.html"
     },
     "https://www.prnewswire.com/news-releases/expertai-named-to-the-regtech100-for-the-third-consecutive-year-recognized-for-its-vertical-ai-innovation-in-financial-services-302961929.html": {
       "acquired": "2026-12-09T15:02:31.347780+00:00",
@@ -6046,6 +6046,22 @@
       "status": "SCARTARE",
       "title": "Heritage to Present at Sidoti Virtual Year End Conference",
       "url": "https://www.prnewswire.com/news-releases/heritage-to-present-at-sidoti-virtual-year-end-conference-302962295.html"
+    },
+    "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-secures-adgm-license-302962418.html": {
+      "acquired": "2026-12-09T20:02:27.475816+00:00",
+      "acquisition_seconds": 147.475816,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hogan Lovells Cadwalader secures ADGM license",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-secures-adgm-license-302962418.html"
     },
     "https://www.prnewswire.com/news-releases/holiday-visits-can-open-the-door-to-family-downsizing-conversations-302947761.html": {
       "acquired": "2026-12-08T15:32:26.927164+00:00",
@@ -7775,22 +7791,6 @@
       "title": "OHIO LAUNCHES AMERICA'S FIRST STATEWIDE COLLEGIATE ENTREPRENEURSHIP LEAGUE",
       "url": "https://www.prnewswire.com/news-releases/ohio-launches-americas-first-statewide-collegiate-entrepreneurship-league-302960030.html"
     },
-    "https://www.prnewswire.com/news-releases/operation-pathways-receives-440-000-investment-from-wells-fargo-to-support-housing-stability-and-economic-mobility-302959490.html": {
-      "acquired": "2026-12-07T20:02:24.925752+00:00",
-      "acquisition_seconds": 144.925752,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T20:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Operation Pathways Receives $440,000 investment from Wells Fargo to Support Housing Stability and Economic Mobility",
-      "url": "https://www.prnewswire.com/news-releases/operation-pathways-receives-440-000-investment-from-wells-fargo-to-support-housing-stability-and-economic-mobility-302959490.html"
-    },
     "https://www.prnewswire.com/news-releases/originpoint-adds-340-million-mortgage-team-led-by-matt-morrell-and-jason-thibodeau-302960433.html": {
       "acquired": "2026-12-08T16:02:26.723387+00:00",
       "acquisition_seconds": 146.723387,
@@ -8814,6 +8814,22 @@
       "status": "SCARTARE",
       "title": "SkyREM Acquires 450,873-Square-Foot Class A Rail-Served Logistics Facility Near the Port of Houston",
       "url": "https://www.prnewswire.com/news-releases/skyrem-acquires-450-873-square-foot-class-a-rail-served-logistics-facility-near-the-port-of-houston-302961899.html"
+    },
+    "https://www.prnewswire.com/news-releases/small-business-roundtable-in-partnership-with-public-private-strategies-and-novel-strategies-puts-entrepreneurs-at-the-center-of-north-americas-economic-future-with-ex26-302962419.html": {
+      "acquired": "2026-12-09T20:02:27.475816+00:00",
+      "acquisition_seconds": 147.475816,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Small Business Roundtable, in Partnership with Public Private Strategies and Novel Strategies, Puts Entrepreneurs at the Center of North America's Economic Future With EX26",
+      "url": "https://www.prnewswire.com/news-releases/small-business-roundtable-in-partnership-with-public-private-strategies-and-novel-strategies-puts-entrepreneurs-at-the-center-of-north-americas-economic-future-with-ex26-302962419.html"
     },
     "https://www.prnewswire.com/news-releases/southern-nevada-companies-announce-expansions-expected-to-create-41-new-jobs-and-more-than-10-million-in-capital-investment-302959586.html": {
       "acquired": "2026-12-07T21:02:32.745878+00:00",
