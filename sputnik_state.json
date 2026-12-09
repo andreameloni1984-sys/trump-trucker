@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T13:48:11.861757+00:00",
+  "updated_at": "2026-12-09T13:51:16.850646+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1354,6 +1354,29 @@
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "5236659aa169e420fc636464": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43917",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117756659671648986",
+      "title": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District!A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life",
+      "published": "Wed, 09 Dec 2026 13:47:10 +0000",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District!A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and American Agriculture, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Stop Migrant Crime, Strengthen our Military/Veterans, Advance Election Integrity, and Defend our always under siege Second Amendment. Gabe’s opponent, Pat Moore, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your guns. Pat Moore is Reckless, Radical, and Dangerous! Gabe Firment has my Complete and Total Endorsement to be the next Representative from Louisiana's 5th Congressional District. THIS SATURDAY, DECEMBER 12th, GE",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T13:51:16.826283+00:00",
+      "event_id": "5236659aa169e420fc636464",
+      "action_reaction": {
+        "event_id": "5236659aa169e420fc636464",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "d25cbc5673dc9eefcaf07043": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8647,29 +8670,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "cc191893149342953d173f3f": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43450",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117553650492622207",
-      "title": "The Daily Mail wrongly took my joke at a Presidential News Conference where the beautiful Lincoln Memorial Reflecting Pool was opened yesterday, and pretended it wasn't a joke when I said, I'm going to name it, \"TRUMP.\" Their dishonest, false headline states: \"Trump delivers final midterms speech to",
-      "published": "Tue, 03 Nov 2026 17:19:16 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "The Daily Mail wrongly took my joke at a Presidential News Conference where the beautiful Lincoln Memorial Reflecting Pool was opened yesterday, and pretended it wasn't a joke when I said, I'm going to name it, \"TRUMP.\" Their dishonest, false headline states: \"Trump delivers final midterms speech to The Daily Mail wrongly took my joke at a Presidential News Conference where the beautiful Lincoln Memorial Reflecting Pool was opened yesterday, and pretended it wasn't a joke when I said, I'm going to name it, \"TRUMP.\" Their dishonest, false headline states: \"Trump delivers final midterms speech to just 60 people at the renovated Reflecting Pool and threatens a major rename.\" It wasn't a \"Final Midterms Speech\" that only had 60 people, it was a NEWS CONFERENCE, nobody was invited, it was closed to the Public — Just Reporters. My Final Midterms Speech was the day before in lowa and Kansas, where we had 50,000 people. This just shows you how FAKE the News is. I said, very clearly, \"I'm joking.\" The Fake News is so corrupt! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.987471+00:00",
-      "event_id": "cc191893149342953d173f3f",
-      "action_reaction": {
-        "event_id": "cc191893149342953d173f3f",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13907,7 +13907,8 @@
     "085d371437c6a0f467bd5740": "2026-12-07T18:45:08.904864+00:00",
     "0ba56776042dcbd4f7662772": "2026-12-08T12:06:08.774740+00:00",
     "72e29f02f468a6dea12c6458": "2026-12-09T00:30:10.539428+00:00",
-    "d25cbc5673dc9eefcaf07043": "2026-12-09T13:47:20.253730+00:00"
+    "d25cbc5673dc9eefcaf07043": "2026-12-09T13:47:20.253730+00:00",
+    "5236659aa169e420fc636464": "2026-12-09T13:51:16.826272+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20787,11 +20788,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T13:48:11.845706+00:00",
+      "at": "2026-12-09T13:51:16.840283+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T13:48:11.845706+00:00",
+      "at": "2026-12-09T13:51:16.840283+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43917": {
+      "at": "2026-12-09T13:51:16.840283+00:00",
       "market": false
     }
   },
