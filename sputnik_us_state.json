@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/neurips-open-models-research": {
-      "acquired": "2026-12-07T22:16:20.254883+00:00",
-      "acquisition_seconds": 423.254883,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-07T22:09:17+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research"
-    },
     "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
       "acquired": "2026-12-08T16:17:27.193729+00:00",
       "acquisition_seconds": 324.193729,
@@ -2784,6 +2768,22 @@
       "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
       "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508"
     },
+    "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667": {
+      "acquired": "2026-12-09T22:17:40.898353+00:00",
+      "acquisition_seconds": 160.898353,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T22:15:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+      "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667"
+    },
     "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323": {
       "acquired": "2026-12-09T11:02:23.063639+00:00",
       "acquisition_seconds": 143.063639,
@@ -3263,6 +3263,22 @@
       "status": "SCARTARE",
       "title": "Why AT&T’s stock is falling in the wake of new financial projections",
       "url": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39"
+    },
+    "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d": {
+      "acquired": "2026-12-09T22:17:40.898353+00:00",
+      "acquisition_seconds": 460.898353,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T22:10:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+      "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d"
     },
     "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e": {
       "acquired": "2026-12-09T12:32:33.190097+00:00",
@@ -6352,22 +6368,6 @@
       "title": "Home Prices Slip as Sales Fall to Lowest Level in Over a Decade",
       "url": "https://www.prnewswire.com/news-releases/home-prices-slip-as-sales-fall-to-lowest-level-in-over-a-decade-302959984.html"
     },
-    "https://www.prnewswire.com/news-releases/housecanary-completes-reorganization-and-emerges-from-chapter-11-302959651.html": {
-      "acquired": "2026-12-07T22:16:20.087067+00:00",
-      "acquisition_seconds": 440.087067,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T22:09:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "HouseCanary Completes Reorganization and Emerges From Chapter 11",
-      "url": "https://www.prnewswire.com/news-releases/housecanary-completes-reorganization-and-emerges-from-chapter-11-302959651.html"
-    },
     "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html": {
       "acquired": "2026-12-09T14:32:23.957812+00:00",
       "acquisition_seconds": 623.957812,
@@ -7103,6 +7103,22 @@
       "status": "SCARTARE",
       "title": "Leading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape Allocation",
       "url": "https://www.prnewswire.com/news-releases/leading-global-investors-gather-at-asset-abu-dhabi-as-ai-and-private-markets-reshape-allocation-302960994.html"
+    },
+    "https://www.prnewswire.com/news-releases/les-principaux-investisseurs-du-monde-se-reunissent-a-asset-abu-dhabi-alors-que-lia-et-les-marches-prives-redefinissent-la-repartition-des-actifs-302962532.html": {
+      "acquired": "2026-12-09T22:17:40.883050+00:00",
+      "acquisition_seconds": 820.88305,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T22:04:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Les principaux investisseurs du monde se réunissent à Asset Abu Dhabi alors que l'IA et les marchés privés redéfinissent la répartition des actifs",
+      "url": "https://www.prnewswire.com/news-releases/les-principaux-investisseurs-du-monde-se-reunissent-a-asset-abu-dhabi-alors-que-lia-et-les-marches-prives-redefinissent-la-repartition-des-actifs-302962532.html"
     },
     "https://www.prnewswire.com/news-releases/less-said-more-done-us-sustainable-investors-may-have-dropped-the-labels-but-not-the-work-302961334.html": {
       "acquired": "2026-12-09T13:02:39.206811+00:00",
