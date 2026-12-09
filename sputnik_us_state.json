@@ -2066,8 +2066,8 @@
       "url": "https://www.govinfo.gov/app/details/BILLS-119sres985is"
     },
     "https://www.govinfo.gov/app/details/PLAW-119publ147": {
-      "acquired": "2026-12-07T15:02:27.779763+00:00",
-      "acquisition_seconds": 506.779763,
+      "acquired": "2026-12-09T15:02:31.411883+00:00",
+      "acquisition_seconds": 79291.411883,
       "beneficiaries": [],
       "bias": null,
       "category": "presidential",
@@ -2075,15 +2075,15 @@
       "issuer": "",
       "kind": "policy",
       "penalized": [],
-      "published": "2026-12-07T14:54:01+00:00",
+      "published": "2026-12-08T17:01:00+00:00",
       "source": "Leggi federali / GovInfo",
       "status": "SCARTARE",
       "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ147"
     },
     "https://www.govinfo.gov/app/details/PLAW-119publ148": {
-      "acquired": "2026-12-07T15:02:27.779763+00:00",
-      "acquisition_seconds": 506.779763,
+      "acquired": "2026-12-09T15:02:31.411883+00:00",
+      "acquisition_seconds": 79291.411883,
       "beneficiaries": [],
       "bias": null,
       "category": "presidential",
@@ -2091,15 +2091,15 @@
       "issuer": "",
       "kind": "policy",
       "penalized": [],
-      "published": "2026-12-07T14:54:01+00:00",
+      "published": "2026-12-08T17:01:00+00:00",
       "source": "Leggi federali / GovInfo",
       "status": "SCARTARE",
       "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ148"
     },
     "https://www.govinfo.gov/app/details/PLAW-119publ149": {
-      "acquired": "2026-12-07T15:02:27.779763+00:00",
-      "acquisition_seconds": 506.779763,
+      "acquired": "2026-12-09T15:02:31.411883+00:00",
+      "acquisition_seconds": 79291.411883,
       "beneficiaries": [],
       "bias": null,
       "category": "presidential",
@@ -2107,7 +2107,7 @@
       "issuer": "",
       "kind": "policy",
       "penalized": [],
-      "published": "2026-12-07T14:54:01+00:00",
+      "published": "2026-12-08T17:01:00+00:00",
       "source": "Leggi federali / GovInfo",
       "status": "SCARTARE",
       "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
@@ -3457,6 +3457,22 @@
       "title": "Aerial View Includes OFAC Sanctions Screening and AML Monitoring in Its Standard Trade Surveillance Package",
       "url": "https://www.prnewswire.com/news-releases/aerial-view-includes-ofac-sanctions-screening-and-aml-monitoring-in-its-standard-trade-surveillance-package-302957717.html"
     },
+    "https://www.prnewswire.com/news-releases/affidian-credit-union-selects-mantl-to-power-account-origination-unlocking-the-full-value-of-the-alkami-digital-sales--service-platform-302960854.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Affidian Credit Union Selects MANTL to Power Account Origination, Unlocking the Full Value of the Alkami Digital Sales & Service Platform",
+      "url": "https://www.prnewswire.com/news-releases/affidian-credit-union-selects-mantl-to-power-account-origination-unlocking-the-full-value-of-the-alkami-digital-sales--service-platform-302960854.html"
+    },
     "https://www.prnewswire.com/news-releases/affordable-care-act-enrollment-74-of-enrollees-report-double-digit-premium-increases-for-2027-302961383.html": {
       "acquired": "2026-12-09T14:02:24.069723+00:00",
       "acquisition_seconds": 144.069723,
@@ -4016,22 +4032,6 @@
       "status": "SCARTARE",
       "title": "Bazooka Brands Appoints David Cooperman as Chief Financial Officer",
       "url": "https://www.prnewswire.com/news-releases/bazooka-brands-appoints-david-cooperman-as-chief-financial-officer-302959798.html"
-    },
-    "https://www.prnewswire.com/news-releases/berger-montague-files-class-action-against-ag-growth-international-over-brazil-projects-302957581.html": {
-      "acquired": "2026-12-07T15:02:27.841004+00:00",
-      "acquisition_seconds": 147.841004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Berger Montague Files Class Action Against AG Growth International Over Brazil Projects",
-      "url": "https://www.prnewswire.com/news-releases/berger-montague-files-class-action-against-ag-growth-international-over-brazil-projects-302957581.html"
     },
     "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302960364.html": {
       "acquired": "2026-12-08T14:17:25.792678+00:00",
@@ -5265,6 +5265,22 @@
       "title": "Erebor Bank to Provide $125 Million Credit Facility to Positron AI",
       "url": "https://www.prnewswire.com/news-releases/erebor-bank-to-provide-125-million-credit-facility-to-positron-ai-302959601.html"
     },
+    "https://www.prnewswire.com/news-releases/erik-recinos-joins-republic-business-credit-as-vice-president-portfolio-manager--recourse-factoring-302958752.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Erik Recinos Joins Republic Business Credit as Vice President, Portfolio Manager - Recourse Factoring",
+      "url": "https://www.prnewswire.com/news-releases/erik-recinos-joins-republic-business-credit-as-vice-president-portfolio-manager--recourse-factoring-302958752.html"
+    },
     "https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-climate-global---climate-resilient-reit-index-etf-nyse-clim-302961255.html": {
       "acquired": "2026-12-09T13:33:02.197550+00:00",
       "acquisition_seconds": 182.19755,
@@ -5312,6 +5328,22 @@
       "status": "SCARTARE",
       "title": "Experienced Employee Benefits Partner Joins Latham & Watkins in Chicago",
       "url": "https://www.prnewswire.com/news-releases/experienced-employee-benefits-partner-joins-latham--watkins-in-chicago-302959546.html"
+    },
+    "https://www.prnewswire.com/news-releases/expertai-named-to-the-regtech100-for-the-third-consecutive-year-recognized-for-its-vertical-ai-innovation-in-financial-services-302961929.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Expert.ai Named to the RegTech100 for the Third Consecutive Year, Recognized for Its Vertical AI Innovation in Financial Services",
+      "url": "https://www.prnewswire.com/news-releases/expertai-named-to-the-regtech100-for-the-third-consecutive-year-recognized-for-its-vertical-ai-innovation-in-financial-services-302961929.html"
     },
     "https://www.prnewswire.com/news-releases/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed-302959661.html": {
       "acquired": "2026-12-08T14:02:26.541459+00:00",
@@ -5456,6 +5488,22 @@
       "status": "SCARTARE",
       "title": "First Hope Bank Launches Redesigned Website",
       "url": "https://www.prnewswire.com/news-releases/first-hope-bank-launches-redesigned-website-302959353.html"
+    },
+    "https://www.prnewswire.com/news-releases/fomo-partners-with-mesh-to-power-seamless-crypto-deposits-for-traders-302961031.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "fomo Partners with Mesh to Power Seamless Crypto Deposits for Traders",
+      "url": "https://www.prnewswire.com/news-releases/fomo-partners-with-mesh-to-power-seamless-crypto-deposits-for-traders-302961031.html"
     },
     "https://www.prnewswire.com/news-releases/foundation-future-industries-strengthens-board-and-defense-advisory-bench-302959354.html": {
       "acquired": "2026-12-07T18:02:35.322035+00:00",
@@ -5777,22 +5825,6 @@
       "title": "Guardian's record $1.9 billion dividend adds value for policyholders as Americans seek greater financial well-being",
       "url": "https://www.prnewswire.com/news-releases/guardians-record-1-9-billion-dividend-adds-value-for-policyholders-as-americans-seek-greater-financial-well-being-302961265.html"
     },
-    "https://www.prnewswire.com/news-releases/guardians-the-year-ahead-examines-the-forces-shaping-financial-planning-in-2027-302958189.html": {
-      "acquired": "2026-12-07T15:02:27.841004+00:00",
-      "acquisition_seconds": 147.841004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Guardian's \"The Year Ahead\" examines the forces shaping financial planning in 2027",
-      "url": "https://www.prnewswire.com/news-releases/guardians-the-year-ahead-examines-the-forces-shaping-financial-planning-in-2027-302958189.html"
-    },
     "https://www.prnewswire.com/news-releases/guggenheim-brothers-media-errichtet-globalen-hauptsitz-in-adgm-mit-unterstutzung-der-guggenheim-family-eih-und-yas-holding-302959677.html": {
       "acquired": "2026-12-07T23:02:29.042477+00:00",
       "acquisition_seconds": 929.042477,
@@ -5952,22 +5984,6 @@
       "status": "SCARTARE",
       "title": "HelloNation Article Examines Midland, TX, New Construction Homes Featuring Expert Home Builder Chilton McKnight",
       "url": "https://www.prnewswire.com/news-releases/hellonation-article-examines-midland-tx-new-construction-homes-featuring-expert-home-builder-chilton-mcknight-302922553.html"
-    },
-    "https://www.prnewswire.com/news-releases/highstreet-insurance-partners-ignites-the-firefly-effect-through-nationwide-day-of-giving-302959245.html": {
-      "acquired": "2026-12-07T15:02:27.841004+00:00",
-      "acquisition_seconds": 147.841004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Highstreet Insurance Partners Ignites The Firefly Effect Through Nationwide Day of Giving",
-      "url": "https://www.prnewswire.com/news-releases/highstreet-insurance-partners-ignites-the-firefly-effect-through-nationwide-day-of-giving-302959245.html"
     },
     "https://www.prnewswire.com/news-releases/holiday-visits-can-open-the-door-to-family-downsizing-conversations-302947761.html": {
       "acquired": "2026-12-08T15:32:26.927164+00:00",
@@ -7521,6 +7537,22 @@
       "title": "New York, Londres et Singapour dominent le classement des villes financières de 2026, avec des scores en hausse dans 58 des 61 villes",
       "url": "https://www.prnewswire.com/news-releases/new-york-londres-et-singapour-dominent-le-classement-des-villes-financieres-de-2026-avec-des-scores-en-hausse-dans-58-des-61-villes-302961045.html"
     },
+    "https://www.prnewswire.com/news-releases/newmark-named-euromoneys-best-real-estate-adviser-in-north-america-and-colombia-302961169.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Newmark Named Euromoney's Best Real Estate Adviser in North America and Colombia",
+      "url": "https://www.prnewswire.com/news-releases/newmark-named-euromoneys-best-real-estate-adviser-in-north-america-and-colombia-302961169.html"
+    },
     "https://www.prnewswire.com/news-releases/nexa-lending-welcomes-adaxa-expanding-its-reach-in-direct-to-consumer-mortgage-origination-302959946.html": {
       "acquired": "2026-12-08T13:02:26.777388+00:00",
       "acquisition_seconds": 146.777388,
@@ -7840,22 +7872,6 @@
       "status": "SCARTARE",
       "title": "Pearl Meyer Appoints Yana Watson Kakar as Chief Executive Officer",
       "url": "https://www.prnewswire.com/news-releases/pearl-meyer-appoints-yana-watson-kakar-as-chief-executive-officer-302961399.html"
-    },
-    "https://www.prnewswire.com/news-releases/phase-3-blood-cancer-data-take-center-stage-as-ash-2026-opens-saturday-in-new-orleans-302959265.html": {
-      "acquired": "2026-12-07T15:02:27.841004+00:00",
-      "acquisition_seconds": 627.841004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T14:52:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Phase 3 Blood Cancer Data Take Center Stage as ASH 2026 Opens Saturday in New Orleans",
-      "url": "https://www.prnewswire.com/news-releases/phase-3-blood-cancer-data-take-center-stage-as-ash-2026-opens-saturday-in-new-orleans-302959265.html"
     },
     "https://www.prnewswire.com/news-releases/picklemans-gourmet-cafe-redefines-franchise-growth-with-flexible-real-estate-strategy-and-industry-leading-franchisee-reinvestment-302960061.html": {
       "acquired": "2026-12-08T14:02:26.541459+00:00",
@@ -8753,6 +8769,22 @@
       "title": "Southern Nevada Companies Announce Expansions Expected to Create 41 New Jobs and More Than $10 Million in Capital Investment",
       "url": "https://www.prnewswire.com/news-releases/southern-nevada-companies-announce-expansions-expected-to-create-41-new-jobs-and-more-than-10-million-in-capital-investment-302959586.html"
     },
+    "https://www.prnewswire.com/news-releases/southstate-earns-national-recognition-for-banking-workplace-culture-and-growth-302960657.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "SouthState Earns National Recognition for Banking, Workplace Culture and Growth",
+      "url": "https://www.prnewswire.com/news-releases/southstate-earns-national-recognition-for-banking-workplace-culture-and-growth-302960657.html"
+    },
     "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-kalshi-launch-first-indices-based-on-kalshi-basketball-event-contracts-powered-by-databricks-302960661.html": {
       "acquired": "2026-12-08T15:02:23.410714+00:00",
       "acquisition_seconds": 143.410714,
@@ -8848,6 +8880,22 @@
       "status": "SCARTARE",
       "title": "Start einer Tranche in Höhe von 250 Millionen Euro im Rahmen des Aktienrückkaufprogramms",
       "url": "https://www.prnewswire.com/news-releases/start-einer-tranche-in-hohe-von-250-millionen-euro-im-rahmen-des-aktienruckkaufprogramms-302961866.html"
+    },
+    "https://www.prnewswire.com/news-releases/state-farm-commits-1-5-million-to-ymca-of-metropolitan-los-angeles-with-launch-of-five-year-program-to-help-families-prepare-for-emergencies-302961394.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "State Farm® Commits $1.5 Million to YMCA of Metropolitan Los Angeles® with Launch of Five-Year Program to Help Families Prepare for Emergencies",
+      "url": "https://www.prnewswire.com/news-releases/state-farm-commits-1-5-million-to-ymca-of-metropolitan-los-angeles-with-launch-of-five-year-program-to-help-families-prepare-for-emergencies-302961394.html"
     },
     "https://www.prnewswire.com/news-releases/steward-partners-leadership-team-honored-at-the-2026-thinkadvisor-luminaries-awards-302961390.html": {
       "acquired": "2026-12-09T14:17:37.741397+00:00",
@@ -8993,22 +9041,6 @@
       "title": "The Conference Board Announces Senior Advisory Board for Canada",
       "url": "https://www.prnewswire.com/news-releases/the-conference-board-announces-senior-advisory-board-for-canada-302960135.html"
     },
-    "https://www.prnewswire.com/news-releases/the-conference-board-employment-trends-index-eti-rebounded-in-november-302959247.html": {
-      "acquired": "2026-12-07T15:02:27.841004+00:00",
-      "acquisition_seconds": 147.841004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Conference Board Employment Trends Index™ (ETI) Rebounded in November",
-      "url": "https://www.prnewswire.com/news-releases/the-conference-board-employment-trends-index-eti-rebounded-in-november-302959247.html"
-    },
     "https://www.prnewswire.com/news-releases/the-dominion-group-named-a-baltimore-sun-top-workplace-for-the-third-consecutive-year-302959391.html": {
       "acquired": "2026-12-07T17:02:22.987546+00:00",
       "acquisition_seconds": 982.987546,
@@ -9073,22 +9105,6 @@
       "title": "Thomas Ruggie Named to InvestmentNews Hot List Of 100 Top Financial Professionals for Third Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/thomas-ruggie-named-to-investmentnews-hot-list-of-100-top-financial-professionals-for-third-consecutive-year-302960134.html"
     },
-    "https://www.prnewswire.com/news-releases/thunderlys-american-dreamers-campaign-explores-why-entrepreneurs-choose-franchising-302958693.html": {
-      "acquired": "2026-12-07T15:02:27.841004+00:00",
-      "acquisition_seconds": 147.841004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Thunderly's \"American Dreamers\" Campaign Explores Why Entrepreneurs Choose Franchising",
-      "url": "https://www.prnewswire.com/news-releases/thunderlys-american-dreamers-campaign-explores-why-entrepreneurs-choose-franchising-302958693.html"
-    },
     "https://www.prnewswire.com/news-releases/tiffany--co-leaded-glass-table-lamps-illuminated-the-top-tier-of-morphys-2-8m-fine--decorative-arts-auction-302961427.html": {
       "acquired": "2026-12-09T13:47:30.632301+00:00",
       "acquisition_seconds": 870.632301,
@@ -9120,6 +9136,22 @@
       "status": "SCARTARE",
       "title": "Tokenized BOXABL stock lists on Solana through Sunrise for eligible non-U.S. investors",
       "url": "https://www.prnewswire.com/news-releases/tokenized-boxabl-stock-lists-on-solana-through-sunrise-for-eligible-non-us-investors-302959892.html"
+    },
+    "https://www.prnewswire.com/news-releases/tradr-announces-liquidation-of-mchu-mrax-and-umcu-302961962.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 151.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Tradr Announces Liquidation of MCHU, MRAX and UMCU",
+      "url": "https://www.prnewswire.com/news-releases/tradr-announces-liquidation-of-mchu-mrax-and-umcu-302961962.html"
     },
     "https://www.prnewswire.com/news-releases/transamerica-institutes-new-insights-hub-empowers-americans-to-navigate-the-future-302961393.html": {
       "acquired": "2026-12-09T08:02:25.871610+00:00",
@@ -9248,6 +9280,22 @@
       "status": "SCARTARE",
       "title": "Upstream Academy Joins Sorren, Expanding Leadership Development and Advisory Resources for the Accounting Profession",
       "url": "https://www.prnewswire.com/news-releases/upstream-academy-joins-sorren-expanding-leadership-development-and-advisory-resources-for-the-accounting-profession-302959719.html"
+    },
+    "https://www.prnewswire.com/news-releases/us-equities-and-economy-poised-for-a-year-of-solid-growth-and-transition-rbc-wealth-management-suggests-302961549.html": {
+      "acquired": "2026-12-09T15:02:31.347780+00:00",
+      "acquisition_seconds": 91.34778,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T15:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "U.S. equities and economy poised for a year of solid growth and transition, RBC Wealth Management suggests",
+      "url": "https://www.prnewswire.com/news-releases/us-equities-and-economy-poised-for-a-year-of-solid-growth-and-transition-rbc-wealth-management-suggests-302961549.html"
     },
     "https://www.prnewswire.com/news-releases/venezuela-debt-sustainability-analysis-estimates-40-3-debt-to-gdp-threshold-for-end-2027-restructuring-close-302961912.html": {
       "acquired": "2026-12-09T11:02:23.132728+00:00",
