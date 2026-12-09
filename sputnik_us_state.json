@@ -2335,6 +2335,22 @@
       "title": "Charter’s stock is leading S&P 500 gainers, and Comcast’s isn’t far behind. Here’s why.",
       "url": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629"
     },
+    "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007": {
+      "acquired": "2026-12-09T20:47:28.489107+00:00",
+      "acquisition_seconds": 148.489107,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T20:45:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
+      "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007"
+    },
     "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df": {
       "acquired": "2026-12-09T09:47:25.968993+00:00",
       "acquisition_seconds": 265.968993,
@@ -2638,6 +2654,22 @@
       "status": "SCARTARE",
       "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
       "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf"
+    },
+    "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089": {
+      "acquired": "2026-12-09T20:47:28.489107+00:00",
+      "acquisition_seconds": 868.489107,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T20:33:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Micron’s stock is bouncing back from a bruising selloff",
+      "url": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089"
     },
     "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e": {
       "acquired": "2026-12-09T11:17:28.330260+00:00",
@@ -3342,22 +3374,6 @@
       "status": "SCARTARE",
       "title": "ADFW 2026 comienza centrada en el impulso económico y la influencia de Abu Dabi",
       "url": "https://www.prnewswire.com/news-releases/adfw-2026-comienza-centrada-en-el-impulso-economico-y-la-influencia-de-abu-dabi-302960791.html"
-    },
-    "https://www.prnewswire.com/news-releases/adfw-2026-opens-with-focus-on-abu-dhabis-economic-momentum-and-influence-302959589.html": {
-      "acquired": "2026-12-07T20:47:24.633935+00:00",
-      "acquisition_seconds": 504.633935,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T20:39:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ADFW 2026 Opens with Focus on Abu Dhabi's Economic Momentum and Influence",
-      "url": "https://www.prnewswire.com/news-releases/adfw-2026-opens-with-focus-on-abu-dhabis-economic-momentum-and-influence-302959589.html"
     },
     "https://www.prnewswire.com/news-releases/adfws-fintech-abu-dhabi-explores-the-next-frontier-of-financial-innovation-302962326.html": {
       "acquired": "2026-12-09T18:20:54.014378+00:00",
@@ -4799,22 +4815,6 @@
       "title": "Clark Capital Management Group's Sean Clark Named 2026 CIO of the Year at ThinkAdvisor Luminaries Awards",
       "url": "https://www.prnewswire.com/news-releases/clark-capital-management-groups-sean-clark-named-2026-cio-of-the-year-at-thinkadvisor-luminaries-awards-302960918.html"
     },
-    "https://www.prnewswire.com/news-releases/cme-group-announces-winners-of-the-23rd-annual-university-trading-challenge-302959588.html": {
-      "acquired": "2026-12-07T20:47:24.633935+00:00",
-      "acquisition_seconds": 564.633935,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T20:38:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CME Group Announces Winners of the 23rd Annual University Trading Challenge",
-      "url": "https://www.prnewswire.com/news-releases/cme-group-announces-winners-of-the-23rd-annual-university-trading-challenge-302959588.html"
-    },
     "https://www.prnewswire.com/news-releases/cme-group-inc-announces-fourth-quarter-and-year-end-2026-earnings-release-conference-call-302962431.html": {
       "acquired": "2026-12-09T20:32:28.207369+00:00",
       "acquisition_seconds": 148.207369,
@@ -4879,6 +4879,22 @@
       "title": "Community Health Plans Cite System Integration Challenges as They Plan for Growth, Softheon and ACAP Survey Finds",
       "url": "https://www.prnewswire.com/news-releases/community-health-plans-cite-system-integration-challenges-as-they-plan-for-growth-softheon-and-acap-survey-finds-302959844.html"
     },
+    "https://www.prnewswire.com/news-releases/consumer-watchdog-alert-despite-new-bulletin-la-wildfire-survivors-should-not-wait-to-protect-their-right-to-sue-their-insurers-302962460.html": {
+      "acquired": "2026-12-09T20:47:28.511166+00:00",
+      "acquisition_seconds": 568.511166,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Consumer Watchdog Alert: Despite New Bulletin, LA Wildfire Survivors Should Not Wait to Protect Their Right to Sue Their Insurers",
+      "url": "https://www.prnewswire.com/news-releases/consumer-watchdog-alert-despite-new-bulletin-la-wildfire-survivors-should-not-wait-to-protect-their-right-to-sue-their-insurers-302962460.html"
+    },
     "https://www.prnewswire.com/news-releases/controller-malia-m-cohen-launches-california-chief-financial-officer-public-finance-academy-cfo-academy-302961286.html": {
       "acquired": "2026-12-09T02:17:21.396733+00:00",
       "acquisition_seconds": 621.396733,
@@ -4911,6 +4927,22 @@
       "title": "Copper Run surpasses 300 closed deals milestone following latest acquisition",
       "url": "https://www.prnewswire.com/news-releases/copper-run-surpasses-300-closed-deals-milestone-following-latest-acquisition-302960724.html"
     },
+    "https://www.prnewswire.com/news-releases/could-a-government-shutdown-disrupt-december-travel-insuremytrip-explains-what-travelers-need-to-know-302962408.html": {
+      "acquired": "2026-12-09T20:47:28.511166+00:00",
+      "acquisition_seconds": 388.511166,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:41:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Could a Government Shutdown Disrupt December Travel? InsureMyTrip Explains What Travelers Need to Know",
+      "url": "https://www.prnewswire.com/news-releases/could-a-government-shutdown-disrupt-december-travel-insuremytrip-explains-what-travelers-need-to-know-302962408.html"
+    },
     "https://www.prnewswire.com/news-releases/coventry-benoemt-richard-richie-revill-tot-senior-managing-director-capital-markets-302960691.html": {
       "acquired": "2026-12-08T14:47:26.535402+00:00",
       "acquisition_seconds": 326.535402,
@@ -4942,6 +4974,22 @@
       "status": "SCARTARE",
       "title": "CPA Site Solutions Introduces AI Receptionist and Prospect Builder to Help Accounting Firms Better Connect with Clients",
       "url": "https://www.prnewswire.com/news-releases/cpa-site-solutions-introduces-ai-receptionist-and-prospect-builder-to-help-accounting-firms-better-connect-with-clients-302961172.html"
+    },
+    "https://www.prnewswire.com/news-releases/crediblex-closes-series-a-funding-with-citi-joining-the-investment-302962456.html": {
+      "acquired": "2026-12-09T20:47:28.511166+00:00",
+      "acquisition_seconds": 688.511166,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CredibleX closes Series A funding with Citi joining the investment",
+      "url": "https://www.prnewswire.com/news-releases/crediblex-closes-series-a-funding-with-citi-joining-the-investment-302962456.html"
     },
     "https://www.prnewswire.com/news-releases/cut-costs-not-corners-businesses-turn-to-the-ezcheckprinting-and-virtual-printer-302959410.html": {
       "acquired": "2026-12-09T12:02:53.552105+00:00",
@@ -5839,22 +5887,6 @@
       "title": "Granahan Investment Management Named One of Best Places to Work in Money Management by Pensions & Investments for Sixth Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/granahan-investment-management-named-one-of-best-places-to-work-in-money-management-by-pensions--investments-for-sixth-consecutive-year-302961072.html"
     },
-    "https://www.prnewswire.com/news-releases/greenberg-traurigs-mark-baker-honored-with-2026-connect-cre-lawyers-in-real-estate-award-302959568.html": {
-      "acquired": "2026-12-07T20:47:24.633935+00:00",
-      "acquisition_seconds": 144.633935,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T20:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Greenberg Traurig's Mark Baker Honored With 2026 Connect CRE Lawyers in Real Estate Award",
-      "url": "https://www.prnewswire.com/news-releases/greenberg-traurigs-mark-baker-honored-with-2026-connect-cre-lawyers-in-real-estate-award-302959568.html"
-    },
     "https://www.prnewswire.com/news-releases/griffin-partners-and-stockbridge-secure-2-million-square-foot-industrial-lease-at-earhart-industrial-park-302959735.html": {
       "acquired": "2026-12-08T00:32:33.179055+00:00",
       "acquisition_seconds": 513.179055,
@@ -6638,6 +6670,22 @@
       "status": "SCARTARE",
       "title": "KB HOME TO RELEASE 2026 FOURTH QUARTER AND FULL YEAR EARNINGS ON DECEMBER 22, 2026",
       "url": "https://www.prnewswire.com/news-releases/kb-home-to-release-2026-fourth-quarter-and-full-year-earnings-on-december-22-2026-302961013.html"
+    },
+    "https://www.prnewswire.com/news-releases/keycorp-raises-its-prime-lending-rate-to-7-25-percent-302962452.html": {
+      "acquired": "2026-12-09T20:47:28.511166+00:00",
+      "acquisition_seconds": 988.511166,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T20:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "KEYCORP RAISES ITS PRIME LENDING RATE TO 7.25 PERCENT",
+      "url": "https://www.prnewswire.com/news-releases/keycorp-raises-its-prime-lending-rate-to-7-25-percent-302962452.html"
     },
     "https://www.prnewswire.com/news-releases/koppers-management-participating-in-upcoming-virtual-investor-conferences-302960638.html": {
       "acquired": "2026-12-08T14:17:25.792678+00:00",
