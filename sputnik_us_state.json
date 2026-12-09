@@ -2815,6 +2815,22 @@
       "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
       "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab"
     },
+    "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323": {
+      "acquired": "2026-12-09T11:02:23.063639+00:00",
+      "acquisition_seconds": 143.063639,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+      "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323"
+    },
     "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd": {
       "acquired": "2026-12-08T13:02:26.816053+00:00",
       "acquisition_seconds": 146.816053,
@@ -3326,22 +3342,6 @@
       "status": "SCARTARE",
       "title": "2026 Bank of America Chicago Marathon Sets New Charity Record With Nearly $60 Million Raised",
       "url": "https://www.prnewswire.com/news-releases/2026-bank-of-america-chicago-marathon-sets-new-charity-record-with-nearly-60-million-raised-302960612.html"
-    },
-    "https://www.prnewswire.com/news-releases/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report-302958270.html": {
-      "acquired": "2026-12-07T11:02:25.126314+00:00",
-      "acquisition_seconds": 145.126314,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "2026 Housing Market's Early Promise Gives Way to a Fall Slowdown: Realtor.com® November Housing Report",
-      "url": "https://www.prnewswire.com/news-releases/2026-housing-markets-early-promise-gives-way-to-a-fall-slowdown-realtorcom-november-housing-report-302958270.html"
     },
     "https://www.prnewswire.com/news-releases/a-milestone-for-business-debt-relief-delancey-street-becomes-first-business-debt-restructuring-company-approved-for-the-claude-connectors-directory-302958697.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
@@ -4463,6 +4463,22 @@
       "title": "California's ScholarShare 529 Named Among Nation's Best College Savings Plans",
       "url": "https://www.prnewswire.com/news-releases/californias-scholarshare-529-named-among-nations-best-college-savings-plans-302958470.html"
     },
+    "https://www.prnewswire.com/news-releases/cambridge-announces-executive-leadership-appointments-for-andrea-shafer-and-rick-kuhlman-302961370.html": {
+      "acquired": "2026-12-09T11:02:23.132728+00:00",
+      "acquisition_seconds": 143.132728,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cambridge Announces Executive Leadership Appointments for Andrea Shafer and Rick Kuhlman",
+      "url": "https://www.prnewswire.com/news-releases/cambridge-announces-executive-leadership-appointments-for-andrea-shafer-and-rick-kuhlman-302961370.html"
+    },
     "https://www.prnewswire.com/news-releases/canaan-inc-introduces-powered-by-avalon-initiative-to-support-third-party-bitcoin-mining-products-302960131.html": {
       "acquired": "2026-12-08T14:17:25.792678+00:00",
       "acquisition_seconds": 745.792678,
@@ -4846,22 +4862,6 @@
       "status": "SCARTARE",
       "title": "Cohen & Steers Named a \"Best Place to Work in Money Management\" by Pensions & Investments for Seventh Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/cohen--steers-named-a-best-place-to-work-in-money-management-by-pensions--investments-for-seventh-consecutive-year-302958704.html"
-    },
-    "https://www.prnewswire.com/news-releases/coldstream-completes-strong-internally-focused-year-reaching-16-6-billion-in-assets-under-advisement-302958422.html": {
-      "acquired": "2026-12-07T11:02:25.126314+00:00",
-      "acquisition_seconds": 145.126314,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Coldstream Completes Strong Internally Focused Year, Reaching $16.6 Billion in Assets Under Advisement",
-      "url": "https://www.prnewswire.com/news-releases/coldstream-completes-strong-internally-focused-year-reaching-16-6-billion-in-assets-under-advisement-302958422.html"
     },
     "https://www.prnewswire.com/news-releases/community-health-plans-cite-system-integration-challenges-as-they-plan-for-growth-softheon-and-acap-survey-finds-302959844.html": {
       "acquired": "2026-12-08T14:02:26.541459+00:00",
@@ -6559,6 +6559,22 @@
       "title": "Immuta presenta la Autorización Autónoma para proporcionar a los agentes de IA los datos adecuados",
       "url": "https://www.prnewswire.com/news-releases/immuta-presenta-la-autorizacion-autonoma-para-proporcionar-a-los-agentes-de-ia-los-datos-adecuados-302957913.html"
     },
+    "https://www.prnewswire.com/news-releases/in-a-tough-year-for-housing-americans-opened-their-doors-to-each-other-302961118.html": {
+      "acquired": "2026-12-09T11:02:23.132728+00:00",
+      "acquisition_seconds": 143.132728,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In a tough year for housing, Americans opened their doors to each other",
+      "url": "https://www.prnewswire.com/news-releases/in-a-tough-year-for-housing-americans-opened-their-doors-to-each-other-302961118.html"
+    },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-brendan-ellis-details-gifting-real-estate-in-pennsylvania-302959452.html": {
       "acquired": "2026-12-07T18:02:35.322035+00:00",
       "acquisition_seconds": 275.322035,
@@ -6638,6 +6654,22 @@
       "status": "SCARTARE",
       "title": "Inspire Investing Earns Great Place To Work Certification™ for Fourth Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/inspire-investing-earns-great-place-to-work-certification-for-fourth-consecutive-year-302959699.html"
+    },
+    "https://www.prnewswire.com/news-releases/insuremytrip-urges-holiday-travelers-to-check-coverage-before-departure-waiting-until-a-storm-hits-could-be-too-late-302961257.html": {
+      "acquired": "2026-12-09T11:02:23.132728+00:00",
+      "acquisition_seconds": 143.132728,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "InsureMyTrip Urges Holiday Travelers to Check Coverage Before Departure: Waiting Until a Storm Hits Could Be Too Late",
+      "url": "https://www.prnewswire.com/news-releases/insuremytrip-urges-holiday-travelers-to-check-coverage-before-departure-waiting-until-a-storm-hits-could-be-too-late-302961257.html"
     },
     "https://www.prnewswire.com/news-releases/insurtech-ny-founders-close-insurtech-fund-ii-to-back-early-stage-insurtech-startups-302960935.html": {
       "acquired": "2026-12-08T18:47:25.476834+00:00",
@@ -8367,6 +8399,22 @@
       "title": "REALM Acquires Enclave Place, Transocean's U.S. Headquarters in Houston's Energy Corridor",
       "url": "https://www.prnewswire.com/news-releases/realm-acquires-enclave-place-transoceans-us-headquarters-in-houstons-energy-corridor-302958213.html"
     },
+    "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html": {
+      "acquired": "2026-12-09T11:02:23.132728+00:00",
+      "acquisition_seconds": 143.132728,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Realtor.com® Reveals the Top Housing Markets for 2027",
+      "url": "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html"
+    },
     "https://www.prnewswire.com/news-releases/record-195m-trades-executed-and-cleared-by-connamara-technologies-ep3-in-november-2026-302959750.html": {
       "acquired": "2026-12-08T14:02:26.541459+00:00",
       "acquisition_seconds": 146.541459,
@@ -9391,6 +9439,22 @@
       "title": "Venable's New Chicago Office Supports Firm's Continued Expansion; Offers Sweeping Views of Downtown",
       "url": "https://www.prnewswire.com/news-releases/venables-new-chicago-office-supports-firms-continued-expansion-offers-sweeping-views-of-downtown-302958530.html"
     },
+    "https://www.prnewswire.com/news-releases/venezuela-debt-sustainability-analysis-estimates-40-3-debt-to-gdp-threshold-for-end-2027-restructuring-close-302961912.html": {
+      "acquired": "2026-12-09T11:02:23.132728+00:00",
+      "acquisition_seconds": 143.132728,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T11:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Venezuela Debt Sustainability Analysis Estimates 40.3% Debt-to-GDP Threshold for End-2027 Restructuring Close",
+      "url": "https://www.prnewswire.com/news-releases/venezuela-debt-sustainability-analysis-estimates-40-3-debt-to-gdp-threshold-for-end-2027-restructuring-close-302961912.html"
+    },
     "https://www.prnewswire.com/news-releases/verifone-petro-index-giving-at-verifone-powered-fuel-and-convenience-sites-grows-50-since-september-producing-3-1-million-donations-302958659.html": {
       "acquired": "2026-12-07T14:02:27.926477+00:00",
       "acquisition_seconds": 147.926477,
@@ -9438,22 +9502,6 @@
       "status": "SCARTARE",
       "title": "Water.org Group Launches Blue Access, a Global Coalition to Bring Bottom-Up Financing for Water and Sanitation into the Mainstream",
       "url": "https://www.prnewswire.com/news-releases/waterorg-group-launches-blue-access-a-global-coalition-to-bring-bottom-up-financing-for-water-and-sanitation-into-the-mainstream-302960493.html"
-    },
-    "https://www.prnewswire.com/news-releases/workday-expands-in-saudi-arabia-appoints-feras-nagadi-to-lead-next-phase-of-growth-and-enterprise-ai-adoption-302959058.html": {
-      "acquired": "2026-12-07T11:02:25.126314+00:00",
-      "acquisition_seconds": 745.126314,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T10:50:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Workday Expands in Saudi Arabia, Appoints Feras Nagadi to Lead Next Phase of Growth and Enterprise AI Adoption",
-      "url": "https://www.prnewswire.com/news-releases/workday-expands-in-saudi-arabia-appoints-feras-nagadi-to-lead-next-phase-of-growth-and-enterprise-ai-adoption-302959058.html"
     },
     "https://www.prnewswire.com/news-releases/x-team-celebrates-20-years-of-building-remote-engineering-teams-302960817.html": {
       "acquired": "2026-12-08T16:32:30.528623+00:00",
