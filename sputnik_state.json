@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T21:21:09.518885+00:00",
+  "updated_at": "2026-12-09T21:24:09.868372+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1354,6 +1354,29 @@
     "OGE": "6a6ca935d2636954aca5b7e5"
   },
   "intelligence_history": {
+    "c0ce4d1c66f626b1eabe51cc": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43919",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117758446023682177",
+      "title": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and o",
+      "published": "Wed, 09 Dec 2026 21:21:28 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and o The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and our Economy would soar. The amount of this differential is massive. Instead, the Fed says, “The Economy is really strong, let’s kill it.” They’ve got the Inflation “yips,” and don’t realize that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! We should pay the lowest Interest Rate in the World, because we keep most of these countries solvent, and even bring them to an elite status. With one swipe of my pen, ending their dependency on us, they would be elite no longer. LOWER INTEREST RATES! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T21:24:09.486278+00:00",
+      "event_id": "c0ce4d1c66f626b1eabe51cc",
+      "action_reaction": {
+        "event_id": "c0ce4d1c66f626b1eabe51cc",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "78d8914e74680bc24bd7aadb": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8659,29 +8682,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "646d43f961feef3be3b06468": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43456",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552843109770094",
-      "title": "TO THE GREAT PEOPLE OF ALASKA, GET OUT AND VOTE FOR: – Dan S. Sullivan for U.S. Senate– Bernadette Wilson for Governor– Nick Begich for U.S. Congress (AK-AL) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMPswampthevoteusa.com/alask",
-      "published": "Tue, 03 Nov 2026 13:53:56 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF ALASKA, GET OUT AND VOTE FOR: – Dan S. Sullivan for U.S. Senate– Bernadette Wilson for Governor– Nick Begich for U.S. Congress (AK-AL) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMPswampthevoteusa.com/alask TO THE GREAT PEOPLE OF ALASKA, GET OUT AND VOTE FOR: – Dan S. Sullivan for U.S. Senate – Bernadette Wilson for Governor – Nick Begich for U.S. Congress (AK-AL) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/alaska/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.988543+00:00",
-      "event_id": "646d43f961feef3be3b06468",
-      "action_reaction": {
-        "event_id": "646d43f961feef3be3b06468",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13920,7 +13920,8 @@
     "0ba56776042dcbd4f7662772": "2026-12-08T12:06:08.774740+00:00",
     "72e29f02f468a6dea12c6458": "2026-12-09T00:30:10.539428+00:00",
     "d25cbc5673dc9eefcaf07043": "2026-12-09T13:47:20.253730+00:00",
-    "5236659aa169e420fc636464": "2026-12-09T13:51:16.826272+00:00"
+    "5236659aa169e420fc636464": "2026-12-09T13:51:16.826272+00:00",
+    "c0ce4d1c66f626b1eabe51cc": "2026-12-09T21:24:09.486263+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20632,7 +20633,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 26,
+    "Trump": 27,
     "chiamate al mercato": 0,
     "quote/comunicati": 6,
     "operazioni miliardari": 5
@@ -20800,15 +20801,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T21:21:09.492863+00:00",
+      "at": "2026-12-09T21:24:09.506720+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T21:21:09.492863+00:00",
+      "at": "2026-12-09T21:24:09.506720+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T21:21:09.492863+00:00",
+      "at": "2026-12-09T21:24:09.506720+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43919": {
+      "at": "2026-12-09T21:24:09.506720+00:00",
       "market": false
     }
   },
