@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T11:45:22.391322+00:00",
+  "updated_at": "2026-12-09T11:47:18.905831+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20777,11 +20777,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43909": {
-      "at": "2026-12-09T11:45:22.379668+00:00",
+      "at": "2026-12-09T11:47:18.896519+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T11:45:22.379668+00:00",
+      "at": "2026-12-09T11:47:18.896519+00:00",
       "market": false
     }
   },
@@ -23974,7 +23974,30 @@
       "0001046179-26-000816",
       "0001104659-26-135737",
       "0001046179-26-000815",
-      "0001046179-26-000814"
+      "0001046179-26-000814",
+      "0001046179-26-000868",
+      "0001046179-26-000867",
+      "0001046179-26-000866",
+      "0001193125-26-491524",
+      "0001046179-26-000862",
+      "0001046179-26-000861",
+      "0001046179-26-000860",
+      "0001046179-26-000859",
+      "0001046179-26-000858",
+      "0001046179-26-000857",
+      "0001046179-26-000850",
+      "0001046179-26-000849",
+      "0001046179-26-000848",
+      "0001046179-26-000847",
+      "0001046179-26-000846",
+      "0001046179-26-000845",
+      "0001046179-26-000844",
+      "0001046179-26-000836",
+      "0001046179-26-000835",
+      "0001046179-26-000834",
+      "0001046179-26-000833",
+      "0001046179-26-000832",
+      "0001046179-26-000831"
     ],
     "queue": [],
     "buys": {
@@ -26412,6 +26435,259 @@
           "price": 70.14,
           "value": 3857.7,
           "acc": "0001046179-26-000824"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Fang Shu-Hua",
+          "title": "SVP and GC",
+          "date": "2026-12-07",
+          "shares": 57.0,
+          "price": 70.14,
+          "value": 3997.98,
+          "acc": "0001046179-26-000831"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "He Jun",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 49.0,
+          "price": 70.14,
+          "value": 3436.86,
+          "acc": "0001046179-26-000832"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Hou Yung-Chin",
+          "title": "SVP and Deputy Co-COO",
+          "date": "2026-12-07",
+          "shares": 64.0,
+          "price": 70.14,
+          "value": 4488.96,
+          "acc": "0001046179-26-000833"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Hsu Kuo-Chin",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 58.0,
+          "price": 70.14,
+          "value": 4068.12,
+          "acc": "0001046179-26-000834"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Huang Jen-Chau",
+          "title": "SVP and CFO",
+          "date": "2026-12-07",
+          "shares": 30.0,
+          "price": 70.14,
+          "value": 2104.2,
+          "acc": "0001046179-26-000835"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Hwang Yuan-Ko",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 43.0,
+          "price": 70.14,
+          "value": 3016.02,
+          "acc": "0001046179-26-000836"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Lee Chun-Hsien",
+          "title": "SVP",
+          "date": "2026-12-07",
+          "shares": 55.0,
+          "price": 70.14,
+          "value": 3857.7,
+          "acc": "0001046179-26-000844"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Jang Syun-Ming",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 51.0,
+          "price": 70.14,
+          "value": 3577.14,
+          "acc": "0001046179-26-000845"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Ku Yao-Ching",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 49.0,
+          "price": 70.14,
+          "value": 3436.86,
+          "acc": "0001046179-26-000846"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Lu Chin-Sheng",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 39.0,
+          "price": 70.14,
+          "value": 2735.46,
+          "acc": "0001046179-26-000847"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Lin Shyue-Shyh",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 48.0,
+          "price": 70.14,
+          "value": 3366.7200000000003,
+          "acc": "0001046179-26-000848"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Lu Lee-Chung",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 53.0,
+          "price": 70.14,
+          "value": 3717.42,
+          "acc": "0001046179-26-000849"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Lin Chris Horng-Dar",
+          "title": "VP and CIO",
+          "date": "2026-12-07",
+          "shares": 49.0,
+          "price": 70.14,
+          "value": 3436.86,
+          "acc": "0001046179-26-000850"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Wei Che-Chia",
+          "title": "Chairman and CEO",
+          "date": "2026-12-07",
+          "shares": 156.0,
+          "price": 70.14,
+          "value": 10941.84,
+          "acc": "0001046179-26-000857"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Wu Yi-Huang",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 42.0,
+          "price": 70.14,
+          "value": 2945.88,
+          "acc": "0001046179-26-000858"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Wu Shien-Yang",
+          "title": "SVP",
+          "date": "2026-12-07",
+          "shares": 58.0,
+          "price": 70.14,
+          "value": 4068.12,
+          "acc": "0001046179-26-000859"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Wang Ying-Lang",
+          "title": "SVP",
+          "date": "2026-12-07",
+          "shares": 57.0,
+          "price": 70.14,
+          "value": 3997.98,
+          "acc": "0001046179-26-000860"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Tien Bor-Zen",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 44.0,
+          "price": 70.14,
+          "value": 3086.16,
+          "acc": "0001046179-26-000861"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Tien Bor-Zen",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 7.0,
+          "price": 70.14,
+          "value": 490.98,
+          "acc": "0001046179-26-000861"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Mii Yuh-Jier",
+          "title": "EVP and Co-COO",
+          "date": "2026-12-07",
+          "shares": 74.0,
+          "price": 70.14,
+          "value": 5190.36,
+          "acc": "0001046179-26-000862"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Yeap Choh Fei",
+          "title": "SVP",
+          "date": "2026-12-07",
+          "shares": 58.0,
+          "price": 70.14,
+          "value": 4068.12,
+          "acc": "0001046179-26-000866"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Yoo Chue-San",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 54.0,
+          "price": 70.14,
+          "value": 3787.56,
+          "acc": "0001046179-26-000867"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Yuan Lipen",
+          "title": "VP",
+          "date": "2026-12-07",
+          "shares": 43.0,
+          "price": 70.14,
+          "value": 3016.02,
+          "acc": "0001046179-26-000868"
         }
       ]
     },
