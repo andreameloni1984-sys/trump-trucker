@@ -2783,22 +2783,6 @@
       "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
       "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508"
     },
-    "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab": {
-      "acquired": "2026-12-07T12:47:22.969179+00:00",
-      "acquisition_seconds": 982.969179,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-07T12:31:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-      "url": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab"
-    },
     "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323": {
       "acquired": "2026-12-09T11:02:23.063639+00:00",
       "acquisition_seconds": 143.063639,
@@ -3166,6 +3150,22 @@
       "status": "SCARTARE",
       "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
       "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c"
+    },
+    "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e": {
+      "acquired": "2026-12-09T12:32:33.190097+00:00",
+      "acquisition_seconds": 333.190097,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T12:27:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+      "url": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e"
     },
     "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864": {
       "acquired": "2026-12-08T17:32:27.819703+00:00",
@@ -4383,22 +4383,6 @@
       "title": "Brookdale Reports November 2026 Occupancy",
       "url": "https://www.prnewswire.com/news-releases/brookdale-reports-november-2026-occupancy-302961120.html"
     },
-    "https://www.prnewswire.com/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-302958977.html": {
-      "acquired": "2026-12-07T12:32:29.213231+00:00",
-      "acquisition_seconds": 149.213231,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T12:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BTQ Technologies' Bitcoin Quantum Completes External Security Audit by Quarkslab, an Airbus Company, and Targets First Quarter 2027 Mainnet Launch",
-      "url": "https://www.prnewswire.com/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-302958977.html"
-    },
     "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html": {
       "acquired": "2026-12-09T10:02:35.845854+00:00",
       "acquisition_seconds": 275.845854,
@@ -5198,22 +5182,6 @@
       "status": "SCARTARE",
       "title": "Dominion Financial Announces ~0.25% DSCR Rate Decrease, Inviting Real Estate Investors to Test-Drive Greenlight",
       "url": "https://www.prnewswire.com/news-releases/dominion-financial-announces-0-25-dscr-rate-decrease-inviting-real-estate-investors-to-test-drive-greenlight-302960645.html"
-    },
-    "https://www.prnewswire.com/news-releases/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities-302958667.html": {
-      "acquired": "2026-12-07T12:32:29.213231+00:00",
-      "acquisition_seconds": 149.213231,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T12:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "DTCC and Broadridge to Enable On-chain Asset Servicing and Governance, Starting with Proxy Voting for DTC-Tokenized Equities",
-      "url": "https://www.prnewswire.com/news-releases/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities-302958667.html"
     },
     "https://www.prnewswire.com/news-releases/duck-creek-ranked-first-for-claims-and-billing-satisfaction-in-everest-group-report-302959881.html": {
       "acquired": "2026-12-08T13:02:26.777388+00:00",
