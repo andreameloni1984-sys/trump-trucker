@@ -1345,7 +1345,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T19:00:13.892351+00:00",
+  "updated_at": "2026-12-09T19:02:37.116375+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20800,15 +20800,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T19:00:13.881023+00:00",
+      "at": "2026-12-09T19:02:37.104682+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-09T19:00:13.881023+00:00",
+      "at": "2026-12-09T19:02:37.104682+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-09T19:00:13.881023+00:00",
+      "at": "2026-12-09T19:02:37.104682+00:00",
       "market": false
     }
   },
@@ -24119,7 +24119,10 @@
       "0000833444-26-000126",
       "0001173514-26-000272",
       "0001173514-26-000271",
-      "0001173514-26-000274"
+      "0001173514-26-000274",
+      "0000833444-26-000130",
+      "0001213900-26-127971",
+      "0001628280-26-078091"
     ],
     "queue": [],
     "buys": {
@@ -27033,6 +27036,19 @@
           "price": 3.8875,
           "value": 777500.0,
           "acc": "0002061858-26-000009"
+        }
+      ],
+      "GRNT": [
+        {
+          "ticker": "GRNT",
+          "issuer": "Granite Ridge Resources, Inc.",
+          "owner": "MCCARTNEY JOHN",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 2000.0,
+          "price": 5.33,
+          "value": 10660.0,
+          "acc": "0001628280-26-078091"
         }
       ]
     },
