@@ -2240,6 +2240,22 @@
       "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
       "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d"
     },
+    "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774": {
+      "acquired": "2026-12-09T22:02:44.726658+00:00",
+      "acquisition_seconds": 464.726658,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T21:55:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
+    },
     "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829": {
       "acquired": "2026-12-08T15:47:31.523306+00:00",
       "acquisition_seconds": 631.523306,
@@ -2304,21 +2320,21 @@
       "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
       "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e"
     },
-    "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd": {
-      "acquired": "2026-12-07T22:02:37.498463+00:00",
-      "acquisition_seconds": 697.498463,
+    "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb": {
+      "acquired": "2026-12-09T22:02:44.726658+00:00",
+      "acquisition_seconds": 884.726658,
       "beneficiaries": [],
       "bias": null,
-      "category": "other",
+      "category": "industrial-tech",
       "evidence": "direzione o conferma insufficiente",
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-07T21:51:00+00:00",
+      "published": "2026-12-09T21:48:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
-      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd"
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb"
     },
     "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968": {
       "acquired": "2026-12-08T16:02:26.682441+00:00",
@@ -3392,6 +3408,22 @@
       "title": "A Payment Application Can Add Up and Still Not Match the Contract: Fort Hill LogiX Publishes Issue 1 of the LogiX Assurance Monitor",
       "url": "https://www.prnewswire.com/news-releases/a-payment-application-can-add-up-and-still-not-match-the-contract-fort-hill-logix-publishes-issue-1-of-the-logix-assurance-monitor-302960826.html"
     },
+    "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-successful-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032-and-5-875-first-prio-302962475.html": {
+      "acquired": "2026-12-09T22:02:44.781288+00:00",
+      "acquisition_seconds": 164.781288,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T22:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Abode Parent, LLC Announces Successful Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032 and 5.875% First-Priority Senior Secured Notes due 2033",
+      "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-successful-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032-and-5-875-first-prio-302962475.html"
+    },
     "https://www.prnewswire.com/news-releases/abrdn-income-credit-strategies-fund-5-25-series-a-perpetual-preferred-shares-declare-quarterly-dividend-302962377.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
       "acquisition_seconds": 50.760983,
@@ -4416,6 +4448,22 @@
       "title": "Bluprynt Launches Explorer, a Public Registry for Tokenized Asset Intelligence",
       "url": "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html"
     },
+    "https://www.prnewswire.com/news-releases/bmo-increases-us-prime-lending-rate-to-7-25-percent-302962526.html": {
+      "acquired": "2026-12-09T22:02:44.781288+00:00",
+      "acquisition_seconds": 524.781288,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T21:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BMO Increases US$ Prime Lending Rate to 7.25 Percent",
+      "url": "https://www.prnewswire.com/news-releases/bmo-increases-us-prime-lending-rate-to-7-25-percent-302962526.html"
+    },
     "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html": {
       "acquired": "2026-12-09T18:47:31.795330+00:00",
       "acquisition_seconds": 631.79533,
@@ -5104,6 +5152,22 @@
       "title": "CredibleX closes Series A funding with Citi joining the investment",
       "url": "https://www.prnewswire.com/news-releases/crediblex-closes-series-a-funding-with-citi-joining-the-investment-302962456.html"
     },
+    "https://www.prnewswire.com/news-releases/credit-saint-expands-employee-financial-wellness-initiative-through-lifemart-partnership-302962525.html": {
+      "acquired": "2026-12-09T22:02:44.781288+00:00",
+      "acquisition_seconds": 524.781288,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T21:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Credit Saint Expands Employee Financial Wellness Initiative Through LifeMart Partnership",
+      "url": "https://www.prnewswire.com/news-releases/credit-saint-expands-employee-financial-wellness-initiative-through-lifemart-partnership-302962525.html"
+    },
     "https://www.prnewswire.com/news-releases/cut-costs-not-corners-businesses-turn-to-the-ezcheckprinting-and-virtual-printer-302959410.html": {
       "acquired": "2026-12-09T12:02:53.552105+00:00",
       "acquisition_seconds": 173.552105,
@@ -5439,6 +5503,22 @@
       "status": "SCARTARE",
       "title": "EL AL ISRAEL AIRLINES and Freightos Expand Partnership to Unlock Direct Digital Payments and Scale Non-IATA Forwarder Access",
       "url": "https://www.prnewswire.com/news-releases/el-al-israel-airlines-and-freightos-expand-partnership-to-unlock-direct-digital-payments-and-scale-non-iata-forwarder-access-302960325.html"
+    },
+    "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html": {
+      "acquired": "2026-12-09T22:02:44.781288+00:00",
+      "acquisition_seconds": 404.781288,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T21:56:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Equitable Bank increases prime rate",
+      "url": "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html"
     },
     "https://www.prnewswire.com/news-releases/erebor-bank-expands-new-york-city-office-sixfold-302960914.html": {
       "acquired": "2026-12-08T18:17:38.137552+00:00",
@@ -6160,22 +6240,6 @@
       "title": "Heffernan Insurance Brokers Promotes Kelly Planeta to Chief Operating Officer",
       "url": "https://www.prnewswire.com/news-releases/heffernan-insurance-brokers-promotes-kelly-planeta-to-chief-operating-officer-302960224.html"
     },
-    "https://www.prnewswire.com/news-releases/hellonation-article-examines-midland-tx-new-construction-homes-featuring-expert-home-builder-chilton-mcknight-302922553.html": {
-      "acquired": "2026-12-07T22:02:37.511602+00:00",
-      "acquisition_seconds": 877.511602,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T21:48:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "HelloNation Article Examines Midland, TX, New Construction Homes Featuring Expert Home Builder Chilton McKnight",
-      "url": "https://www.prnewswire.com/news-releases/hellonation-article-examines-midland-tx-new-construction-homes-featuring-expert-home-builder-chilton-mcknight-302922553.html"
-    },
     "https://www.prnewswire.com/news-releases/hennessy-advisors-inc-reports-fiscal-2026-results-302962334.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
       "acquisition_seconds": 170.760983,
@@ -6703,22 +6767,6 @@
       "status": "SCARTARE",
       "title": "Juniper Hill Amenity Center Opens at Prominence in Southwest San Antonio",
       "url": "https://www.prnewswire.com/news-releases/juniper-hill-amenity-center-opens-at-prominence-in-southwest-san-antonio-302962278.html"
-    },
-    "https://www.prnewswire.com/news-releases/justin-delaney-to-become-ceo-of-farmers-insurance-raul-vargas-to-become-ceo-of-europe-and-head-of-global-retail-at-zurich-302959577.html": {
-      "acquired": "2026-12-07T22:02:37.511602+00:00",
-      "acquisition_seconds": 157.511602,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Justin Delaney to become CEO of Farmers Insurance®; Raul Vargas to become CEO of Europe and Head of Global Retail at Zurich",
-      "url": "https://www.prnewswire.com/news-releases/justin-delaney-to-become-ceo-of-farmers-insurance-raul-vargas-to-become-ceo-of-europe-and-head-of-global-retail-at-zurich-302959577.html"
     },
     "https://www.prnewswire.com/news-releases/kanada-stellt-6-millionen-cad-zur-beschleunigung-nationaler-klimaschutzmaWnahmen-bereit-302962443.html": {
       "acquired": "2026-12-09T20:32:28.207369+00:00",
@@ -7680,6 +7728,22 @@
       "title": "Moomoo Unveils \"Smarter Your Money\" Brand Refresh, Reinforcing Its Commitment to Empowering Investors",
       "url": "https://www.prnewswire.com/news-releases/moomoo-unveils-smarter-your-money-brand-refresh-reinforcing-its-commitment-to-empowering-investors-302961959.html"
     },
+    "https://www.prnewswire.com/news-releases/mt-bank-increases-prime-rate-302962524.html": {
+      "acquired": "2026-12-09T22:02:44.781288+00:00",
+      "acquisition_seconds": 584.781288,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T21:53:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "M&T Bank Increases Prime Rate",
+      "url": "https://www.prnewswire.com/news-releases/mt-bank-increases-prime-rate-302962524.html"
+    },
     "https://www.prnewswire.com/news-releases/mullen-coughlin-llc-welcomes-experienced-cyber-insurance-claims-attorney-christine-mapes-as-senior-partner-in-incident-response-practice-group-302959904.html": {
       "acquired": "2026-12-08T14:02:26.541459+00:00",
       "acquisition_seconds": 146.541459,
@@ -8064,22 +8128,6 @@
       "title": "PEAK ROCK CAPITAL AFFILIATE COMPLETES ACQUISITION OF ACTION INDUSTRIES",
       "url": "https://www.prnewswire.com/news-releases/peak-rock-capital-affiliate-completes-acquisition-of-action-industries-302961438.html"
     },
-    "https://www.prnewswire.com/news-releases/pearl-diver-credit-company-inc-declares-monthly-dividends-302959604.html": {
-      "acquired": "2026-12-07T22:02:37.511602+00:00",
-      "acquisition_seconds": 97.511602,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T22:01:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Pearl Diver Credit Company Inc. Declares Monthly Dividends",
-      "url": "https://www.prnewswire.com/news-releases/pearl-diver-credit-company-inc-declares-monthly-dividends-302959604.html"
-    },
     "https://www.prnewswire.com/news-releases/pearl-meyer-appoints-yana-watson-kakar-as-chief-executive-officer-302961399.html": {
       "acquired": "2026-12-09T14:02:24.069723+00:00",
       "acquisition_seconds": 144.069723,
@@ -8383,22 +8431,6 @@
       "status": "SCARTARE",
       "title": "RBC Global Asset Management Strengthens U.S. Business with Six Hires Amid Growth in U.S. Intermediary Investor Market",
       "url": "https://www.prnewswire.com/news-releases/rbc-global-asset-management-strengthens-us-business-with-six-hires-amid-growth-in-us-intermediary-investor-market-302959961.html"
-    },
-    "https://www.prnewswire.com/news-releases/real-estate-doesnt-appreciate--and-thats-exactly-why-you-need-more-of-it-302959585.html": {
-      "acquired": "2026-12-07T22:02:37.511602+00:00",
-      "acquisition_seconds": 157.511602,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-07T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Real Estate Doesn't Appreciate -- and That's Exactly Why You Need More of It",
-      "url": "https://www.prnewswire.com/news-releases/real-estate-doesnt-appreciate--and-thats-exactly-why-you-need-more-of-it-302959585.html"
     },
     "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html": {
       "acquired": "2026-12-09T11:02:23.132728+00:00",
