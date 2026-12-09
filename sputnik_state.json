@@ -1345,15 +1345,67 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-09T13:45:25.401329+00:00",
+  "updated_at": "2026-12-09T13:47:20.309589+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "0b639c2003bdbe6eeb29be23",
+    "TRUTH_ARCHIVE": "f0cd393913d28e73c6f5b056",
     "OGE": "b65454dc7995b401a3e615bc"
   },
   "intelligence_history": {
+    "d25cbc5673dc9eefcaf07043": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43916",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117756654138058377",
+      "title": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District!A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, B",
+      "published": "Wed, 09 Dec 2026 13:45:46 +0000",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District!A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, B It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District! A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Support our Brave Military, Veterans, and Law Enforcement, Safeguard our Elections, and Protect our always under siege Second Amendment. Blake’s opponent, Chauna Banks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, the Transgender Mutilization of your Children, and wants to take away your Guns. Chauna Banks is Reckless, Radical, and Dangerous! Blake Miguez has my Complete and Total Endorsement to be the next Representative from Louisiana's 6th Congressional District. THIS SATURDAY, DECEMBER 12th, GET OU",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T13:47:20.253755+00:00",
+      "event_id": "d25cbc5673dc9eefcaf07043",
+      "action_reaction": {
+        "event_id": "d25cbc5673dc9eefcaf07043",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
+    "f0cd393913d28e73c6f5b056": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 9, 2026, 8:45 AM Original Post It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District! A Seventh Generation Louisianian, and very popular State Senator, Blake has dedicated his life to serving his Community. As your next Congressman, Blake will work tirelessly to Champion our Amazing Farmers and Ranchers, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Support our Brave Military, Veterans, and Law Enforcement, Safeguard our Elections, and Protect our always under siege Second Amendment. Blake’s opponent, Chauna Banks, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY. She wants massive Tax Increases, Open Borders, Men playing in Wome",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-09T13:47:19.663067+00:00",
+      "event_id": "f0cd393913d28e73c6f5b056",
+      "action_reaction": {
+        "event_id": "f0cd393913d28e73c6f5b056",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "0b639c2003bdbe6eeb29be23": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8618,53 +8670,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "81e8f715c5b95b1dcea89e43": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43449",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117553680973466314",
-      "title": "Lightweight Congressman Ted Lieu, one of the least respected in Washington, D.C., made a knowingly malicious, false, and defamatory statement that I wanted to change the name of the Lincoln Memorial Reflecting Pool to the Trump Reflecting Pool. He posted on X, \"What are Trump and his Republican enab",
-      "published": "Tue, 03 Nov 2026 17:27:01 +0000",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Lightweight Congressman Ted Lieu, one of the least respected in Washington, D.C., made a knowingly malicious, false, and defamatory statement that I wanted to change the name of the Lincoln Memorial Reflecting Pool to the Trump Reflecting Pool. He posted on X, \"What are Trump and his Republican enab Lightweight Congressman Ted Lieu, one of the least respected in Washington, D.C., made a knowingly malicious, false, and defamatory statement that I wanted to change the name of the Lincoln Memorial Reflecting Pool to the Trump Reflecting Pool. He posted on X, \"What are Trump and his Republican enablers focused on? Changing the name of the Lincoln Memorial Reflecting Pool to the Trump Reflecting Pool. Punish them at the ballot box. Repudiate them. Vote.\" Ted Lieu knows that I said it in a jocular manner, and added, immediately after, \"Don't worry, I'm only joking.\" All of the gathered Reporters laughed. But “Lightweight” Lieu, his new moniker, didn’t add the line that I’m only joking because he is a FRAUD. This was done at a News Conference, and even the Media was aghast that Lieu would have lied like that. He's a Third Rate Congressman, and always will be! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.987231+00:00",
-      "event_id": "81e8f715c5b95b1dcea89e43",
-      "action_reaction": {
-        "event_id": "81e8f715c5b95b1dcea89e43",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "48e271c8fd9298286d940040": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43448",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117554198887656582",
-      "title": "The Jewish community in Monsey, New York, and its surrounding neighborhoods, voted in very big numbers for me in our Historic 2024 Presidential Campaign. TREMENDOUS SUPPORT! TODAY, the eyes of the Country are on New York again! Congressman Mike Lawler has been a tremendous friend to the Jewish commu",
-      "published": "Tue, 03 Nov 2026 19:38:44 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "The Jewish community in Monsey, New York, and its surrounding neighborhoods, voted in very big numbers for me in our Historic 2024 Presidential Campaign. TREMENDOUS SUPPORT! TODAY, the eyes of the Country are on New York again! Congressman Mike Lawler has been a tremendous friend to the Jewish commu The Jewish community in Monsey, New York, and its surrounding neighborhoods, voted in very big numbers for me in our Historic 2024 Presidential Campaign. TREMENDOUS SUPPORT! TODAY, the eyes of the Country are on New York again! Congressman Mike Lawler has been a tremendous friend to the Jewish community and a strong leader in the fight against antisemitism. He has stood with the community when it mattered most, speaking out against hatred, and standing up for Religious Freedom and School Choice! Mike has worked tirelessly for his constituents, for our Country, and for the Jewish people. He understands the importance of strong leadership, protecting our communities, and delivering REAL RESULTS for the people he represents. His dedication to public service and his willingness to stand up for what he believes in have made a tremendous difference. That kind of commitment should never be taken for granted! Working together with your State Senator Bill Weber, Mike will continue to be your voice, and fight for you and your family! EVERY VOTE MATTERS. MAKE YOUR VOICE HEARD TODAY. VOTE MIKE LAWLER FOR CONGRESS — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.986918+00:00",
-      "event_id": "48e271c8fd9298286d940040",
-      "action_reaction": {
-        "event_id": "48e271c8fd9298286d940040",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13901,7 +13906,8 @@
     "7c30b520ff7a9b89d8768dc6": "2026-12-07T04:32:15.038082+00:00",
     "085d371437c6a0f467bd5740": "2026-12-07T18:45:08.904864+00:00",
     "0ba56776042dcbd4f7662772": "2026-12-08T12:06:08.774740+00:00",
-    "72e29f02f468a6dea12c6458": "2026-12-09T00:30:10.539428+00:00"
+    "72e29f02f468a6dea12c6458": "2026-12-09T00:30:10.539428+00:00",
+    "d25cbc5673dc9eefcaf07043": "2026-12-09T13:47:20.253730+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20781,7 +20787,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-09T13:45:25.386002+00:00",
+      "at": "2026-12-09T13:47:20.298544+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43916": {
+      "at": "2026-12-09T13:47:20.298544+00:00",
       "market": false
     }
   },
@@ -24027,7 +24037,8 @@
       "0001831269-26-000005",
       "0001976408-26-001038",
       "0002119764-26-000049",
-      "0002119764-26-000047"
+      "0002119764-26-000047",
+      "0001235110-26-000068"
     ],
     "queue": [],
     "buys": {
@@ -26810,6 +26821,19 @@
           "price": 8.02,
           "value": 49884.399999999994,
           "acc": "0002119764-26-000049"
+        }
+      ],
+      "BBW": [
+        {
+          "ticker": "BBW",
+          "issuer": "BUILD-A-BEAR WORKSHOP INC",
+          "owner": "Hurt J. Christopher",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-08",
+          "shares": 12000.0,
+          "price": 20.2807,
+          "value": 243368.4,
+          "acc": "0001235110-26-000068"
         }
       ]
     },
