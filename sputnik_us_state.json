@@ -2751,6 +2751,22 @@
       "title": "My brother stole $550,000 from my mother when she was dying in her hospital bed. Don’t let this happen to you.",
       "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304"
     },
+    "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7": {
+      "acquired": "2026-12-09T12:17:31.174729+00:00",
+      "acquisition_seconds": 151.174729,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-09T12:15:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7"
+    },
     "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508": {
       "acquired": "2026-12-08T09:17:30.766544+00:00",
       "acquisition_seconds": 690.766544,
@@ -2910,22 +2926,6 @@
       "status": "SCARTARE",
       "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
       "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982"
-    },
-    "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a": {
-      "acquired": "2026-12-07T12:17:26.345850+00:00",
-      "acquisition_seconds": 386.34585,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-07T12:11:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Tesla’s stock slides as SpaceX merger talks are called off",
-      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a"
     },
     "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f": {
       "acquired": "2026-12-08T10:17:29.961817+00:00",
@@ -3806,6 +3806,22 @@
       "status": "SCARTARE",
       "title": "Ares and Copenhagen Infrastructure Partners Form Long-Term Strategic Partnership Facilitated by Vestas",
       "url": "https://www.prnewswire.com/news-releases/ares-and-copenhagen-infrastructure-partners-form-long-term-strategic-partnership-facilitated-by-vestas-302961783.html"
+    },
+    "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-lance-artprice-visual-search--lia-proprietaire-qui-libere-les-collectionneurs-de-la-barriere-des-mots-cles-a-travers-24-siecles-dhistoire-de-lart-302961969.html": {
+      "acquired": "2026-12-09T12:17:31.160801+00:00",
+      "acquisition_seconds": 391.160801,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T12:11:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Artprice by Artmarket.com lance Artprice Visual Search: l'IA propriétaire qui libère les collectionneurs de la barrière des mots-clés à travers 24 siècles d'histoire de l'art",
+      "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-lance-artprice-visual-search--lia-proprietaire-qui-libere-les-collectionneurs-de-la-barriere-des-mots-cles-a-travers-24-siecles-dhistoire-de-lart-302961969.html"
     },
     "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960695.html": {
       "acquired": "2026-12-09T10:02:35.845854+00:00",
@@ -6958,6 +6974,22 @@
       "status": "SCARTARE",
       "title": "KuCoin Takes Its Australian Event Series to Melbourne, Bringing \"Built To Last\" to Life",
       "url": "https://www.prnewswire.com/news-releases/kucoin-takes-its-australian-event-series-to-melbourne-bringing-built-to-last-to-life-302959894.html"
+    },
+    "https://www.prnewswire.com/news-releases/labu-dhabi-global-market-adgm-devoile-un-programme-mondial-visant-a-repondre-a-la-demande-croissante-des-bureaux-de-gestion-de-patrimoine-et-des-personnes-fortunees-302961961.html": {
+      "acquired": "2026-12-09T12:17:31.160801+00:00",
+      "acquisition_seconds": 871.160801,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-09T12:03:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "L'Abu Dhabi Global Market (ADGM) dévoile un programme mondial visant à répondre à la demande croissante des bureaux de gestion de patrimoine et des personnes fortunées",
+      "url": "https://www.prnewswire.com/news-releases/labu-dhabi-global-market-adgm-devoile-un-programme-mondial-visant-a-repondre-a-la-demande-croissante-des-bureaux-de-gestion-de-patrimoine-et-des-personnes-fortunees-302961961.html"
     },
     "https://www.prnewswire.com/news-releases/ladfw-2026-souvre-en-mettant-laccent-sur-le-dynamisme-et-linfluence-economiques-dabou-dabi-302960736.html": {
       "acquired": "2026-12-08T15:32:26.927164+00:00",
