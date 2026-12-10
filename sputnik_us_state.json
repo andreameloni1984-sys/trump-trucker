@@ -3421,6 +3421,22 @@
       "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
       "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf"
     },
+    "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4": {
+      "acquired": "2026-12-10T20:32:26.212971+00:00",
+      "acquisition_seconds": 806.212971,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "industrial-tech",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T20:19:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4"
+    },
     "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6": {
       "acquired": "2026-12-09T23:02:30.973757+00:00",
       "acquisition_seconds": 630.973757,
@@ -4268,22 +4284,6 @@
       "status": "SCARTARE",
       "title": "ADGM presenta el 'Global Family Office Programme'",
       "url": "https://www.prnewswire.com/news-releases/adgm-presenta-el-global-family-office-programme-302962381.html"
-    },
-    "https://www.prnewswire.com/news-releases/adgm-stellt-global-family-office-programme-vor-um-der-wachsenden-nachfrage-von-family-offices-und-hnwis-gerecht-zu-werden-302961059.html": {
-      "acquired": "2026-12-08T20:32:30.814302+00:00",
-      "acquisition_seconds": 270.814302,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T20:28:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ADGM stellt Global Family Office Programme vor, um der wachsenden Nachfrage von Family Offices und HNWIs gerecht zu werden",
-      "url": "https://www.prnewswire.com/news-releases/adgm-stellt-global-family-office-programme-vor-um-der-wachsenden-nachfrage-von-family-offices-und-hnwis-gerecht-zu-werden-302961059.html"
     },
     "https://www.prnewswire.com/news-releases/adgt-advances-uae-owned-payments-technology-with-abu-dhabi-expansion-and-manufacturing-plans-302962417.html": {
       "acquired": "2026-12-09T20:02:27.475816+00:00",
@@ -10637,22 +10637,6 @@
       "title": "Ziegler Facilitates Strategic Introduction to Discovery Senior Living Leading to the Acquisition of Senior Solutions Management Group's Management Agreements",
       "url": "https://www.prnewswire.com/news-releases/ziegler-facilitates-strategic-introduction-to-discovery-senior-living-leading-to-the-acquisition-of-senior-solutions-management-groups-management-agreements-302961649.html"
     },
-    "https://www.prnewswire.com/news-releases/zions-bancorporation-announces-2027-earnings-release-dates-302961051.html": {
-      "acquired": "2026-12-08T20:32:30.814302+00:00",
-      "acquisition_seconds": 630.814302,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T20:22:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ZIONS BANCORPORATION ANNOUNCES 2027 EARNINGS RELEASE DATES",
-      "url": "https://www.prnewswire.com/news-releases/zions-bancorporation-announces-2027-earnings-release-dates-302961051.html"
-    },
     "https://www.prnewswire.com/news-releases/zurich-insurance-switzerland-advances-digital-pc-transformation-with-guidewire-cloud-302962398.html": {
       "acquired": "2026-12-10T07:02:30.367134+00:00",
       "acquisition_seconds": 150.367134,
@@ -10684,6 +10668,22 @@
       "status": "SCARTARE",
       "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law": {
+      "acquired": "2026-12-10T20:32:26.323003+00:00",
+      "acquisition_seconds": 363.323003,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-10T20:26:23+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "Congressional Bill H.R. 4624 Signed into Law",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law": {
       "acquired": "2026-12-09T20:17:30.290374+00:00",
