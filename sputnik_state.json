@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T18:15:09.830582+00:00",
+  "updated_at": "2026-12-10T18:17:17.746162+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20793,7 +20793,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T18:15:09.819406+00:00",
+      "at": "2026-12-10T18:17:17.334047+00:00",
       "market": false
     }
   },
@@ -21165,6 +21165,21 @@
         "shares": 9.547018584252628,
         "checks": {},
         "bench_price": 712.73
+      },
+      "CLUSTER|BY|2026-12-10": {
+        "key": "CLUSTER|BY|2026-12-10",
+        "who": "2 dirigenti di Byline Bancorp, Inc.",
+        "ticker": "BY",
+        "name": "Byline Bancorp, Inc.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 65 mila $, consigliere 35 mila $",
+        "opened_at": "2026-12-10T18:17:15.408973+00:00",
+        "price": 35.29,
+        "eurusd": 1.0794,
+        "eur": 100.0,
+        "shares": 3.0510178401932446,
+        "checks": {},
+        "bench_price": 706.95
       }
     },
     "closed": [],
@@ -22348,7 +22363,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-488533",
       "0001193125-26-488556",
       "0001193125-26-488555",
       "0001193125-26-488554",
@@ -24347,7 +24361,8 @@
       "0001493152-26-056144",
       "0001493152-26-056142",
       "0001493152-26-056140",
-      "0001104659-26-136190"
+      "0001104659-26-136190",
+      "0001780074-26-000002"
     ],
     "queue": [],
     "buys": {
@@ -27486,6 +27501,17 @@
           "price": 35.515,
           "value": 65170.025,
           "acc": "0001978033-26-000004"
+        },
+        {
+          "ticker": "BY",
+          "issuer": "BYLINE BANCORP, INC.",
+          "owner": "KENT STEVEN P.",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 1000.0,
+          "price": 35.0,
+          "value": 35000.0,
+          "acc": "0001780074-26-000002"
         }
       ],
       "LKFN": [
@@ -28035,10 +28061,11 @@
       "AVTR": "2026-12-09",
       "BZUN": "2026-12-10",
       "MTDR": "2026-12-10",
-      "CLF": "2026-12-10"
+      "CLF": "2026-12-10",
+      "BY": "2026-12-10"
     },
     "msg_day": {
-      "2026-12-10": 3
+      "2026-12-10": 4
     }
   }
 }
