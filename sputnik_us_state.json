@@ -3053,22 +3053,6 @@
       "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
       "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
     },
-    "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829": {
-      "acquired": "2026-12-08T15:47:31.523306+00:00",
-      "acquisition_seconds": 631.523306,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T15:37:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
-      "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829"
-    },
     "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832": {
       "acquired": "2026-12-10T14:02:25.286182+00:00",
       "acquisition_seconds": 985.286182,
@@ -4109,6 +4093,22 @@
       "title": "34% of Cyber Insurance Applicants' Websites Loaded Ad Trackers Even After Visitors Opted Out, SecondSight Finds",
       "url": "https://www.prnewswire.com/news-releases/34-of-cyber-insurance-applicants-websites-loaded-ad-trackers-even-after-visitors-opted-out-secondsight-finds-302963423.html"
     },
+    "https://www.prnewswire.com/news-releases/3iq-abre-su-primera-oficina-en-oriente-medio-en-abu-dabi-y-nombra-a-rachel-pether-como-alta-ejecutiva-302963580.html": {
+      "acquired": "2026-12-10T15:47:28.095053+00:00",
+      "acquisition_seconds": 568.095053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "3iQ abre su primera oficina en Oriente Medio, en Abu Dabi, y nombra a Rachel Pether como alta ejecutiva",
+      "url": "https://www.prnewswire.com/news-releases/3iq-abre-su-primera-oficina-en-oriente-medio-en-abu-dabi-y-nombra-a-rachel-pether-como-alta-ejecutiva-302963580.html"
+    },
     "https://www.prnewswire.com/news-releases/4-pillar-trading-to-host-portfolio-playbook-2027-a-live-virtual-conference-this-saturday-302961521.html": {
       "acquired": "2026-12-09T14:02:24.069723+00:00",
       "acquisition_seconds": 564.069723,
@@ -4636,22 +4636,6 @@
       "status": "SCARTARE",
       "title": "Aprio Expands Its Aerospace, Defense, Government & Space Powerhouse with Acquisition of Fairmont Consulting Group LLC",
       "url": "https://www.prnewswire.com/news-releases/aprio-expands-its-aerospace-defense-government--space-powerhouse-with-acquisition-of-fairmont-consulting-group-llc-302961537.html"
-    },
-    "https://www.prnewswire.com/news-releases/aqua-finance-expands-powersports-financing-program-to-puerto-rico-302960784.html": {
-      "acquired": "2026-12-08T16:02:26.723387+00:00",
-      "acquisition_seconds": 986.723387,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T15:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Aqua Finance Expands Powersports Financing Program to Puerto Rico",
-      "url": "https://www.prnewswire.com/news-releases/aqua-finance-expands-powersports-financing-program-to-puerto-rico-302960784.html"
     },
     "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html": {
       "acquired": "2026-12-09T00:17:27.314774+00:00",
@@ -5964,6 +5948,22 @@
       "status": "SCARTARE",
       "title": "CPA Site Solutions Introduces AI Receptionist and Prospect Builder to Help Accounting Firms Better Connect with Clients",
       "url": "https://www.prnewswire.com/news-releases/cpa-site-solutions-introduces-ai-receptionist-and-prospect-builder-to-help-accounting-firms-better-connect-with-clients-302961172.html"
+    },
+    "https://www.prnewswire.com/news-releases/cpsc-posts-new-product-recalls-and-product-safety-warnings-to-its-web-site-302963574.html": {
+      "acquired": "2026-12-10T15:47:28.095053+00:00",
+      "acquisition_seconds": 808.095053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:34:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CPSC Posts New Product Recalls and Product Safety Warnings to its Web Site",
+      "url": "https://www.prnewswire.com/news-releases/cpsc-posts-new-product-recalls-and-product-safety-warnings-to-its-web-site-302963574.html"
     },
     "https://www.prnewswire.com/news-releases/crediblex-closes-series-a-funding-with-citi-joining-the-investment-302962456.html": {
       "acquired": "2026-12-09T20:47:28.511166+00:00",
