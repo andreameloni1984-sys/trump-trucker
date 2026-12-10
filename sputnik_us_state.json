@@ -3677,22 +3677,6 @@
       "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
       "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323"
     },
-    "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f": {
-      "acquired": "2026-12-08T13:32:26.438298+00:00",
-      "acquisition_seconds": 806.438298,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T13:19:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f"
-    },
     "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75": {
       "acquired": "2026-12-10T12:27:48.999126+00:00",
       "acquisition_seconds": 48.999126,
@@ -5933,22 +5917,6 @@
       "title": "CME Group to Launch China Sulfur and Ammonium Sulphate Futures as Fertilizer Demand Grows",
       "url": "https://www.prnewswire.com/news-releases/cme-group-to-launch-china-sulfur-and-ammonium-sulphate-futures-as-fertilizer-demand-grows-302961652.html"
     },
-    "https://www.prnewswire.com/news-releases/cohen--co-se-expande-a-irlanda-para-prestar-servicios-a-gestores-de-activos-a-nivel-mundial-302960571.html": {
-      "acquired": "2026-12-08T13:32:26.480183+00:00",
-      "acquisition_seconds": 866.480183,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T13:18:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Cohen & Co se expande a Irlanda para prestar servicios a gestores de activos a nivel mundial",
-      "url": "https://www.prnewswire.com/news-releases/cohen--co-se-expande-a-irlanda-para-prestar-servicios-a-gestores-de-activos-a-nivel-mundial-302960571.html"
-    },
     "https://www.prnewswire.com/news-releases/cohen--steers-announces-preliminary-assets-under-management-and-net-flows-for-november-2026-302961094.html": {
       "acquired": "2026-12-08T21:32:38.757506+00:00",
       "acquisition_seconds": 818.757506,
@@ -6316,6 +6284,22 @@
       "status": "SCARTARE",
       "title": "Die Mondevo Group erwirbt eine strategische Beteiligung an Venture Navigator und wird die Start-up-Plattform weltweit ausbauen",
       "url": "https://www.prnewswire.com/news-releases/die-mondevo-group-erwirbt-eine-strategische-beteiligung-an-venture-navigator-und-wird-die-start-up-plattform-weltweit-ausbauen-302962402.html"
+    },
+    "https://www.prnewswire.com/news-releases/diebold-nixdorf-recognized-by-newsweek-as-one-of-americas-most-responsible-companies-diebold-nixdorf-foundation-commits-1-million-to-operation-hope-302962815.html": {
+      "acquired": "2026-12-10T13:21:24.311467+00:00",
+      "acquisition_seconds": 204.311467,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T13:18:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Diebold Nixdorf Recognized by Newsweek as One of America's Most Responsible Companies; Diebold Nixdorf Foundation Commits $1 Million to Operation HOPE",
+      "url": "https://www.prnewswire.com/news-releases/diebold-nixdorf-recognized-by-newsweek-as-one-of-americas-most-responsible-companies-diebold-nixdorf-foundation-commits-1-million-to-operation-hope-302962815.html"
     },
     "https://www.prnewswire.com/news-releases/dol-expands-401k-investment-choice-adopts-key-ici-recommendations-302960834.html": {
       "acquired": "2026-12-08T16:47:34.210545+00:00",
