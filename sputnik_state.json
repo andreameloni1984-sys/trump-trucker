@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T20:31:03.889531+00:00",
+  "updated_at": "2026-12-10T20:32:17.402521+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20793,11 +20793,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T20:31:03.873671+00:00",
+      "at": "2026-12-10T20:32:17.392792+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-10T20:31:03.873671+00:00",
+      "at": "2026-12-10T20:32:17.392792+00:00",
       "market": false
     }
   },
@@ -22367,8 +22367,6 @@
   },
   "insiders": {
     "seen": [
-      "0001213900-26-126979",
-      "0001551306-26-000191",
       "0000899140-26-001432",
       "0001214659-26-015112",
       "0001225208-26-009479",
@@ -24366,7 +24364,9 @@
       "0001418276-26-000003",
       "0000731802-26-000153",
       "0001162953-26-000006",
-      "0002086739-26-000003"
+      "0002086739-26-000003",
+      "0002087255-26-000003",
+      "0001527678-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -27045,6 +27045,61 @@
           "price": 3.21,
           "value": 160.5,
           "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "McDonough Daniel JR",
+          "title": "Executive Chairman",
+          "date": "2026-11-19",
+          "shares": 400.0,
+          "price": 3.12,
+          "value": 1248.0,
+          "acc": "0002087255-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "McDonough Daniel JR",
+          "title": "Executive Chairman",
+          "date": "2026-11-19",
+          "shares": 1.0,
+          "price": 3.0,
+          "value": 3.0,
+          "acc": "0002087255-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "McDonough Daniel JR",
+          "title": "Executive Chairman",
+          "date": "2026-11-19",
+          "shares": 400.0,
+          "price": 3.25,
+          "value": 1300.0,
+          "acc": "0002087255-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "McDonough Daniel JR",
+          "title": "Executive Chairman",
+          "date": "2026-11-20",
+          "shares": 1199.0,
+          "price": 3.0,
+          "value": 3597.0,
+          "acc": "0002087255-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "McDonough Daniel JR",
+          "title": "Executive Chairman",
+          "date": "2026-11-25",
+          "shares": 2424.0,
+          "price": 3.25,
+          "value": 7878.0,
+          "acc": "0002087255-26-000003"
         }
       ],
       "XFLT": [
