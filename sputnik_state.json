@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T20:45:09.047276+00:00",
+  "updated_at": "2026-12-10T20:47:15.988500+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "2c5e64226c902cc4dd0de062": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/",
+      "primary_url": "",
+      "title": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief",
+      "published": "Thu, 10 Dec 2026 20:41:17 +0000",
+      "domains": [
+        "ENERGY"
+      ],
+      "text": "Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief President Donald J. Trump’s America First economic agenda is delivering: lower prices, stronger growth, and real wage gains for Americans. New data shows consumer prices fell in November as energy costs tumbled — just as President Trump promised. Here’s what you need to know: The post Gas Prices Plunge as President Trump’s Energy Dominance Agenda Delivers Real Relief appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-10T20:47:15.655932+00:00",
+      "event_id": "2c5e64226c902cc4dd0de062",
+      "action_reaction": {
+        "event_id": "2c5e64226c902cc4dd0de062",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "d59e94517b50f5887e908b6d": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8638,29 +8661,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "bd64643c76c2c2cb8e347748": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43463",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552796496619021",
-      "title": "TO THE GREAT PEOPLE OF GEORGIA, GET OUT AND VOTE FOR: – Mike Collins for U.S. Senate– Rick Jackson for Governor– Greg Dolezal for Lieutenant Governor– Brian Strickland for Attorney General– Tim Fleming for Secretary of State– Jim Kingston for U.S. Congress (GA-01)– Brian Jack for U.S. Congress (GA-0",
-      "published": "Tue, 03 Nov 2026 13:42:05 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF GEORGIA, GET OUT AND VOTE FOR: – Mike Collins for U.S. Senate– Rick Jackson for Governor– Greg Dolezal for Lieutenant Governor– Brian Strickland for Attorney General– Tim Fleming for Secretary of State– Jim Kingston for U.S. Congress (GA-01)– Brian Jack for U.S. Congress (GA-0 TO THE GREAT PEOPLE OF GEORGIA, GET OUT AND VOTE FOR: – Mike Collins for U.S. Senate – Rick Jackson for Governor – Greg Dolezal for Lieutenant Governor – Brian Strickland for Attorney General – Tim Fleming for Secretary of State – Jim Kingston for U.S. Congress (GA-01) – Brian Jack for U.S. Congress (GA-03) – Rich McCormick for U.S. Congress (GA-07) – Austin Scott for U.S. Congress (GA-08) – Andrew Clyde for U.S. Congress (GA-09) – Houston Gaines for U.S. Congress (GA-10) – John Cowan for U.S. Congress (GA-11) – Rick Allen for U.S. Congress (GA-12) – Clay Fuller for U.S. Congress (GA-14) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/georgia/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.990754+00:00",
-      "event_id": "bd64643c76c2c2cb8e347748",
-      "action_reaction": {
-        "event_id": "bd64643c76c2c2cb8e347748",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13901,7 +13901,8 @@
     "d25cbc5673dc9eefcaf07043": "2026-12-09T13:47:20.253730+00:00",
     "5236659aa169e420fc636464": "2026-12-09T13:51:16.826272+00:00",
     "c0ce4d1c66f626b1eabe51cc": "2026-12-09T21:24:09.486263+00:00",
-    "b8c7894d5b1f668d1ef0a867": "2026-12-10T19:15:09.712335+00:00"
+    "b8c7894d5b1f668d1ef0a867": "2026-12-10T19:15:09.712335+00:00",
+    "2c5e64226c902cc4dd0de062": "2026-12-10T20:47:15.655917+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20793,11 +20794,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T20:45:09.031259+00:00",
+      "at": "2026-12-10T20:47:15.959966+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-10T20:45:09.031259+00:00",
+      "at": "2026-12-10T20:47:15.959966+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
+      "at": "2026-12-10T20:47:15.959966+00:00",
       "market": false
     }
   },
@@ -22367,7 +22372,6 @@
   },
   "insiders": {
     "seen": [
-      "0000899140-26-001432",
       "0001214659-26-015112",
       "0001225208-26-009479",
       "0000919574-26-008368",
@@ -24366,7 +24370,8 @@
       "0001162953-26-000006",
       "0002086739-26-000003",
       "0002087255-26-000003",
-      "0001527678-26-000010"
+      "0001527678-26-000010",
+      "0001276854-26-000002"
     ],
     "queue": [],
     "buys": {
