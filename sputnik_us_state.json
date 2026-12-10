@@ -3537,22 +3537,6 @@
       "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
       "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6"
     },
-    "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5": {
-      "acquired": "2026-12-08T10:17:29.961817+00:00",
-      "acquisition_seconds": 929.961817,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T10:02:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
-      "url": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5"
-    },
     "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5": {
       "acquired": "2026-12-09T10:02:35.802564+00:00",
       "acquisition_seconds": 155.802564,
@@ -7025,6 +7009,22 @@
       "title": "Galaxy Announces Digital Asset Referral Program for UBS Clients and a Corporate Advisory Engagement",
       "url": "https://www.prnewswire.com/news-releases/galaxy-announces-digital-asset-referral-program-for-ubs-clients-and-a-corporate-advisory-engagement-302959753.html"
     },
+    "https://www.prnewswire.com/news-releases/gamehaus-announces-10-for-1-share-consolidation-302959037.html": {
+      "acquired": "2026-12-10T10:02:24.704170+00:00",
+      "acquisition_seconds": 144.70417,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Gamehaus Announces 10-for-1 Share Consolidation",
+      "url": "https://www.prnewswire.com/news-releases/gamehaus-announces-10-for-1-share-consolidation-302959037.html"
+    },
     "https://www.prnewswire.com/news-releases/gateway-financial-partners-founder-david-wood-named-thinkadvisors-2026-thought-leader-of-the-year-302960196.html": {
       "acquired": "2026-12-08T13:47:28.882270+00:00",
       "acquisition_seconds": 148.88227,
@@ -7968,6 +7968,22 @@
       "status": "SCARTARE",
       "title": "KuCoin EU Refutes FMA Order and Challenges Its Publication",
       "url": "https://www.prnewswire.com/news-releases/kucoin-eu-refutes-fma-order-and-challenges-its-publication-302960441.html"
+    },
+    "https://www.prnewswire.com/news-releases/kucoin-proof-sets-a-new-series-record-with-up-to-2-5-million-usdt-in-holiday-rewards-302963113.html": {
+      "acquired": "2026-12-10T10:02:24.704170+00:00",
+      "acquisition_seconds": 144.70417,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "KuCoin PROOF Sets a New Series Record With Up to 2.5 Million USDT in Holiday Rewards",
+      "url": "https://www.prnewswire.com/news-releases/kucoin-proof-sets-a-new-series-record-with-up-to-2-5-million-usdt-in-holiday-rewards-302963113.html"
     },
     "https://www.prnewswire.com/news-releases/labu-dhabi-global-market-adgm-devoile-un-programme-mondial-visant-a-repondre-a-la-demande-croissante-des-bureaux-de-gestion-de-patrimoine-et-des-personnes-fortunees-302961961.html": {
       "acquired": "2026-12-09T12:17:31.160801+00:00",
