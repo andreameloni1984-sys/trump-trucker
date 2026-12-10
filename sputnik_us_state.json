@@ -3149,22 +3149,6 @@
       "title": "‘AI is veering off course,’ Microsoft executive says. Why this warning is different.",
       "url": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829"
     },
-    "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff": {
-      "acquired": "2026-12-08T12:47:34.137887+00:00",
-      "acquisition_seconds": 334.137887,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T12:42:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Amazon’s stock could surge more than 40% as heavy AI spending pays off, analyst says",
-      "url": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff"
-    },
     "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5": {
       "acquired": "2026-12-08T21:32:38.700935+00:00",
       "acquisition_seconds": 398.700935,
@@ -5613,6 +5597,22 @@
       "title": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
       "url": "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html"
     },
+    "https://www.prnewswire.com/news-releases/bybit-outlines-initial-post-quantum-security-actions-prioritizing-cold-wallet-protection-and-transparency-302963346.html": {
+      "acquired": "2026-12-10T12:47:27.799997+00:00",
+      "acquisition_seconds": 267.799997,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T12:43:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bybit Outlines Initial Post-Quantum Security Actions, Prioritizing Cold Wallet Protection and Transparency",
+      "url": "https://www.prnewswire.com/news-releases/bybit-outlines-initial-post-quantum-security-actions-prioritizing-cold-wallet-protection-and-transparency-302963346.html"
+    },
     "https://www.prnewswire.com/news-releases/caladan-expands-eur-settlement-connectivity-through-bankera-bcb-group-and-banking-circle-302962007.html": {
       "acquired": "2026-12-09T13:33:02.197550+00:00",
       "acquisition_seconds": 182.19755,
@@ -6429,22 +6429,6 @@
       "title": "EdgarStat Launches AuditStat™, a Database to Assist Tax Authorities in Detecting Corporate Profit Shifting",
       "url": "https://www.prnewswire.com/news-releases/edgarstat-launches-auditstat-a-database-to-assist-tax-authorities-in-detecting-corporate-profit-shifting-302961418.html"
     },
-    "https://www.prnewswire.com/news-releases/edged-us-secures-1-7-billion-in-new-financing-commitments-to-support-continued-platform-growth-302959858.html": {
-      "acquired": "2026-12-08T12:47:34.163929+00:00",
-      "acquisition_seconds": 94.163929,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T12:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Edged US Secures $1.7 Billion in New Financing Commitments to Support Continued Platform Growth",
-      "url": "https://www.prnewswire.com/news-releases/edged-us-secures-1-7-billion-in-new-financing-commitments-to-support-continued-platform-growth-302959858.html"
-    },
     "https://www.prnewswire.com/news-releases/education-forward-arizona-unveils-action-agenda-to-strengthen-statewide-education-to-workforce-alignment-302960315.html": {
       "acquired": "2026-12-08T15:17:17.855930+00:00",
       "acquisition_seconds": 737.85593,
@@ -6668,6 +6652,22 @@
       "status": "SCARTARE",
       "title": "Ethereum Institutional establishes key presence in Abu Dhabi with its first global office, incorporating in ADGM",
       "url": "https://www.prnewswire.com/news-releases/ethereum-institutional-establishes-key-presence-in-abu-dhabi-with-its-first-global-office-incorporating-in-adgm-302962479.html"
+    },
+    "https://www.prnewswire.com/news-releases/ethereum-institutional-renforce-sa-presence-a-abou-dhabi-avec-louverture-de-son-premier-bureau-international-et-son-incorporation-dans-ladgm-302963332.html": {
+      "acquired": "2026-12-10T12:47:27.799997+00:00",
+      "acquisition_seconds": 987.799997,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T12:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Ethereum Institutional renforce sa présence à Abou Dhabi avec l'ouverture de son premier bureau international et son incorporation dans l'ADGM",
+      "url": "https://www.prnewswire.com/news-releases/ethereum-institutional-renforce-sa-presence-a-abou-dhabi-avec-louverture-de-son-premier-bureau-international-et-son-incorporation-dans-ladgm-302963332.html"
     },
     "https://www.prnewswire.com/news-releases/everdawn-labs-introduces-tenet-the-network-behind-124b-transfer-value-of-usd-usdt0-xaut0-and-usat-302962311.html": {
       "acquired": "2026-12-09T18:02:41.978438+00:00",
@@ -7452,22 +7452,6 @@
       "status": "SCARTARE",
       "title": "IGT Signs Multi-Year Games, Systems and Everi FinTech Agreement with BlueWater Resort and Casino",
       "url": "https://www.prnewswire.com/news-releases/igt-signs-multi-year-games-systems-and-everi-fintech-agreement-with-bluewater-resort-and-casino-302960102.html"
-    },
-    "https://www.prnewswire.com/news-releases/im-cannabis-announces-sdi-advances-into-formal-defense-sole-supplier-evaluation-process-in-a-european-country-following-successful-demonstrations-302960531.html": {
-      "acquired": "2026-12-08T12:47:34.163929+00:00",
-      "acquisition_seconds": 214.163929,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T12:44:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "IM Cannabis Announces SDI Advances into Formal Defense Sole-Supplier Evaluation Process in a European Country Following Successful Demonstrations",
-      "url": "https://www.prnewswire.com/news-releases/im-cannabis-announces-sdi-advances-into-formal-defense-sole-supplier-evaluation-process-in-a-european-country-following-successful-demonstrations-302960531.html"
     },
     "https://www.prnewswire.com/news-releases/immuta-fuhrt-die-autonomous-authorization-ein-um-ai-agents-die-richtigen-daten-fur-die-richtige-person-zum-richtigen-zeitpunkt-bereitzustellen-302957469.html": {
       "acquired": "2026-12-08T14:17:25.792678+00:00",
@@ -8572,6 +8556,22 @@
       "status": "SCARTARE",
       "title": "MGIC Investment Corporation Announces Tim Mattke as Next Board Chair",
       "url": "https://www.prnewswire.com/news-releases/mgic-investment-corporation-announces-tim-mattke-as-next-board-chair-302962313.html"
+    },
+    "https://www.prnewswire.com/news-releases/mi-homes-inc-announces-fourth-quarter-and-year-end-webcast-302962157.html": {
+      "acquired": "2026-12-10T12:47:27.799997+00:00",
+      "acquisition_seconds": 147.799997,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T12:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "M/I Homes, Inc. Announces Fourth Quarter and Year-End Webcast",
+      "url": "https://www.prnewswire.com/news-releases/mi-homes-inc-announces-fourth-quarter-and-year-end-webcast-302962157.html"
     },
     "https://www.prnewswire.com/news-releases/mighty-capital-expands-senior-leadership-team-as-firm-reaches-institutional-inflection-point-302960697.html": {
       "acquired": "2026-12-08T15:02:23.410714+00:00",
@@ -10365,6 +10365,22 @@
       "title": "Transamerica Institute's New Insights Hub Empowers Americans to Navigate the Future",
       "url": "https://www.prnewswire.com/news-releases/transamerica-institutes-new-insights-hub-empowers-americans-to-navigate-the-future-302961393.html"
     },
+    "https://www.prnewswire.com/news-releases/travelers-are-becoming-more-price-sensitive-ahead-of-2027-new-survey-finds-302959299.html": {
+      "acquired": "2026-12-10T12:47:27.799997+00:00",
+      "acquisition_seconds": 147.799997,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T12:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Travelers Are Becoming More Price-Sensitive Ahead of 2027, New Survey Finds",
+      "url": "https://www.prnewswire.com/news-releases/travelers-are-becoming-more-price-sensitive-ahead-of-2027-new-survey-finds-302959299.html"
+    },
     "https://www.prnewswire.com/news-releases/tru-arrow-chase-properties-partners-acquires-light-industrial-building-in-tampa-market-302960976.html": {
       "acquired": "2026-12-08T20:02:22.801239+00:00",
       "acquisition_seconds": 142.801239,
@@ -10780,22 +10796,6 @@
       "status": "SCARTARE",
       "title": "YELL Business Grows 250% Quarter over Quarter as Demand for Lower-Cost Payments Accelerates",
       "url": "https://www.prnewswire.com/news-releases/yell-business-grows-250-quarter-over-quarter-as-demand-for-lower-cost-payments-accelerates-302962118.html"
-    },
-    "https://www.prnewswire.com/news-releases/youlife-group-inc-announces-plan-to-implement-ads-ratio-change-302960535.html": {
-      "acquired": "2026-12-08T13:02:26.777388+00:00",
-      "acquisition_seconds": 986.777388,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T12:46:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Youlife Group Inc. Announces Plan to Implement ADS Ratio Change",
-      "url": "https://www.prnewswire.com/news-releases/youlife-group-inc-announces-plan-to-implement-ads-ratio-change-302960535.html"
     },
     "https://www.prnewswire.com/news-releases/zelle-is-the-top-digital-payment-method-for-contractors-in-2026-302961150.html": {
       "acquired": "2026-12-08T22:47:54.886546+00:00",
