@@ -3869,6 +3869,22 @@
       "title": "Time’s ‘Person of the Year’ Dario Amodei is now the face of AI",
       "url": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e"
     },
+    "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104": {
+      "acquired": "2026-12-10T21:02:49.458872+00:00",
+      "acquisition_seconds": 169.458872,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T21:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+      "url": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104"
+    },
     "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab": {
       "acquired": "2026-12-09T09:22:30.092037+00:00",
       "acquisition_seconds": 210.092037,
@@ -6076,22 +6092,6 @@
       "status": "SCARTARE",
       "title": "EdgarStat Launches AuditStat™, a Database to Assist Tax Authorities in Detecting Corporate Profit Shifting",
       "url": "https://www.prnewswire.com/news-releases/edgarstat-launches-auditstat-a-database-to-assist-tax-authorities-in-detecting-corporate-profit-shifting-302961418.html"
-    },
-    "https://www.prnewswire.com/news-releases/egan-jones-examines-how-ai-could-change-the-way-markets-price-risk-302961084.html": {
-      "acquired": "2026-12-08T21:02:35.601248+00:00",
-      "acquisition_seconds": 275.601248,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T20:58:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Egan-Jones Examines How AI Could Change the Way Markets Price Risk",
-      "url": "https://www.prnewswire.com/news-releases/egan-jones-examines-how-ai-could-change-the-way-markets-price-risk-302961084.html"
     },
     "https://www.prnewswire.com/news-releases/egan-jones-examines-modernization-of-the-credit-rating-industry-302963404.html": {
       "acquired": "2026-12-10T18:02:30.163324+00:00",
@@ -9549,22 +9549,6 @@
       "title": "Securitize and Finstreet Announce Strategic Partnership to Expand Access to Tokenized Capital Markets",
       "url": "https://www.prnewswire.com/news-releases/securitize-and-finstreet-announce-strategic-partnership-to-expand-access-to-tokenized-capital-markets-302962745.html"
     },
-    "https://www.prnewswire.com/news-releases/sei-declares-dividend-of-0-56-per-share-302961061.html": {
-      "acquired": "2026-12-08T21:02:35.601248+00:00",
-      "acquisition_seconds": 95.601248,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T21:01:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SEI Declares Dividend of $0.56 per Share",
-      "url": "https://www.prnewswire.com/news-releases/sei-declares-dividend-of-0-56-per-share-302961061.html"
-    },
     "https://www.prnewswire.com/news-releases/sever-life-sciences-bv-anuncia-un-ano-solido-para-el-gel-canalicular-lacrifill-302961943.html": {
       "acquired": "2026-12-09T14:02:24.069723+00:00",
       "acquisition_seconds": 144.069723,
@@ -10541,9 +10525,9 @@
       "title": "Zelle is the Top Digital Payment Method for Contractors in 2026",
       "url": "https://www.prnewswire.com/news-releases/zelle-is-the-top-digital-payment-method-for-contractors-in-2026-302961150.html"
     },
-    "https://www.prnewswire.com/news-releases/ziegler-advises-phorcys-capital-partners-on-the-26-6-million-sale-of-prosper-at-wickliffe-302961053.html": {
-      "acquired": "2026-12-08T21:02:35.601248+00:00",
-      "acquisition_seconds": 155.601248,
+    "https://www.prnewswire.com/news-releases/ziegler-closes-66-090-000-financing-for-concordia-lutheran-ministries-pa-302961705.html": {
+      "acquired": "2026-12-10T21:02:49.527702+00:00",
+      "acquisition_seconds": 169.527702,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -10551,11 +10535,11 @@
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-12-08T21:00:00+00:00",
+      "published": "2026-12-10T21:00:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "ZIEGLER ADVISES PHORCYS CAPITAL PARTNERS ON THE $26.6 MILLION SALE OF PROSPER AT WICKLIFFE",
-      "url": "https://www.prnewswire.com/news-releases/ziegler-advises-phorcys-capital-partners-on-the-26-6-million-sale-of-prosper-at-wickliffe-302961053.html"
+      "title": "ZIEGLER CLOSES $66,090,000 FINANCING FOR CONCORDIA LUTHERAN MINISTRIES (PA)",
+      "url": "https://www.prnewswire.com/news-releases/ziegler-closes-66-090-000-financing-for-concordia-lutheran-ministries-pa-302961705.html"
     },
     "https://www.prnewswire.com/news-releases/ziegler-facilitates-strategic-introduction-to-discovery-senior-living-leading-to-the-acquisition-of-senior-solutions-management-groups-management-agreements-302961649.html": {
       "acquired": "2026-12-09T21:02:40.176131+00:00",
