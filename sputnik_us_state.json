@@ -1,5 +1,21 @@
 {
   "invest_events": {
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
+      "acquired": "2026-12-10T17:17:31.273989+00:00",
+      "acquisition_seconds": 1016.273989,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-10T17:00:35+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
+    },
     "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake": {
       "acquired": "2026-12-10T14:47:26.910350+00:00",
       "acquisition_seconds": 1064.91035,
@@ -3373,22 +3389,6 @@
       "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
       "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95"
     },
-    "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8": {
-      "acquired": "2026-12-08T17:16:11.194732+00:00",
-      "acquisition_seconds": 311.194732,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T17:11:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea?",
-      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8"
-    },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
       "acquired": "2026-12-10T10:20:53.899371+00:00",
       "acquisition_seconds": 293.899371,
@@ -3468,6 +3468,22 @@
       "status": "SCARTARE",
       "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
       "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6"
+    },
+    "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf": {
+      "acquired": "2026-12-10T17:17:31.112909+00:00",
+      "acquisition_seconds": 511.112909,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T17:09:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
+      "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf"
     },
     "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6": {
       "acquired": "2026-12-09T23:02:30.973757+00:00",
@@ -6892,22 +6908,6 @@
       "status": "SCARTARE",
       "title": "Guggenheim Brothers Media establece su sede global en ADGM",
       "url": "https://www.prnewswire.com/news-releases/guggenheim-brothers-media-establece-su-sede-global-en-adgm-302960869.html"
-    },
-    "https://www.prnewswire.com/news-releases/guggenheim-brothers-media-etablit-son-siege-social-mondial-a-ladgm-avec-le-soutien-de-la-guggenheim-family-deih-et-de-yas-holding-302960863.html": {
-      "acquired": "2026-12-08T17:16:11.291059+00:00",
-      "acquisition_seconds": 191.291059,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T17:13:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "GUGGENHEIM BROTHERS MEDIA ÉTABLIT SON SIÈGE SOCIAL MONDIAL À L'ADGM AVEC LE SOUTIEN DE LA GUGGENHEIM FAMILY, D'EIH et de YAS HOLDING",
-      "url": "https://www.prnewswire.com/news-releases/guggenheim-brothers-media-etablit-son-siege-social-mondial-a-ladgm-avec-le-soutien-de-la-guggenheim-family-deih-et-de-yas-holding-302960863.html"
     },
     "https://www.prnewswire.com/news-releases/hcap-partners-provides-financing-to-snuc-systems-to-accelerate-growth-in-edge-ai-computing-302961500.html": {
       "acquired": "2026-12-09T14:02:24.069723+00:00",
@@ -10780,22 +10780,6 @@
       "status": "SCARTARE",
       "title": "XChange TEC.INC Announces Proposed US$30 Million Strategic Investment to Launch the Longevity Technology Platform",
       "url": "https://www.prnewswire.com/news-releases/xchange-tecinc-announces-proposed-us30-million-strategic-investment-to-launch-the-longevity-technology-platform-302961787.html"
-    },
-    "https://www.prnewswire.com/news-releases/xovr-etf-adds-37-1-million-to-kalshi-investment-bringing-total-position-unrealized-value-to-approximately-95-million-302960862.html": {
-      "acquired": "2026-12-08T17:16:11.291059+00:00",
-      "acquisition_seconds": 251.291059,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T17:12:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "XOVR ETF Adds $37.1 Million to Kalshi Investment, Bringing Total Position Unrealized Value to Approximately $95 Million",
-      "url": "https://www.prnewswire.com/news-releases/xovr-etf-adds-37-1-million-to-kalshi-investment-bringing-total-position-unrealized-value-to-approximately-95-million-302960862.html"
     },
     "https://www.prnewswire.com/news-releases/yell-business-grows-250-quarter-over-quarter-as-demand-for-lower-cost-payments-accelerates-302962118.html": {
       "acquired": "2026-12-09T14:32:23.957812+00:00",
