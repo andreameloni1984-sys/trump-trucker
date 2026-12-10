@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T12:45:09.822812+00:00",
+  "updated_at": "2026-12-10T12:47:18.995254+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20785,15 +20785,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-10T12:45:09.811032+00:00",
+      "at": "2026-12-10T12:47:18.605402+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-10T12:45:09.811032+00:00",
+      "at": "2026-12-10T12:47:18.605402+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T12:45:09.811032+00:00",
+      "at": "2026-12-10T12:47:18.605402+00:00",
       "market": false
     }
   },
@@ -21133,6 +21133,21 @@
         "eurusd": 1.0877,
         "eur": 100.0,
         "shares": 35.34148099457546,
+        "checks": {},
+        "bench_price": 724.75
+      },
+      "CLUSTER|MTDR|2026-12-10": {
+        "key": "CLUSTER|MTDR|2026-12-10",
+        "who": "2 dirigenti di Matador Resources Co",
+        "ticker": "MTDR",
+        "name": "Matador Resources Co",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: Chairman and CEO 95 mila $, President 24 mila $",
+        "opened_at": "2026-12-10T12:47:17.214613+00:00",
+        "price": 47.85,
+        "eurusd": 1.0867,
+        "eur": 100.0,
+        "shares": 2.2653834149131957,
         "checks": {},
         "bench_price": 724.75
       }
@@ -22318,8 +22333,6 @@
   },
   "insiders": {
     "seen": [
-      "0001437749-26-038940",
-      "0001206684-26-000012",
       "0001650664-26-000112",
       "0001178913-26-005532",
       "0001628280-26-077478",
@@ -24317,7 +24330,9 @@
       "0001193125-26-492567",
       "0001493152-26-056099",
       "0001193125-26-492627",
-      "0001437749-26-039298"
+      "0001437749-26-039298",
+      "0001540655-26-000043",
+      "0001976408-26-001044"
     ],
     "queue": [],
     "buys": {
@@ -27813,6 +27828,17 @@
           "price": 47.92,
           "value": 23720.4,
           "acc": "0002015754-26-000005"
+        },
+        {
+          "ticker": "MTDR",
+          "issuer": "Matador Resources Co",
+          "owner": "Foran Joseph Wm",
+          "title": "Chairman and CEO",
+          "date": "2026-12-09",
+          "shares": 2000.0,
+          "price": 47.74,
+          "value": 95480.0,
+          "acc": "0001540655-26-000043"
         }
       ],
       "IESC": [
@@ -27883,10 +27909,11 @@
       "DEI": "2026-12-09",
       "ETD": "2026-12-09",
       "AVTR": "2026-12-09",
-      "BZUN": "2026-12-10"
+      "BZUN": "2026-12-10",
+      "MTDR": "2026-12-10"
     },
     "msg_day": {
-      "2026-12-10": 1
+      "2026-12-10": 2
     }
   }
 }
