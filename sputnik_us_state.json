@@ -3441,6 +3441,22 @@
       "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea?",
       "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8"
     },
+    "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
+      "acquired": "2026-12-10T10:20:53.899371+00:00",
+      "acquisition_seconds": 293.899371,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T10:16:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+      "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac"
+    },
     "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8": {
       "acquired": "2026-12-08T14:02:26.494392+00:00",
       "acquisition_seconds": 446.494392,
@@ -4016,22 +4032,6 @@
       "status": "SCARTARE",
       "title": "The U.S. just took a historic step toward greater energy security — but it’s not enough to beat Russia and China",
       "url": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673"
-    },
-    "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209": {
-      "acquired": "2026-12-08T10:32:32.370868+00:00",
-      "acquisition_seconds": 872.370868,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T10:18:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-      "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209"
     },
     "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c": {
       "acquired": "2026-12-09T17:02:38.465360+00:00",
@@ -9376,22 +9376,6 @@
       "status": "SCARTARE",
       "title": "Premia Advisors and Copilot Networks Partner to Test Fiber Investment Assumptions in the Field",
       "url": "https://www.prnewswire.com/news-releases/premia-advisors-and-copilot-networks-partner-to-test-fiber-investment-assumptions-in-the-field-302960146.html"
-    },
-    "https://www.prnewswire.com/news-releases/qfin-holdings-incs-vietnam-subsidiary-signs-digital-finance-mou-at-apec-sideline-forum-302960372.html": {
-      "acquired": "2026-12-08T10:32:32.434419+00:00",
-      "acquisition_seconds": 812.434419,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T10:19:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Qfin Holdings, Inc.'s Vietnam Subsidiary Signs Digital Finance MoU at APEC Sideline Forum",
-      "url": "https://www.prnewswire.com/news-releases/qfin-holdings-incs-vietnam-subsidiary-signs-digital-finance-mou-at-apec-sideline-forum-302960372.html"
     },
     "https://www.prnewswire.com/news-releases/quatrefoil-data-services-truflation-and-trufnetwork-bring-cesr-and-csr-sol-to-a-247-prediction-market-302960547.html": {
       "acquired": "2026-12-08T13:02:26.777388+00:00",
