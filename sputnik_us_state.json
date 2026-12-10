@@ -32,38 +32,6 @@
       "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
       "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
     },
-    "https://truthsocial.com/@realDonaldTrump/117752168005112506": {
-      "acquired": "2026-12-08T19:32:28.389590+00:00",
-      "acquisition_seconds": 2855.38959,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-08T18:44:53+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 8, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117752168005112506"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117752168457844108": {
-      "acquired": "2026-12-08T19:32:28.389590+00:00",
-      "acquisition_seconds": 2848.38959,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-08T18:45:00+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 8, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117752168457844108"
-    },
     "https://truthsocial.com/@realDonaldTrump/117752493091325753": {
       "acquired": "2026-12-08T20:17:14.139249+00:00",
       "acquisition_seconds": 580.655698,
@@ -3197,6 +3165,22 @@
       "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
       "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb"
     },
+    "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6": {
+      "acquired": "2026-12-10T18:47:28.206262+00:00",
+      "acquisition_seconds": 388.206262,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T18:41:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Caterpillar’s stock weighs down the Dow and shows that AI pressures now extend far beyond tech",
+      "url": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6"
+    },
     "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b": {
       "acquired": "2026-12-09T23:32:33.304628+00:00",
       "acquisition_seconds": 513.304628,
@@ -3276,22 +3260,6 @@
       "status": "SCARTARE",
       "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
       "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58"
-    },
-    "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808": {
-      "acquired": "2026-12-08T18:47:25.439201+00:00",
-      "acquisition_seconds": 205.439201,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T18:44:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808"
     },
     "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536": {
       "acquired": "2026-12-10T10:47:24.661366+00:00",
@@ -5308,22 +5276,6 @@
       "status": "SCARTARE",
       "title": "Branch Appoints Josh Cutler as Its First Chief AI Officer",
       "url": "https://www.prnewswire.com/news-releases/branch-appoints-josh-cutler-as-its-first-chief-ai-officer-302961096.html"
-    },
-    "https://www.prnewswire.com/news-releases/brixey--meyer-welcomes-jimmy-pope-as-partner-and-tampa-tax-leader-302959563.html": {
-      "acquired": "2026-12-08T18:47:25.476834+00:00",
-      "acquisition_seconds": 805.476834,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T18:34:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Brixey & Meyer Welcomes Jimmy Pope as Partner and Tampa Tax Leader",
-      "url": "https://www.prnewswire.com/news-releases/brixey--meyer-welcomes-jimmy-pope-as-partner-and-tampa-tax-leader-302959563.html"
     },
     "https://www.prnewswire.com/news-releases/broadridge-and-lseg-announce-strategic-collaboration-to-advance-onchain-capital-markets-302962283.html": {
       "acquired": "2026-12-10T08:02:24.852820+00:00",
