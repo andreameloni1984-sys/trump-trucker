@@ -785,22 +785,6 @@
       "title": "H.R. 11220 (IH) - To amend title 5, United States Code, to specify civil remedies for failure by an agency to comply with disclosure or accounting requirements, and for other purposes.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11220ih"
     },
-    "https://www.govinfo.gov/app/details/BILLS-119hr11240ih": {
-      "acquired": "2026-12-08T09:47:23.918832+00:00",
-      "acquisition_seconds": 799.918832,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-08T09:34:04+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H.R. 11240 (IH) - Hemp Guardrails Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11240ih"
-    },
     "https://www.govinfo.gov/app/details/BILLS-119hr11242ih": {
       "acquired": "2026-12-09T07:47:23.220260+00:00",
       "acquisition_seconds": 200.22026,
@@ -864,6 +848,38 @@
       "status": "SCARTARE",
       "title": "H.R. 11245 (IH) - Foreign Intelligence Accountability Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11245ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11246ih": {
+      "acquired": "2026-12-10T09:47:25.446037+00:00",
+      "acquisition_seconds": 865.446037,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-10T09:33:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11246 (IH) - Nuclear Weapons Technicians Exposure and Cancer Harm Study Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11246ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11247ih": {
+      "acquired": "2026-12-10T09:47:25.446037+00:00",
+      "acquisition_seconds": 745.446037,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-10T09:35:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11247 (IH) - Removing Unqualified and Dangerous DHS Agents Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11247ih"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11248ih": {
       "acquired": "2026-12-10T06:47:24.281131+00:00",
@@ -1072,6 +1088,22 @@
       "status": "SCARTARE",
       "title": "H.R. 11263 (IH) - To require the Comptroller General of the United States to submit a report to the Congress on fraudulent rental housing listings.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11263ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11264ih": {
+      "acquired": "2026-12-10T09:47:25.446037+00:00",
+      "acquisition_seconds": 745.446037,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-10T09:35:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11264 (IH) - Get Politics Out of Accreditation Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11264ih"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11270ih": {
       "acquired": "2026-12-10T09:32:31.559645+00:00",
@@ -4400,22 +4432,6 @@
       "status": "SCARTARE",
       "title": "abrdn Income Credit Strategies Fund 5.25% Series A Perpetual Preferred Shares Declare Quarterly Dividend",
       "url": "https://www.prnewswire.com/news-releases/abrdn-income-credit-strategies-fund-5-25-series-a-perpetual-preferred-shares-declare-quarterly-dividend-302962377.html"
-    },
-    "https://www.prnewswire.com/news-releases/acer-reports-november-revenues-at-nt30-57-billion-revenues-for-both-november-and-year-to-november-mark-record-highs-in-13-years-302960328.html": {
-      "acquired": "2026-12-08T09:47:23.858932+00:00",
-      "acquisition_seconds": 683.858932,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T09:36:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Acer Reports November Revenues at NT$30.57 Billion; Revenues for Both November and Year-to-November Mark Record Highs in 13 Years",
-      "url": "https://www.prnewswire.com/news-releases/acer-reports-november-revenues-at-nt30-57-billion-revenues-for-both-november-and-year-to-november-mark-record-highs-in-13-years-302960328.html"
     },
     "https://www.prnewswire.com/news-releases/acres-commercial-realty-corp-declares-quarterly-cash-dividends-for-its-preferred-stock-302962442.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
