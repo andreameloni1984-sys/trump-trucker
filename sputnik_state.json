@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T00:00:13.469412+00:00",
+  "updated_at": "2026-12-10T00:02:18.206381+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "c3745810b5673e58c21c4de0",
+    "TRUTH_ARCHIVE": "0c2d8ed52a002978d3ff88e8",
     "OGE": "6a6ca935d2636954aca5b7e5"
   },
   "intelligence_history": {
+    "0c2d8ed52a002978d3ff88e8": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 9, 2026, 6:58 PM Original Post We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT Donald J. Trump @realDonaldTrump · December 9, 2026, 4:21 PM Original Post The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and our Economy would soar. The amount of this differential is massive. Instead, the Fed says, “The Economy is really strong, let’s kill it.” They’ve got the Inflation “yips,” and don’t realize that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! We should pay t",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-10T00:02:16.787398+00:00",
+      "event_id": "0c2d8ed52a002978d3ff88e8",
+      "action_reaction": {
+        "event_id": "0c2d8ed52a002978d3ff88e8",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "c3745810b5673e58c21c4de0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8638,29 +8659,6 @@
       "event_id": "1ef4370a6dfc97a440a84220",
       "action_reaction": {
         "event_id": "1ef4370a6dfc97a440a84220",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "e20b8c76412f9beea19173ad": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43459",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552836387969672",
-      "title": "TO THE GREAT PEOPLE OF ARKANSAS, GET OUT AND VOTE FOR: – Tom Cotton for U.S. Senate– Sarah Huckabee Sanders for Governor– Rick Crawford for U.S. Congress (AR-01)– French Hill for U.S. Congress (AR-02)– Steve Womack for U.S. Congress (AR-03)– Bruce Westerman for U.S. Congress (AR-04) These Great Patr",
-      "published": "Tue, 03 Nov 2026 13:52:14 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF ARKANSAS, GET OUT AND VOTE FOR: – Tom Cotton for U.S. Senate– Sarah Huckabee Sanders for Governor– Rick Crawford for U.S. Congress (AR-01)– French Hill for U.S. Congress (AR-02)– Steve Womack for U.S. Congress (AR-03)– Bruce Westerman for U.S. Congress (AR-04) These Great Patr TO THE GREAT PEOPLE OF ARKANSAS, GET OUT AND VOTE FOR: – Tom Cotton for U.S. Senate – Sarah Huckabee Sanders for Governor – Rick Crawford for U.S. Congress (AR-01) – French Hill for U.S. Congress (AR-02) – Steve Womack for U.S. Congress (AR-03) – Bruce Westerman for U.S. Congress (AR-04) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/arkansas/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.989163+00:00",
-      "event_id": "e20b8c76412f9beea19173ad",
-      "action_reaction": {
-        "event_id": "e20b8c76412f9beea19173ad",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20785,19 +20783,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43913": {
-      "at": "2026-12-10T00:00:13.448777+00:00",
+      "at": "2026-12-10T00:02:17.102721+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-10T00:00:13.448777+00:00",
+      "at": "2026-12-10T00:02:17.102721+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-10T00:00:13.448777+00:00",
+      "at": "2026-12-10T00:02:17.102721+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T00:00:13.448777+00:00",
+      "at": "2026-12-10T00:02:17.102721+00:00",
       "market": false
     }
   },
@@ -20884,7 +20882,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-09"
+    "checked": "2026-12-10"
   },
   "radar": {
     "open": {
@@ -22307,16 +22305,6 @@
   },
   "insiders": {
     "seen": [
-      "0001561550-26-000360",
-      "0001561550-26-000359",
-      "0001561550-26-000358",
-      "0001561550-26-000357",
-      "0001561550-26-000356",
-      "0001561550-26-000355",
-      "0001666120-26-000048",
-      "0001666121-26-000033",
-      "0001628280-26-077458",
-      "0001225208-26-009468",
       "0002070582-26-000007",
       "0002046735-26-000005",
       "0001628280-26-077456",
@@ -24306,7 +24294,17 @@
       "0001999488-26-000019",
       "0001554614-26-000010",
       "0001242648-26-000077",
-      "0001610717-26-000496"
+      "0001610717-26-000496",
+      "0001213900-26-128106",
+      "0001022079-26-000133",
+      "0001022079-26-000132",
+      "0001123292-26-001622",
+      "0000950103-26-019071",
+      "0000950103-26-019070",
+      "0001104659-26-136022",
+      "0000950103-26-019069",
+      "0001371285-26-000289",
+      "0001709164-26-000213"
     ],
     "queue": [],
     "buys": {
