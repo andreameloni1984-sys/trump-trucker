@@ -16,6 +16,22 @@
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity"
     },
+    "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake": {
+      "acquired": "2026-12-10T14:47:26.910350+00:00",
+      "acquisition_seconds": 1064.91035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "MSFT",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-10T14:29:42+00:00",
+      "source": "Microsoft Source",
+      "status": "SCARTARE",
+      "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
+      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
+    },
     "https://truthsocial.com/@realDonaldTrump/117752168005112506": {
       "acquired": "2026-12-08T19:32:28.389590+00:00",
       "acquisition_seconds": 2855.38959,
@@ -1020,6 +1036,22 @@
       "status": "SCARTARE",
       "title": "H.R. 11276 (IH) - Tax Refund Protection Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11276ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11277ih": {
+      "acquired": "2026-12-10T14:47:29.586582+00:00",
+      "acquisition_seconds": 749.586582,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-10T14:35:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11277 (IH) - EXIM Small- and Medium-Sized Business Inclusion Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11277ih"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11293ih": {
       "acquired": "2026-12-10T09:32:31.559645+00:00",
@@ -2972,6 +3004,22 @@
       "status": "SCARTARE",
       "title": "Public Law 119 - 151 - Pit River Land Transfer Act of 2026",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ151"
+    },
+    "https://www.govinfo.gov/app/details/PLAW-119publ153": {
+      "acquired": "2026-12-10T14:47:26.906520+00:00",
+      "acquisition_seconds": 746.90652,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-10T14:35:00+00:00",
+      "source": "Leggi federali / GovInfo",
+      "status": "SCARTARE",
+      "title": "Public Law 119 - 153 - Safe Cloud Storage Act",
+      "url": "https://www.govinfo.gov/app/details/PLAW-119publ153"
     },
     "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee": {
       "acquired": "2026-12-08T19:14:41.078416+00:00",
@@ -6093,22 +6141,6 @@
       "title": "Could a Government Shutdown Disrupt December Travel? InsureMyTrip Explains What Travelers Need to Know",
       "url": "https://www.prnewswire.com/news-releases/could-a-government-shutdown-disrupt-december-travel-insuremytrip-explains-what-travelers-need-to-know-302962408.html"
     },
-    "https://www.prnewswire.com/news-releases/coventry-benoemt-richard-richie-revill-tot-senior-managing-director-capital-markets-302960691.html": {
-      "acquired": "2026-12-08T14:47:26.535402+00:00",
-      "acquisition_seconds": 326.535402,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:42:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Coventry benoemt Richard \"Richie\" Revill tot Senior Managing Director, Capital Markets",
-      "url": "https://www.prnewswire.com/news-releases/coventry-benoemt-richard-richie-revill-tot-senior-managing-director-capital-markets-302960691.html"
-    },
     "https://www.prnewswire.com/news-releases/cpa-site-solutions-introduces-ai-receptionist-and-prospect-builder-to-help-accounting-firms-better-connect-with-clients-302961172.html": {
       "acquired": "2026-12-09T00:32:28.558996+00:00",
       "acquisition_seconds": 148.558996,
@@ -6172,6 +6204,22 @@
       "status": "SCARTARE",
       "title": "Credit Saint Expands Employee Financial Wellness Initiative Through LifeMart Partnership",
       "url": "https://www.prnewswire.com/news-releases/credit-saint-expands-employee-financial-wellness-initiative-through-lifemart-partnership-302962525.html"
+    },
+    "https://www.prnewswire.com/news-releases/crosscountry-mortgage-introduces-easy-activate-a-new-heloc-program-giving-homeowners-more-options-to-access-their-equity-302963489.html": {
+      "acquired": "2026-12-10T14:47:26.859098+00:00",
+      "acquisition_seconds": 146.859098,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CrossCountry Mortgage Introduces Easy Activate, a New HELOC Program Giving Homeowners More Options to Access Their Equity",
+      "url": "https://www.prnewswire.com/news-releases/crosscountry-mortgage-introduces-easy-activate-a-new-heloc-program-giving-homeowners-more-options-to-access-their-equity-302963489.html"
     },
     "https://www.prnewswire.com/news-releases/cut-costs-not-corners-businesses-turn-to-the-ezcheckprinting-and-virtual-printer-302959410.html": {
       "acquired": "2026-12-09T12:02:53.552105+00:00",
@@ -7132,6 +7180,22 @@
       "status": "SCARTARE",
       "title": "Heffernan Insurance Brokers Promotes Kelly Planeta to Chief Operating Officer",
       "url": "https://www.prnewswire.com/news-releases/heffernan-insurance-brokers-promotes-kelly-planeta-to-chief-operating-officer-302960224.html"
+    },
+    "https://www.prnewswire.com/news-releases/hellonation-article-explains-comparative-fault-in-michigan-featuring-personal-injury-attorneys-bobby-raitt-and-thomas-james-of-raitt-law-302947174.html": {
+      "acquired": "2026-12-10T14:47:26.859098+00:00",
+      "acquisition_seconds": 746.859098,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "HelloNation Article Explains Comparative Fault in Michigan, Featuring Personal Injury Attorneys Bobby Raitt and Thomas James of Raitt Law",
+      "url": "https://www.prnewswire.com/news-releases/hellonation-article-explains-comparative-fault-in-michigan-featuring-personal-injury-attorneys-bobby-raitt-and-thomas-james-of-raitt-law-302947174.html"
     },
     "https://www.prnewswire.com/news-releases/hennessy-advisors-inc-reports-fiscal-2026-results-302962334.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
@@ -8253,6 +8317,22 @@
       "title": "Mattamy Homes Bets Big on Dallas-Fort Worth with Seven New Communities Planned for 2027",
       "url": "https://www.prnewswire.com/news-releases/mattamy-homes-bets-big-on-dallas-fort-worth-with-seven-new-communities-planned-for-2027-302962152.html"
     },
+    "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-townes-at-milhaven-in-charlotte-nc-302962289.html": {
+      "acquired": "2026-12-10T14:47:26.859098+00:00",
+      "acquisition_seconds": 746.859098,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mattamy Homes Celebrates Grand Opening of Townes at Milhaven in Charlotte, NC",
+      "url": "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-townes-at-milhaven-in-charlotte-nc-302962289.html"
+    },
     "https://www.prnewswire.com/news-releases/maximus-partners-names-craig-carra-managing-director-302960798.html": {
       "acquired": "2026-12-08T16:02:26.723387+00:00",
       "acquisition_seconds": 86.723387,
@@ -9133,6 +9213,22 @@
       "title": "Premera Blue Cross Improves Member Experience with Upgraded Digital Tools",
       "url": "https://www.prnewswire.com/news-releases/premera-blue-cross-improves-member-experience-with-upgraded-digital-tools-302962361.html"
     },
+    "https://www.prnewswire.com/news-releases/provident-healthcare-partners-advises-solomon-family-dentistry-on-its-partnership-with-revelstoke-capital-partners-302963504.html": {
+      "acquired": "2026-12-10T14:47:26.859098+00:00",
+      "acquisition_seconds": 926.859098,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Provident Healthcare Partners Advises Solomon Family Dentistry on its Partnership with Revelstoke Capital Partners",
+      "url": "https://www.prnewswire.com/news-releases/provident-healthcare-partners-advises-solomon-family-dentistry-on-its-partnership-with-revelstoke-capital-partners-302963504.html"
+    },
     "https://www.prnewswire.com/news-releases/quadria-capital-secures-partial-exit-in-encube-ethicals-ipo-amid-strong-investor-demand-302963419.html": {
       "acquired": "2026-12-10T13:47:32.952521+00:00",
       "acquisition_seconds": 572.952521,
@@ -9148,6 +9244,22 @@
       "status": "SCARTARE",
       "title": "Quadria Capital Secures Partial Exit in Encube Ethicals IPO Amid Strong Investor Demand",
       "url": "https://www.prnewswire.com/news-releases/quadria-capital-secures-partial-exit-in-encube-ethicals-ipo-amid-strong-investor-demand-302963419.html"
+    },
+    "https://www.prnewswire.com/news-releases/quarterra-announces-start-of-pre-leasing-at-emblem-bend-302962965.html": {
+      "acquired": "2026-12-10T14:47:26.859098+00:00",
+      "acquisition_seconds": 686.859098,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Quarterra Announces Start of Pre-Leasing at Emblem Bend",
+      "url": "https://www.prnewswire.com/news-releases/quarterra-announces-start-of-pre-leasing-at-emblem-bend-302962965.html"
     },
     "https://www.prnewswire.com/news-releases/quobly-amplia-su-ronda-de-financiacion-serie-a-hasta-los-140-millones-de-euros-302961148.html": {
       "acquired": "2026-12-09T07:02:20.380846+00:00",
@@ -9948,22 +10060,6 @@
       "status": "SCARTARE",
       "title": "Tellus Raises New Vault Rates to 6.00%, 6.65% and 6.75% APY as Inflation Remains Elevated",
       "url": "https://www.prnewswire.com/news-releases/tellus-raises-new-vault-rates-to-6-00-6-65-and-6-75-apy-as-inflation-remains-elevated-302963478.html"
-    },
-    "https://www.prnewswire.com/news-releases/tenax-therapeutics-inc-nasdaq-tenx-class-action-deadline-approaching-berger-montague-advises-investors-to-inquire-about-a-securities-fraud-class-action-by-december-28-2026-302960369.html": {
-      "acquired": "2026-12-08T14:47:26.535402+00:00",
-      "acquisition_seconds": 746.535402,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TENAX THERAPEUTICS, INC. (NASDAQ: TENX) CLASS ACTION DEADLINE APPROACHING: Berger Montague Advises Investors to Inquire About a Securities Fraud Class Action by December 28, 2026",
-      "url": "https://www.prnewswire.com/news-releases/tenax-therapeutics-inc-nasdaq-tenx-class-action-deadline-approaching-berger-montague-advises-investors-to-inquire-about-a-securities-fraud-class-action-by-december-28-2026-302960369.html"
     },
     "https://www.prnewswire.com/news-releases/texas-businessmen-and-veteran-growers-acquire-green-valley-pecan-company-and-6-517-acres-in-sahuarita-302962172.html": {
       "acquired": "2026-12-09T15:32:28.171946+00:00",
