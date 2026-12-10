@@ -3341,6 +3341,22 @@
       "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac"
     },
+    "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123": {
+      "acquired": "2026-12-10T22:17:37.160950+00:00",
+      "acquisition_seconds": 997.16095,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T22:01:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123"
+    },
     "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876": {
       "acquired": "2026-12-09T10:17:25.428827+00:00",
       "acquisition_seconds": 145.428827,
@@ -3372,22 +3388,6 @@
       "status": "SCARTARE",
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
       "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8"
-    },
-    "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6": {
-      "acquired": "2026-12-08T22:14:29.446624+00:00",
-      "acquisition_seconds": 509.446624,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T22:06:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-      "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6"
     },
     "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf": {
       "acquired": "2026-12-10T17:17:31.112909+00:00",
@@ -4348,6 +4348,22 @@
       "status": "SCARTARE",
       "title": "ADSFF 2026 Puts Water, Financial Inclusion and Gender Equality at the Heart of Sustainable Investment",
       "url": "https://www.prnewswire.com/news-releases/adsff-2026-puts-water-financial-inclusion-and-gender-equality-at-the-heart-of-sustainable-investment-302963919.html"
+    },
+    "https://www.prnewswire.com/news-releases/adsff-2026-stellt-wasser-finanzielle-inklusion-und-geschlechtergleichstellung-in-den-mittelpunkt-nachhaltiger-investitionen-302963969.html": {
+      "acquired": "2026-12-10T22:17:37.213987+00:00",
+      "acquisition_seconds": 337.213987,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T22:12:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADSFF 2026 stellt Wasser, finanzielle Inklusion und Geschlechtergleichstellung in den Mittelpunkt nachhaltiger Investitionen",
+      "url": "https://www.prnewswire.com/news-releases/adsff-2026-stellt-wasser-finanzielle-inklusion-und-geschlechtergleichstellung-in-den-mittelpunkt-nachhaltiger-investitionen-302963969.html"
     },
     "https://www.prnewswire.com/news-releases/affidian-credit-union-selects-mantl-to-power-account-origination-unlocking-the-full-value-of-the-alkami-digital-sales--service-platform-302960854.html": {
       "acquired": "2026-12-09T15:02:31.347780+00:00",
@@ -8284,6 +8300,22 @@
       "status": "SCARTARE",
       "title": "LLCP Invests in RISCPoint Advisory Group in Partnership with Management",
       "url": "https://www.prnewswire.com/news-releases/llcp-invests-in-riscpoint-advisory-group-in-partnership-with-management-302962974.html"
+    },
+    "https://www.prnewswire.com/news-releases/lument-finance-trust-declares-preferred-stock-dividend-302963960.html": {
+      "acquired": "2026-12-10T22:17:37.213987+00:00",
+      "acquisition_seconds": 157.213987,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T22:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Lument Finance Trust Declares Preferred Stock Dividend",
+      "url": "https://www.prnewswire.com/news-releases/lument-finance-trust-declares-preferred-stock-dividend-302963960.html"
     },
     "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-announces-updates-to-etf-platform-302963947.html": {
       "acquired": "2026-12-10T22:02:48.219471+00:00",
