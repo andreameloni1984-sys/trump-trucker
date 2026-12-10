@@ -3136,6 +3136,22 @@
       "title": "4 reasons why inflation may have peaked",
       "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee"
     },
+    "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1": {
+      "acquired": "2026-12-10T11:17:29.768358+00:00",
+      "acquisition_seconds": 689.768358,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T11:06:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1"
+    },
     "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d": {
       "acquired": "2026-12-08T18:02:27.570615+00:00",
       "acquisition_seconds": 387.570615,
@@ -4031,22 +4047,6 @@
       "status": "SCARTARE",
       "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
       "url": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da"
-    },
-    "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f": {
-      "acquired": "2026-12-08T11:15:46.507102+00:00",
-      "acquisition_seconds": 586.507102,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "indiscrezione",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T11:06:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
-      "url": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f"
     },
     "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673": {
       "acquired": "2026-12-08T13:02:26.816053+00:00",
@@ -6303,6 +6303,22 @@
       "status": "SCARTARE",
       "title": "CredibleX closes Series A funding with Citi joining the investment",
       "url": "https://www.prnewswire.com/news-releases/crediblex-closes-series-a-funding-with-citi-joining-the-investment-302962456.html"
+    },
+    "https://www.prnewswire.com/news-releases/credit-counseling-transparency-2026-new-survey-raises-questions-about-consumer-information-gaps-by-better-business-advice-302963031.html": {
+      "acquired": "2026-12-10T11:17:29.829514+00:00",
+      "acquisition_seconds": 149.829514,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T11:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Credit Counseling Transparency (2026): New Survey Raises Questions About Consumer Information Gaps By Better Business Advice",
+      "url": "https://www.prnewswire.com/news-releases/credit-counseling-transparency-2026-new-survey-raises-questions-about-consumer-information-gaps-by-better-business-advice-302963031.html"
     },
     "https://www.prnewswire.com/news-releases/credit-saint-expands-employee-financial-wellness-initiative-through-lifemart-partnership-302962525.html": {
       "acquired": "2026-12-09T22:02:44.781288+00:00",
