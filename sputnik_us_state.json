@@ -3757,6 +3757,22 @@
       "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
       "url": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f"
     },
+    "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75": {
+      "acquired": "2026-12-10T12:27:48.999126+00:00",
+      "acquisition_seconds": 48.999126,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T12:27:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "One more Fed rate hike or three? Today’s inflation report could be the first test.",
+      "url": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75"
+    },
     "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6": {
       "acquired": "2026-12-10T10:17:25.856706+00:00",
       "acquisition_seconds": 505.856706,
@@ -3868,22 +3884,6 @@
       "status": "SCARTARE",
       "title": "Tech stocks are a ‘screaming buy’ right now, says a top Morgan Stanley fund manager. Here’s why.",
       "url": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26"
-    },
-    "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69": {
-      "acquired": "2026-12-08T12:32:23.379780+00:00",
-      "acquisition_seconds": 443.37978,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T12:25:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
-      "url": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69"
     },
     "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982": {
       "acquired": "2026-12-08T23:32:30.501508+00:00",
@@ -5068,6 +5068,22 @@
       "status": "SCARTARE",
       "title": "Associated Banc-Corp Increases Prime Rate",
       "url": "https://www.prnewswire.com/news-releases/associated-banc-corp-increases-prime-rate-302962593.html"
+    },
+    "https://www.prnewswire.com/news-releases/atfx-world-trading-cup-global-champion-crowns-after-3-stage-thrilling-competition-302963313.html": {
+      "acquired": "2026-12-10T12:27:48.998084+00:00",
+      "acquisition_seconds": 768.998084,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T12:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ATFX World Trading Cup: Global Champion Crowns after 3-Stage Thrilling Competition",
+      "url": "https://www.prnewswire.com/news-releases/atfx-world-trading-cup-global-champion-crowns-after-3-stage-thrilling-competition-302963313.html"
     },
     "https://www.prnewswire.com/news-releases/atwork-named-one-of-americas-top-recruiting-firms-for-2027-by-business-insider-302961441.html": {
       "acquired": "2026-12-09T13:47:30.632301+00:00",
@@ -6956,6 +6972,22 @@
       "status": "SCARTARE",
       "title": "FP Markets Receives Best Customer Support Award at FxScouts Forex Awards 2026",
       "url": "https://www.prnewswire.com/news-releases/fp-markets-receives-best-customer-support-award-at-fxscouts-forex-awards-2026-302963183.html"
+    },
+    "https://www.prnewswire.com/news-releases/fp-markets-recoit-le-prix-du-meilleur-service-client-aux-forex-awards-2026-de-fxscouts-302963321.html": {
+      "acquired": "2026-12-10T12:27:48.998084+00:00",
+      "acquisition_seconds": 288.998084,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T12:23:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FP Markets reçoit le prix du meilleur service client aux Forex Awards 2026 de FxScouts",
+      "url": "https://www.prnewswire.com/news-releases/fp-markets-recoit-le-prix-du-meilleur-service-client-aux-forex-awards-2026-de-fxscouts-302963321.html"
     },
     "https://www.prnewswire.com/news-releases/freedom-holding-rozwija-swoje-globalne-ambicje-technologiczne-kontynuujc-ekspansj-302962046.html": {
       "acquired": "2026-12-09T13:17:36.135280+00:00",
@@ -9580,22 +9612,6 @@
       "status": "SCARTARE",
       "title": "Resonance Consultancy acquiert l'activité mondiale de conseil en tourisme et en destinations de JLL, devenant ainsi le premier cabinet-conseil en destinations en Amérique du Nord",
       "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-acquiert-lactivite-mondiale-de-conseil-en-tourisme-et-en-destinations-de-jll-devenant-ainsi-le-premier-cabinet-conseil-en-destinations-en-amerique-du-nord-302961527.html"
-    },
-    "https://www.prnewswire.com/news-releases/resonance-consultancy-adquiere-la-division-global-de-consultoria-turistica-y-de-destinos-de-jll-302960505.html": {
-      "acquired": "2026-12-08T12:32:23.466998+00:00",
-      "acquisition_seconds": 563.466998,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T12:23:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Resonance Consultancy adquiere la división global de consultoría turística y de destinos de JLL",
-      "url": "https://www.prnewswire.com/news-releases/resonance-consultancy-adquiere-la-division-global-de-consultoria-turistica-y-de-destinos-de-jll-302960505.html"
     },
     "https://www.prnewswire.com/news-releases/resonance-consultancy-przejmuje-globalny-dzia-doradztwa-turystycznego-jll-stajc-si-liderem-doradztwa-w-zakresie-rozwoju-i-promocji-miejsc-turystycznych-w-ameryce-ponocnej-302960509.html": {
       "acquired": "2026-12-08T12:32:23.466998+00:00",
