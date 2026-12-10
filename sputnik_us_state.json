@@ -1073,6 +1073,22 @@
       "title": "H.R. 11263 (IH) - To require the Comptroller General of the United States to submit a report to the Congress on fraudulent rental housing listings.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11263ih"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11303ih": {
+      "acquired": "2026-12-10T09:21:38.600879+00:00",
+      "acquisition_seconds": 97.600879,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-10T09:20:01+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11303 (IH) - Medicare Coverage Determination Improvement Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11303ih"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hr1520eah": {
       "acquired": "2026-12-10T06:47:24.281131+00:00",
       "acquisition_seconds": 503.281131,
@@ -7232,22 +7248,6 @@
       "status": "SCARTARE",
       "title": "HTX Releases November Performance Report: New Users Rise Over 30% MoM as Tokenized Stocks Spot Trading Volume Tops 600 Million USDT in 22 Days",
       "url": "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html"
-    },
-    "https://www.prnewswire.com/news-releases/htx-research-publishes-new-report-on-us-dollar-liquidity-risks-and-implications-for-bitcoin-302960303.html": {
-      "acquired": "2026-12-08T09:32:29.545569+00:00",
-      "acquisition_seconds": 809.545569,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T09:19:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "HTX Research Publishes New Report on US Dollar Liquidity Risks and Implications for Bitcoin",
-      "url": "https://www.prnewswire.com/news-releases/htx-research-publishes-new-report-on-us-dollar-liquidity-risks-and-implications-for-bitcoin-302960303.html"
     },
     "https://www.prnewswire.com/news-releases/humidity-without-wetting-how-ikeuchis-dry-fog-supports-textile-production-302960587.html": {
       "acquired": "2026-12-08T13:32:26.480183+00:00",
