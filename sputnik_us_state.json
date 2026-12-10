@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
-      "acquired": "2026-12-08T16:17:27.193729+00:00",
-      "acquisition_seconds": 324.193729,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-08T16:12:03+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity"
-    },
     "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake": {
       "acquired": "2026-12-10T14:47:26.910350+00:00",
       "acquisition_seconds": 1064.91035,
@@ -6765,22 +6749,6 @@
       "title": "Gamehaus Announces 10-for-1 Share Consolidation",
       "url": "https://www.prnewswire.com/news-releases/gamehaus-announces-10-for-1-share-consolidation-302959037.html"
     },
-    "https://www.prnewswire.com/news-releases/gift-of-college-at-work-expands-financial-wellness-platform-to-include-trump-account-530a-benefits-for-employers-and-employees-nationwide-302960812.html": {
-      "acquired": "2026-12-08T16:17:26.928223+00:00",
-      "acquisition_seconds": 206.928223,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T16:14:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Gift of College At-Work Expands Financial Wellness Platform to Include Trump Account (530A) Benefits for Employers and Employees Nationwide",
-      "url": "https://www.prnewswire.com/news-releases/gift-of-college-at-work-expands-financial-wellness-platform-to-include-trump-account-530a-benefits-for-employers-and-employees-nationwide-302960812.html"
-    },
     "https://www.prnewswire.com/news-releases/global-asset-management-group-highlights-historic-memorial-hospital-of-rhode-island-site-of-first-miracle-recognized-by-pope-leo-xiv-302962384.html": {
       "acquired": "2026-12-09T19:16:14.770382+00:00",
       "acquisition_seconds": 134.770382,
@@ -7901,6 +7869,22 @@
       "title": "Kanada stellt 6 Millionen CAD zur Beschleunigung nationaler Klimaschutzmaßnahmen bereit",
       "url": "https://www.prnewswire.com/news-releases/kanada-stellt-6-millionen-cad-zur-beschleunigung-nationaler-klimaschutzmaWnahmen-bereit-302962443.html"
     },
+    "https://www.prnewswire.com/news-releases/kanada-vylenila-6-milionov-kanadskych-dolarov-na-urychlenie-opatreni-v-oblasti-klimy-vedenych-krajinami-302963621.html": {
+      "acquired": "2026-12-10T16:17:39.586052+00:00",
+      "acquisition_seconds": 579.586052,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T16:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Kanada vyčlenila 6 miliónov kanadských dolárov na urýchlenie opatrení v oblasti klímy vedených krajinami",
+      "url": "https://www.prnewswire.com/news-releases/kanada-vylenila-6-milionov-kanadskych-dolarov-na-urychlenie-opatreni-v-oblasti-klimy-vedenych-krajinami-302963621.html"
+    },
     "https://www.prnewswire.com/news-releases/kb-home-to-release-2026-fourth-quarter-and-full-year-earnings-on-december-22-2026-302961013.html": {
       "acquired": "2026-12-08T21:15:52.402734+00:00",
       "acquisition_seconds": 352.402734,
@@ -8412,22 +8396,6 @@
       "status": "SCARTARE",
       "title": "MCBANK Expands into Texas, Opens Dallas Office Led by Veteran Banker Gary Tipton",
       "url": "https://www.prnewswire.com/news-releases/mcbank-expands-into-texas-opens-dallas-office-led-by-veteran-banker-gary-tipton-302962194.html"
-    },
-    "https://www.prnewswire.com/news-releases/mds-of-michigan-acquired-by-dxp-enterprises-nasdaq-dxpe-302960542.html": {
-      "acquired": "2026-12-08T16:17:26.928223+00:00",
-      "acquisition_seconds": 326.928223,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T16:12:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "MDS of Michigan Acquired by DXP Enterprises (NASDAQ: DXPE)",
-      "url": "https://www.prnewswire.com/news-releases/mds-of-michigan-acquired-by-dxp-enterprises-nasdaq-dxpe-302960542.html"
     },
     "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html": {
       "acquired": "2026-12-09T13:17:36.135280+00:00",
@@ -10844,6 +10812,22 @@
       "status": "SCARTARE",
       "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime": {
+      "acquired": "2026-12-10T16:17:39.552488+00:00",
+      "acquisition_seconds": 191.552488,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-10T16:14:28+00:00",
+      "source": "Casa Bianca – azioni",
+      "status": "SCARTARE",
+      "title": "Establishing the National Compact to Defeat Violent Crime",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice": {
       "acquired": "2026-12-09T21:17:50.694148+00:00",
