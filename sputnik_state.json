@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T21:00:11.801734+00:00",
+  "updated_at": "2026-12-10T21:02:38.983038+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20794,15 +20794,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T21:00:11.784716+00:00",
+      "at": "2026-12-10T21:02:36.177190+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-10T21:00:11.784716+00:00",
+      "at": "2026-12-10T21:02:36.177190+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-10T21:00:11.784716+00:00",
+      "at": "2026-12-10T21:02:36.177190+00:00",
       "market": false
     }
   },
@@ -21189,6 +21189,21 @@
         "shares": 3.0510178401932446,
         "checks": {},
         "bench_price": 706.95
+      },
+      "CLUSTER|TRBG|2026-12-10": {
+        "key": "CLUSTER|TRBG|2026-12-10",
+        "who": "2 dirigenti di Turbogen Ltd.",
+        "ticker": "TRBG",
+        "name": "Turbogen Ltd.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 59 mila $, Chief Strategic & BD Officer 59 mila $",
+        "opened_at": "2026-12-10T21:02:26.515884+00:00",
+        "price": 3.34,
+        "eurusd": 1.0758,
+        "eur": 100.0,
+        "shares": 32.129137329736146,
+        "checks": {},
+        "bench_price": 703.72
       }
     },
     "closed": [],
@@ -22315,7 +22330,7 @@
       "0001040273",
       "0001791786"
     ],
-    "vol_date": "2026-12-09",
+    "vol_date": "2026-12-10",
     "cusip_tickers": {
       "037833100": "AAPL",
       "025816109": "AXP",
@@ -22372,18 +22387,6 @@
   },
   "insiders": {
     "seen": [
-      "0001214659-26-015112",
-      "0001225208-26-009479",
-      "0000919574-26-008368",
-      "0001011438-26-000747",
-      "0001628280-26-077515",
-      "0001834871-26-000013",
-      "0001140361-26-047069",
-      "0002045675-26-000010",
-      "0000905148-26-005241",
-      "0001193125-26-488581",
-      "0000905148-26-005240",
-      "0001536588-26-000055",
       "0000905148-26-005239",
       "0000832988-26-000293",
       "0001972630-26-000004",
@@ -24371,7 +24374,19 @@
       "0002086739-26-000003",
       "0002087255-26-000003",
       "0001527678-26-000010",
-      "0001276854-26-000002"
+      "0001276854-26-000002",
+      "0001628280-26-078387",
+      "0001213900-26-128388",
+      "0001213900-26-128387",
+      "0001628280-26-078383",
+      "0001104659-26-136241",
+      "0001628280-26-078382",
+      "0001193125-26-493147",
+      "0001104659-26-136236",
+      "0001104659-26-136235",
+      "0001628280-26-078377",
+      "0001214659-26-015334",
+      "0001193125-26-493131"
     ],
     "queue": [],
     "buys": {
@@ -28227,6 +28242,76 @@
           "value": 67500.0,
           "acc": "0001964493-26-000014"
         }
+      ],
+      "SCM": [
+        {
+          "ticker": "SCM",
+          "issuer": "Stellus Capital Investment Corp",
+          "owner": "Ladd Robert T.",
+          "title": "President and CEO",
+          "date": "2026-12-08",
+          "shares": 10000.0,
+          "price": 5.79,
+          "value": 57900.0,
+          "acc": "0001104659-26-136241"
+        },
+        {
+          "ticker": "SCM",
+          "issuer": "Stellus Capital Investment Corp",
+          "owner": "Ladd Robert T.",
+          "title": "President and CEO",
+          "date": "2026-12-09",
+          "shares": 10000.0,
+          "price": 5.8,
+          "value": 58000.0,
+          "acc": "0001104659-26-136241"
+        }
+      ],
+      "TRBG": [
+        {
+          "ticker": "TRBG",
+          "issuer": "Turbogen Ltd.",
+          "owner": "Ari Izhak Natan Even",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 4669.0,
+          "price": 3.3898,
+          "value": 15826.976200000001,
+          "acc": "0001213900-26-128387"
+        },
+        {
+          "ticker": "TRBG",
+          "issuer": "Turbogen Ltd.",
+          "owner": "Ari Izhak Natan Even",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 12976.0,
+          "price": 3.3574,
+          "value": 43565.6224,
+          "acc": "0001213900-26-128387"
+        },
+        {
+          "ticker": "TRBG",
+          "issuer": "Turbogen Ltd.",
+          "owner": "Friedman Dov",
+          "title": "Chief Strategic & BD Officer",
+          "date": "2026-12-09",
+          "shares": 4669.0,
+          "price": 3.3898,
+          "value": 15826.976200000001,
+          "acc": "0001213900-26-128388"
+        },
+        {
+          "ticker": "TRBG",
+          "issuer": "Turbogen Ltd.",
+          "owner": "Friedman Dov",
+          "title": "Chief Strategic & BD Officer",
+          "date": "2026-12-09",
+          "shares": 12976.0,
+          "price": 3.3574,
+          "value": 43565.6224,
+          "acc": "0001213900-26-128388"
+        }
       ]
     },
     "signals": {
@@ -28249,10 +28334,11 @@
       "BZUN": "2026-12-10",
       "MTDR": "2026-12-10",
       "CLF": "2026-12-10",
-      "BY": "2026-12-10"
+      "BY": "2026-12-10",
+      "TRBG": "2026-12-10"
     },
     "msg_day": {
-      "2026-12-10": 4
+      "2026-12-10": 5
     }
   }
 }
