@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T16:15:10.655142+00:00",
+  "updated_at": "2026-12-10T16:17:29.044572+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20793,7 +20793,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T16:15:10.640250+00:00",
+      "at": "2026-12-10T16:17:28.511673+00:00",
       "market": false
     }
   },
@@ -21150,6 +21150,21 @@
         "shares": 2.2653834149131957,
         "checks": {},
         "bench_price": 724.75
+      },
+      "CLUSTER|CLF|2026-12-10": {
+        "key": "CLUSTER|CLF|2026-12-10",
+        "who": "3 dirigenti di Cleveland-Cliffs Inc.",
+        "ticker": "CLF",
+        "name": "Cleveland-Cliffs Inc.",
+        "source": "CLUSTER",
+        "reason": "3 dirigenti con soldi propri: Chairman and CEO 1,1 mln $, President and CFO 1,1 mln $, EVP & President, CC Services 100 mila $",
+        "opened_at": "2026-12-10T16:17:26.848209+00:00",
+        "price": 11.28,
+        "eurusd": 1.0796,
+        "eur": 100.0,
+        "shares": 9.547018584252628,
+        "checks": {},
+        "bench_price": 712.73
       }
     },
     "closed": [],
@@ -22333,9 +22348,6 @@
   },
   "insiders": {
     "seen": [
-      "0001548312-26-000059",
-      "0001140361-26-047055",
-      "0001140361-26-047056",
       "0001140361-26-047054",
       "0001140361-26-047058",
       "0001140361-26-047057",
@@ -24332,7 +24344,10 @@
       "0001521439-26-000002",
       "0001733318-26-000002",
       "0001944234-26-000002",
-      "0001191010-26-000013"
+      "0001191010-26-000013",
+      "0000764065-26-000125",
+      "0000764065-26-000123",
+      "0000764065-26-000121"
     ],
     "queue": [],
     "buys": {
@@ -27914,6 +27929,41 @@
           "value": 4988.0,
           "acc": "0001697904-26-000009"
         }
+      ],
+      "CLF": [
+        {
+          "ticker": "CLF",
+          "issuer": "CLEVELAND-CLIFFS INC.",
+          "owner": "Goncalves Celso L Jr",
+          "title": "President and CFO",
+          "date": "2026-12-10",
+          "shares": 100000.0,
+          "price": 11.0404,
+          "value": 1104040.0,
+          "acc": "0000764065-26-000121"
+        },
+        {
+          "ticker": "CLF",
+          "issuer": "CLEVELAND-CLIFFS INC.",
+          "owner": "GONCALVES LOURENCO",
+          "title": "Chairman and CEO",
+          "date": "2026-12-10",
+          "shares": 100000.0,
+          "price": 11.1287,
+          "value": 1112870.0,
+          "acc": "0000764065-26-000123"
+        },
+        {
+          "ticker": "CLF",
+          "issuer": "CLEVELAND-CLIFFS INC.",
+          "owner": "Koci Keith",
+          "title": "EVP & President, CC Services",
+          "date": "2026-12-10",
+          "shares": 8900.0,
+          "price": 11.19,
+          "value": 99591.0,
+          "acc": "0000764065-26-000125"
+        }
       ]
     },
     "signals": {
@@ -27934,10 +27984,11 @@
       "ETD": "2026-12-09",
       "AVTR": "2026-12-09",
       "BZUN": "2026-12-10",
-      "MTDR": "2026-12-10"
+      "MTDR": "2026-12-10",
+      "CLF": "2026-12-10"
     },
     "msg_day": {
-      "2026-12-10": 2
+      "2026-12-10": 3
     }
   }
 }
