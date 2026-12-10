@@ -1,0 +1,40 @@
+name: SPUTNIK - riepilogo mensile (Telegram)
+
+on:
+  schedule:
+    # Primo del mese, 09:00 UTC: cifre del mese precedente. Gira solo dal main.
+    - cron: '0 9 1 * *'
+  workflow_dispatch:
+    inputs:
+      mese:
+        description: 'Mese da riepilogare (AAAA-MM). Vuoto = mese precedente.'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sputnik-mensile
+  cancel-in-progress: false
+
+jobs:
+  riepilogo:
+    # Lo stato (sputnik_state.json) vive sul main: il riepilogo gira solo lì.
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SPUTNIK_MONTHLY_MONTH: ${{ inputs.mese }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Telegram configuration
+        run: |
+          test -n "$TELEGRAM_BOT_TOKEN" && test -n "$TELEGRAM_CHAT_ID" || {
+            echo "::error::Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID secrets"
+            exit 1
+          }
+      - name: Send the monthly summary
+        run: python3 sputnik_monthly.py

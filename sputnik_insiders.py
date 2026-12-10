@@ -124,7 +124,10 @@ def poll(state: dict, fetch: Fetch, now: datetime | None = None) -> int:
             b["acc"] = acc
             s["buys"].setdefault(b["ticker"], []).append(b)
             found += 1
-    cutoff = (now.date() - timedelta(days=40)).isoformat()
+    # Gli acquisti restano nello stato per 120 giorni: il riepilogo mensile
+    # (sputnik_monthly.py) deve poter misurare a 20 giorni di borsa anche gli acquisti
+    # di inizio novembre. Il segnale di cluster usa solo CLUSTER_DAYS, quindi non cambia.
+    cutoff = (now.date() - timedelta(days=120)).isoformat()
     for t in list(s["buys"]):
         s["buys"][t] = [b for b in s["buys"][t] if b["date"] >= cutoff]
         if not s["buys"][t]:
