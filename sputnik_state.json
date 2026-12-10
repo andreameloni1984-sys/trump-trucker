@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T01:24:09.900997+00:00",
+  "updated_at": "2026-12-10T01:25:13.376837+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20787,15 +20787,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-10T01:24:09.888399+00:00",
+      "at": "2026-12-10T01:25:13.366245+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-10T01:24:09.888399+00:00",
+      "at": "2026-12-10T01:25:13.366245+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T01:24:09.888399+00:00",
+      "at": "2026-12-10T01:25:13.366245+00:00",
       "market": false
     }
   },
@@ -22305,8 +22305,6 @@
   },
   "insiders": {
     "seen": [
-      "0001568651-26-000112",
-      "0001193125-26-488482",
       "0001856574-26-000022",
       "0001193125-26-488477",
       "0000891839-26-000533",
@@ -24304,7 +24302,9 @@
       "0001423029-26-000003",
       "0001553599-26-000004",
       "0001193125-26-492366",
-      "0000905148-26-005268"
+      "0000905148-26-005268",
+      "0002089246-26-000003",
+      "0001193125-26-492373"
     ],
     "queue": [],
     "buys": {
@@ -26763,6 +26763,72 @@
           "price": 3.25,
           "value": 15837.25,
           "acc": "0002086191-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Barton Scott Winter",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 500.0,
+          "price": 3.1,
+          "value": 1550.0,
+          "acc": "0002089246-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Barton Scott Winter",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 500.0,
+          "price": 3.1,
+          "value": 1550.0,
+          "acc": "0002089246-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Barton Scott Winter",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 500.0,
+          "price": 3.09,
+          "value": 1545.0,
+          "acc": "0002089246-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Barton Scott Winter",
+          "title": "consigliere",
+          "date": "2026-12-07",
+          "shares": 500.0,
+          "price": 3.08,
+          "value": 1540.0,
+          "acc": "0002089246-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Barton Scott Winter",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 500.0,
+          "price": 3.08,
+          "value": 1540.0,
+          "acc": "0002089246-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Barton Scott Winter",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 500.0,
+          "price": 3.18,
+          "value": 1590.0,
+          "acc": "0002089246-26-000003"
         }
       ],
       "XFLT": [
