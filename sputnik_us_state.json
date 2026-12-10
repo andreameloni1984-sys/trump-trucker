@@ -349,6 +349,22 @@
       "title": "RT @realDonaldTrumpWe’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT",
       "url": "https://truthsocial.com/@realDonaldTrump/117761713045815695"
     },
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": {
+      "acquired": "2026-12-10T17:02:36.809841+00:00",
+      "acquisition_seconds": 1056.809841,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fed",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fed",
+      "penalized": [],
+      "published": "2026-12-10T16:45:00+00:00",
+      "source": "Federal Reserve",
+      "status": "SCARTARE",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": {
       "acquired": "2026-12-09T19:02:47.405467+00:00",
       "acquisition_seconds": 167.405467,
@@ -3005,54 +3021,6 @@
       "title": "Public Law 117 - 15 - Timely ReAuthorization of Necessary Stem-cell Programs Lends Access to Needed Therapies Act of 2021\" or the \"TRANSPLANT Act of 2021",
       "url": "https://www.govinfo.gov/app/details/PLAW-117publ15"
     },
-    "https://www.govinfo.gov/app/details/PLAW-119publ147": {
-      "acquired": "2026-12-09T15:02:31.411883+00:00",
-      "acquisition_seconds": 79291.411883,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-08T17:01:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 147 - Strengthening America's Turning Point Act",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ147"
-    },
-    "https://www.govinfo.gov/app/details/PLAW-119publ148": {
-      "acquired": "2026-12-09T15:02:31.411883+00:00",
-      "acquisition_seconds": 79291.411883,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-08T17:01:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 148 - An act to expand the sharing of information with respect to suspected violations of intellectual property rights in trade.",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ148"
-    },
-    "https://www.govinfo.gov/app/details/PLAW-119publ149": {
-      "acquired": "2026-12-09T15:02:31.411883+00:00",
-      "acquisition_seconds": 79291.411883,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-08T17:01:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 149 - Veterans' Compensation Cost-of-Living Adjustment Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ149"
-    },
     "https://www.govinfo.gov/app/details/PLAW-119publ150": {
       "acquired": "2026-12-09T19:32:25.887562+00:00",
       "acquisition_seconds": 25.887562,
@@ -5037,22 +5005,6 @@
       "title": "AXG's Inclusive Carbon Reduction Project with Taobao Shangou Completes More Than 200 Customer Redemptions of Carbon Credit Benefits",
       "url": "https://www.prnewswire.com/news-releases/axgs-inclusive-carbon-reduction-project-with-taobao-shangou-completes-more-than-200-customer-redemptions-of-carbon-credit-benefits-302963407.html"
     },
-    "https://www.prnewswire.com/news-releases/bank-of-america-hosts-2-700-scaminars-in-2026--will-expand-nationwide-scam-and-fraud-education-program-in-2027--302960832.html": {
-      "acquired": "2026-12-08T17:02:28.968124+00:00",
-      "acquisition_seconds": 148.968124,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Bank of America Hosts 2,700 \"Scaminars\" in 2026, Will Expand Nationwide Scam and Fraud Education Program in 2027",
-      "url": "https://www.prnewswire.com/news-releases/bank-of-america-hosts-2-700-scaminars-in-2026--will-expand-nationwide-scam-and-fraud-education-program-in-2027--302960832.html"
-    },
     "https://www.prnewswire.com/news-releases/baton-rouge-leads-mortgage-research-networks-25-homebuying-hotspots-for-buyers-under-25-302963114.html": {
       "acquired": "2026-12-10T15:17:27.278230+00:00",
       "acquisition_seconds": 927.27823,
@@ -5468,22 +5420,6 @@
       "status": "SCARTARE",
       "title": "Broadridge and LSEG Announce Strategic Collaboration to Advance Onchain Capital Markets",
       "url": "https://www.prnewswire.com/news-releases/broadridge-and-lseg-announce-strategic-collaboration-to-advance-onchain-capital-markets-302962283.html"
-    },
-    "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html": {
-      "acquired": "2026-12-08T17:02:28.968124+00:00",
-      "acquisition_seconds": 148.968124,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Broadridge Becomes First S&P 500 Company to Tokenize its Shares",
-      "url": "https://www.prnewswire.com/news-releases/broadridge-becomes-first-sp-500-company-to-tokenize-its-shares-302960685.html"
     },
     "https://www.prnewswire.com/news-releases/brookdale-reports-november-2026-occupancy-302961120.html": {
       "acquired": "2026-12-08T22:02:42.044158+00:00",
@@ -7133,6 +7069,22 @@
       "title": "Holmes Murphy's Growth Drives Expansion of Geographic Footprint to Milwaukee",
       "url": "https://www.prnewswire.com/news-releases/holmes-murphys-growth-drives-expansion-of-geographic-footprint-to-milwaukee-302961341.html"
     },
+    "https://www.prnewswire.com/news-releases/home-flipping-returns-narrow-in-third-quarter-302962727.html": {
+      "acquired": "2026-12-10T17:02:36.963628+00:00",
+      "acquisition_seconds": 156.963628,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "HOME FLIPPING RETURNS NARROW IN THIRD QUARTER",
+      "url": "https://www.prnewswire.com/news-releases/home-flipping-returns-narrow-in-third-quarter-302962727.html"
+    },
     "https://www.prnewswire.com/news-releases/home-prices-are-falling-in-buyers-markets-rising-in-sellers-markets-302961382.html": {
       "acquired": "2026-12-09T13:02:39.206811+00:00",
       "acquisition_seconds": 159.206811,
@@ -7292,6 +7244,22 @@
       "status": "SCARTARE",
       "title": "Industrial Insulation Market to Hit USD 9.6 Billion by 2034 as LNG Wave Meets Hormuz Shock: Maximize Market Research",
       "url": "https://www.prnewswire.com/news-releases/industrial-insulation-market-to-hit-usd-9-6-billion-by-2034-as-lng-wave-meets-hormuz-shock-maximize-market-research-302963633.html"
+    },
+    "https://www.prnewswire.com/news-releases/institute-for-portfolio-alternatives-announces-2027-class-of-rising-leaders-302963677.html": {
+      "acquired": "2026-12-10T17:02:36.963628+00:00",
+      "acquisition_seconds": 936.963628,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T16:47:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Institute for Portfolio Alternatives Announces 2027 Class of Rising Leaders",
+      "url": "https://www.prnewswire.com/news-releases/institute-for-portfolio-alternatives-announces-2027-class-of-rising-leaders-302963677.html"
     },
     "https://www.prnewswire.com/news-releases/insuredio-named-finalist-for-propertycasualty360-2027-insurance-luminaries-awards-in-three-categories-302962867.html": {
       "acquired": "2026-12-10T13:17:23.735330+00:00",
@@ -9132,6 +9100,22 @@
       "status": "SCARTARE",
       "title": "OPEC Fund approves record US$1.85 billion in fourth quarter financing",
       "url": "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html"
+    },
+    "https://www.prnewswire.com/news-releases/oxford-financial-group-wins-thinkadvisor-2026-luminaries-awards-for-estate-planning-innovation-and-next-gen-leadership-302963678.html": {
+      "acquired": "2026-12-10T17:02:36.963628+00:00",
+      "acquisition_seconds": 816.963628,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T16:49:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Oxford Financial Group Wins ThinkAdvisor 2026 Luminaries Awards for Estate Planning Innovation and Next-Gen Leadership",
+      "url": "https://www.prnewswire.com/news-releases/oxford-financial-group-wins-thinkadvisor-2026-luminaries-awards-for-estate-planning-innovation-and-next-gen-leadership-302963678.html"
     },
     "https://www.prnewswire.com/news-releases/padeltek-joins-the-international-padel-cluster-as-its-first-us-member-302962207.html": {
       "acquired": "2026-12-09T15:47:29.930748+00:00",
