@@ -3405,22 +3405,6 @@
       "title": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
       "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6"
     },
-    "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682": {
-      "acquired": "2026-12-08T15:32:26.951249+00:00",
-      "acquisition_seconds": 866.951249,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T15:18:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-      "url": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682"
-    },
     "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6": {
       "acquired": "2026-12-09T23:02:30.973757+00:00",
       "acquisition_seconds": 630.973757,
@@ -7277,22 +7261,6 @@
       "title": "INC. NAMES GRADBRIDGE TO 2026 BEST IN BUSINESS LIST",
       "url": "https://www.prnewswire.com/news-releases/inc-names-gradbridge-to-2026-best-in-business-list-302961316.html"
     },
-    "https://www.prnewswire.com/news-releases/inside-serranos-3m-market-an-old-world-estate-on-the-6th-fairway-302959867.html": {
-      "acquired": "2026-12-08T15:32:26.927164+00:00",
-      "acquisition_seconds": 866.927164,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T15:18:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Inside Serrano's $3M Market: An Old-World Estate on the 6th Fairway",
-      "url": "https://www.prnewswire.com/news-releases/inside-serranos-3m-market-an-old-world-estate-on-the-6th-fairway-302959867.html"
-    },
     "https://www.prnewswire.com/news-releases/insuredio-named-finalist-for-propertycasualty360-2027-insurance-luminaries-awards-in-three-categories-302962867.html": {
       "acquired": "2026-12-10T13:17:23.735330+00:00",
       "acquisition_seconds": 503.73533,
@@ -7404,6 +7372,22 @@
       "status": "SCARTARE",
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Abacus Global Management, Inc. - ABX",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-abacus-global-management-inc---abx-302963037.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302961745.html": {
+      "acquired": "2026-12-10T15:18:48.969327+00:00",
+      "acquisition_seconds": 1128.969327,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302961745.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-billiontoone-inc---blln-302961777.html": {
       "acquired": "2026-12-10T15:02:22.854711+00:00",
@@ -7629,6 +7613,22 @@
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Red Robin Gourmet Burgers, Inc. - RRGB",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-red-robin-gourmet-burgers-inc---rrgb-302961785.html"
     },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302963012.html": {
+      "acquired": "2026-12-10T15:18:48.969327+00:00",
+      "acquisition_seconds": 1128.969327,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302963012.html"
+    },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-sbc-medical-group-holdings-incorporated---sbc-302962966.html": {
       "acquired": "2026-12-10T14:02:25.281789+00:00",
       "acquisition_seconds": 145.281789,
@@ -7773,6 +7773,22 @@
       "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Montauk Renewables, Inc. of Class Action Lawsuit and Upcoming Deadlines - MNTK",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-montauk-renewables-inc-of-class-action-lawsuit-and-upcoming-deadlines--mntk-302963058.html"
     },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-o-i-glass-inc-of-class-action-lawsuit-and-upcoming-deadlines--oi-302961668.html": {
+      "acquired": "2026-12-10T15:18:48.969327+00:00",
+      "acquisition_seconds": 1128.969327,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in O-I Glass, Inc. of Class Action Lawsuit and Upcoming Deadlines - OI",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-o-i-glass-inc-of-class-action-lawsuit-and-upcoming-deadlines--oi-302961668.html"
+    },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-red-cat-holdings-inc-of-class-action-lawsuit-and-upcoming-deadlines--rcat-302963048.html": {
       "acquired": "2026-12-10T15:17:27.278230+00:00",
       "acquisition_seconds": 1047.27823,
@@ -7788,6 +7804,22 @@
       "status": "SCARTARE",
       "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Red Cat Holdings, Inc. of Class Action Lawsuit and Upcoming Deadlines - RCAT",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-red-cat-holdings-inc-of-class-action-lawsuit-and-upcoming-deadlines--rcat-302963048.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-skechers-usa-inc-of-class-action-lawsuit-and-upcoming-deadlines--skx-302961650.html": {
+      "acquired": "2026-12-10T15:18:48.969327+00:00",
+      "acquisition_seconds": 1128.969327,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Skechers U.S.A., Inc. of Class Action Lawsuit and Upcoming Deadlines - SKX",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-skechers-usa-inc-of-class-action-lawsuit-and-upcoming-deadlines--skx-302961650.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-tripcom-group-limited-of-class-action-lawsuit-and-upcoming-deadlines--tcom-302963054.html": {
       "acquired": "2026-12-10T15:02:22.854711+00:00",
@@ -8108,22 +8140,6 @@
       "status": "SCARTARE",
       "title": "L'Abu Dhabi Global Market (ADGM) dévoile un programme mondial visant à répondre à la demande croissante des bureaux de gestion de patrimoine et des personnes fortunées",
       "url": "https://www.prnewswire.com/news-releases/labu-dhabi-global-market-adgm-devoile-un-programme-mondial-visant-a-repondre-a-la-demande-croissante-des-bureaux-de-gestion-de-patrimoine-et-des-personnes-fortunees-302961961.html"
-    },
-    "https://www.prnewswire.com/news-releases/ladfw-2026-souvre-en-mettant-laccent-sur-le-dynamisme-et-linfluence-economiques-dabou-dabi-302960736.html": {
-      "acquired": "2026-12-08T15:32:26.927164+00:00",
-      "acquisition_seconds": 866.927164,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T15:18:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "L'ADFW 2026 s'ouvre en mettant l'accent sur le dynamisme et l'influence économiques d'Abou Dabi",
-      "url": "https://www.prnewswire.com/news-releases/ladfw-2026-souvre-en-mettant-laccent-sur-le-dynamisme-et-linfluence-economiques-dabou-dabi-302960736.html"
     },
     "https://www.prnewswire.com/news-releases/ladgm-reunit-une-initiative-sectorielle-visant-a-promouvoir-loaser-un-taux-de-reference-commun-pour-le-financement-garanti-onchain-302963355.html": {
       "acquired": "2026-12-10T13:02:35.573444+00:00",
@@ -10300,6 +10316,22 @@
       "status": "SCARTARE",
       "title": "THE MEXICO FUND, INC. DECLARES DISTRIBUTION",
       "url": "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-declares-distribution-302962232.html"
+    },
+    "https://www.prnewswire.com/news-releases/the-osborn-ranked-no-1-in-new-york-state-by-newsweek-among-americas-best-continuing-care-retirement-communities-2027-302963546.html": {
+      "acquired": "2026-12-10T15:18:48.969327+00:00",
+      "acquisition_seconds": 108.969327,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T15:17:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The Osborn Ranked No. 1 in New York State by Newsweek Among America's Best Continuing Care Retirement Communities 2027",
+      "url": "https://www.prnewswire.com/news-releases/the-osborn-ranked-no-1-in-new-york-state-by-newsweek-among-americas-best-continuing-care-retirement-communities-2027-302963546.html"
     },
     "https://www.prnewswire.com/news-releases/the-remm-group-named-irem-orange-countys-2026-amo-of-the-year-marking-third-win-302961214.html": {
       "acquired": "2026-12-09T16:02:31.083351+00:00",
