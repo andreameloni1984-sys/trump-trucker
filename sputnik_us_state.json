@@ -381,22 +381,6 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/08/3417405/0/en/in-national-advertising-division-inquiry-novos-labs-voluntarily-discontinues-comparative-claims-for-longevity-products.html": {
-      "acquired": "2026-12-08T15:17:18.170492+00:00",
-      "acquisition_seconds": 2838.170492,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:30:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In National Advertising Division Inquiry, NOVOS Labs Voluntarily Discontinues Comparative Claims for Longevity Products",
-      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417405/0/en/in-national-advertising-division-inquiry-novos-labs-voluntarily-discontinues-comparative-claims-for-longevity-products.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/08/3417472/0/en/michael-p-wallace-joins-seda-strengthening-its-fair-lending-regulatory-examinations-compliance-expertise.html": {
       "acquired": "2026-12-08T15:17:18.170492+00:00",
       "acquisition_seconds": 1038.170492,
@@ -4077,6 +4061,22 @@
       "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
       "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30"
     },
+    "https://www.prnewswire.com/news-releases/----6---------------302963496.html": {
+      "acquired": "2026-12-10T14:32:26.216914+00:00",
+      "acquisition_seconds": 326.216914,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:27:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Канада объявляет о выделении 6 миллионов канадских долларов на ускорение действий по борьбе с изменением климата под руководством страны",
+      "url": "https://www.prnewswire.com/news-releases/----6---------------302963496.html"
+    },
     "https://www.prnewswire.com/news-releases/11north-partners-celebrates-la-la-lands-oklahoma-debut-and-announces-first-oklahoma-locations-for-reformation-and-the-henry-at-classen-curve-302960868.html": {
       "acquired": "2026-12-08T17:32:27.880581+00:00",
       "acquisition_seconds": 867.880581,
@@ -4700,6 +4700,22 @@
       "status": "SCARTARE",
       "title": "Alterion Launches Andromeda, an AI System That Evaluates and Improves Enterprise AI Agents",
       "url": "https://www.prnewswire.com/news-releases/alterion-launches-andromeda-an-ai-system-that-evaluates-and-improves-enterprise-ai-agents-302961203.html"
+    },
+    "https://www.prnewswire.com/news-releases/amtd-idea-declares-cash-dividend-and-establishes-dividend-policy-302963240.html": {
+      "acquired": "2026-12-10T14:32:26.216914+00:00",
+      "acquisition_seconds": 446.216914,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "AMTD IDEA Declares Cash Dividend and Establishes Dividend Policy",
+      "url": "https://www.prnewswire.com/news-releases/amtd-idea-declares-cash-dividend-and-establishes-dividend-policy-302963240.html"
     },
     "https://www.prnewswire.com/news-releases/appzen-brings-avalara-e-invoicing-capabilities-to-its-autonomous-ap-ai-agents-302961043.html": {
       "acquired": "2026-12-09T12:02:53.552105+00:00",
@@ -5325,22 +5341,6 @@
       "title": "BitPay Supports Tether Gold (XAUt) Payments with JM Bullion as Launch Merchant",
       "url": "https://www.prnewswire.com/news-releases/bitpay-supports-tether-gold-xaut-payments-with-jm-bullion-as-launch-merchant-302962696.html"
     },
-    "https://www.prnewswire.com/news-releases/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding-302960113.html": {
-      "acquired": "2026-12-08T14:32:31.767219+00:00",
-      "acquisition_seconds": 151.767219,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BlindPay Adds Visa and Mastercard Card Payments for Stablecoin Funding",
-      "url": "https://www.prnewswire.com/news-releases/blindpay-adds-visa-and-mastercard-card-payments-for-stablecoin-funding-302960113.html"
-    },
     "https://www.prnewswire.com/news-releases/bluprynt-launches-explorer-a-public-registry-for-tokenized-asset-intelligence-302960729.html": {
       "acquired": "2026-12-08T15:32:26.927164+00:00",
       "acquisition_seconds": 146.927164,
@@ -5548,6 +5548,22 @@
       "status": "SCARTARE",
       "title": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
       "url": "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html"
+    },
+    "https://www.prnewswire.com/news-releases/bybit-deepens-roots-in-the-uae-with-new-abu-dhabi-office-powering-dual-engine-strategy-302963354.html": {
+      "acquired": "2026-12-10T14:32:26.216914+00:00",
+      "acquisition_seconds": 146.216914,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bybit Deepens Roots in the UAE With New Abu Dhabi Office, Powering Dual-Engine Strategy",
+      "url": "https://www.prnewswire.com/news-releases/bybit-deepens-roots-in-the-uae-with-new-abu-dhabi-office-powering-dual-engine-strategy-302963354.html"
     },
     "https://www.prnewswire.com/news-releases/bybit-outlines-initial-post-quantum-security-actions-prioritizing-cold-wallet-protection-and-transparency-302963346.html": {
       "acquired": "2026-12-10T12:47:27.799997+00:00",
@@ -6317,6 +6333,22 @@
       "title": "DOL Expands 401(k) Investment Choice, Adopts Key ICI Recommendations",
       "url": "https://www.prnewswire.com/news-releases/dol-expands-401k-investment-choice-adopts-key-ici-recommendations-302960834.html"
     },
+    "https://www.prnewswire.com/news-releases/doubleline-analyzes-loan-mods-and-abs-protections-amid-tiering-auto-loan-performance-302963479.html": {
+      "acquired": "2026-12-10T14:32:26.216914+00:00",
+      "acquisition_seconds": 146.216914,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "DoubleLine Analyzes Loan Mods and ABS Protections Amid Tiering Auto Loan Performance",
+      "url": "https://www.prnewswire.com/news-releases/doubleline-analyzes-loan-mods-and-abs-protections-amid-tiering-auto-loan-performance-302963479.html"
+    },
     "https://www.prnewswire.com/news-releases/edgarstat-launches-auditstat-a-database-to-assist-tax-authorities-in-detecting-corporate-profit-shifting-302961418.html": {
       "acquired": "2026-12-09T13:47:30.632301+00:00",
       "acquisition_seconds": 870.632301,
@@ -6940,22 +6972,6 @@
       "status": "SCARTARE",
       "title": "Gift of College At-Work Expands Financial Wellness Platform to Include Trump Account (530A) Benefits for Employers and Employees Nationwide",
       "url": "https://www.prnewswire.com/news-releases/gift-of-college-at-work-expands-financial-wellness-platform-to-include-trump-account-530a-benefits-for-employers-and-employees-nationwide-302960812.html"
-    },
-    "https://www.prnewswire.com/news-releases/giuseppe-cicatelli-invites-endeavor-founders-to-grow-in-puerto-rico-as-the-networks-110th-international-selection-panel-meets-in-san-juan-302960668.html": {
-      "acquired": "2026-12-08T14:32:31.767219+00:00",
-      "acquisition_seconds": 511.767219,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:24:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Giuseppe Cicatelli Invites Endeavor Founders to Grow in Puerto Rico as the Network's 110th International Selection Panel Meets in San Juan",
-      "url": "https://www.prnewswire.com/news-releases/giuseppe-cicatelli-invites-endeavor-founders-to-grow-in-puerto-rico-as-the-networks-110th-international-selection-panel-meets-in-san-juan-302960668.html"
     },
     "https://www.prnewswire.com/news-releases/global-asset-management-group-highlights-historic-memorial-hospital-of-rhode-island-site-of-first-miracle-recognized-by-pope-leo-xiv-302962384.html": {
       "acquired": "2026-12-09T19:16:14.770382+00:00",
@@ -8109,22 +8125,6 @@
       "title": "LO3 Capital Provides Senior Subordinated Debt Financing to RIPL; Next Level Poolcare",
       "url": "https://www.prnewswire.com/news-releases/lo3-capital-provides-senior-subordinated-debt-financing-to-ripl-next-level-poolcare-302960698.html"
     },
-    "https://www.prnewswire.com/news-releases/lung-cancer-research-foundation-announces-2026-scientific-research-grant-awards-302959547.html": {
-      "acquired": "2026-12-08T14:32:31.767219+00:00",
-      "acquisition_seconds": 151.767219,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Lung Cancer Research Foundation Announces 2026 Scientific Research Grant Awards",
-      "url": "https://www.prnewswire.com/news-releases/lung-cancer-research-foundation-announces-2026-scientific-research-grant-awards-302959547.html"
-    },
     "https://www.prnewswire.com/news-releases/maa-announces-increase-to-quarterly-common-dividend-302961071.html": {
       "acquired": "2026-12-08T21:17:54.335280+00:00",
       "acquisition_seconds": 174.33528,
@@ -8877,6 +8877,22 @@
       "title": "One Platform for Cars, RVs and Homes: Empire Is Rebuilding Protection as Technology",
       "url": "https://www.prnewswire.com/news-releases/one-platform-for-cars-rvs-and-homes-empire-is-rebuilding-protection-as-technology-302962897.html"
     },
+    "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html": {
+      "acquired": "2026-12-10T14:32:26.216914+00:00",
+      "acquisition_seconds": 566.216914,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T14:23:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "OPEC Fund approves record US$1.85 billion in fourth quarter financing",
+      "url": "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html"
+    },
     "https://www.prnewswire.com/news-releases/originpoint-adds-340-million-mortgage-team-led-by-matt-morrell-and-jason-thibodeau-302960433.html": {
       "acquired": "2026-12-08T16:02:26.723387+00:00",
       "acquisition_seconds": 146.723387,
@@ -9036,22 +9052,6 @@
       "status": "SCARTARE",
       "title": "Pillar To Post Home Inspectors Adds to Growing List of 2026 Franchise Industry Honors",
       "url": "https://www.prnewswire.com/news-releases/pillar-to-post-home-inspectors-adds-to-growing-list-of-2026-franchise-industry-honors-302962073.html"
-    },
-    "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html": {
-      "acquired": "2026-12-08T14:32:31.767219+00:00",
-      "acquisition_seconds": 391.767219,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T14:26:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "PinkDx Raises $45 Million in Series B Financing",
-      "url": "https://www.prnewswire.com/news-releases/pinkdx-raises-45-million-in-series-b-financing-302960670.html"
     },
     "https://www.prnewswire.com/news-releases/plural-launches-assetos-on-tempo-a-blockchain-incubated-by-stripe-and-paradigm-302963077.html": {
       "acquired": "2026-12-10T14:02:25.281789+00:00",
