@@ -3117,22 +3117,6 @@
       "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
       "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1"
     },
-    "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d": {
-      "acquired": "2026-12-08T18:02:27.570615+00:00",
-      "acquisition_seconds": 387.570615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T17:56:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d"
-    },
     "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774": {
       "acquired": "2026-12-09T22:02:44.726658+00:00",
       "acquisition_seconds": 464.726658,
@@ -3276,22 +3260,6 @@
       "status": "SCARTARE",
       "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
       "url": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58"
-    },
-    "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700": {
-      "acquired": "2026-12-08T18:02:27.570615+00:00",
-      "acquisition_seconds": 867.570615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T17:48:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips, with two others also accused",
-      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700"
     },
     "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808": {
       "acquired": "2026-12-08T18:47:25.439201+00:00",
@@ -4028,6 +3996,22 @@
       "status": "SCARTARE",
       "title": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
       "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d"
+    },
+    "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967": {
+      "acquired": "2026-12-10T18:02:30.059732+00:00",
+      "acquisition_seconds": 990.059732,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-10T17:46:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
+      "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967"
     },
     "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e": {
       "acquired": "2026-12-09T12:32:33.190097+00:00",
@@ -6221,6 +6205,22 @@
       "title": "Egan-Jones Examines How AI Could Change the Way Markets Price Risk",
       "url": "https://www.prnewswire.com/news-releases/egan-jones-examines-how-ai-could-change-the-way-markets-price-risk-302961084.html"
     },
+    "https://www.prnewswire.com/news-releases/egan-jones-examines-modernization-of-the-credit-rating-industry-302963404.html": {
+      "acquired": "2026-12-10T18:02:30.163324+00:00",
+      "acquisition_seconds": 150.163324,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T18:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Egan-Jones Examines Modernization of the Credit Rating Industry",
+      "url": "https://www.prnewswire.com/news-releases/egan-jones-examines-modernization-of-the-credit-rating-industry-302963404.html"
+    },
     "https://www.prnewswire.com/news-releases/ehe-health-launches-1913-bringing-a-new-era-of-personalized-preventive-care-directly-to-consumers-302963534.html": {
       "acquired": "2026-12-10T15:17:27.278230+00:00",
       "acquisition_seconds": 747.27823,
@@ -6332,22 +6332,6 @@
       "status": "SCARTARE",
       "title": "Equitable Bank increases prime rate",
       "url": "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html"
-    },
-    "https://www.prnewswire.com/news-releases/erebor-bank-expands-new-york-city-office-sixfold-302960914.html": {
-      "acquired": "2026-12-08T18:17:38.137552+00:00",
-      "acquisition_seconds": 938.137552,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T18:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Erebor Bank Expands New York City Office Sixfold",
-      "url": "https://www.prnewswire.com/news-releases/erebor-bank-expands-new-york-city-office-sixfold-302960914.html"
     },
     "https://www.prnewswire.com/news-releases/erebor-bank-partners-with-cincinnatis-warsaw-federal-to-bring-capital-to-underserved-communities-302962415.html": {
       "acquired": "2026-12-09T20:02:27.475816+00:00",
@@ -8077,6 +8061,22 @@
       "title": "KuCoin PROOF Sets a New Series Record With Up to 2.5 Million USDT in Holiday Rewards",
       "url": "https://www.prnewswire.com/news-releases/kucoin-proof-sets-a-new-series-record-with-up-to-2-5-million-usdt-in-holiday-rewards-302963113.html"
     },
+    "https://www.prnewswire.com/news-releases/la-contralora-malia-m-cohen-lanza-la-primera-edicion-de-la-academia-de-finanzas-publicas-para-directores-financieros-academia-cfo-con-el-fin-de-fortalecer-la-gestion-financiera-de-california-y-formar-futuros-lideres-896638020.html": {
+      "acquired": "2026-12-10T18:02:30.163324+00:00",
+      "acquisition_seconds": 870.163324,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T17:48:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "La Contralora Malia M. Cohen Lanza la Primera Edición de la Academia de Finanzas Públicas para Directores Financieros (Academia CFO) con el Fin de Fortalecer la Gestión Financiera de California y Formar Futuros Líderes",
+      "url": "https://www.prnewswire.com/news-releases/la-contralora-malia-m-cohen-lanza-la-primera-edicion-de-la-academia-de-finanzas-publicas-para-directores-financieros-academia-cfo-con-el-fin-de-fortalecer-la-gestion-financiera-de-california-y-formar-futuros-lideres-896638020.html"
+    },
     "https://www.prnewswire.com/news-releases/labu-dhabi-global-market-adgm-devoile-un-programme-mondial-visant-a-repondre-a-la-demande-croissante-des-bureaux-de-gestion-de-patrimoine-et-des-personnes-fortunees-302961961.html": {
       "acquired": "2026-12-09T12:17:31.160801+00:00",
       "acquisition_seconds": 871.160801,
@@ -9036,6 +9036,22 @@
       "status": "SCARTARE",
       "title": "Oxford Financial Group Wins ThinkAdvisor 2026 Luminaries Awards for Estate Planning Innovation and Next-Gen Leadership",
       "url": "https://www.prnewswire.com/news-releases/oxford-financial-group-wins-thinkadvisor-2026-luminaries-awards-for-estate-planning-innovation-and-next-gen-leadership-302963678.html"
+    },
+    "https://www.prnewswire.com/news-releases/pacaso-second-home-heat-report-homes-in-park-city-paris-and-kiawah-island-sold-fastest-in-2026-while-london-and-hawaii-homes-captured-the-most-attention-302963734.html": {
+      "acquired": "2026-12-10T18:02:30.163324+00:00",
+      "acquisition_seconds": 930.163324,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T17:47:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pacaso Second Home Heat Report: Homes in Park City, Paris and Kiawah Island Sold Fastest in 2026, While London and Hawaii Homes Captured The Most Attention",
+      "url": "https://www.prnewswire.com/news-releases/pacaso-second-home-heat-report-homes-in-park-city-paris-and-kiawah-island-sold-fastest-in-2026-while-london-and-hawaii-homes-captured-the-most-attention-302963734.html"
     },
     "https://www.prnewswire.com/news-releases/padeltek-joins-the-international-padel-cluster-as-its-first-us-member-302962207.html": {
       "acquired": "2026-12-09T15:47:29.930748+00:00",
