@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T20:15:10.317732+00:00",
+  "updated_at": "2026-12-10T20:17:14.771548+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20793,11 +20793,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T20:15:10.306091+00:00",
+      "at": "2026-12-10T20:17:14.756981+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-10T20:15:10.306091+00:00",
+      "at": "2026-12-10T20:17:14.756981+00:00",
       "market": false
     }
   },
@@ -22367,7 +22367,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-077518",
       "0001213900-26-126979",
       "0001551306-26-000191",
       "0000899140-26-001432",
@@ -24366,7 +24365,8 @@
       "0001237305-26-000001",
       "0001418276-26-000003",
       "0000731802-26-000153",
-      "0001162953-26-000006"
+      "0001162953-26-000006",
+      "0002086739-26-000003"
     ],
     "queue": [],
     "buys": {
@@ -26935,6 +26935,116 @@
           "price": 3.18,
           "value": 1590.0,
           "acc": "0002089246-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-20",
+          "shares": 3000.0,
+          "price": 3.04,
+          "value": 9120.0,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-23",
+          "shares": 3000.0,
+          "price": 3.35,
+          "value": 10050.0,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-24",
+          "shares": 1000.0,
+          "price": 3.3,
+          "value": 3300.0,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-24",
+          "shares": 743.0,
+          "price": 3.24,
+          "value": 2407.32,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-24",
+          "shares": 257.0,
+          "price": 3.25,
+          "value": 835.25,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-25",
+          "shares": 2989.0,
+          "price": 3.3,
+          "value": 9863.699999999999,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-25",
+          "shares": 11.0,
+          "price": 3.25,
+          "value": 35.75,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-30",
+          "shares": 1042.0,
+          "price": 3.2,
+          "value": 3334.4,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-30",
+          "shares": 345.0,
+          "price": 3.23,
+          "value": 1114.35,
+          "acc": "0002086739-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Josephs Glenn M.",
+          "title": "consigliere",
+          "date": "2026-11-30",
+          "shares": 50.0,
+          "price": 3.21,
+          "value": 160.5,
+          "acc": "0002086739-26-000003"
         }
       ],
       "XFLT": [
