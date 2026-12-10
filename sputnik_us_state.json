@@ -3453,22 +3453,6 @@
       "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
       "url": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5"
     },
-    "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56": {
-      "acquired": "2026-12-08T22:02:42.040942+00:00",
-      "acquisition_seconds": 162.040942,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-08T22:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Lululemon has gotten off to a tough start this holiday season",
-      "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56"
-    },
     "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089": {
       "acquired": "2026-12-09T20:47:28.489107+00:00",
       "acquisition_seconds": 868.489107,
@@ -5308,22 +5292,6 @@
       "status": "SCARTARE",
       "title": "Broadridge and LSEG Announce Strategic Collaboration to Advance Onchain Capital Markets",
       "url": "https://www.prnewswire.com/news-releases/broadridge-and-lseg-announce-strategic-collaboration-to-advance-onchain-capital-markets-302962283.html"
-    },
-    "https://www.prnewswire.com/news-releases/brookdale-reports-november-2026-occupancy-302961120.html": {
-      "acquired": "2026-12-08T22:02:42.044158+00:00",
-      "acquisition_seconds": 162.044158,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-08T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Brookdale Reports November 2026 Occupancy",
-      "url": "https://www.prnewswire.com/news-releases/brookdale-reports-november-2026-occupancy-302961120.html"
     },
     "https://www.prnewswire.com/news-releases/business-architecture-guild-releases-updated-financial-services-reference-model-and-new-companion-guide-302962231.html": {
       "acquired": "2026-12-09T16:02:31.083351+00:00",
@@ -8317,6 +8285,22 @@
       "title": "LLCP Invests in RISCPoint Advisory Group in Partnership with Management",
       "url": "https://www.prnewswire.com/news-releases/llcp-invests-in-riscpoint-advisory-group-in-partnership-with-management-302962974.html"
     },
+    "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-announces-updates-to-etf-platform-302963947.html": {
+      "acquired": "2026-12-10T22:02:48.219471+00:00",
+      "acquisition_seconds": 168.219471,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T22:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Manulife John Hancock Investments Announces Updates to ETF Platform",
+      "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-announces-updates-to-etf-platform-302963947.html"
+    },
     "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-launches-new-multi-asset-credit-etf-302961964.html": {
       "acquired": "2026-12-09T14:02:24.069723+00:00",
       "acquisition_seconds": 144.069723,
@@ -10476,6 +10460,22 @@
       "status": "SCARTARE",
       "title": "U.S. equities and economy poised for a year of solid growth and transition, RBC Wealth Management suggests",
       "url": "https://www.prnewswire.com/news-releases/us-equities-and-economy-poised-for-a-year-of-solid-growth-and-transition-rbc-wealth-management-suggests-302961549.html"
+    },
+    "https://www.prnewswire.com/news-releases/vadovaujama-left-lane-capital-beebop-pritraukia-20-mln-usd-kad-paspartint-prisijungim-elektros-tinklo-ir-sumaint-energijos-sskaitas-302963956.html": {
+      "acquired": "2026-12-10T22:02:48.219471+00:00",
+      "acquisition_seconds": 228.219471,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-10T21:59:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Vadovaujama „Left Lane Capital\", „Beebop\" pritraukia 20 mln. USD, kad paspartintų prisijungimą elektros tinklo ir sumažintų energijos sąskaitas",
+      "url": "https://www.prnewswire.com/news-releases/vadovaujama-left-lane-capital-beebop-pritraukia-20-mln-usd-kad-paspartint-prisijungim-elektros-tinklo-ir-sumaint-energijos-sskaitas-302963956.html"
     },
     "https://www.prnewswire.com/news-releases/vanguard-launches-us-small-mid-cap-active-etf-302963420.html": {
       "acquired": "2026-12-10T14:02:25.281789+00:00",
