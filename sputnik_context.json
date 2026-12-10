@@ -2,48 +2,47 @@
  "version": 1,
  "trump": [
   {
-   "title": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
-   "published": "2026-12-04T01:39:15+00:00",
-   "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
-   "source": "Casa Bianca",
-   "domains": [
-    "ENERGY"
-   ],
-   "bias": []
-  },
-  {
-   "title": "The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The peo",
-   "published": "2026-12-03T23:58:04+00:00",
-   "url": "https://www.trumpstruth.org/statuses/43802",
+   "title": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amou",
+   "published": "2026-12-09T21:21:28+00:00",
+   "url": "https://www.trumpstruth.org/statuses/43919",
    "source": "Truth Social (Trump)",
    "domains": [
-    "SPACE"
-   ],
-   "bias": []
-  },
-  {
-   "title": "The first “80 Star Letter” in U.S. History (Twenty 4 Star Generals/Admirals). Every Leader in the U.S. Military agrees we need immediate Defense Funding, to the max! President DONALD J. TRUMP",
-   "published": "2026-12-03T23:06:08+00:00",
-   "url": "https://www.trumpstruth.org/statuses/43801",
-   "source": "Truth Social (Trump)",
-   "domains": [
-    "DEFENSE"
-   ],
-   "bias": []
-  },
-  {
-   "title": "Elizabeth “Pocahontas” Warren, who spent her life defrauding Educational Institutions and the Federal Government by saying that she was of Indian Heritage (A NOW PROVEN LIE!), and getting Education an",
-   "published": "2026-12-03T16:23:58+00:00",
-   "url": "https://www.trumpstruth.org/statuses/43799",
-   "source": "Truth Social (Trump)",
-   "domains": [
-    "AI_TECH",
     "RATES_MACRO"
+   ],
+   "bias": []
+  },
+  {
+   "title": "It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District!A Highly Respected State Representative,",
+   "published": "2026-12-09T13:47:10+00:00",
+   "url": "https://www.trumpstruth.org/statuses/43917",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "POLITICAL_CAMPAIGN"
+   ],
+   "bias": []
+  },
+  {
+   "title": "It is my Great Honor to endorse MAGA Warrior, Blake Miguez, who is running to represent the tremendous people of Louisiana's 6th Congressional District!A Seventh Generation Louisianian, and very popul",
+   "published": "2026-12-09T13:45:46+00:00",
+   "url": "https://www.trumpstruth.org/statuses/43916",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "POLITICAL_CAMPAIGN"
    ],
    "bias": []
   }
  ],
  "money": [
+  {
+   "kind": "TRADE",
+   "who": "Carl Icahn",
+   "filed": "2026-12-08",
+   "themes": [],
+   "action": "VENDUTO",
+   "security": "Common Stock",
+   "issuer": "MONRO, INC. (MNRO)",
+   "value": 19600000.0
+  },
   {
    "kind": "TRADE",
    "who": "Carl Icahn",
@@ -196,5 +195,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-04T01:45:10.176403+00:00"
+ "updated_at": "2026-12-10T00:27:09.806575+00:00"
 }
