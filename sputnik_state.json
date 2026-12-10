@@ -1331,15 +1331,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T11:15:09.481389+00:00",
+  "updated_at": "2026-12-10T11:17:16.882222+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "0c2d8ed52a002978d3ff88e8",
+    "TRUTH_ARCHIVE": "25cf5edb96c10deed35c6aa0",
     "OGE": "6a6ca935d2636954aca5b7e5"
   },
   "intelligence_history": {
+    "25cf5edb96c10deed35c6aa0": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed Donald J. Trump @realDonaldTrump · December 9, 2026, 6:58 PM Original Post We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT Donald J. Trump @realDonaldTrump · December 10, 2026, 6:12 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:11 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:11 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:11 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:10 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:10 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:10 AM Original Post Donald J. Trump @realDonaldTrump · December 10, 2026, 6:10 AM Original Post Donald J. Trump @realDonaldTrump · Decem",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-10T11:17:15.839740+00:00",
+      "event_id": "25cf5edb96c10deed35c6aa0",
+      "action_reaction": {
+        "event_id": "25cf5edb96c10deed35c6aa0",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "0c2d8ed52a002978d3ff88e8": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8636,29 +8657,6 @@
       "event_id": "d1fd485e4180fc119d55be1d",
       "action_reaction": {
         "event_id": "d1fd485e4180fc119d55be1d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "1ef4370a6dfc97a440a84220": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43460",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552833526822724",
-      "title": "TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE FOR: – Steve Hilton for Governor– James Gallagher for U.S. Congress (CA-01)– Tom McClintock for U.S. Congress (CA-05)– Kevin Lincoln for U.S. Congress (CA-13)– Vince Fong for U.S. Congress (CA-20)– Jay Obernolte for U.S. Congress (CA-23)– Jim Desmo",
-      "published": "Tue, 03 Nov 2026 13:51:30 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE FOR: – Steve Hilton for Governor– James Gallagher for U.S. Congress (CA-01)– Tom McClintock for U.S. Congress (CA-05)– Kevin Lincoln for U.S. Congress (CA-13)– Vince Fong for U.S. Congress (CA-20)– Jay Obernolte for U.S. Congress (CA-23)– Jim Desmo TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE FOR: – Steve Hilton for Governor – James Gallagher for U.S. Congress (CA-01) – Tom McClintock for U.S. Congress (CA-05) – Kevin Lincoln for U.S. Congress (CA-13) – Vince Fong for U.S. Congress (CA-20) – Jay Obernolte for U.S. Congress (CA-23) – Jim Desmond for U.S. Congress (CA-48) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/california/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.989481+00:00",
-      "event_id": "1ef4370a6dfc97a440a84220",
-      "action_reaction": {
-        "event_id": "1ef4370a6dfc97a440a84220",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20787,15 +20785,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43916": {
-      "at": "2026-12-10T11:15:09.469432+00:00",
+      "at": "2026-12-10T11:17:16.460792+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43917": {
-      "at": "2026-12-10T11:15:09.469432+00:00",
+      "at": "2026-12-10T11:17:16.460792+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T11:15:09.469432+00:00",
+      "at": "2026-12-10T11:17:16.460792+00:00",
       "market": false
     }
   },
@@ -21120,6 +21118,21 @@
         "eurusd": 1.0886,
         "eur": 100.0,
         "shares": 7.920358999133618,
+        "checks": {},
+        "bench_price": 724.75
+      },
+      "CLUSTER|BZUN|2026-12-10": {
+        "key": "CLUSTER|BZUN|2026-12-10",
+        "who": "2 dirigenti di Baozun Inc.",
+        "ticker": "BZUN",
+        "name": "Baozun Inc.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: Chief Strategy Officer 62 mila $, Chief Executive Officer 60 mila $",
+        "opened_at": "2026-12-10T11:17:15.084526+00:00",
+        "price": 3.07,
+        "eurusd": 1.0877,
+        "eur": 100.0,
+        "shares": 35.34148099457546,
         "checks": {},
         "bench_price": 724.75
       }
@@ -22305,9 +22318,6 @@
   },
   "insiders": {
     "seen": [
-      "0001403161-26-000169",
-      "0001628280-26-077483",
-      "0000950103-26-018873",
       "0001070750-26-000166",
       "0001628280-26-077481",
       "0001267043-26-000006",
@@ -24304,7 +24314,10 @@
       "0001193125-26-492414",
       "0001962329-26-000059",
       "0001526378-26-000049",
-      "0001193125-26-492433"
+      "0001193125-26-492433",
+      "0001104659-26-136076",
+      "0001104659-26-136068",
+      "0001193125-26-492567"
     ],
     "queue": [],
     "buys": {
@@ -24354,6 +24367,28 @@
           "price": 3.21,
           "value": 32100.0,
           "acc": "0001104659-26-135737"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-08",
+          "shares": 6300.0,
+          "price": 3.16,
+          "value": 19908.0,
+          "acc": "0001104659-26-136076"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-09",
+          "shares": 6450.0,
+          "price": 3.07,
+          "value": 19801.5,
+          "acc": "0001104659-26-136076"
         }
       ],
       "FCCO": [
@@ -27825,10 +27860,11 @@
       "BULL": "2026-12-09",
       "DEI": "2026-12-09",
       "ETD": "2026-12-09",
-      "AVTR": "2026-12-09"
+      "AVTR": "2026-12-09",
+      "BZUN": "2026-12-10"
     },
     "msg_day": {
-      "2026-12-09": 6
+      "2026-12-10": 1
     }
   }
 }
