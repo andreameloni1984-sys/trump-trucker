@@ -1331,7 +1331,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T19:12:09.965335+00:00",
+  "updated_at": "2026-12-10T19:15:10.143076+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1340,6 +1340,29 @@
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "b8c7894d5b1f668d1ef0a867": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43930",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117763600257404139",
+      "title": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and imm",
+      "published": "Thu, 10 Dec 2026 19:12:15 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and imm The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It’s almost as though they want to see our Country do badly, but that couldn’t be possible, could it? It’s all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-10T19:15:09.712350+00:00",
+      "event_id": "b8c7894d5b1f668d1ef0a867",
+      "action_reaction": {
+        "event_id": "b8c7894d5b1f668d1ef0a867",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "25cf5edb96c10deed35c6aa0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8639,29 +8662,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "d1fd485e4180fc119d55be1d": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43461",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552831025987426",
-      "title": "TO THE GREAT PEOPLE OF COLORADO, GET OUT AND VOTE FOR: – Jeff Hurd for U.S. Congress (CO-03)– Lauren Boebert for U.S. Congress (CO-04)– Jeff Crank for U.S. Congress (CO-05)– Gabe Evans for U.S. Congress (CO-08) These Great Patriots have my Complete and Total Endorsement — They will never let you dow",
-      "published": "Tue, 03 Nov 2026 13:50:52 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF COLORADO, GET OUT AND VOTE FOR: – Jeff Hurd for U.S. Congress (CO-03)– Lauren Boebert for U.S. Congress (CO-04)– Jeff Crank for U.S. Congress (CO-05)– Gabe Evans for U.S. Congress (CO-08) These Great Patriots have my Complete and Total Endorsement — They will never let you dow TO THE GREAT PEOPLE OF COLORADO, GET OUT AND VOTE FOR: – Jeff Hurd for U.S. Congress (CO-03) – Lauren Boebert for U.S. Congress (CO-04) – Jeff Crank for U.S. Congress (CO-05) – Gabe Evans for U.S. Congress (CO-08) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/colorado/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.989770+00:00",
-      "event_id": "d1fd485e4180fc119d55be1d",
-      "action_reaction": {
-        "event_id": "d1fd485e4180fc119d55be1d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13901,7 +13901,8 @@
     "72e29f02f468a6dea12c6458": "2026-12-09T00:30:10.539428+00:00",
     "d25cbc5673dc9eefcaf07043": "2026-12-09T13:47:20.253730+00:00",
     "5236659aa169e420fc636464": "2026-12-09T13:51:16.826272+00:00",
-    "c0ce4d1c66f626b1eabe51cc": "2026-12-09T21:24:09.486263+00:00"
+    "c0ce4d1c66f626b1eabe51cc": "2026-12-09T21:24:09.486263+00:00",
+    "b8c7894d5b1f668d1ef0a867": "2026-12-10T19:15:09.712335+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20613,7 +20614,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 27,
+    "Trump": 28,
     "chiamate al mercato": 0,
     "quote/comunicati": 6,
     "operazioni miliardari": 5
@@ -20793,7 +20794,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43919": {
-      "at": "2026-12-10T19:12:09.955421+00:00",
+      "at": "2026-12-10T19:15:09.731940+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43930": {
+      "at": "2026-12-10T19:15:09.731940+00:00",
       "market": false
     }
   },
