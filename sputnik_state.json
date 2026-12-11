@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T18:45:09.446456+00:00",
+  "updated_at": "2026-12-11T18:47:17.936368+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20782,11 +20782,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T18:45:09.429117+00:00",
+      "at": "2026-12-11T18:47:17.919918+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T18:45:09.429117+00:00",
+      "at": "2026-12-11T18:47:17.919918+00:00",
       "market": false
     }
   },
@@ -21293,6 +21293,21 @@
         "shares": 20.740741418658494,
         "checks": {},
         "bench_price": 709.398
+      },
+      "CEO|SF|2026-12-11": {
+        "key": "CEO|SF|2026-12-11",
+        "who": "CEO di Stifel Financial Corp",
+        "ticker": "SF",
+        "name": "Stifel Financial Corp",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Executive Officer 1,0 mln $",
+        "opened_at": "2026-12-11T18:47:16.696005+00:00",
+        "price": 62.98,
+        "eurusd": 1.0782,
+        "eur": 100.0,
+        "shares": 1.7076964001384456,
+        "checks": {},
+        "bench_price": 709.89
       }
     },
     "closed": [],
@@ -22476,13 +22491,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-489936",
-      "0001437749-26-039078",
-      "0001437749-26-039077",
-      "0001193125-26-489932",
-      "0001193125-26-489930",
-      "0001448240-26-000023",
-      "0001193125-26-489929",
       "0001800741-26-000002",
       "0001628280-26-077757",
       "0001437113-26-000025",
@@ -24475,7 +24483,14 @@
       "0000906465-26-000069",
       "0001216460-26-000009",
       "0002136935-26-000008",
-      "0002136935-26-000007"
+      "0002136935-26-000007",
+      "0001476425-26-000005",
+      "0001193125-26-494199",
+      "0001360565-26-000013",
+      "0001360565-26-000012",
+      "0001360565-26-000011",
+      "0001162953-26-000007",
+      "0001437749-26-039464"
     ],
     "queue": [],
     "buys": {
@@ -29250,6 +29265,32 @@
           "value": 49455.75,
           "acc": "0002136935-26-000007"
         }
+      ],
+      "SF": [
+        {
+          "ticker": "SF",
+          "issuer": "STIFEL FINANCIAL CORP",
+          "owner": "KRUSZEWSKI RONALD J",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-11",
+          "shares": 16000.0,
+          "price": 62.5,
+          "value": 1000000.0,
+          "acc": "0001193125-26-494199"
+        }
+      ],
+      "ECF": [
+        {
+          "ticker": "ECF",
+          "issuer": "ELLSWORTH GROWTH & INCOME FUND LTD",
+          "owner": "Dinsmore James Andrew",
+          "title": "President",
+          "date": "2026-12-10",
+          "shares": 1000.0,
+          "price": 10.25,
+          "value": 10250.0,
+          "acc": "0001476425-26-000005"
+        }
       ]
     },
     "signals": {
@@ -29280,10 +29321,11 @@
       "BHRB": "2026-12-11",
       "USCB": "2026-12-11",
       "TISI": "2026-12-11",
-      "UEC": "2026-12-11"
+      "UEC": "2026-12-11",
+      "SF": "2026-12-11"
     },
     "msg_day": {
-      "2026-12-11": 5
+      "2026-12-11": 6
     }
   }
 }
