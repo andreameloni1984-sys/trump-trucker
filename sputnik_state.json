@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T00:15:10.296557+00:00",
+  "updated_at": "2026-12-11T00:17:20.070784+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20784,11 +20784,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T00:15:10.283342+00:00",
+      "at": "2026-12-11T00:17:19.538029+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T00:15:10.283342+00:00",
+      "at": "2026-12-11T00:17:19.538029+00:00",
       "market": false
     }
   },
@@ -21218,6 +21218,21 @@
         "eurusd": 1.0764,
         "eur": 100.0,
         "shares": 5.284014214132325,
+        "checks": {},
+        "bench_price": 703.5
+      },
+      "CLUSTER|BKV|2026-12-11": {
+        "key": "CLUSTER|BKV|2026-12-11",
+        "who": "2 dirigenti di Bkv Corp",
+        "ticker": "BKV",
+        "name": "Bkv Corp",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 582 mila $, Chief Executive Officer 501 mila $",
+        "opened_at": "2026-12-11T00:17:17.908845+00:00",
+        "price": 10.99,
+        "eurusd": 1.077,
+        "eur": 100.0,
+        "shares": 9.775342946407552,
         "checks": {},
         "bench_price": 703.5
       }
@@ -22403,12 +22418,6 @@
   },
   "insiders": {
     "seen": [
-      "0001296118-26-000002",
-      "0001214659-26-015144",
-      "0001214659-26-015143",
-      "0001946917-26-000002",
-      "0001193125-26-489705",
-      "0001193125-26-489703",
       "0000928054-26-000119",
       "0001709782-26-000008",
       "0001193125-26-489847",
@@ -24402,7 +24411,13 @@
       "0001510281-26-000530",
       "0001366050-26-000017",
       "0001213900-26-128511",
-      "0000905148-26-005275"
+      "0000905148-26-005275",
+      "0001213900-26-128518",
+      "0001104659-26-136327",
+      "0001570212-26-000015",
+      "0001628280-26-078491",
+      "0001628280-26-078489",
+      "0001231919-26-001701"
     ],
     "queue": [],
     "buys": {
@@ -28772,6 +28787,30 @@
           "value": 36000.0,
           "acc": "0001193125-26-493522"
         }
+      ],
+      "BKV": [
+        {
+          "ticker": "BKV",
+          "issuer": "BKV Corp",
+          "owner": "MILLER CHARLES C III",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 50000.0,
+          "price": 11.6443,
+          "value": 582215.0,
+          "acc": "0001628280-26-078489"
+        },
+        {
+          "ticker": "BKV",
+          "issuer": "BKV Corp",
+          "owner": "Kalnin Christopher P",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-09",
+          "shares": 43240.0,
+          "price": 11.589,
+          "value": 501108.36000000004,
+          "acc": "0001628280-26-078491"
+        }
       ]
     },
     "signals": {
@@ -28797,10 +28836,11 @@
       "BY": "2026-12-10",
       "TRBG": "2026-12-10",
       "TEN": "2026-12-10",
-      "NBBK": "2026-12-10"
+      "NBBK": "2026-12-10",
+      "BKV": "2026-12-11"
     },
     "msg_day": {
-      "2026-12-10": 7
+      "2026-12-11": 1
     }
   }
 }
