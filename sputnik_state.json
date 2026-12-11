@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T02:30:08.845274+00:00",
+  "updated_at": "2026-12-11T02:32:25.900537+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T02:30:08.828800+00:00",
+      "at": "2026-12-11T02:32:25.883314+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T02:30:08.828800+00:00",
+      "at": "2026-12-11T02:32:25.883314+00:00",
       "market": false
     }
   },
@@ -22417,12 +22417,6 @@
   },
   "insiders": {
     "seen": [
-      "0001573516-26-000203",
-      "0000928054-26-000120",
-      "0001104659-26-135238",
-      "0000909832-26-000140",
-      "0001715241-26-000003",
-      "0001423221-26-000092",
       "0000947871-26-001089",
       "0001902733-26-000129",
       "0001423221-26-000091",
@@ -24416,7 +24410,13 @@
       "0001193125-26-493661",
       "0001193125-26-493660",
       "0001193125-26-493659",
-      "0001501343-26-000005"
+      "0001501343-26-000005",
+      "0001104659-26-136351",
+      "0000919574-26-008421",
+      "0001193125-26-493681",
+      "0001193125-26-493680",
+      "0001988894-26-000100",
+      "0001608511-26-000026"
     ],
     "queue": [],
     "buys": {
@@ -26648,6 +26648,28 @@
           "price": 20.0806,
           "value": 602418.0,
           "acc": "0000919574-26-008383"
+        },
+        {
+          "ticker": "LAB",
+          "issuer": "TREELINE BIOSCIENCES, INC.",
+          "owner": "Casdin Partners Master Fund, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 25000.0,
+          "price": 22.3364,
+          "value": 558410.0,
+          "acc": "0000919574-26-008421"
+        },
+        {
+          "ticker": "LAB",
+          "issuer": "TREELINE BIOSCIENCES, INC.",
+          "owner": "Casdin Partners Master Fund, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 10000.0,
+          "price": 27.1343,
+          "value": 271343.0,
+          "acc": "0000919574-26-008421"
         }
       ],
       "FSBC": [
