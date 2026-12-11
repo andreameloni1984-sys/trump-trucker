@@ -3419,22 +3419,6 @@
       "title": "COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
       "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007"
     },
-    "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df": {
-      "acquired": "2026-12-09T09:47:25.968993+00:00",
-      "acquisition_seconds": 265.968993,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T09:43:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
-      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df"
-    },
     "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58": {
       "acquired": "2026-12-09T22:47:33.000958+00:00",
       "acquisition_seconds": 873.000958,
@@ -3626,6 +3610,22 @@
       "status": "SCARTARE",
       "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
       "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8"
+    },
+    "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98": {
+      "acquired": "2026-12-11T09:47:21.528641+00:00",
+      "acquisition_seconds": 921.528641,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T09:32:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+      "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98"
     },
     "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf": {
       "acquired": "2026-12-10T17:17:31.112909+00:00",
@@ -5083,6 +5083,22 @@
       "title": "Baton Rouge Leads Mortgage Research Network's 25 Homebuying Hotspots for Buyers Under 25",
       "url": "https://www.prnewswire.com/news-releases/baton-rouge-leads-mortgage-research-networks-25-homebuying-hotspots-for-buyers-under-25-302963114.html"
     },
+    "https://www.prnewswire.com/news-releases/beebop-kaasas-left-lane-capitali-juhtimisel-20-miljonit-dollarit-et-kiirendada-vorguuhendusi-ja-vahendada-energiaarveid-302964402.html": {
+      "acquired": "2026-12-11T09:47:21.540210+00:00",
+      "acquisition_seconds": 1341.54021,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T09:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Beebop kaasas Left Lane Capitali juhtimisel 20 miljonit dollarit, et kiirendada võrguühendusi ja vähendada energiaarveid",
+      "url": "https://www.prnewswire.com/news-releases/beebop-kaasas-left-lane-capitali-juhtimisel-20-miljonit-dollarit-et-kiirendada-vorguuhendusi-ja-vahendada-energiaarveid-302964402.html"
+    },
     "https://www.prnewswire.com/news-releases/beebop-leve-20-millions-de-dollars-aupres-de-left-lane-capital-pour-accelerer-ses-raccordements-au-reseau-et-reduire-les-factures-denergie-302962633.html": {
       "acquired": "2026-12-10T05:02:34.701891+00:00",
       "acquisition_seconds": 154.701891,
@@ -5098,6 +5114,22 @@
       "status": "SCARTARE",
       "title": "Beebop lève 20 millions de dollars auprès de Left Lane Capital pour accélérer ses raccordements au réseau et réduire les factures d'énergie.",
       "url": "https://www.prnewswire.com/news-releases/beebop-leve-20-millions-de-dollars-aupres-de-left-lane-capital-pour-accelerer-ses-raccordements-au-reseau-et-reduire-les-factures-denergie-302962633.html"
+    },
+    "https://www.prnewswire.com/news-releases/beebop-piesaista-20m--investcijs-ko-vada-left-lane-capital-lai-patrintu-pieslganos-elektrotklam-un-samazintu-enerijas-rinus-302964408.html": {
+      "acquired": "2026-12-11T09:47:21.540210+00:00",
+      "acquisition_seconds": 741.54021,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T09:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Beebop piesaista 20M $ investīcijās, ko vada Left Lane Capital, lai paātrinātu pieslēgšanos elektrotīklam un samazinātu enerģijas rēķinus",
+      "url": "https://www.prnewswire.com/news-releases/beebop-piesaista-20m--investcijs-ko-vada-left-lane-capital-lai-patrintu-pieslganos-elektrotklam-un-samazintu-enerijas-rinus-302964408.html"
     },
     "https://www.prnewswire.com/news-releases/beebop-raises-20m-led-by-left-lane-capital-to-speed-up-grid-connections-and-lower-energy-bills-302962501.html": {
       "acquired": "2026-12-10T05:02:34.701891+00:00",
@@ -8506,22 +8538,6 @@
       "status": "SCARTARE",
       "title": "Medallion Acquires A5 Healthcare, Launches a National Delegated Network",
       "url": "https://www.prnewswire.com/news-releases/medallion-acquires-a5-healthcare-launches-a-national-delegated-network-302961190.html"
-    },
-    "https://www.prnewswire.com/news-releases/meddicc-launches-new-masterclass-takes-meddpicc-past-the-close-into-onboarding-renewal-and-expansion-302961844.html": {
-      "acquired": "2026-12-09T10:02:35.845854+00:00",
-      "acquisition_seconds": 935.845854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T09:47:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "MEDDICC Launches New Masterclass: Takes MEDDPICC Past the Close, Into Onboarding, Renewal and Expansion",
-      "url": "https://www.prnewswire.com/news-releases/meddicc-launches-new-masterclass-takes-meddpicc-past-the-close-into-onboarding-renewal-and-expansion-302961844.html"
     },
     "https://www.prnewswire.com/news-releases/meet-the-team-gamg-coo-and-cmo-andrew-roiniotis-and-cio-phil-kang-bring-decades-of-experience-across-entrepreneurship-institutional-finance-capital-markets-and-business-development-302962394.html": {
       "acquired": "2026-12-09T19:32:26.029485+00:00",
