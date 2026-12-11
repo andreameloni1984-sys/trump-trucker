@@ -1317,15 +1317,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T17:15:14.766364+00:00",
+  "updated_at": "2026-12-11T17:17:16.419911+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "fa5638ed151aa74a1a318f4e",
+    "TRUTH_ARCHIVE": "867a75265ce67f50c28d1d6a",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "867a75265ce67f50c28d1d6a": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 11, 2026, 12:04 PM Original Post I had a very productive conversation with President Vladimir Putin, of Russia, during which he agreed to a Holiday Ceasefire from December 31st through January 2nd, and again from January 6th through January 8th, with each Ceasefire beginning at one minute past midnight. My hope is that the people of Russia and Ukraine will be able to welcome the New Year and celebrate Orthodox Christmas in PEACE. We have additionally asked for the 24th, 25th, and 26th, and that is being considered by both sides. We also finalized the prisoner exchange agreed to during our negotiations in Abu Dhabi, whereby 3,404 prisoners will be allowed to return home to their families, 1,702 from each country — A wonderful gift for these families who have endured so much terror and grief. Our goal is to bring home all prisoners and, most importantly, end this ridiculous, bloodstained War, as soon as possible! ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-11T17:17:15.977175+00:00",
+      "event_id": "867a75265ce67f50c28d1d6a",
+      "action_reaction": {
+        "event_id": "867a75265ce67f50c28d1d6a",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "fa5638ed151aa74a1a318f4e": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8618,29 +8640,6 @@
       "event_id": "e06e4b7060c829b54754158a",
       "action_reaction": {
         "event_id": "e06e4b7060c829b54754158a",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "e701d17c51fe25c3029412db": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43465",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552793703896847",
-      "title": "TO THE GREAT PEOPLE OF ILLINOIS, GET OUT AND VOTE FOR: – Darren Bailey for Governor– Mike Bost for U.S. Congress (IL-12)– Mary Miller for U.S. Congress (IL-15)– Darin LaHood for U.S. Congress (IL-16) These Great Patriots have my Complete and Total Endorsement — They will never let you down! Presiden",
-      "published": "Tue, 03 Nov 2026 13:41:22 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF ILLINOIS, GET OUT AND VOTE FOR: – Darren Bailey for Governor– Mike Bost for U.S. Congress (IL-12)– Mary Miller for U.S. Congress (IL-15)– Darin LaHood for U.S. Congress (IL-16) These Great Patriots have my Complete and Total Endorsement — They will never let you down! Presiden TO THE GREAT PEOPLE OF ILLINOIS, GET OUT AND VOTE FOR: – Darren Bailey for Governor – Mike Bost for U.S. Congress (IL-12) – Mary Miller for U.S. Congress (IL-15) – Darin LaHood for U.S. Congress (IL-16) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/illinois/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.991338+00:00",
-      "event_id": "e701d17c51fe25c3029412db",
-      "action_reaction": {
-        "event_id": "e701d17c51fe25c3029412db",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20783,11 +20782,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T17:15:14.753812+00:00",
+      "at": "2026-12-11T17:17:16.404343+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T17:15:14.753812+00:00",
+      "at": "2026-12-11T17:17:16.404343+00:00",
       "market": false
     }
   },
@@ -22462,10 +22461,6 @@
   },
   "insiders": {
     "seen": [
-      "0000909832-26-000159",
-      "0001610717-26-000489",
-      "0001672013-26-000183",
-      "0001724310-26-000009",
       "0001583179-26-000011",
       "0001628280-26-077746",
       "0000875045-26-000100",
@@ -24461,7 +24456,11 @@
       "0001653242-26-000188",
       "0002141866-26-000010",
       "0001193125-26-494087",
-      "0001193125-26-494082"
+      "0001193125-26-494082",
+      "0001628280-26-078558",
+      "0002086074-26-000003",
+      "0001437749-26-039456",
+      "0002123122-26-000005"
     ],
     "queue": [],
     "buys": {
@@ -27514,6 +27513,17 @@
           "price": 3.25,
           "value": 7878.0,
           "acc": "0002087255-26-000003"
+        },
+        {
+          "ticker": "ELWT",
+          "issuer": "Elauwit Connection, Inc.",
+          "owner": "Jones Taylor P.",
+          "title": "President and CTO",
+          "date": "2026-11-18",
+          "shares": 3100.0,
+          "price": 3.238,
+          "value": 10037.8,
+          "acc": "0002086074-26-000003"
         }
       ],
       "XFLT": [
@@ -29139,6 +29149,32 @@
           "price": 95.31,
           "value": 95310.0,
           "acc": "0001915471-26-000004"
+        }
+      ],
+      "CMCL": [
+        {
+          "ticker": "CMCL",
+          "issuer": "Caledonia Mining Corp Plc",
+          "owner": "Ndlovu July",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 5500.0,
+          "price": 18.91,
+          "value": 104005.0,
+          "acc": "0002123122-26-000005"
+        }
+      ],
+      "UEC": [
+        {
+          "ticker": "UEC",
+          "issuer": "URANIUM ENERGY CORP",
+          "owner": "Adnani Amir",
+          "title": "President and CEO",
+          "date": "2026-12-11",
+          "shares": 25000.0,
+          "price": 5.0,
+          "value": 125000.0,
+          "acc": "0001437749-26-039456"
         }
       ]
     },
