@@ -3161,22 +3161,6 @@
       "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
       "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832"
     },
-    "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e": {
-      "acquired": "2026-12-09T19:02:47.501501+00:00",
-      "acquisition_seconds": 1007.501501,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T18:46:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn’t caught on to yet",
-      "url": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e"
-    },
     "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb": {
       "acquired": "2026-12-09T22:02:44.726658+00:00",
       "acquisition_seconds": 884.726658,
@@ -3641,6 +3625,22 @@
       "title": "Investors hiding out in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
       "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98"
     },
+    "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412": {
+      "acquired": "2026-12-11T18:47:27.287188+00:00",
+      "acquisition_seconds": 807.287188,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T18:34:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Is it time to take Buffett’s advice to ‘be greedy’ while tech and AI fears run high?",
+      "url": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412"
+    },
     "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf": {
       "acquired": "2026-12-10T17:17:31.112909+00:00",
       "acquisition_seconds": 511.112909,
@@ -3960,6 +3960,22 @@
       "status": "SCARTARE",
       "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
       "url": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df"
+    },
+    "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd": {
+      "acquired": "2026-12-11T18:47:27.287188+00:00",
+      "acquisition_seconds": 747.287188,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T18:35:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "TikTok’s Tyler Gardner shares the key to rebalancing your portfolio — and it takes as little as 60 seconds",
+      "url": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd"
     },
     "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e": {
       "acquired": "2026-12-10T19:32:24.850476+00:00",
@@ -5129,22 +5145,6 @@
       "title": "BNY Increases Prime Lending Rate to 7.25%",
       "url": "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-25-302962548.html"
     },
-    "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html": {
-      "acquired": "2026-12-09T18:47:31.795330+00:00",
-      "acquisition_seconds": 631.79533,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:37:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BoldTrail Joins ChatGPT's New Real Estate Plugin, Bringing Front Office and Back Office Into One Conversation",
-      "url": "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html"
-    },
     "https://www.prnewswire.com/news-releases/boston-trust-walden-announces-changes-to-institutional-portfolio-management-teams-302964603.html": {
       "acquired": "2026-12-11T14:47:22.692896+00:00",
       "acquisition_seconds": 742.692896,
@@ -5273,22 +5273,6 @@
       "title": "Camden National Bank Celebrates Opening of New Ellsworth Banking Center",
       "url": "https://www.prnewswire.com/news-releases/camden-national-bank-celebrates-opening-of-new-ellsworth-banking-center-302964620.html"
     },
-    "https://www.prnewswire.com/news-releases/canada-announces-cad-6-million-to-accelerate-country-led-climate-action-302962365.html": {
-      "acquired": "2026-12-09T18:47:31.795330+00:00",
-      "acquisition_seconds": 331.79533,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:42:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Canada Announces CAD 6 Million to Accelerate Country-Led Climate Action",
-      "url": "https://www.prnewswire.com/news-releases/canada-announces-cad-6-million-to-accelerate-country-led-climate-action-302962365.html"
-    },
     "https://www.prnewswire.com/news-releases/canada-announces-cad-6-million-to-accelerate-country-led-climate-action-302962386.html": {
       "acquired": "2026-12-09T19:32:26.029485+00:00",
       "acquisition_seconds": 926.029485,
@@ -5352,22 +5336,6 @@
       "status": "SCARTARE",
       "title": "Cardless Becomes Top 15 U.S. Card Issuer With $38 Billion in Purchase Volume and $200M in ARR",
       "url": "https://www.prnewswire.com/news-releases/cardless-becomes-top-15-us-card-issuer-with-38-billion-in-purchase-volume-and-200m-in-arr-302962461.html"
-    },
-    "https://www.prnewswire.com/news-releases/century-communities-announces-model-grand-opening-at-gierson-ranch-offering-new-homes-near-historic-downtown-murrieta-california-302962351.html": {
-      "acquired": "2026-12-09T18:47:31.795330+00:00",
-      "acquisition_seconds": 751.79533,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Century Communities Announces Model Grand Opening at Gierson Ranch, Offering New Homes Near Historic Downtown Murrieta, California",
-      "url": "https://www.prnewswire.com/news-releases/century-communities-announces-model-grand-opening-at-gierson-ranch-offering-new-homes-near-historic-downtown-murrieta-california-302962351.html"
     },
     "https://www.prnewswire.com/news-releases/certain-aberdeen-investments-us-closed-end-funds-declare-distribution-dates-and-amounts-302962378.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
@@ -8536,22 +8504,6 @@
       "status": "SCARTARE",
       "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against Triller Group Inc. and Certain Officers - ILLR",
       "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-triller-group-inc-and-certain-officers--illr-302961641.html"
-    },
-    "https://www.prnewswire.com/news-releases/premera-blue-cross-improves-member-experience-with-upgraded-digital-tools-302962361.html": {
-      "acquired": "2026-12-09T18:47:31.795330+00:00",
-      "acquisition_seconds": 511.79533,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:39:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Premera Blue Cross Improves Member Experience with Upgraded Digital Tools",
-      "url": "https://www.prnewswire.com/news-releases/premera-blue-cross-improves-member-experience-with-upgraded-digital-tools-302962361.html"
     },
     "https://www.prnewswire.com/news-releases/protecting-the-brands-behind-koreas-global-success-302963092.html": {
       "acquired": "2026-12-11T13:02:26.093981+00:00",
