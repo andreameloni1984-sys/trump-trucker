@@ -3881,6 +3881,22 @@
       "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
       "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad"
     },
+    "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb": {
+      "acquired": "2026-12-11T21:47:35.331347+00:00",
+      "acquisition_seconds": 395.331347,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T21:41:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb"
+    },
     "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07": {
       "acquired": "2026-12-11T20:47:26.747252+00:00",
       "acquisition_seconds": 266.747252,
@@ -9192,6 +9208,38 @@
       "status": "SCARTARE",
       "title": "Establishing the National Compact to Defeat Violent Crime",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19": {
+      "acquired": "2026-12-11T21:47:35.257839+00:00",
+      "acquisition_seconds": 685.257839,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-11T21:36:10+00:00",
+      "source": "Casa Bianca – azioni",
+      "status": "SCARTARE",
+      "title": "National Security Presidential Memorandum/NSPM-19",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry": {
+      "acquired": "2026-12-11T21:47:35.257839+00:00",
+      "acquisition_seconds": 605.257839,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-11T21:37:30+00:00",
+      "source": "Casa Bianca – azioni",
+      "status": "SCARTARE",
+      "title": "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/presidential-permit-authorizing-the-general-service-administration-to-construct-maintain-and-operate-the-douglas-commercial-land-port-of-entry"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism": {
       "acquired": "2026-12-10T21:32:38.618370+00:00",
