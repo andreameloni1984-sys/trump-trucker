@@ -868,20 +868,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "aa8b244e6b99e64fcb03c3fa": {
-      "source": "SEC_EDGAR",
-      "cik": "0001345471",
-      "accession": "0001345471-26-000035",
-      "form": "13F-HR",
-      "filed_at": "2026-08-12",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "TRIAN FUND MANAGEMENT, L.P.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1345471/000134547126000035/xslForm13F_X02/primary_doc.xml",
-      "event_id": "aa8b244e6b99e64fcb03c3fa",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "5fb60a082f01d65bd2812d19": {
       "source": "SEC_EDGAR",
       "cik": "0001656456",
@@ -1331,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-10T23:54:10.088539+00:00",
+  "updated_at": "2026-12-11T00:00:10.545743+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20798,11 +20784,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-10T23:54:10.071797+00:00",
+      "at": "2026-12-11T00:00:10.529650+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-10T23:54:10.071797+00:00",
+      "at": "2026-12-11T00:00:10.529650+00:00",
       "market": false
     }
   },
