@@ -4057,22 +4057,6 @@
       "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
       "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46"
     },
-    "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c": {
-      "acquired": "2026-12-09T17:02:38.465360+00:00",
-      "acquisition_seconds": 278.46536,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T16:58:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "These inflation numbers will be key to the Fed’s interest-rate hikes in 2027. Here’s what to know.",
-      "url": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c"
-    },
     "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df": {
       "acquired": "2026-12-09T18:32:25.643055+00:00",
       "acquisition_seconds": 685.643055,
@@ -5592,6 +5576,22 @@
       "status": "SCARTARE",
       "title": "CME Group Inc. Announces Fourth-Quarter and Year-End 2026 Earnings Release, Conference Call",
       "url": "https://www.prnewswire.com/news-releases/cme-group-inc-announces-fourth-quarter-and-year-end-2026-earnings-release-conference-call-302962431.html"
+    },
+    "https://www.prnewswire.com/news-releases/cme-group-sets-single-day-volume-records-in-fx-spot-and-eurusd-futures-302964729.html": {
+      "acquired": "2026-12-11T17:02:35.275797+00:00",
+      "acquisition_seconds": 155.275797,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CME Group sets Single-Day Volume Records in FX Spot+ and EUR/USD Futures",
+      "url": "https://www.prnewswire.com/news-releases/cme-group-sets-single-day-volume-records-in-fx-spot-and-eurusd-futures-302964729.html"
     },
     "https://www.prnewswire.com/news-releases/cme-group-to-launch-china-sulfur-and-ammonium-sulphate-futures-as-fertilizer-demand-grows-302961652.html": {
       "acquired": "2026-12-10T01:02:31.515462+00:00",
@@ -8648,22 +8648,6 @@
       "status": "SCARTARE",
       "title": "Perimeter Compute Raises $41M to Turn Stranded Building Power Into AI Compute",
       "url": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html"
-    },
-    "https://www.prnewswire.com/news-releases/petplace-launches-new-pet-insurance-advisor-to-help-consumers-compare-coverage-not-just-cost-302961669.html": {
-      "acquired": "2026-12-09T17:02:38.481711+00:00",
-      "acquisition_seconds": 158.481711,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "PetPlace Launches New Pet Insurance Advisor to Help Consumers Compare Coverage, Not Just Cost",
-      "url": "https://www.prnewswire.com/news-releases/petplace-launches-new-pet-insurance-advisor-to-help-consumers-compare-coverage-not-just-cost-302961669.html"
     },
     "https://www.prnewswire.com/news-releases/plural-launches-assetos-on-tempo-a-blockchain-incubated-by-stripe-and-paradigm-302963077.html": {
       "acquired": "2026-12-10T14:02:25.281789+00:00",
