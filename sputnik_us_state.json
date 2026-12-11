@@ -313,22 +313,6 @@
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/09/3418339/0/en/sec-stays-approval-of-nyse-american-s-5-million-delisting-standard-following-small-public-company-coalition-petition.html": {
-      "acquired": "2026-12-09T16:21:47.764848+00:00",
-      "acquisition_seconds": 6707.764848,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "sec",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T14:30:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SEC Stays Approval of NYSE American’s $5 Million Delisting Standard Following Small Public Company Coalition Petition",
-      "url": "https://www.globenewswire.com/news-release/2026/12/09/3418339/0/en/sec-stays-approval-of-nyse-american-s-5-million-delisting-standard-following-small-public-company-coalition-petition.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/10/3418991/0/en/edible-garden-and-co-manufacturing-partner-complete-pilot-production-run-of-clean-label-ready-to-drink-rtd-beverage.html": {
       "acquired": "2026-12-10T16:32:38.570877+00:00",
       "acquisition_seconds": 14498.570877,
@@ -3497,6 +3481,22 @@
       "title": "Has Nvidia reached ‘peak negativity’? Wall Street is divided as 10-Q lays bare the mounting risks.",
       "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62"
     },
+    "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35": {
+      "acquired": "2026-12-11T14:32:23.748671+00:00",
+      "acquisition_seconds": 143.748671,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T14:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35"
+    },
     "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1": {
       "acquired": "2026-12-10T10:17:25.856706+00:00",
       "acquisition_seconds": 865.856706,
@@ -4713,6 +4713,38 @@
       "title": "Ascertain Announces $24 Million Investment to Scale Agentic AI Platform and Expand Commercial Deployments",
       "url": "https://www.prnewswire.com/news-releases/ascertain-announces-24-million-investment-to-scale-agentic-ai-platform-and-expand-commercial-deployments-302963409.html"
     },
+    "https://www.prnewswire.com/news-releases/ascot-announces-michael-watkins-as-chief-executive-officer-ascot-bermuda-limited-302964590.html": {
+      "acquired": "2026-12-11T14:32:23.754772+00:00",
+      "acquisition_seconds": 143.754772,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Ascot Announces Michael Watkins as Chief Executive Officer, Ascot Bermuda Limited",
+      "url": "https://www.prnewswire.com/news-releases/ascot-announces-michael-watkins-as-chief-executive-officer-ascot-bermuda-limited-302964590.html"
+    },
+    "https://www.prnewswire.com/news-releases/ascot-announces-michael-watkins-as-chief-executive-officer-ascot-bermuda-limited-302964604.html": {
+      "acquired": "2026-12-11T14:32:23.754772+00:00",
+      "acquisition_seconds": 143.754772,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Ascot Announces Michael Watkins as Chief Executive Officer, Ascot Bermuda Limited",
+      "url": "https://www.prnewswire.com/news-releases/ascot-announces-michael-watkins-as-chief-executive-officer-ascot-bermuda-limited-302964604.html"
+    },
     "https://www.prnewswire.com/news-releases/associated-banc-corp-increases-prime-rate-302962593.html": {
       "acquired": "2026-12-10T00:02:27.059860+00:00",
       "acquisition_seconds": 327.05986,
@@ -5032,6 +5064,22 @@
       "status": "SCARTARE",
       "title": "BitPay Supports Tether Gold (XAUt) Payments with JM Bullion as Launch Merchant",
       "url": "https://www.prnewswire.com/news-releases/bitpay-supports-tether-gold-xaut-payments-with-jm-bullion-as-launch-merchant-302962696.html"
+    },
+    "https://www.prnewswire.com/news-releases/bitwise-and-janus-henderson-launch-ai-infrastructure-credit-etf-jbai-302964605.html": {
+      "acquired": "2026-12-11T14:32:23.754772+00:00",
+      "acquisition_seconds": 143.754772,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitwise and Janus Henderson Launch AI Infrastructure Credit ETF, JBAI",
+      "url": "https://www.prnewswire.com/news-releases/bitwise-and-janus-henderson-launch-ai-infrastructure-credit-etf-jbai-302964605.html"
     },
     "https://www.prnewswire.com/news-releases/black-dragon-capital-team-expands-community-engagement-in-education-and-financial-literacy-302962237.html": {
       "acquired": "2026-12-10T15:02:22.854711+00:00",
@@ -6665,22 +6713,6 @@
       "title": "Hometap Launches API for Financial Marketplaces as Homeowner Demand for Home Equity Investments Climbs",
       "url": "https://www.prnewswire.com/news-releases/hometap-launches-api-for-financial-marketplaces-as-homeowner-demand-for-home-equity-investments-climbs-302962879.html"
     },
-    "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html": {
-      "acquired": "2026-12-09T14:32:23.957812+00:00",
-      "acquisition_seconds": 623.957812,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T14:22:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "HTX Releases November Performance Report: New Users Rise Over 30% MoM as Tokenized Stocks Spot Trading Volume Tops 600 Million USDT in 22 Days",
-      "url": "https://www.prnewswire.com/news-releases/htx-releases-november-performance-report-new-users-rise-over-30-mom-as-tokenized-stocks-spot-trading-volume-tops-600-million-usdt-in-22-days-302962135.html"
-    },
     "https://www.prnewswire.com/news-releases/huntington-bancshares-incorporated-increases-its-prime-rate-to-7-25-percent-302962604.html": {
       "acquired": "2026-12-10T00:02:27.059860+00:00",
       "acquisition_seconds": 627.05986,
@@ -8265,6 +8297,22 @@
       "title": "Northwind Group Provides a $390 Million Construction Loan for One Montague Place, a 51-Story Residential Tower in Brooklyn Heights",
       "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-390-million-construction-loan-for-one-montague-place-a-51-story-residential-tower-in-brooklyn-heights-302963869.html"
     },
+    "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html": {
+      "acquired": "2026-12-11T14:32:23.754772+00:00",
+      "acquisition_seconds": 143.754772,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Norton Packaging to Merge with M&M Industries",
+      "url": "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html"
+    },
     "https://www.prnewswire.com/news-releases/nycm-insurance-ceo-takes-polar-plunge-in-support-of-special-olympics-new-york-302963922.html": {
       "acquired": "2026-12-10T21:32:38.704142+00:00",
       "acquisition_seconds": 578.704142,
@@ -8952,22 +9000,6 @@
       "status": "SCARTARE",
       "title": "Shore Bancshares, Inc. Announces Election of Kirk R. Malmberg as Director",
       "url": "https://www.prnewswire.com/news-releases/shore-bancshares-inc-announces-election-of-kirk-r-malmberg-as-director-302962619.html"
-    },
-    "https://www.prnewswire.com/news-releases/skyrem-acquires-450-873-square-foot-class-a-rail-served-logistics-facility-near-the-port-of-houston-302961899.html": {
-      "acquired": "2026-12-09T14:32:23.957812+00:00",
-      "acquisition_seconds": 143.957812,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T14:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SkyREM Acquires 450,873-Square-Foot Class A Rail-Served Logistics Facility Near the Port of Houston",
-      "url": "https://www.prnewswire.com/news-releases/skyrem-acquires-450-873-square-foot-class-a-rail-served-logistics-facility-near-the-port-of-houston-302961899.html"
     },
     "https://www.prnewswire.com/news-releases/small-business-roundtable-in-partnership-with-public-private-strategies-and-novel-strategies-puts-entrepreneurs-at-the-center-of-north-americas-economic-future-with-ex26-302962419.html": {
       "acquired": "2026-12-09T20:02:27.475816+00:00",
@@ -9704,22 +9736,6 @@
       "status": "SCARTARE",
       "title": "XY.AI Achieves HITRUST e1, Certification, Demonstrating Commitment to Cybersecurity and Information Protection",
       "url": "https://www.prnewswire.com/news-releases/xyai-achieves-hitrust-e1-certification-demonstrating-commitment-to-cybersecurity-and-information-protection-302964344.html"
-    },
-    "https://www.prnewswire.com/news-releases/yell-business-grows-250-quarter-over-quarter-as-demand-for-lower-cost-payments-accelerates-302962118.html": {
-      "acquired": "2026-12-09T14:32:23.957812+00:00",
-      "acquisition_seconds": 443.957812,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T14:25:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "YELL Business Grows 250% Quarter over Quarter as Demand for Lower-Cost Payments Accelerates",
-      "url": "https://www.prnewswire.com/news-releases/yell-business-grows-250-quarter-over-quarter-as-demand-for-lower-cost-payments-accelerates-302962118.html"
     },
     "https://www.prnewswire.com/news-releases/ziegler-closes-66-090-000-financing-for-concordia-lutheran-ministries-pa-302961705.html": {
       "acquired": "2026-12-10T21:02:49.527702+00:00",
