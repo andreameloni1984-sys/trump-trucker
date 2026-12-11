@@ -3803,22 +3803,6 @@
       "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
       "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667"
     },
-    "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323": {
-      "acquired": "2026-12-09T11:02:23.063639+00:00",
-      "acquisition_seconds": 143.063639,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-      "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323"
-    },
     "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75": {
       "acquired": "2026-12-10T12:27:48.999126+00:00",
       "acquisition_seconds": 48.999126,
@@ -3914,6 +3898,22 @@
       "status": "SCARTARE",
       "title": "Planning to pay off debt and save more in 2027? Why Wednesday’s Fed decision is critical for your financial resolutions.",
       "url": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6"
+    },
+    "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad": {
+      "acquired": "2026-12-11T11:02:25.574442+00:00",
+      "acquisition_seconds": 925.574442,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T10:47:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad"
     },
     "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327": {
       "acquired": "2026-12-09T18:47:31.723931+00:00",
@@ -5547,22 +5547,6 @@
       "title": "California Drywall Announces Rebranding to CDC Construction Group as It Celebrates 80 Years and Looks to the Future",
       "url": "https://www.prnewswire.com/news-releases/california-drywall-announces-rebranding-to-cdc-construction-group-as-it-celebrates-80-years-and-looks-to-the-future-302961083.html"
     },
-    "https://www.prnewswire.com/news-releases/cambridge-announces-executive-leadership-appointments-for-andrea-shafer-and-rick-kuhlman-302961370.html": {
-      "acquired": "2026-12-09T11:02:23.132728+00:00",
-      "acquisition_seconds": 143.132728,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Cambridge Announces Executive Leadership Appointments for Andrea Shafer and Rick Kuhlman",
-      "url": "https://www.prnewswire.com/news-releases/cambridge-announces-executive-leadership-appointments-for-andrea-shafer-and-rick-kuhlman-302961370.html"
-    },
     "https://www.prnewswire.com/news-releases/canaan-inc-provides-business-update-and-reaffirms-commitment-to-share-repurchases-302962042.html": {
       "acquired": "2026-12-09T14:17:37.741397+00:00",
       "acquisition_seconds": 757.741397,
@@ -6971,6 +6955,22 @@
       "title": "Highlight Advisors Announces Launch of Comprehensive Investment Solutions for Captive Insurers",
       "url": "https://www.prnewswire.com/news-releases/highlight-advisors-announces-launch-of-comprehensive-investment-solutions-for-captive-insurers-302962893.html"
     },
+    "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamuji-zamr-spojit-se-302964455.html": {
+      "acquired": "2026-12-11T11:02:25.644897+00:00",
+      "acquisition_seconds": 625.644897,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T10:52:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hogan Lovells Cadwalader a Cahill Gordon & Reindel oznamují záměr spojit se",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamuji-zamr-spojit-se-302964455.html"
+    },
     "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-and-cahill-gordon--reindel-announce-intent-to-combine-302963751.html": {
       "acquired": "2026-12-10T18:17:25.763828+00:00",
       "acquisition_seconds": 865.763828,
@@ -7179,22 +7179,6 @@
       "title": "iFinder to Build Next-Generation Platform for Real Estate Investors",
       "url": "https://www.prnewswire.com/news-releases/ifinder-to-build-next-generation-platform-for-real-estate-investors-302962903.html"
     },
-    "https://www.prnewswire.com/news-releases/in-a-tough-year-for-housing-americans-opened-their-doors-to-each-other-302961118.html": {
-      "acquired": "2026-12-09T11:02:23.132728+00:00",
-      "acquisition_seconds": 143.132728,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In a tough year for housing, Americans opened their doors to each other",
-      "url": "https://www.prnewswire.com/news-releases/in-a-tough-year-for-housing-americans-opened-their-doors-to-each-other-302961118.html"
-    },
     "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-anthony-machiano-discusses-homeowners-insurance-and-flood-coverage-on-long-island-302963644.html": {
       "acquired": "2026-12-10T16:32:38.288572+00:00",
       "acquisition_seconds": 638.288572,
@@ -7306,22 +7290,6 @@
       "status": "SCARTARE",
       "title": "insured.io Named Finalist for PropertyCasualty360 2027 Insurance Luminaries Awards in Three Categories",
       "url": "https://www.prnewswire.com/news-releases/insuredio-named-finalist-for-propertycasualty360-2027-insurance-luminaries-awards-in-three-categories-302962867.html"
-    },
-    "https://www.prnewswire.com/news-releases/insuremytrip-urges-holiday-travelers-to-check-coverage-before-departure-waiting-until-a-storm-hits-could-be-too-late-302961257.html": {
-      "acquired": "2026-12-09T11:02:23.132728+00:00",
-      "acquisition_seconds": 143.132728,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "InsureMyTrip Urges Holiday Travelers to Check Coverage Before Departure: Waiting Until a Storm Hits Could Be Too Late",
-      "url": "https://www.prnewswire.com/news-releases/insuremytrip-urges-holiday-travelers-to-check-coverage-before-departure-waiting-until-a-storm-hits-could-be-too-late-302961257.html"
     },
     "https://www.prnewswire.com/news-releases/insurgrid-launches-ai-proposal-generation-for-commercial-insurance-agencies-turning-current-policies-into-carrier-ready-acord-packets-302961577.html": {
       "acquired": "2026-12-09T14:47:32.401208+00:00",
@@ -8827,6 +8795,22 @@
       "title": "OCEAN Joins the Stratum V2 Working Group and Brings SV2 Support to DATUM",
       "url": "https://www.prnewswire.com/news-releases/ocean-joins-the-stratum-v2-working-group-and-brings-sv2-support-to-datum-302963934.html"
     },
+    "https://www.prnewswire.com/news-releases/olatec-therapeutics-to-evaluate-dapansutrile-in-the-michael-j-fox-foundations-path-to-prevention-trial-a-first-of-its-kind-trial-testing-whether-parkinsons-can-be-slowed-before-diagnosis-302964156.html": {
+      "acquired": "2026-12-11T11:02:25.644897+00:00",
+      "acquisition_seconds": 145.644897,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T11:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Olatec Therapeutics to Evaluate Dapansutrile in The Michael J. Fox Foundation's Path to Prevention Trial, a First-of-Its-Kind Trial Testing Whether Parkinson's Can Be Slowed Before Diagnosis",
+      "url": "https://www.prnewswire.com/news-releases/olatec-therapeutics-to-evaluate-dapansutrile-in-the-michael-j-fox-foundations-path-to-prevention-trial-a-first-of-its-kind-trial-testing-whether-parkinsons-can-be-slowed-before-diagnosis-302964156.html"
+    },
     "https://www.prnewswire.com/news-releases/old-republic-announces-special-dividend-302962647.html": {
       "acquired": "2026-12-10T12:02:21.956544+00:00",
       "acquisition_seconds": 141.956544,
@@ -9242,22 +9226,6 @@
       "status": "SCARTARE",
       "title": "Real Estate Expert Erica Trinchero Explains Home Sale Preparation Strategies",
       "url": "https://www.prnewswire.com/news-releases/real-estate-expert-erica-trinchero-explains-home-sale-preparation-strategies-302963823.html"
-    },
-    "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html": {
-      "acquired": "2026-12-09T11:02:23.132728+00:00",
-      "acquisition_seconds": 143.132728,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Realtor.com® Reveals the Top Housing Markets for 2027",
-      "url": "https://www.prnewswire.com/news-releases/realtorcom-reveals-the-top-housing-markets-for-2027-302961170.html"
     },
     "https://www.prnewswire.com/news-releases/red-cat-holdings-inc-nasdaq-rcat-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-5-2027--contact-bronstein-gewirtz--grossman-302961636.html": {
       "acquired": "2026-12-10T11:47:31.666511+00:00",
@@ -10330,22 +10298,6 @@
       "status": "SCARTARE",
       "title": "VastAdvisor Recognized With Three Wealth Management, Fintech Awards in Its First Year",
       "url": "https://www.prnewswire.com/news-releases/vastadvisor-recognized-with-three-wealth-management-fintech-awards-in-its-first-year-302963283.html"
-    },
-    "https://www.prnewswire.com/news-releases/venezuela-debt-sustainability-analysis-estimates-40-3-debt-to-gdp-threshold-for-end-2027-restructuring-close-302961912.html": {
-      "acquired": "2026-12-09T11:02:23.132728+00:00",
-      "acquisition_seconds": 143.132728,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Venezuela Debt Sustainability Analysis Estimates 40.3% Debt-to-GDP Threshold for End-2027 Restructuring Close",
-      "url": "https://www.prnewswire.com/news-releases/venezuela-debt-sustainability-analysis-estimates-40-3-debt-to-gdp-threshold-for-end-2027-restructuring-close-302961912.html"
     },
     "https://www.prnewswire.com/news-releases/verifone-and-comdata-extend-strategic-partnership-to-expand-integrated-fleet-payments-for-commercial-drivers-302963451.html": {
       "acquired": "2026-12-10T14:17:28.286251+00:00",
