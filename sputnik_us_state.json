@@ -32,23 +32,6 @@
       "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
       "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
     },
-    "https://truthsocial.com/@realDonaldTrump/117758446023682177": {
-      "acquired": "2026-12-09T21:32:44.158003+00:00",
-      "acquisition_seconds": 676.926733,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-09T21:21:28.203000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and o",
-      "url": "https://truthsocial.com/@realDonaldTrump/117758446023682177"
-    },
     "https://truthsocial.com/@realDonaldTrump/117759062229698118": {
       "acquired": "2026-12-10T00:02:26.956977+00:00",
       "acquisition_seconds": 257.222535,
@@ -3290,6 +3273,22 @@
       "title": "Could you stomach a bitcoin-funded retirement right now?",
       "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f"
     },
+    "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007": {
+      "acquired": "2026-12-11T21:32:35.207298+00:00",
+      "acquisition_seconds": 215.207298,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T21:29:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "COVID cases are spiking as a new ‘perijove’ variant looks ‘primed to infect more people’",
+      "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007"
+    },
     "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58": {
       "acquired": "2026-12-09T22:47:33.000958+00:00",
       "acquisition_seconds": 873.000958,
@@ -3897,22 +3896,6 @@
       "status": "SCARTARE",
       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
       "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07"
-    },
-    "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87": {
-      "acquired": "2026-12-09T21:32:44.139781+00:00",
-      "acquisition_seconds": 584.139781,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T21:23:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The Fed brings a knife to the inflation fight: It sees as many as three rate hikes next year",
-      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87"
     },
     "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97": {
       "acquired": "2026-12-10T19:32:24.850476+00:00",
@@ -5306,6 +5289,22 @@
       "title": "CME Group to Launch China Sulfur and Ammonium Sulphate Futures as Fertilizer Demand Grows",
       "url": "https://www.prnewswire.com/news-releases/cme-group-to-launch-china-sulfur-and-ammonium-sulphate-futures-as-fertilizer-demand-grows-302961652.html"
     },
+    "https://www.prnewswire.com/news-releases/cna-appoints-lance-lonergan-to-its-board-of-directors-302964842.html": {
+      "acquired": "2026-12-11T21:32:35.243557+00:00",
+      "acquisition_seconds": 155.243557,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CNA Appoints Lance Lonergan to its Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/cna-appoints-lance-lonergan-to-its-board-of-directors-302964842.html"
+    },
     "https://www.prnewswire.com/news-releases/comunicadofp-markets-recibe-el-premio-al-mejor-servicio-de-atencion-al-cliente-en-los-fxscouts-forex-awards-2026-302963977.html": {
       "acquired": "2026-12-10T22:47:36.413431+00:00",
       "acquisition_seconds": 936.413431,
@@ -5353,22 +5352,6 @@
       "status": "SCARTARE",
       "title": "Controller Malia M. Cohen Announces California's Cash Receipts Running Ahead of Budget Projections by $11.5 Billion",
       "url": "https://www.prnewswire.com/news-releases/controller-malia-m-cohen-announces-californias-cash-receipts-running-ahead-of-budget-projections-by-11-5-billion-302963887.html"
-    },
-    "https://www.prnewswire.com/news-releases/controller-malia-m-cohen-launches-inaugural-chief-financial-officer-public-finance-academy-cfo-academy-to-strengthen-californias-financial-stewardship-and-develop-future-leaders-302962504.html": {
-      "acquired": "2026-12-09T21:32:44.187377+00:00",
-      "acquisition_seconds": 764.187377,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T21:20:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Controller Malia M. Cohen Launches Inaugural Chief Financial Officer Public Finance Academy (CFO Academy) to Strengthen California's Financial Stewardship and Develop Future Leaders",
-      "url": "https://www.prnewswire.com/news-releases/controller-malia-m-cohen-launches-inaugural-chief-financial-officer-public-finance-academy-cfo-academy-to-strengthen-californias-financial-stewardship-and-develop-future-leaders-302962504.html"
     },
     "https://www.prnewswire.com/news-releases/copenhagen-infrastructure-partners-raises-eur-2-5-billion-for-the-second-vintage-of-its-flagship-credit-strategy-302963155.html": {
       "acquired": "2026-12-10T09:32:31.610752+00:00",
@@ -6185,6 +6168,22 @@
       "status": "SCARTARE",
       "title": "GOODFIN EXPANDS REACH OF ITS AGENTIC AI WEALTH PLATFORM THROUGH MODEL CONTEXT PROTOCOL",
       "url": "https://www.prnewswire.com/news-releases/goodfin-expands-reach-of-its-agentic-ai-wealth-platform-through-model-context-protocol-302962771.html"
+    },
+    "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-sl-green-on-350-madison-joint-venture-and-500m-loan-for-750-third-avenue-conversion-302964817.html": {
+      "acquired": "2026-12-11T21:32:35.243557+00:00",
+      "acquisition_seconds": 155.243557,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Greenberg Traurig Advises SL Green on 350 Madison Joint Venture and $500M Loan for 750 Third Avenue Conversion",
+      "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-sl-green-on-350-madison-joint-venture-and-500m-loan-for-750-third-avenue-conversion-302964817.html"
     },
     "https://www.prnewswire.com/news-releases/grupo-ilao-acquires-seven-leading-insurance-brokers-in-mexico-becoming-a-top-10-broker-in-the-country-302963982.html": {
       "acquired": "2026-12-11T14:02:24.908848+00:00",
@@ -7609,6 +7608,22 @@
       "status": "SCARTARE",
       "title": "Mattamy Homes Celebrates Grand Opening of Townes at Milhaven in Charlotte, NC",
       "url": "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-townes-at-milhaven-in-charlotte-nc-302962289.html"
+    },
+    "https://www.prnewswire.com/news-releases/mcap-inc-announces-0-10-quarterly-dividend-per-share-302964878.html": {
+      "acquired": "2026-12-11T21:32:35.243557+00:00",
+      "acquisition_seconds": 155.243557,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MCAP Inc. Announces $0.10 Quarterly Dividend Per Share",
+      "url": "https://www.prnewswire.com/news-releases/mcap-inc-announces-0-10-quarterly-dividend-per-share-302964878.html"
     },
     "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-illinois-state-bar-association-to-launch-a-small-business-credit-card-for-legal-professionals-302963329.html": {
       "acquired": "2026-12-10T15:17:27.278230+00:00",
@@ -9130,6 +9145,22 @@
       "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee"
     },
+    "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions": {
+      "acquired": "2026-12-11T21:32:35.326616+00:00",
+      "acquisition_seconds": 9155.326616,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-11T19:00:00+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law": {
       "acquired": "2026-12-10T20:32:26.323003+00:00",
       "acquisition_seconds": 363.323003,
@@ -9177,6 +9208,22 @@
       "status": "SCARTARE",
       "title": "Protecting Americans from Foreign Extremism",
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026": {
+      "acquired": "2026-12-11T21:32:35.159520+00:00",
+      "acquisition_seconds": 306.15952,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-11T21:27:29+00:00",
+      "source": "Casa Bianca – azioni",
+      "status": "SCARTARE",
+      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026"
     }
   },
   "pravda": [],
