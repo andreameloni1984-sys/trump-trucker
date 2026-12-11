@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T16:45:25.994134+00:00",
+  "updated_at": "2026-12-11T16:47:19.522779+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T16:45:25.981360+00:00",
+      "at": "2026-12-11T16:47:19.139776+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T16:45:25.981360+00:00",
+      "at": "2026-12-11T16:47:19.139776+00:00",
       "market": false
     }
   },
@@ -21264,6 +21264,21 @@
         "shares": 6.1032668409299164,
         "checks": {},
         "bench_price": 708.355
+      },
+      "CEO|TISI|2026-12-11": {
+        "key": "CEO|TISI|2026-12-11",
+        "who": "CFO di Team Inc",
+        "ticker": "TISI",
+        "name": "Team Inc",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Financial Officer 275 mila $",
+        "opened_at": "2026-12-11T16:47:17.660573+00:00",
+        "price": 26.22,
+        "eurusd": 1.0791,
+        "eur": 100.0,
+        "shares": 4.105282017753415,
+        "checks": {},
+        "bench_price": 708.8
       }
     },
     "closed": [],
@@ -22447,13 +22462,6 @@
   },
   "insiders": {
     "seen": [
-      "0001629473-26-000010",
-      "0001610717-26-000492",
-      "0000909832-26-000161",
-      "0001763820-26-000010",
-      "0001809519-26-000242",
-      "0001610717-26-000491",
-      "0001822104-26-000004",
       "0001610717-26-000490",
       "0001502013-26-000010",
       "0000909832-26-000159",
@@ -24446,7 +24454,14 @@
       "0001437749-26-039449",
       "0001437749-26-039448",
       "0000037472-26-000137",
-      "0000037472-26-000135"
+      "0000037472-26-000135",
+      "0001193125-26-494078",
+      "0001193125-26-494074",
+      "0001193125-26-494073",
+      "0001915471-26-000004",
+      "0001225208-26-009587",
+      "0001653242-26-000188",
+      "0002141866-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -24719,6 +24734,39 @@
           "price": 13.2699,
           "value": 25053.5712,
           "acc": "0001193125-26-493995"
+        },
+        {
+          "ticker": "FRST",
+          "issuer": "Primis Financial Corp.",
+          "owner": "Weichert Margaret M",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 600.0,
+          "price": 13.0,
+          "value": 7800.0,
+          "acc": "0001193125-26-494074"
+        },
+        {
+          "ticker": "FRST",
+          "issuer": "Primis Financial Corp.",
+          "owner": "Weichert Margaret M",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 500.0,
+          "price": 12.9,
+          "value": 6450.0,
+          "acc": "0001193125-26-494074"
+        },
+        {
+          "ticker": "FRST",
+          "issuer": "Primis Financial Corp.",
+          "owner": "Weichert Margaret M",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 500.0,
+          "price": 12.86,
+          "value": 6430.0,
+          "acc": "0001193125-26-494074"
         }
       ],
       "ECVT": [
@@ -26222,6 +26270,28 @@
           "price": 24.83,
           "value": 148980.0,
           "acc": "0002141866-26-000008"
+        },
+        {
+          "ticker": "TISI",
+          "issuer": "TEAM INC",
+          "owner": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-09",
+          "shares": 9438.0,
+          "price": 25.95,
+          "value": 244916.1,
+          "acc": "0002141866-26-000010"
+        },
+        {
+          "ticker": "TISI",
+          "issuer": "TEAM INC",
+          "owner": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-10",
+          "shares": 1147.0,
+          "price": 26.5,
+          "value": 30395.5,
+          "acc": "0002141866-26-000010"
         }
       ],
       "CBKM": [
@@ -27527,6 +27597,17 @@
           "price": 52.5,
           "value": 105000.0,
           "acc": "0001653242-26-000186"
+        },
+        {
+          "ticker": "NTB",
+          "issuer": "Bank of N.T. Butterfield & Son Ltd",
+          "owner": "Lynch Mark T",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 3000.0,
+          "price": 52.1,
+          "value": 156300.0,
+          "acc": "0001653242-26-000188"
         }
       ],
       "LEE": [
@@ -29046,6 +29127,19 @@
           "value": 90825.0,
           "acc": "0001292814-26-005520"
         }
+      ],
+      "RRBI": [
+        {
+          "ticker": "RRBI",
+          "issuer": "RED RIVER BANCSHARES INC",
+          "owner": "Crowell Michael D.",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 1000.0,
+          "price": 95.31,
+          "value": 95310.0,
+          "acc": "0001915471-26-000004"
+        }
       ]
     },
     "signals": {
@@ -29074,10 +29168,11 @@
       "NBBK": "2026-12-10",
       "BKV": "2026-12-11",
       "BHRB": "2026-12-11",
-      "USCB": "2026-12-11"
+      "USCB": "2026-12-11",
+      "TISI": "2026-12-11"
     },
     "msg_day": {
-      "2026-12-11": 3
+      "2026-12-11": 4
     }
   }
 }
