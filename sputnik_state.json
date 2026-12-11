@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T16:00:10.600684+00:00",
+  "updated_at": "2026-12-11T16:02:18.260864+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T16:00:10.582589+00:00",
+      "at": "2026-12-11T16:02:17.828101+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T16:00:10.582589+00:00",
+      "at": "2026-12-11T16:02:17.828101+00:00",
       "market": false
     }
   },
@@ -21234,6 +21234,21 @@
         "shares": 9.775342946407552,
         "checks": {},
         "bench_price": 703.5
+      },
+      "CLUSTER|BHRB|2026-12-11": {
+        "key": "CLUSTER|BHRB|2026-12-11",
+        "who": "2 dirigenti di Burke & Herbert Financial Services Corp.",
+        "ticker": "BHRB",
+        "name": "Burke & Herbert Financial Services Corp.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 68 mila $, consigliere 67 mila $",
+        "opened_at": "2026-12-11T16:02:16.245310+00:00",
+        "price": 67.775,
+        "eurusd": 1.0787,
+        "eur": 100.0,
+        "shares": 1.587614819706299,
+        "checks": {},
+        "bench_price": 707.845
       }
     },
     "closed": [],
@@ -22417,9 +22432,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-489878",
-      "0000909832-26-000163",
-      "0001498547-26-000099",
       "0001498547-26-000098",
       "0001498547-26-000097",
       "0001498547-26-000096",
@@ -24416,7 +24428,10 @@
       "0002005470-26-000002",
       "0001486569-26-000001",
       "0001902145-26-000004",
-      "0001840036-26-000003"
+      "0001840036-26-000003",
+      "0001104659-26-136467",
+      "0001964476-26-000006",
+      "0000935596-26-000037"
     ],
     "queue": [],
     "buys": {
@@ -28546,6 +28561,17 @@
           "price": 67.5,
           "value": 67500.0,
           "acc": "0001964493-26-000014"
+        },
+        {
+          "ticker": "BHRB",
+          "issuer": "Burke & Herbert Financial Services Corp.",
+          "owner": "Riojas Jose David",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 1000.0,
+          "price": 67.25,
+          "value": 67250.0,
+          "acc": "0001964476-26-000006"
         }
       ],
       "SCM": [
@@ -29020,10 +29046,11 @@
       "TRBG": "2026-12-10",
       "TEN": "2026-12-10",
       "NBBK": "2026-12-10",
-      "BKV": "2026-12-11"
+      "BKV": "2026-12-11",
+      "BHRB": "2026-12-11"
     },
     "msg_day": {
-      "2026-12-11": 1
+      "2026-12-11": 2
     }
   }
 }
