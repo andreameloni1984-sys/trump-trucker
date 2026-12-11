@@ -1317,15 +1317,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T00:30:10.205391+00:00",
+  "updated_at": "2026-12-11T00:32:18.254789+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "d59e94517b50f5887e908b6d",
+    "TRUTH_ARCHIVE": "fa5638ed151aa74a1a318f4e",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "fa5638ed151aa74a1a318f4e": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 10, 2026, 7:30 PM Original Post THE FED IS KILLING THE MARKET!!! President DJT Donald J. Trump @realDonaldTrump · December 10, 2026, 2:12 PM Original Post The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It’s almost as though they want to see our Country do badly, but that couldn’t be possible, could it? It’s all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt! President DONALD J. TRUMP Donald J. Trump ReTruthed Donald J. Trump @realDonaldTrump · December 9, 2026, 6:58 PM Original Post We’re in the process of winning",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-11T00:32:17.415273+00:00",
+      "event_id": "fa5638ed151aa74a1a318f4e",
+      "action_reaction": {
+        "event_id": "fa5638ed151aa74a1a318f4e",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "2c5e64226c902cc4dd0de062": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8619,29 +8641,6 @@
       "event_id": "e701d17c51fe25c3029412db",
       "action_reaction": {
         "event_id": "e701d17c51fe25c3029412db",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "f089caddd865a7c2d1c24bbb": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43464",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552795061921562",
-      "title": "TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE FOR: – Jim Risch for U.S. Senate– Brad Little for Governor– Scott Bedke for Lieutenant Governor– Russ Fulcher for U.S. Congress (ID-01)– Mike Simpson for U.S. Congress (ID-02) These Great Patriots have my Complete and Total Endorsement — They will never",
-      "published": "Tue, 03 Nov 2026 13:41:43 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE FOR: – Jim Risch for U.S. Senate– Brad Little for Governor– Scott Bedke for Lieutenant Governor– Russ Fulcher for U.S. Congress (ID-01)– Mike Simpson for U.S. Congress (ID-02) These Great Patriots have my Complete and Total Endorsement — They will never TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE FOR: – Jim Risch for U.S. Senate – Brad Little for Governor – Scott Bedke for Lieutenant Governor – Russ Fulcher for U.S. Congress (ID-01) – Mike Simpson for U.S. Congress (ID-02) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/idaho/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.991053+00:00",
-      "event_id": "f089caddd865a7c2d1c24bbb",
-      "action_reaction": {
-        "event_id": "f089caddd865a7c2d1c24bbb",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20784,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T00:30:10.189392+00:00",
+      "at": "2026-12-11T00:32:18.245704+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T00:30:10.189392+00:00",
+      "at": "2026-12-11T00:32:18.245704+00:00",
       "market": false
     }
   },
@@ -22418,16 +22417,6 @@
   },
   "insiders": {
     "seen": [
-      "0000928054-26-000119",
-      "0001709782-26-000008",
-      "0001193125-26-489847",
-      "0001437749-26-039060",
-      "0001423221-26-000094",
-      "0000909832-26-000148",
-      "0002146790-26-000035",
-      "0001437749-26-039058",
-      "0001872974-26-000023",
-      "0001525175-26-000014",
       "0001201094-26-000012",
       "0001437749-26-039057",
       "0001411282-26-000029",
@@ -24417,7 +24406,17 @@
       "0001570212-26-000015",
       "0001628280-26-078491",
       "0001628280-26-078489",
-      "0001231919-26-001701"
+      "0001231919-26-001701",
+      "0000895345-26-000515",
+      "0001628280-26-078500",
+      "0001628280-26-078499",
+      "0001628280-26-078498",
+      "0001628280-26-078497",
+      "0001596532-26-000326",
+      "0001628280-26-078496",
+      "0001628280-26-078495",
+      "0001193125-26-493596",
+      "0001213900-26-128519"
     ],
     "queue": [],
     "buys": {
@@ -28348,6 +28347,17 @@
           "price": 6.4499,
           "value": 250352.8685,
           "acc": "0000895345-26-000513"
+        },
+        {
+          "ticker": "SKYD",
+          "issuer": "Skydance Corp",
+          "owner": "Cardinale Gerald J.",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 1510343.0,
+          "price": 6.514,
+          "value": 9838374.302000001,
+          "acc": "0000895345-26-000515"
         }
       ],
       "CDR": [
@@ -28810,6 +28820,52 @@
           "price": 11.589,
           "value": 501108.36000000004,
           "acc": "0001628280-26-078491"
+        }
+      ],
+      "UTI": [
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 34842.0,
+          "price": 20.862,
+          "value": 726873.8039999999,
+          "acc": "0001193125-26-493596"
+        },
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-08",
+          "shares": 204546.0,
+          "price": 21.2804,
+          "value": 4352820.6984,
+          "acc": "0001193125-26-493596"
+        },
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 515368.0,
+          "price": 21.2493,
+          "value": 10951209.242400002,
+          "acc": "0001193125-26-493596"
+        },
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 792790.0,
+          "price": 20.7964,
+          "value": 16487177.955999998,
+          "acc": "0001193125-26-493596"
         }
       ]
     },
