@@ -3913,22 +3913,6 @@
       "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
       "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327"
     },
-    "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f": {
-      "acquired": "2026-12-09T18:02:41.870096+00:00",
-      "acquisition_seconds": 221.870096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T17:59:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The AI buildout is proving lucrative for SpaceX — and it shows no signs of slowing down",
-      "url": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f"
-    },
     "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87": {
       "acquired": "2026-12-09T21:32:44.139781+00:00",
       "acquisition_seconds": 584.139781,
@@ -5849,6 +5833,22 @@
       "title": "EastGroup Properties Announces Fourth Quarter 2026 Earnings Conference Call and Webcast",
       "url": "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-fourth-quarter-2026-earnings-conference-call-and-webcast-302963786.html"
     },
+    "https://www.prnewswire.com/news-releases/egan-jones-credit-summary-finds-wider-spreads-steady-coverage-302963996.html": {
+      "acquired": "2026-12-11T18:02:24.061379+00:00",
+      "acquisition_seconds": 144.061379,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T18:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Egan-Jones Credit Summary Finds Wider Spreads, Steady Coverage",
+      "url": "https://www.prnewswire.com/news-releases/egan-jones-credit-summary-finds-wider-spreads-steady-coverage-302963996.html"
+    },
     "https://www.prnewswire.com/news-releases/egan-jones-examines-modernization-of-the-credit-rating-industry-302963404.html": {
       "acquired": "2026-12-10T18:02:30.163324+00:00",
       "acquisition_seconds": 150.163324,
@@ -6073,22 +6073,6 @@
       "title": "Ethereum Institutional renforce sa présence à Abou Dhabi avec l'ouverture de son premier bureau international et son incorporation dans l'ADGM",
       "url": "https://www.prnewswire.com/news-releases/ethereum-institutional-renforce-sa-presence-a-abou-dhabi-avec-louverture-de-son-premier-bureau-international-et-son-incorporation-dans-ladgm-302963332.html"
     },
-    "https://www.prnewswire.com/news-releases/everdawn-labs-introduces-tenet-the-network-behind-124b-transfer-value-of-usd-usdt0-xaut0-and-usat-302962311.html": {
-      "acquired": "2026-12-09T18:02:41.978438+00:00",
-      "acquisition_seconds": 161.978438,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Everdawn Labs Introduces TENET, the Network Behind $124B+ Transfer Value of USD₮, USDT0, XAUT0, and USAT",
-      "url": "https://www.prnewswire.com/news-releases/everdawn-labs-introduces-tenet-the-network-behind-124b-transfer-value-of-usd-usdt0-xaut0-and-usat-302962311.html"
-    },
     "https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-deep-acquirers-small-and-micro-deep-value-etf-nyse-deep-302964705.html": {
       "acquired": "2026-12-11T16:32:34.792175+00:00",
       "acquisition_seconds": 694.792175,
@@ -6312,6 +6296,22 @@
       "status": "SCARTARE",
       "title": "FP Markets reçoit le prix du meilleur service client aux Forex Awards 2026 de FxScouts",
       "url": "https://www.prnewswire.com/news-releases/fp-markets-recoit-le-prix-du-meilleur-service-client-aux-forex-awards-2026-de-fxscouts-302963321.html"
+    },
+    "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html": {
+      "acquired": "2026-12-11T18:02:24.061379+00:00",
+      "acquisition_seconds": 504.061379,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T17:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
+      "url": "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html"
     },
     "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html": {
       "acquired": "2026-12-10T21:17:40.708043+00:00",
@@ -7913,38 +7913,6 @@
       "title": "Manulife John Hancock Investments Announces Updates to ETF Platform",
       "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-announces-updates-to-etf-platform-302963947.html"
     },
-    "https://www.prnewswire.com/news-releases/marking-fourth-anniversary-of-mmtlp-halt-next-bridge-discloses-sec-inaction-and-seeks-bipartisan-congressional-briefing-302962309.html": {
-      "acquired": "2026-12-09T18:02:41.978438+00:00",
-      "acquisition_seconds": 161.978438,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "sec",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Marking Fourth Anniversary of MMTLP Halt, Next Bridge Discloses SEC Inaction and Seeks Bipartisan Congressional Briefing",
-      "url": "https://www.prnewswire.com/news-releases/marking-fourth-anniversary-of-mmtlp-halt-next-bridge-discloses-sec-inaction-and-seeks-bipartisan-congressional-briefing-302962309.html"
-    },
-    "https://www.prnewswire.com/news-releases/mastergrid-introduces-the-operating-system-for-major-events-transforming-how-the-live-event-industry-plans-builds-and-operates-302962230.html": {
-      "acquired": "2026-12-09T18:02:41.978438+00:00",
-      "acquisition_seconds": 761.978438,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T17:50:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "MASTERGRID INTRODUCES THE OPERATING SYSTEM FOR MAJOR EVENTS, TRANSFORMING HOW THE LIVE EVENT INDUSTRY PLANS, BUILDS AND OPERATES",
-      "url": "https://www.prnewswire.com/news-releases/mastergrid-introduces-the-operating-system-for-major-events-transforming-how-the-live-event-industry-plans-builds-and-operates-302962230.html"
-    },
     "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-townes-at-milhaven-in-charlotte-nc-302962289.html": {
       "acquired": "2026-12-10T14:47:26.859098+00:00",
       "acquisition_seconds": 746.859098,
@@ -8152,22 +8120,6 @@
       "status": "SCARTARE",
       "title": "MIAX Announces Leadership Changes to its FCM",
       "url": "https://www.prnewswire.com/news-releases/miax-announces-leadership-changes-to-its-fcm-302964043.html"
-    },
-    "https://www.prnewswire.com/news-releases/milton-street-capital-announces-350-million-final-close-of-fund-iii-302962306.html": {
-      "acquired": "2026-12-09T18:02:41.978438+00:00",
-      "acquisition_seconds": 401.978438,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T17:56:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Milton Street Capital Announces $350 Million Final Close of Fund III",
-      "url": "https://www.prnewswire.com/news-releases/milton-street-capital-announces-350-million-final-close-of-fund-iii-302962306.html"
     },
     "https://www.prnewswire.com/news-releases/mt-bank-increases-prime-rate-302962524.html": {
       "acquired": "2026-12-09T22:02:44.781288+00:00",
@@ -8873,22 +8825,6 @@
       "title": "SEEBURGER Named a Leader in Two 2026-2027 IDC MarketScape Vendor Assessments for Managed File Transfer",
       "url": "https://www.prnewswire.com/news-releases/seeburger-named-a-leader-in-two-20262027-idc-marketscape-vendor-assessments-for-managed-file-transfer-302963866.html"
     },
-    "https://www.prnewswire.com/news-releases/sever-life-sciences-bv-par-lintermediaire-de-sa-filiale-nordic-pharma-inc-etats-unis-annonce-une-annee-solide-pour-le-gel-canaliculaire-lacrifill-une-therapie-innovante-pour-le-controle-de-la-surface-oculaire-302962303.html": {
-      "acquired": "2026-12-09T18:02:41.978438+00:00",
-      "acquisition_seconds": 581.978438,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T17:53:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SEVER LIFE SCIENCES B.V., PAR L'INTERMÉDIAIRE DE SA FILIALE NORDIC PHARMA, INC., (ÉTATS-UNIS) ANNONCE UNE ANNÉE SOLIDE POUR LE GEL CANALICULAIRE LACRIFILL®, UNE THÉRAPIE INNOVANTE POUR LE CONTRÔLE DE LA SURFACE OCULAIRE",
-      "url": "https://www.prnewswire.com/news-releases/sever-life-sciences-bv-par-lintermediaire-de-sa-filiale-nordic-pharma-inc-etats-unis-annonce-une-annee-solide-pour-le-gel-canaliculaire-lacrifill-une-therapie-innovante-pour-le-controle-de-la-surface-oculaire-302962303.html"
-    },
     "https://www.prnewswire.com/news-releases/shareholder-afr-asks-bright-horizons-to-resize-footprint-focus-on-growing-back-up-segment-302963675.html": {
       "acquired": "2026-12-10T16:47:34.139272+00:00",
       "acquisition_seconds": 94.139272,
@@ -9512,6 +9448,22 @@
       "status": "SCARTARE",
       "title": "W. P. Carey Increases Quarterly Dividend to $0.960 per Share",
       "url": "https://www.prnewswire.com/news-releases/w-p-carey-increases-quarterly-dividend-to-0-960-per-share-302963801.html"
+    },
+    "https://www.prnewswire.com/news-releases/weight-loss-grip-strength-and-rna-editing-data-gave-biotech-a-busy-wednesday-302964764.html": {
+      "acquired": "2026-12-11T18:02:24.061379+00:00",
+      "acquisition_seconds": 444.061379,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T17:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Weight Loss, Grip Strength and RNA Editing Data Gave Biotech a Busy Wednesday",
+      "url": "https://www.prnewswire.com/news-releases/weight-loss-grip-strength-and-rna-editing-data-gave-biotech-a-busy-wednesday-302964764.html"
     },
     "https://www.prnewswire.com/news-releases/xyai-achieves-hitrust-e1-certification-demonstrating-commitment-to-cybersecurity-and-information-protection-302964344.html": {
       "acquired": "2026-12-11T13:17:28.006602+00:00",
