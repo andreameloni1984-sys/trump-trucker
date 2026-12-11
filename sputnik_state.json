@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T18:21:09.183284+00:00",
+  "updated_at": "2026-12-11T18:22:56.709613+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20782,11 +20782,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T18:21:09.169581+00:00",
+      "at": "2026-12-11T18:22:56.693883+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T18:21:09.169581+00:00",
+      "at": "2026-12-11T18:22:56.693883+00:00",
       "market": false
     }
   },
@@ -22476,8 +22476,6 @@
   },
   "insiders": {
     "seen": [
-      "0001667260-26-000013",
-      "0001679049-26-000173",
       "0001104659-26-135295",
       "0001437749-26-039079",
       "0001398344-26-021536",
@@ -24475,7 +24473,9 @@
       "0000891014-26-000218",
       "0000891014-26-000216",
       "0001437749-26-039461",
-      "0000891014-26-000214"
+      "0000891014-26-000214",
+      "0001223192-26-000006",
+      "0000906465-26-000069"
     ],
     "queue": [],
     "buys": {
@@ -29201,6 +29201,41 @@
           "price": 5.2,
           "value": 52000.0,
           "acc": "0001437749-26-039461"
+        }
+      ],
+      "QCRH": [
+        {
+          "ticker": "QCRH",
+          "issuer": "QCR HOLDINGS INC",
+          "owner": "Griesemer John F",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 100.0,
+          "price": 91.1,
+          "value": 9110.0,
+          "acc": "0000906465-26-000069"
+        },
+        {
+          "ticker": "QCRH",
+          "issuer": "QCR HOLDINGS INC",
+          "owner": "Griesemer John F",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 900.0,
+          "price": 91.065,
+          "value": 81958.5,
+          "acc": "0000906465-26-000069"
+        },
+        {
+          "ticker": "QCRH",
+          "issuer": "QCR HOLDINGS INC",
+          "owner": "Griesemer John F",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 1000.0,
+          "price": 89.95,
+          "value": 89950.0,
+          "acc": "0000906465-26-000069"
         }
       ]
     },
