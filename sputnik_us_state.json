@@ -16,6 +16,22 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
     },
+    "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": {
+      "acquired": "2026-12-11T22:02:45.031273+00:00",
+      "acquisition_seconds": 4725.031273,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fda",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "LLY",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-11T20:44:00+00:00",
+      "source": "Eli Lilly Investor Relations",
+      "status": "SCARTARE",
+      "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill"
+    },
     "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake": {
       "acquired": "2026-12-10T14:47:26.910350+00:00",
       "acquisition_seconds": 1064.91035,
@@ -3113,22 +3129,6 @@
       "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
       "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f"
     },
-    "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774": {
-      "acquired": "2026-12-09T22:02:44.726658+00:00",
-      "acquisition_seconds": 464.726658,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T21:55:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-      "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774"
-    },
     "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832": {
       "acquired": "2026-12-10T14:02:25.286182+00:00",
       "acquisition_seconds": 985.286182,
@@ -3144,22 +3144,6 @@
       "status": "SCARTARE",
       "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
       "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832"
-    },
-    "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb": {
-      "acquired": "2026-12-09T22:02:44.726658+00:00",
-      "acquisition_seconds": 884.726658,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "industrial-tech",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T21:48:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb"
     },
     "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6": {
       "acquired": "2026-12-10T18:47:28.206262+00:00",
@@ -3753,6 +3737,22 @@
       "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
       "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304"
     },
+    "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7": {
+      "acquired": "2026-12-11T22:02:44.842046+00:00",
+      "acquisition_seconds": 164.842046,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T22:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7"
+    },
     "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1": {
       "acquired": "2026-12-11T10:02:24.651936+00:00",
       "acquisition_seconds": 144.651936,
@@ -4232,22 +4232,6 @@
       "status": "SCARTARE",
       "title": "Abode Parent, LLC Announces Pricing of $2.5 Billion of Senior Secured Notes and $950 Million of Senior Notes",
       "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-pricing-of-2-5-billion-of-senior-secured-notes-and-950-million-of-senior-notes-302962716.html"
-    },
-    "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-successful-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032-and-5-875-first-prio-302962475.html": {
-      "acquired": "2026-12-09T22:02:44.781288+00:00",
-      "acquisition_seconds": 164.781288,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Abode Parent, LLC Announces Successful Consent Solicitations Relating to The ADT Security Corporation's 4.125% First-Priority Senior Secured Notes due 2029, 4.875% First-Priority Senior Secured Notes due 2032 and 5.875% First-Priority Senior Secured Notes due 2033",
-      "url": "https://www.prnewswire.com/news-releases/abode-parent-llc-announces-successful-consent-solicitations-relating-to-the-adt-security-corporations-4-125-first-priority-senior-secured-notes-due-2029--4-875-first-priority-senior-secured-notes-due-2032-and-5-875-first-prio-302962475.html"
     },
     "https://www.prnewswire.com/news-releases/achieve-named-to-phoenix-business-journals-best-places-to-work-list-for-16th-time-302964778.html": {
       "acquired": "2026-12-11T18:23:06.118746+00:00",
@@ -5017,22 +5001,6 @@
       "title": "Blockchain.com Secures Full Nigerian SEC Registration",
       "url": "https://www.prnewswire.com/news-releases/blockchaincom-secures-full-nigerian-sec-registration-302964147.html"
     },
-    "https://www.prnewswire.com/news-releases/bmo-increases-us-prime-lending-rate-to-7-25-percent-302962526.html": {
-      "acquired": "2026-12-09T22:02:44.781288+00:00",
-      "acquisition_seconds": 524.781288,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T21:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BMO Increases US$ Prime Lending Rate to 7.25 Percent",
-      "url": "https://www.prnewswire.com/news-releases/bmo-increases-us-prime-lending-rate-to-7-25-percent-302962526.html"
-    },
     "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-25-302962548.html": {
       "acquired": "2026-12-09T22:32:36.040476+00:00",
       "acquisition_seconds": 516.040476,
@@ -5433,22 +5401,6 @@
       "title": "Credit Counseling Transparency (2026): New Survey Raises Questions About Consumer Information Gaps By Better Business Advice",
       "url": "https://www.prnewswire.com/news-releases/credit-counseling-transparency-2026-new-survey-raises-questions-about-consumer-information-gaps-by-better-business-advice-302963031.html"
     },
-    "https://www.prnewswire.com/news-releases/credit-saint-expands-employee-financial-wellness-initiative-through-lifemart-partnership-302962525.html": {
-      "acquired": "2026-12-09T22:02:44.781288+00:00",
-      "acquisition_seconds": 524.781288,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T21:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Credit Saint Expands Employee Financial Wellness Initiative Through LifeMart Partnership",
-      "url": "https://www.prnewswire.com/news-releases/credit-saint-expands-employee-financial-wellness-initiative-through-lifemart-partnership-302962525.html"
-    },
     "https://www.prnewswire.com/news-releases/crosscountry-mortgage-introduces-easy-activate-a-new-heloc-program-giving-homeowners-more-options-to-access-their-equity-302963489.html": {
       "acquired": "2026-12-10T14:47:26.859098+00:00",
       "acquisition_seconds": 146.859098,
@@ -5736,22 +5688,6 @@
       "status": "SCARTARE",
       "title": "Energy Producers Are Selling, Buying and Budgeting Their Way Into 2027",
       "url": "https://www.prnewswire.com/news-releases/energy-producers-are-selling-buying-and-budgeting-their-way-into-2027-302964767.html"
-    },
-    "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html": {
-      "acquired": "2026-12-09T22:02:44.781288+00:00",
-      "acquisition_seconds": 404.781288,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T21:56:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Equitable Bank increases prime rate",
-      "url": "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html"
     },
     "https://www.prnewswire.com/news-releases/erie-indemnity-approves-management-fee-rate-and-dividend-increase-declares-regular-dividends-302963845.html": {
       "acquired": "2026-12-10T21:17:40.708043+00:00",
@@ -7768,22 +7704,6 @@
       "status": "SCARTARE",
       "title": "MIAX Announces Leadership Changes to its FCM",
       "url": "https://www.prnewswire.com/news-releases/miax-announces-leadership-changes-to-its-fcm-302964043.html"
-    },
-    "https://www.prnewswire.com/news-releases/mt-bank-increases-prime-rate-302962524.html": {
-      "acquired": "2026-12-09T22:02:44.781288+00:00",
-      "acquisition_seconds": 584.781288,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T21:53:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "M&T Bank Increases Prime Rate",
-      "url": "https://www.prnewswire.com/news-releases/mt-bank-increases-prime-rate-302962524.html"
     },
     "https://www.prnewswire.com/news-releases/namesilos-reach-systems-expands-into-the-united-states-with-texas-facility-302964045.html": {
       "acquired": "2026-12-11T12:02:24.370373+00:00",
