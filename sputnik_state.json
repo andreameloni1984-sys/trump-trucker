@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T16:15:27.796855+00:00",
+  "updated_at": "2026-12-11T16:17:36.704650+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T16:15:27.783135+00:00",
+      "at": "2026-12-11T16:17:36.252169+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T16:15:27.783135+00:00",
+      "at": "2026-12-11T16:17:36.252169+00:00",
       "market": false
     }
   },
@@ -21249,6 +21249,21 @@
         "shares": 1.587614819706299,
         "checks": {},
         "bench_price": 707.845
+      },
+      "CLUSTER|USCB|2026-12-11": {
+        "key": "CLUSTER|USCB|2026-12-11",
+        "who": "3 dirigenti di Uscb Financial Holdings, Inc.",
+        "ticker": "USCB",
+        "name": "Uscb Financial Holdings, Inc.",
+        "source": "CLUSTER",
+        "reason": "3 dirigenti con soldi propri: consigliere 55 mila $, consigliere 45 mila $, consigliere 19 mila $",
+        "opened_at": "2026-12-11T16:17:35.055334+00:00",
+        "price": 17.63,
+        "eurusd": 1.0787,
+        "eur": 100.0,
+        "shares": 6.1032668409299164,
+        "checks": {},
+        "bench_price": 708.355
       }
     },
     "closed": [],
@@ -22432,12 +22447,6 @@
   },
   "insiders": {
     "seen": [
-      "0001498547-26-000098",
-      "0001498547-26-000097",
-      "0001498547-26-000096",
-      "0001668263-26-000010",
-      "0001498547-26-000095",
-      "0001610717-26-000493",
       "0001629473-26-000010",
       "0001610717-26-000492",
       "0000909832-26-000161",
@@ -24431,7 +24440,13 @@
       "0001840036-26-000003",
       "0001104659-26-136467",
       "0001964476-26-000006",
-      "0000935596-26-000037"
+      "0000935596-26-000037",
+      "0001663577-26-000396",
+      "0002022341-26-000006",
+      "0001437749-26-039449",
+      "0001437749-26-039448",
+      "0000037472-26-000137",
+      "0000037472-26-000135"
     ],
     "queue": [],
     "buys": {
@@ -26062,6 +26077,17 @@
           "price": 18.69,
           "value": 18690.0,
           "acc": "0001437749-26-039060"
+        },
+        {
+          "ticker": "USCB",
+          "issuer": "USCB FINANCIAL HOLDINGS, INC.",
+          "owner": "RODRIGUEZ RAMON A",
+          "title": "consigliere",
+          "date": "2026-12-09",
+          "shares": 3000.0,
+          "price": 18.19,
+          "value": 54570.00000000001,
+          "acc": "0001437749-26-039448"
         }
       ],
       "TISI": [
@@ -29047,10 +29073,11 @@
       "TEN": "2026-12-10",
       "NBBK": "2026-12-10",
       "BKV": "2026-12-11",
-      "BHRB": "2026-12-11"
+      "BHRB": "2026-12-11",
+      "USCB": "2026-12-11"
     },
     "msg_day": {
-      "2026-12-11": 2
+      "2026-12-11": 3
     }
   }
 }
