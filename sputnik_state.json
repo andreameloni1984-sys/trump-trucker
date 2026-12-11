@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T02:45:09.633461+00:00",
+  "updated_at": "2026-12-11T02:47:16.489859+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T02:45:09.617000+00:00",
+      "at": "2026-12-11T02:47:16.474138+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T02:45:09.617000+00:00",
+      "at": "2026-12-11T02:47:16.474138+00:00",
       "market": false
     }
   },
@@ -22417,7 +22417,6 @@
   },
   "insiders": {
     "seen": [
-      "0000947871-26-001089",
       "0001902733-26-000129",
       "0001423221-26-000091",
       "0001197350-26-000013",
@@ -24416,7 +24415,8 @@
       "0001193125-26-493681",
       "0001193125-26-493680",
       "0001988894-26-000100",
-      "0001608511-26-000026"
+      "0001608511-26-000026",
+      "0002114343-26-000004"
     ],
     "queue": [],
     "buys": {
