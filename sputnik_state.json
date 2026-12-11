@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T18:15:09.913278+00:00",
+  "updated_at": "2026-12-11T18:17:26.950779+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20782,11 +20782,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T18:15:09.898854+00:00",
+      "at": "2026-12-11T18:17:26.450279+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T18:15:09.898854+00:00",
+      "at": "2026-12-11T18:17:26.450279+00:00",
       "market": false
     }
   },
@@ -21278,6 +21278,21 @@
         "shares": 4.105282017753415,
         "checks": {},
         "bench_price": 708.8
+      },
+      "CLUSTER|UEC|2026-12-11": {
+        "key": "CLUSTER|UEC|2026-12-11",
+        "who": "2 dirigenti di Uranium Energy Corp",
+        "ticker": "UEC",
+        "name": "Uranium Energy Corp",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: President and CEO 125 mila $, Chief Financial Officer 52 mila $",
+        "opened_at": "2026-12-11T18:17:24.778812+00:00",
+        "price": 5.185,
+        "eurusd": 1.0781,
+        "eur": 100.0,
+        "shares": 20.740741418658494,
+        "checks": {},
+        "bench_price": 709.398
       }
     },
     "closed": [],
@@ -22461,10 +22476,6 @@
   },
   "insiders": {
     "seen": [
-      "0001339396-26-000098",
-      "0001935686-26-000016",
-      "0001537054-26-000035",
-      "0001437749-26-039080",
       "0001667260-26-000013",
       "0001679049-26-000173",
       "0001104659-26-135295",
@@ -24460,7 +24471,11 @@
       "0000891014-26-000208",
       "0000891014-26-000206",
       "0001936663-26-000010",
-      "0001388159-26-000002"
+      "0001388159-26-000002",
+      "0000891014-26-000218",
+      "0000891014-26-000216",
+      "0001437749-26-039461",
+      "0000891014-26-000214"
     ],
     "queue": [],
     "buys": {
@@ -29175,6 +29190,17 @@
           "price": 5.0,
           "value": 125000.0,
           "acc": "0001437749-26-039456"
+        },
+        {
+          "ticker": "UEC",
+          "issuer": "URANIUM ENERGY CORP",
+          "owner": "Man Josephine",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-11",
+          "shares": 10000.0,
+          "price": 5.2,
+          "value": 52000.0,
+          "acc": "0001437749-26-039461"
         }
       ]
     },
@@ -29205,10 +29231,11 @@
       "BKV": "2026-12-11",
       "BHRB": "2026-12-11",
       "USCB": "2026-12-11",
-      "TISI": "2026-12-11"
+      "TISI": "2026-12-11",
+      "UEC": "2026-12-11"
     },
     "msg_day": {
-      "2026-12-11": 4
+      "2026-12-11": 5
     }
   }
 }
