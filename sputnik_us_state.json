@@ -3962,8 +3962,8 @@
       "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46"
     },
     "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df": {
-      "acquired": "2026-12-09T18:32:25.643055+00:00",
-      "acquisition_seconds": 685.643055,
+      "acquired": "2026-12-11T18:23:06.112687+00:00",
+      "acquisition_seconds": 2106.112687,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -3971,7 +3971,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-09T18:21:00+00:00",
+      "published": "2026-12-11T17:48:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "This ‘mega backdoor’ Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
@@ -4248,6 +4248,22 @@
       "status": "SCARTARE",
       "title": "abrdn Income Credit Strategies Fund 5.25% Series A Perpetual Preferred Shares Declare Quarterly Dividend",
       "url": "https://www.prnewswire.com/news-releases/abrdn-income-credit-strategies-fund-5-25-series-a-perpetual-preferred-shares-declare-quarterly-dividend-302962377.html"
+    },
+    "https://www.prnewswire.com/news-releases/achieve-named-to-phoenix-business-journals-best-places-to-work-list-for-16th-time-302964778.html": {
+      "acquired": "2026-12-11T18:23:06.118746+00:00",
+      "acquisition_seconds": 246.118746,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T18:19:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Achieve named to Phoenix Business Journal's Best Places to Work list for 16th time",
+      "url": "https://www.prnewswire.com/news-releases/achieve-named-to-phoenix-business-journals-best-places-to-work-list-for-16th-time-302964778.html"
     },
     "https://www.prnewswire.com/news-releases/acres-commercial-realty-corp-declares-quarterly-cash-dividends-for-its-preferred-stock-302962442.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
