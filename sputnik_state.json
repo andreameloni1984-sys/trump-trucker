@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T20:27:07.705476+00:00",
+  "updated_at": "2026-12-11T20:30:09.056467+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1326,6 +1326,38 @@
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "046df4f295cb45efa3158dc2": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43933",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117769559060346854",
+      "title": "I am strongly in favor, as are almost all people, of more light in the afternoon, rather than the morning — “The Sunshine Protection Act” or, “We Don’t Want to Change Our Clocks Twice a Year Act.” Both Democrats and Republicans want it to happen, there is tremendous support. Few people want to spend",
+      "published": "Fri, 11 Dec 2026 20:27:39 +0000",
+      "domains": [
+        "ENERGY",
+        "RATES_MACRO"
+      ],
+      "text": "I am strongly in favor, as are almost all people, of more light in the afternoon, rather than the morning — “The Sunshine Protection Act” or, “We Don’t Want to Change Our Clocks Twice a Year Act.” Both Democrats and Republicans want it to happen, there is tremendous support. Few people want to spend I am strongly in favor, as are almost all people, of more light in the afternoon, rather than the morning — “The Sunshine Protection Act” or, “We Don’t Want to Change Our Clocks Twice a Year Act.” Both Democrats and Republicans want it to happen, there is tremendous support. Few people want to spend their precious time running all over the place, turning Clocks back twice a year and, having sunshine in the afternoon is better than early in the morning! The PGA TOUR, as an example, needs more Daylight in the afternoon in order to finish their Tournaments. Likewise, regular Golfers, Tennis Players, Hunters and, perhaps most importantly, Farmers, want more Daylight to work. At least 70% want more sun in the afternoon, Daylight Saving Time, but 100% don’t want to change their Clocks twice a year. Who does? They want to, as they say, “LOCK THE CLOCK!” It’s very expensive for our Nation where you have high and dangerous steeples to reach, like on churches and municipal buildings. People are sick and tired of having to change their Clocks twice a year. Reportedly, even most Farmers would rather have additional time in the evening to harvest their crops. It is foolish, inconvenient and, i",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-11T20:30:09.026518+00:00",
+      "event_id": "046df4f295cb45efa3158dc2",
+      "action_reaction": {
+        "event_id": "046df4f295cb45efa3158dc2",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "867a75265ce67f50c28d1d6a": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8622,29 +8654,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "e06e4b7060c829b54754158a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43466",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552791827923806",
-      "title": "TO THE GREAT PEOPLE OF INDIANA, GET OUT AND VOTE FOR: – Max Engling for Secretary of State– Barb Regnitz for U.S. Congress (IN-01)– Rudy Yakym for U.S. Congress (IN-02)– Marlin Stutzman for U.S. Congress (IN-03)– Jim Baird for U.S. Congress (IN-04)– Victoria Spartz for U.S. Congress (IN-05)– Jeffers",
-      "published": "Tue, 03 Nov 2026 13:40:54 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF INDIANA, GET OUT AND VOTE FOR: – Max Engling for Secretary of State– Barb Regnitz for U.S. Congress (IN-01)– Rudy Yakym for U.S. Congress (IN-02)– Marlin Stutzman for U.S. Congress (IN-03)– Jim Baird for U.S. Congress (IN-04)– Victoria Spartz for U.S. Congress (IN-05)– Jeffers TO THE GREAT PEOPLE OF INDIANA, GET OUT AND VOTE FOR: – Max Engling for Secretary of State – Barb Regnitz for U.S. Congress (IN-01) – Rudy Yakym for U.S. Congress (IN-02) – Marlin Stutzman for U.S. Congress (IN-03) – Jim Baird for U.S. Congress (IN-04) – Victoria Spartz for U.S. Congress (IN-05) – Jefferson Shreve for U.S. Congress (IN-06) – Mark Messmer for U.S. Congress (IN-08) – Erin Houchin for U.S. Congress (IN-09) – Trevor De Vries for State Senate (IN-SD-01) – Brian Schmutzler for State Senate (IN-SD-11) – Tyler Johnson for State Senate (IN-SD-14) – Liz Brown for State Senate (IN-SD-15) – Blake Fiechter for State Senate (IN-SD-19) – Tracey Powell for State Senate (IN-SD-21) – Ron Alting for State Senate (IN-SD-22) – Mike Gaskill for State Senate (IN-SD-25) – Scott Alexander for State Senate (IN-SD-26) – Jeff Raatz for State Senate (IN-SD-27) – Jeff Ellington for State Senate (IN-SD-39) – Michelle Davis for State Senate (IN-SD-41) – Randy Maxwell for State Senate (IN-SD-43) – Chris Garten for State Senate (IN-SD-45) – Gary Byrne for State Senate (IN-SD-47) – Daryl Schmitt for State Senate (IN-SD-48) – Jim Tomes for State Senate (IN-SD-49) These Great Patriots have my Complet",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.991873+00:00",
-      "event_id": "e06e4b7060c829b54754158a",
-      "action_reaction": {
-        "event_id": "e06e4b7060c829b54754158a",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13886,7 +13895,8 @@
     "5236659aa169e420fc636464": "2026-12-09T13:51:16.826272+00:00",
     "c0ce4d1c66f626b1eabe51cc": "2026-12-09T21:24:09.486263+00:00",
     "b8c7894d5b1f668d1ef0a867": "2026-12-10T19:15:09.712335+00:00",
-    "2c5e64226c902cc4dd0de062": "2026-12-10T20:47:15.655917+00:00"
+    "2c5e64226c902cc4dd0de062": "2026-12-10T20:47:15.655917+00:00",
+    "046df4f295cb45efa3158dc2": "2026-12-11T20:30:09.026502+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20786,7 +20796,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T20:27:07.694176+00:00",
+      "at": "2026-12-11T20:30:09.041766+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43933": {
+      "at": "2026-12-11T20:30:09.041766+00:00",
       "market": false
     }
   },
