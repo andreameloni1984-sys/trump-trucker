@@ -3897,22 +3897,6 @@
       "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
       "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad"
     },
-    "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327": {
-      "acquired": "2026-12-09T18:47:31.723931+00:00",
-      "acquisition_seconds": 1051.723931,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T18:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "url": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327"
-    },
     "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87": {
       "acquired": "2026-12-09T21:32:44.139781+00:00",
       "acquisition_seconds": 584.139781,
@@ -8857,6 +8841,22 @@
       "title": "Shareholder AFR Asks Bright Horizons To Resize Footprint, Focus On Growing Back-Up Segment",
       "url": "https://www.prnewswire.com/news-releases/shareholder-afr-asks-bright-horizons-to-resize-footprint-focus-on-growing-back-up-segment-302963675.html"
     },
+    "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html": {
+      "acquired": "2026-12-11T18:32:24.798929+00:00",
+      "acquisition_seconds": 204.798929,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T18:29:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
+      "url": "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html"
+    },
     "https://www.prnewswire.com/news-releases/shore-bancshares-inc-announces-election-of-kirk-r-malmberg-as-director-302962619.html": {
       "acquired": "2026-12-10T14:02:25.281789+00:00",
       "acquisition_seconds": 145.281789,
@@ -9113,22 +9113,6 @@
       "title": "The Hybrid Economy Runs on BillingPlatform, Now on AWS Marketplace",
       "url": "https://www.prnewswire.com/news-releases/the-hybrid-economy-runs-on-billingplatform-now-on-aws-marketplace-302962704.html"
     },
-    "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-amanda-m-reyelts-cpa-as-a-3-year-pinnacle-professional-of-the-year-302962238.html": {
-      "acquired": "2026-12-09T18:32:25.541328+00:00",
-      "acquisition_seconds": 145.541328,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Inner Circle acknowledges Amanda M. Reyelts, CPA, as a 3 Year Pinnacle Professional of The Year",
-      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-amanda-m-reyelts-cpa-as-a-3-year-pinnacle-professional-of-the-year-302962238.html"
-    },
     "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-declares-distribution-302962232.html": {
       "acquired": "2026-12-10T14:02:25.281789+00:00",
       "acquisition_seconds": 145.281789,
@@ -9272,22 +9256,6 @@
       "status": "SCARTARE",
       "title": "TriNet Announces Quarterly Dividend",
       "url": "https://www.prnewswire.com/news-releases/trinet-announces-quarterly-dividend-302963890.html"
-    },
-    "https://www.prnewswire.com/news-releases/uja-federation-of-new-york-raises-record-65-million-at-annual-wall-street-dinner-302962344.html": {
-      "acquired": "2026-12-09T18:32:25.541328+00:00",
-      "acquisition_seconds": 85.541328,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T18:31:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "UJA-FEDERATION OF NEW YORK RAISES RECORD $65 MILLION AT ANNUAL WALL STREET DINNER",
-      "url": "https://www.prnewswire.com/news-releases/uja-federation-of-new-york-raises-record-65-million-at-annual-wall-street-dinner-302962344.html"
     },
     "https://www.prnewswire.com/news-releases/universal-health-realty-income-trust-announces-dividend-increase-302962263.html": {
       "acquired": "2026-12-09T21:17:50.760983+00:00",
