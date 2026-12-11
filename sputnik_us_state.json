@@ -3209,22 +3209,6 @@
       "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
       "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804"
     },
-    "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b": {
-      "acquired": "2026-12-09T23:32:33.304628+00:00",
-      "acquisition_seconds": 513.304628,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T23:24:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-      "url": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b"
-    },
     "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5": {
       "acquired": "2026-12-11T16:02:27.962526+00:00",
       "acquisition_seconds": 927.962526,
@@ -3752,6 +3736,22 @@
       "status": "SCARTARE",
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1"
+    },
+    "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76": {
+      "acquired": "2026-12-11T23:32:25.702602+00:00",
+      "acquisition_seconds": 745.702602,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T23:20:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76"
     },
     "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4": {
       "acquired": "2026-12-10T22:47:36.397825+00:00",
@@ -6136,6 +6136,22 @@
       "status": "SCARTARE",
       "title": "Highlight Advisors Announces Launch of Comprehensive Investment Solutions for Captive Insurers",
       "url": "https://www.prnewswire.com/news-releases/highlight-advisors-announces-launch-of-comprehensive-investment-solutions-for-captive-insurers-302962893.html"
+    },
+    "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html": {
+      "acquired": "2026-12-11T23:32:25.747704+00:00",
+      "acquisition_seconds": 325.747704,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-11T23:27:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hogan Lovells Cadwalader и Cahill Gordon & Reindel объявили о намерении объединиться",
+      "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html"
     },
     "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-a-cahill-gordon--reindel-oznamuji-zamr-spojit-se-302964455.html": {
       "acquired": "2026-12-11T11:02:25.644897+00:00",
