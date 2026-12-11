@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T06:00:10.919788+00:00",
+  "updated_at": "2026-12-11T06:02:15.505265+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20540,7 +20540,7 @@
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
   "analyst_outbox": [],
-  "analyst_brief_date": "2026-12-10",
+  "analyst_brief_date": "2026-12-11",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
       "instrument": "NASDAQ100",
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T06:00:10.906291+00:00",
+      "at": "2026-12-11T06:02:15.184612+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T06:00:10.906291+00:00",
+      "at": "2026-12-11T06:02:15.184612+00:00",
       "market": false
     }
   },
