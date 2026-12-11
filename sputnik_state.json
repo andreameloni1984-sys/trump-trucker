@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T12:00:16.182395+00:00",
+  "updated_at": "2026-12-11T12:02:14.855199+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20783,11 +20783,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43930": {
-      "at": "2026-12-11T12:00:16.169978+00:00",
+      "at": "2026-12-11T12:02:14.841573+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T12:00:16.169978+00:00",
+      "at": "2026-12-11T12:02:14.841573+00:00",
       "market": false
     }
   },
@@ -22417,7 +22417,6 @@
   },
   "insiders": {
     "seen": [
-      "0000909832-26-000157",
       "0001937209-26-000002",
       "0002013653-26-000004",
       "0001677721-26-000028",
@@ -24416,7 +24415,8 @@
       "0001193125-26-493800",
       "0001193125-26-493814",
       "0001104659-26-136384",
-      "0001213900-26-128640"
+      "0001213900-26-128640",
+      "0001493152-26-056295"
     ],
     "queue": [],
     "buys": {
@@ -28910,6 +28910,19 @@
           "price": 20.7964,
           "value": 16487177.955999998,
           "acc": "0001193125-26-493596"
+        }
+      ],
+      "PESI": [
+        {
+          "ticker": "PESI",
+          "issuer": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+          "owner": "Shelton Larry",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 1000.0,
+          "price": 11.87,
+          "value": 11870.0,
+          "acc": "0001493152-26-056295"
         }
       ]
     },
