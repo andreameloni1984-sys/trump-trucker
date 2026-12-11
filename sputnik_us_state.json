@@ -32,23 +32,6 @@
       "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
       "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
     },
-    "https://truthsocial.com/@realDonaldTrump/117753510317091760": {
-      "acquired": "2026-12-09T00:32:28.553231+00:00",
-      "acquisition_seconds": 374.084823,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-09T00:26:15.297000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "To Members of the Federal Reserve Board: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all b",
-      "url": "https://truthsocial.com/@realDonaldTrump/117753510317091760"
-    },
     "https://truthsocial.com/@realDonaldTrump/117753592484305980": {
       "acquired": "2026-12-09T01:02:30.122566+00:00",
       "acquisition_seconds": 922.050157,
@@ -332,6 +315,23 @@
       "status": "SCARTARE",
       "title": "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and imm",
       "url": "https://truthsocial.com/@realDonaldTrump/117763600257404139"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117764851076599104": {
+      "acquired": "2026-12-11T00:32:28.748817+00:00",
+      "acquisition_seconds": 128.033823,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-11T00:30:21.553000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "THE FED IS KILLING THE MARKET!!! President DJT",
+      "url": "https://truthsocial.com/@realDonaldTrump/117764851076599104"
     },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": {
       "acquired": "2026-12-10T17:02:36.809841+00:00",
@@ -5852,22 +5852,6 @@
       "status": "SCARTARE",
       "title": "Could a Government Shutdown Disrupt December Travel? InsureMyTrip Explains What Travelers Need to Know",
       "url": "https://www.prnewswire.com/news-releases/could-a-government-shutdown-disrupt-december-travel-insuremytrip-explains-what-travelers-need-to-know-302962408.html"
-    },
-    "https://www.prnewswire.com/news-releases/cpa-site-solutions-introduces-ai-receptionist-and-prospect-builder-to-help-accounting-firms-better-connect-with-clients-302961172.html": {
-      "acquired": "2026-12-09T00:32:28.558996+00:00",
-      "acquisition_seconds": 148.558996,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T00:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CPA Site Solutions Introduces AI Receptionist and Prospect Builder to Help Accounting Firms Better Connect with Clients",
-      "url": "https://www.prnewswire.com/news-releases/cpa-site-solutions-introduces-ai-receptionist-and-prospect-builder-to-help-accounting-firms-better-connect-with-clients-302961172.html"
     },
     "https://www.prnewswire.com/news-releases/cpsc-posts-new-product-recalls-and-product-safety-warnings-to-its-web-site-302963574.html": {
       "acquired": "2026-12-10T15:47:28.095053+00:00",
