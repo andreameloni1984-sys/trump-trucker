@@ -3309,6 +3309,22 @@
       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
       "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034"
     },
+    "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df": {
+      "acquired": "2026-12-11T00:17:30.544183+00:00",
+      "acquisition_seconds": 690.544183,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T00:06:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "GameStop’s stock drops 13% after the company floats more than double its share count",
+      "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df"
+    },
     "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536": {
       "acquired": "2026-12-10T10:47:24.661366+00:00",
       "acquisition_seconds": 324.661366,
@@ -4684,22 +4700,6 @@
       "status": "SCARTARE",
       "title": "Aprio Expands Its Aerospace, Defense, Government & Space Powerhouse with Acquisition of Fairmont Consulting Group LLC",
       "url": "https://www.prnewswire.com/news-releases/aprio-expands-its-aerospace-defense-government--space-powerhouse-with-acquisition-of-fairmont-consulting-group-llc-302961537.html"
-    },
-    "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html": {
-      "acquired": "2026-12-09T00:17:27.314774+00:00",
-      "acquisition_seconds": 267.314774,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T00:13:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Are CD Rates Going Up? What CD Rates Are Doing Ahead of the Final Fed Meeting",
-      "url": "https://www.prnewswire.com/news-releases/are-cd-rates-going-up-what-cd-rates-are-doing-ahead-of-the-final-fed-meeting-302961215.html"
     },
     "https://www.prnewswire.com/news-releases/ares-and-copenhagen-infrastructure-partners-form-long-term-strategic-partnership-facilitated-by-vestas-302961768.html": {
       "acquired": "2026-12-09T08:47:27.157192+00:00",
