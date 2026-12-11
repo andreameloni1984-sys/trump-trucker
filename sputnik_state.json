@@ -1317,7 +1317,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T20:18:09.994535+00:00",
+  "updated_at": "2026-12-11T20:19:27.799958+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20786,7 +20786,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/gas-prices-plunge-as-president-trumps-energy-dominance-agenda-delivers-relief/": {
-      "at": "2026-12-11T20:18:09.981770+00:00",
+      "at": "2026-12-11T20:19:27.791076+00:00",
       "market": false
     }
   },
@@ -22506,7 +22506,6 @@
   },
   "insiders": {
     "seen": [
-      "0001794034-26-000009",
       "0001398344-26-021544",
       "0001816299-26-000026",
       "0002011118-26-000013",
@@ -24505,7 +24504,8 @@
       "0001628280-26-078596",
       "0001096906-26-001961",
       "0001228393-26-000020",
-      "0001757689-26-000004"
+      "0001757689-26-000004",
+      "0001193125-26-494344"
     ],
     "queue": [],
     "buys": {
