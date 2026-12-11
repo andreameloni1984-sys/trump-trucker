@@ -3675,22 +3675,6 @@
       "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
       "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6"
     },
-    "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5": {
-      "acquired": "2026-12-09T10:02:35.802564+00:00",
-      "acquisition_seconds": 155.802564,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-09T10:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
-      "url": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5"
-    },
     "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089": {
       "acquired": "2026-12-09T20:47:28.489107+00:00",
       "acquisition_seconds": 868.489107,
@@ -3786,6 +3770,22 @@
       "status": "SCARTARE",
       "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
       "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7"
+    },
+    "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1": {
+      "acquired": "2026-12-11T10:02:24.651936+00:00",
+      "acquisition_seconds": 144.651936,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-11T10:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1"
     },
     "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4": {
       "acquired": "2026-12-10T22:47:36.397825+00:00",
@@ -4939,38 +4939,6 @@
       "title": "As AI Takes on Insurance Claims, Lemonade's Former Generative AI Lead Launches Claim-Bench to Address Accountability Risks",
       "url": "https://www.prnewswire.com/news-releases/as-ai-takes-on-insurance-claims-lemonades-former-generative-ai-lead-launches-claim-bench-to-address-accountability-risks-302962027.html"
     },
-    "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960695.html": {
-      "acquired": "2026-12-09T10:02:35.845854+00:00",
-      "acquisition_seconds": 155.845854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
-      "url": "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960695.html"
-    },
-    "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960711.html": {
-      "acquired": "2026-12-09T10:02:35.845854+00:00",
-      "acquisition_seconds": 155.845854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "As companies in Europe and the US hire across borders to close skills gaps, Remotepass relaunches around one promise",
-      "url": "https://www.prnewswire.com/news-releases/as-companies-in-europe-and-the-us-hire-across-borders-to-close-skills-gaps-remotepass-relaunches-around-one-promise-302960711.html"
-    },
     "https://www.prnewswire.com/news-releases/as-filing-season-approaches-two-thirds-of-tax-firms-give-themselves-a-c-or-worse-on-ai-use-new-study-finds-302962323.html": {
       "acquired": "2026-12-09T18:20:54.014378+00:00",
       "acquisition_seconds": 354.014378,
@@ -5514,22 +5482,6 @@
       "status": "SCARTARE",
       "title": "Business Architecture Guild® Releases Updated Financial Services Reference Model and New Companion Guide",
       "url": "https://www.prnewswire.com/news-releases/business-architecture-guild-releases-updated-financial-services-reference-model-and-new-companion-guide-302962231.html"
-    },
-    "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html": {
-      "acquired": "2026-12-09T10:02:35.845854+00:00",
-      "acquisition_seconds": 275.845854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T09:58:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Bybit AI Announces New Upgrades with Voice, Image Input and AI Analysis Tools",
-      "url": "https://www.prnewswire.com/news-releases/bybit-ai-announces-new-upgrades-with-voice-image-input-and-ai-analysis-tools-302961856.html"
     },
     "https://www.prnewswire.com/news-releases/bybit-deepens-roots-in-the-uae-with-new-abu-dhabi-office-powering-dual-engine-strategy-302963354.html": {
       "acquired": "2026-12-10T14:32:26.216914+00:00",
@@ -6091,22 +6043,6 @@
       "title": "Cypherpunk Technologies Announces Reverse Stock Split To Broaden Investor Access",
       "url": "https://www.prnewswire.com/news-releases/cypherpunk-technologies-announces-reverse-stock-split-to-broaden-investor-access-302961284.html"
     },
-    "https://www.prnewswire.com/news-releases/da-unternehmen-in-europa-und-den-usa-grenzuberschreitend-mitarbeiter-einstellen-um-qualifikationslucken-zu-schlieWen-startet-remotepass-mit-einem-einzigen-versprechen-neu-302961113.html": {
-      "acquired": "2026-12-09T10:02:35.845854+00:00",
-      "acquisition_seconds": 155.845854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Da Unternehmen in Europa und den USA grenzüberschreitend Mitarbeiter einstellen, um Qualifikationslücken zu schließen, startet Remotepass mit einem einzigen Versprechen neu",
-      "url": "https://www.prnewswire.com/news-releases/da-unternehmen-in-europa-und-den-usa-grenzuberschreitend-mitarbeiter-einstellen-um-qualifikationslucken-zu-schlieWen-startet-remotepass-mit-einem-einzigen-versprechen-neu-302961113.html"
-    },
     "https://www.prnewswire.com/news-releases/db-regio-deutsche-bahns-regional-mobility-division-selects-autofleet-an-element-mobility-company-to-pilot-av-fleet-management-for-its-autonomous-mobility-operation-302960949.html": {
       "acquired": "2026-12-09T13:02:39.206811+00:00",
       "acquisition_seconds": 159.206811,
@@ -6314,22 +6250,6 @@
       "status": "SCARTARE",
       "title": "Eightco Holdings (NASDAQ: ORBS) annuncia un ampliamento della collaborazione strategica con ARK Capital Investments",
       "url": "https://www.prnewswire.com/news-releases/eightco-holdings-nasdaq-orbs-annuncia-un-ampliamento-della-collaborazione-strategica-con-ark-capital-investments-302963151.html"
-    },
-    "https://www.prnewswire.com/news-releases/eightco-holdings-nasdaq-orbs-gibt-erweiterte-strategische-zusammenarbeit-mit-ark-capital-investments-bekannt-302961858.html": {
-      "acquired": "2026-12-09T10:02:35.845854+00:00",
-      "acquisition_seconds": 215.845854,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-09T09:59:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Eightco Holdings (NASDAQ: ORBS) gibt erweiterte strategische Zusammenarbeit mit ARK Capital Investments bekannt",
-      "url": "https://www.prnewswire.com/news-releases/eightco-holdings-nasdaq-orbs-gibt-erweiterte-strategische-zusammenarbeit-mit-ark-capital-investments-bekannt-302961858.html"
     },
     "https://www.prnewswire.com/news-releases/eightco-holdings-nasdaq-orbs-kondigt-uitgebreide-strategische-samenwerking-aan-met-ark-capital-investments-302963254.html": {
       "acquired": "2026-12-10T11:32:26.471076+00:00",
