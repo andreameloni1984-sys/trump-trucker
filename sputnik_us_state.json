@@ -2164,22 +2164,6 @@
       "title": "A ‘buyers strike’ has gripped Wall Street. Only 29 S&P 500 stocks rose in Thursday’s selloff.",
       "url": "https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f"
     },
-    "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832": {
-      "acquired": "2026-12-10T14:02:25.286182+00:00",
-      "acquisition_seconds": 985.286182,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-10T13:46:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
-      "url": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832"
-    },
     "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6": {
       "acquired": "2026-12-10T18:47:28.206262+00:00",
       "acquisition_seconds": 388.206262,
@@ -2836,6 +2820,22 @@
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
       "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
     },
+    "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4": {
+      "acquired": "2026-12-12T13:47:26.324850+00:00",
+      "acquisition_seconds": 1046.32485,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-12T13:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+      "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4"
+    },
     "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46": {
       "acquired": "2026-12-11T11:32:22.248874+00:00",
       "acquisition_seconds": 502.248874,
@@ -3172,22 +3172,6 @@
       "title": "ADSFF 2026:el agua, la inclusión financiera y la igualdad de género en el centro de la inversión sostenible",
       "url": "https://www.prnewswire.com/news-releases/adsff-2026el-agua-la-inclusion-financiera-y-la-igualdad-de-genero-en-el-centro-de-la-inversion-sostenible-302964544.html"
     },
-    "https://www.prnewswire.com/news-releases/alogents-unify-wins-best-in-class-retail-payments-platform-at-2026-ibsi-global-fintech-innovation-awards-302962907.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 272.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:43:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Alogent's Unify Wins Best-in-Class Retail Payments Platform at 2026 IBSi Global FinTech Innovation Awards",
-      "url": "https://www.prnewswire.com/news-releases/alogents-unify-wins-best-in-class-retail-payments-platform-at-2026-ibsi-global-fintech-innovation-awards-302962907.html"
-    },
     "https://www.prnewswire.com/news-releases/als-association-commits-3-million-to-support-three-early-stage-clinical-trials-302963459.html": {
       "acquired": "2026-12-10T16:02:27.211442+00:00",
       "acquisition_seconds": 147.211442,
@@ -3427,22 +3411,6 @@
       "status": "SCARTARE",
       "title": "Benzinga Names Accredited Debt Relief Best Debt Relief Solution at 2026 Benzinga Awards",
       "url": "https://www.prnewswire.com/news-releases/benzinga-names-accredited-debt-relief-best-debt-relief-solution-at-2026-benzinga-awards-302964664.html"
-    },
-    "https://www.prnewswire.com/news-releases/beyond-finance-named-to-incs-2026-best-in-business-list-302962917.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 152.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Beyond Finance Named to Inc.'s 2026 Best in Business List",
-      "url": "https://www.prnewswire.com/news-releases/beyond-finance-named-to-incs-2026-best-in-business-list-302962917.html"
     },
     "https://www.prnewswire.com/news-releases/bitcoin-miners-look-to-salomon-brothers-for-capital-and-restructuring-solutions-as-they-pivot-business-302964681.html": {
       "acquired": "2026-12-11T16:02:27.960967+00:00",
@@ -4084,22 +4052,6 @@
       "title": "Exchange Traded Concepts to Close and Liquidate DEEP Acquirers Small and Micro Deep Value ETF (NYSE: DEEP)",
       "url": "https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-deep-acquirers-small-and-micro-deep-value-etf-nyse-deep-302964705.html"
     },
-    "https://www.prnewswire.com/news-releases/express-wash-concepts-expands-hampton-roads-footprint-with-two-green-clean-express-auto-wash-grand-openings-302963422.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 332.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:42:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Express Wash Concepts Expands Hampton Roads Footprint With Two Green Clean Express Auto Wash Grand Openings",
-      "url": "https://www.prnewswire.com/news-releases/express-wash-concepts-expands-hampton-roads-footprint-with-two-green-clean-express-auto-wash-grand-openings-302963422.html"
-    },
     "https://www.prnewswire.com/news-releases/federal-home-loan-bank-of-cincinnati-announces-affordable-housing-advisory-council-appointments-302964657.html": {
       "acquired": "2026-12-11T15:32:26.329712+00:00",
       "acquisition_seconds": 206.329712,
@@ -4372,38 +4324,6 @@
       "title": "HelloNation Article Explains Comparative Fault in Michigan, Featuring Personal Injury Attorneys Bobby Raitt and Thomas James of Raitt Law",
       "url": "https://www.prnewswire.com/news-releases/hellonation-article-explains-comparative-fault-in-michigan-featuring-personal-injury-attorneys-bobby-raitt-and-thomas-james-of-raitt-law-302947174.html"
     },
-    "https://www.prnewswire.com/news-releases/high-denomination-10-000-federal-reserve-note-cashed-out-at-282-900-in-morphys-1-4m-premier-coins--currency-auction-302962894.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 632.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:37:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "High-denomination $10,000 Federal Reserve Note Cashed out at $282,900 in Morphy's $1.4M Premier Coins & Currency Auction",
-      "url": "https://www.prnewswire.com/news-releases/high-denomination-10-000-federal-reserve-note-cashed-out-at-282-900-in-morphys-1-4m-premier-coins--currency-auction-302962894.html"
-    },
-    "https://www.prnewswire.com/news-releases/highlight-advisors-announces-launch-of-comprehensive-investment-solutions-for-captive-insurers-302962893.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 692.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:36:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Highlight Advisors Announces Launch of Comprehensive Investment Solutions for Captive Insurers",
-      "url": "https://www.prnewswire.com/news-releases/highlight-advisors-announces-launch-of-comprehensive-investment-solutions-for-captive-insurers-302962893.html"
-    },
     "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader--cahill-gordon--reindel-----302964934.html": {
       "acquired": "2026-12-11T23:32:25.747704+00:00",
       "acquisition_seconds": 325.747704,
@@ -4595,22 +4515,6 @@
       "status": "SCARTARE",
       "title": "Hometap Launches API for Financial Marketplaces as Homeowner Demand for Home Equity Investments Climbs",
       "url": "https://www.prnewswire.com/news-releases/hometap-launches-api-for-financial-marketplaces-as-homeowner-demand-for-home-equity-investments-climbs-302962879.html"
-    },
-    "https://www.prnewswire.com/news-releases/ifinder-to-build-next-generation-platform-for-real-estate-investors-302962903.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 332.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:42:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "iFinder to Build Next-Generation Platform for Real Estate Investors",
-      "url": "https://www.prnewswire.com/news-releases/ifinder-to-build-next-generation-platform-for-real-estate-investors-302962903.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-anthony-machiano-discusses-homeowners-insurance-and-flood-coverage-on-long-island-302963644.html": {
       "acquired": "2026-12-10T16:32:38.288572+00:00",
@@ -5876,22 +5780,6 @@
       "title": "Olatec Therapeutics to Evaluate Dapansutrile in The Michael J. Fox Foundation's Path to Prevention Trial, a First-of-Its-Kind Trial Testing Whether Parkinson's Can Be Slowed Before Diagnosis",
       "url": "https://www.prnewswire.com/news-releases/olatec-therapeutics-to-evaluate-dapansutrile-in-the-michael-j-fox-foundations-path-to-prevention-trial-a-first-of-its-kind-trial-testing-whether-parkinsons-can-be-slowed-before-diagnosis-302964156.html"
     },
-    "https://www.prnewswire.com/news-releases/one-platform-for-cars-rvs-and-homes-empire-is-rebuilding-protection-as-technology-302962897.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 392.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "One Platform for Cars, RVs and Homes: Empire Is Rebuilding Protection as Technology",
-      "url": "https://www.prnewswire.com/news-releases/one-platform-for-cars-rvs-and-homes-empire-is-rebuilding-protection-as-technology-302962897.html"
-    },
     "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html": {
       "acquired": "2026-12-10T14:32:26.216914+00:00",
       "acquisition_seconds": 566.216914,
@@ -6083,22 +5971,6 @@
       "status": "SCARTARE",
       "title": "PSEG Foundation Awards $560,000 to Organizations Advancing Education and Workforce Development",
       "url": "https://www.prnewswire.com/news-releases/pseg-foundation-awards-560-000-to-organizations-advancing-education-and-workforce-development-302963602.html"
-    },
-    "https://www.prnewswire.com/news-releases/quadria-capital-secures-partial-exit-in-encube-ethicals-ipo-amid-strong-investor-demand-302963419.html": {
-      "acquired": "2026-12-10T13:47:32.952521+00:00",
-      "acquisition_seconds": 572.952521,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T13:38:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Quadria Capital Secures Partial Exit in Encube Ethicals IPO Amid Strong Investor Demand",
-      "url": "https://www.prnewswire.com/news-releases/quadria-capital-secures-partial-exit-in-encube-ethicals-ipo-amid-strong-investor-demand-302963419.html"
     },
     "https://www.prnewswire.com/news-releases/quarterra-announces-start-of-pre-leasing-at-emblem-bend-302962965.html": {
       "acquired": "2026-12-10T14:47:26.859098+00:00",
