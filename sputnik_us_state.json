@@ -32,22 +32,6 @@
       "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
       "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill"
     },
-    "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake": {
-      "acquired": "2026-12-10T14:47:26.910350+00:00",
-      "acquisition_seconds": 1064.91035,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "MSFT",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-10T14:29:42+00:00",
-      "source": "Microsoft Source",
-      "status": "SCARTARE",
-      "title": "AI on pointe: How Dutch National Opera & Ballet is aiming to help more people experience the magic of Swan Lake",
-      "url": "https://news.microsoft.com/source/emea/features/ai-on-pointe-how-dutch-national-opera-ballet-is-aiming-to-help-more-people-experience-the-magic-of-swan-lake"
-    },
     "https://truthsocial.com/@realDonaldTrump/117763600257404139": {
       "acquired": "2026-12-10T19:17:32.926227+00:00",
       "acquisition_seconds": 318.153316,
@@ -2516,6 +2500,22 @@
       "title": "I’m 68 and giving my grandkids money when they turn 25 — and the rest when I die. Here’s why.",
       "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9"
     },
+    "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8": {
+      "acquired": "2026-12-12T14:32:22.386804+00:00",
+      "acquisition_seconds": 142.386804,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-12T14:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8"
+    },
     "https://www.marketwatch.com/story/inside-texas-ai-data-center-boom-286-projects-and-zero-customers-ecbc7855": {
       "acquired": "2026-12-11T13:47:30.081647+00:00",
       "acquisition_seconds": 690.081647,
@@ -2964,22 +2964,6 @@
       "title": "Why the bull market is likely to survive the Fed’s latest interest-rate hike",
       "url": "https://www.marketwatch.com/story/why-the-bull-market-is-likely-to-survive-the-feds-latest-interest-rate-hike-38b44967"
     },
-    "https://www.prnewswire.com/news-releases/----6---------------302963496.html": {
-      "acquired": "2026-12-10T14:32:26.216914+00:00",
-      "acquisition_seconds": 326.216914,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:27:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Канада объявляет о выделении 6 миллионов канадских долларов на ускорение действий по борьбе с изменением климата под руководством страны",
-      "url": "https://www.prnewswire.com/news-releases/----6---------------302963496.html"
-    },
     "https://www.prnewswire.com/news-releases/1789-real-estate-fund-i-and-terra-secure-nearly-94-million-construction-loan-from-bank-ozk-for-belvedere-park-in-west-palm-beach-fl-302964647.html": {
       "acquired": "2026-12-11T15:17:26.012431+00:00",
       "acquisition_seconds": 146.012431,
@@ -3187,22 +3171,6 @@
       "status": "SCARTARE",
       "title": "ALS Association Commits $3 Million to Support Three Early-Stage Clinical Trials",
       "url": "https://www.prnewswire.com/news-releases/als-association-commits-3-million-to-support-three-early-stage-clinical-trials-302963459.html"
-    },
-    "https://www.prnewswire.com/news-releases/amtd-idea-declares-cash-dividend-and-establishes-dividend-policy-302963240.html": {
-      "acquired": "2026-12-10T14:32:26.216914+00:00",
-      "acquisition_seconds": 446.216914,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:25:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "AMTD IDEA Declares Cash Dividend and Establishes Dividend Policy",
-      "url": "https://www.prnewswire.com/news-releases/amtd-idea-declares-cash-dividend-and-establishes-dividend-policy-302963240.html"
     },
     "https://www.prnewswire.com/news-releases/anova-financial-networks-ultra-low-latency-columbus-prediction-market-network-is-now-live-302963651.html": {
       "acquired": "2026-12-10T16:32:38.288572+00:00",
@@ -3460,22 +3428,6 @@
       "title": "Bybit CEO Ben Zhou Weighs In on Stablecoins Usability, Regulatory Advantages, and AI at Abu Dhabi Finance Week",
       "url": "https://www.prnewswire.com/news-releases/bybit-ceo-ben-zhou-weighs-in-on-stablecoins-usability-regulatory-advantages-and-ai-at-abu-dhabi-finance-week-302964478.html"
     },
-    "https://www.prnewswire.com/news-releases/bybit-deepens-roots-in-the-uae-with-new-abu-dhabi-office-powering-dual-engine-strategy-302963354.html": {
-      "acquired": "2026-12-10T14:32:26.216914+00:00",
-      "acquisition_seconds": 146.216914,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Bybit Deepens Roots in the UAE With New Abu Dhabi Office, Powering Dual-Engine Strategy",
-      "url": "https://www.prnewswire.com/news-releases/bybit-deepens-roots-in-the-uae-with-new-abu-dhabi-office-powering-dual-engine-strategy-302963354.html"
-    },
     "https://www.prnewswire.com/news-releases/bybit-launches-holiday-season-referral-rush-with-25-000-usdt-prize-pool-302964529.html": {
       "acquired": "2026-12-11T12:47:22.819386+00:00",
       "acquisition_seconds": 502.819386,
@@ -3715,22 +3667,6 @@
       "status": "SCARTARE",
       "title": "December 11 Federal Hemp Definition Change: What Is Changing, What Is at Risk, and What the Evidence Shows",
       "url": "https://www.prnewswire.com/news-releases/december-11-federal-hemp-definition-change-what-is-changing-what-is-at-risk-and-what-the-evidence-shows-302963649.html"
-    },
-    "https://www.prnewswire.com/news-releases/doubleline-analyzes-loan-mods-and-abs-protections-amid-tiering-auto-loan-performance-302963479.html": {
-      "acquired": "2026-12-10T14:32:26.216914+00:00",
-      "acquisition_seconds": 146.216914,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "DoubleLine Analyzes Loan Mods and ABS Protections Amid Tiering Auto Loan Performance",
-      "url": "https://www.prnewswire.com/news-releases/doubleline-analyzes-loan-mods-and-abs-protections-amid-tiering-auto-loan-performance-302963479.html"
     },
     "https://www.prnewswire.com/news-releases/dun--bradstreet-is-a-data-partner-for-genie-for-financial-services-from-databricks-302963484.html": {
       "acquired": "2026-12-10T16:02:27.211442+00:00",
@@ -5092,22 +5028,6 @@
       "title": "Lam Research, UC Berkeley Engineering Expand Partnership to Support Semiconductor Innovation and Develop Future Workforce",
       "url": "https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html"
     },
-    "https://www.prnewswire.com/news-releases/lanzamiento-de-un-tramo-de-250-millones-de-euros-de-su-programa-de-recompra-de-acciones-302963480.html": {
-      "acquired": "2026-12-10T14:21:42.454075+00:00",
-      "acquisition_seconds": 162.454075,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:19:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Lanzamiento de un tramo de 250 millones de euros de su programa de recompra de acciones",
-      "url": "https://www.prnewswire.com/news-releases/lanzamiento-de-un-tramo-de-250-millones-de-euros-de-su-programa-de-recompra-de-acciones-302963480.html"
-    },
     "https://www.prnewswire.com/news-releases/le-opec-fund-approuve-un-financement-record-de-1-85-milliard-de-dollars-au-quatrieme-trimestre-302963800.html": {
       "acquired": "2026-12-10T19:02:24.393052+00:00",
       "acquisition_seconds": 624.393052,
@@ -5524,22 +5444,6 @@
       "title": "Olatec Therapeutics to Evaluate Dapansutrile in The Michael J. Fox Foundation's Path to Prevention Trial, a First-of-Its-Kind Trial Testing Whether Parkinson's Can Be Slowed Before Diagnosis",
       "url": "https://www.prnewswire.com/news-releases/olatec-therapeutics-to-evaluate-dapansutrile-in-the-michael-j-fox-foundations-path-to-prevention-trial-a-first-of-its-kind-trial-testing-whether-parkinsons-can-be-slowed-before-diagnosis-302964156.html"
     },
-    "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html": {
-      "acquired": "2026-12-10T14:32:26.216914+00:00",
-      "acquisition_seconds": 566.216914,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:23:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "OPEC Fund approves record US$1.85 billion in fourth quarter financing",
-      "url": "https://www.prnewswire.com/news-releases/opec-fund-approves-record-us1-85-billion-in-fourth-quarter-financing-302963493.html"
-    },
     "https://www.prnewswire.com/news-releases/opec-fund-genehmigt-rekordfinanzierung-in-hohe-von-1-85-milliarden-us-dollar-im-vierten-quartal-302963792.html": {
       "acquired": "2026-12-10T19:02:24.393052+00:00",
       "acquisition_seconds": 984.393052,
@@ -5667,22 +5571,6 @@
       "status": "SCARTARE",
       "title": "Protecting the Brands Behind Korea's Global Success",
       "url": "https://www.prnewswire.com/news-releases/protecting-the-brands-behind-koreas-global-success-302963092.html"
-    },
-    "https://www.prnewswire.com/news-releases/provident-healthcare-partners-advises-solomon-family-dentistry-on-its-partnership-with-revelstoke-capital-partners-302963504.html": {
-      "acquired": "2026-12-10T14:47:26.859098+00:00",
-      "acquisition_seconds": 926.859098,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T14:32:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Provident Healthcare Partners Advises Solomon Family Dentistry on its Partnership with Revelstoke Capital Partners",
-      "url": "https://www.prnewswire.com/news-releases/provident-healthcare-partners-advises-solomon-family-dentistry-on-its-partnership-with-revelstoke-capital-partners-302963504.html"
     },
     "https://www.prnewswire.com/news-releases/pseg-foundation-awards-560-000-to-organizations-advancing-education-and-workforce-development-302963602.html": {
       "acquired": "2026-12-11T13:32:22.395869+00:00",
