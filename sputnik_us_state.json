@@ -2744,6 +2744,22 @@
       "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
       "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07"
     },
+    "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97": {
+      "acquired": "2026-12-12T20:02:23.711609+00:00",
+      "acquisition_seconds": 743.711609,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-12T19:50:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
+    },
     "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4": {
       "acquired": "2026-12-12T13:47:26.324850+00:00",
       "acquisition_seconds": 1046.32485,
@@ -4263,22 +4279,6 @@
       "status": "SCARTARE",
       "title": "Northwest Bank Celebrates Gahanna Financial Center Grand Opening, Strengthens Community Partnership with Gahanna Residents in Need",
       "url": "https://www.prnewswire.com/news-releases/northwest-bank-celebrates-gahanna-financial-center-grand-opening-strengthens-community-partnership-with-gahanna-residents-in-need-302964011.html"
-    },
-    "https://www.prnewswire.com/news-releases/northwind-group-provides-a-390-million-construction-loan-for-one-montague-place-a-51-story-residential-tower-in-brooklyn-heights-302963869.html": {
-      "acquired": "2026-12-10T20:17:23.277399+00:00",
-      "acquisition_seconds": 923.277399,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T20:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Northwind Group Provides a $390 Million Construction Loan for One Montague Place, a 51-Story Residential Tower in Brooklyn Heights",
-      "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-390-million-construction-loan-for-one-montague-place-a-51-story-residential-tower-in-brooklyn-heights-302963869.html"
     },
     "https://www.prnewswire.com/news-releases/norton-packaging-to-merge-with-mm-industries-302964611.html": {
       "acquired": "2026-12-11T14:32:23.754772+00:00",
