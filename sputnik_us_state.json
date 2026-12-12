@@ -16,6 +16,22 @@
       "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
       "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill"
     },
+    "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": {
+      "acquired": "2026-12-12T21:17:16.179641+00:00",
+      "acquisition_seconds": 4636.179641,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "LLY",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-12T20:00:00+00:00",
+      "source": "Eli Lilly Investor Relations",
+      "status": "SCARTARE",
+      "title": "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class"
+    },
     "https://truthsocial.com/@realDonaldTrump/117764851076599104": {
       "acquired": "2026-12-11T00:32:28.748817+00:00",
       "acquisition_seconds": 128.033823,
@@ -2888,22 +2904,6 @@
       "title": "$85 billion in Black Friday-Cyber Monday sales show that value seeking has gone mainstream this holiday season--Bain & Company",
       "url": "https://www.prnewswire.com/news-releases/85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company-302964808.html"
     },
-    "https://www.prnewswire.com/news-releases/ab-announces-november-30-2026-assets-under-management-302963898.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 760.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "AB Announces November 30, 2026 Assets Under Management",
-      "url": "https://www.prnewswire.com/news-releases/ab-announces-november-30-2026-assets-under-management-302963898.html"
-    },
     "https://www.prnewswire.com/news-releases/achieve-named-to-phoenix-business-journals-best-places-to-work-list-for-16th-time-302964778.html": {
       "acquired": "2026-12-11T18:23:06.118746+00:00",
       "acquisition_seconds": 246.118746,
@@ -3320,22 +3320,6 @@
       "title": "Consumer Watchdog: Uber Drivers Sue To Recover Insurance Overcharges, Alleging Uber Forces Drivers To Fund Its Own Insurance Company",
       "url": "https://www.prnewswire.com/news-releases/consumer-watchdog-uber-drivers-sue-to-recover-insurance-overcharges-alleging-uber-forces-drivers-to-fund-its-own-insurance-company-302964169.html"
     },
-    "https://www.prnewswire.com/news-releases/crown-holdings-inc-authorizes-2-5-billion-of-share-repurchases-302963787.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 760.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CROWN HOLDINGS, INC. AUTHORIZES $2.5 BILLION OF SHARE REPURCHASES",
-      "url": "https://www.prnewswire.com/news-releases/crown-holdings-inc-authorizes-2-5-billion-of-share-repurchases-302963787.html"
-    },
     "https://www.prnewswire.com/news-releases/curi-responds-to-am-bests-rating-decision-302964816.html": {
       "acquired": "2026-12-11T20:47:26.735387+00:00",
       "acquisition_seconds": 746.735387,
@@ -3351,22 +3335,6 @@
       "status": "SCARTARE",
       "title": "Curi Responds to AM Best's Rating Decision",
       "url": "https://www.prnewswire.com/news-releases/curi-responds-to-am-bests-rating-decision-302964816.html"
-    },
-    "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-fourth-quarter-2026-earnings-conference-call-and-webcast-302963786.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 160.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "EastGroup Properties Announces Fourth Quarter 2026 Earnings Conference Call and Webcast",
-      "url": "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-fourth-quarter-2026-earnings-conference-call-and-webcast-302963786.html"
     },
     "https://www.prnewswire.com/news-releases/egan-jones-credit-summary-finds-wider-spreads-steady-coverage-302963996.html": {
       "acquired": "2026-12-11T18:02:24.061379+00:00",
@@ -3448,22 +3416,6 @@
       "title": "Energy Producers Are Selling, Buying and Budgeting Their Way Into 2027",
       "url": "https://www.prnewswire.com/news-releases/energy-producers-are-selling-buying-and-budgeting-their-way-into-2027-302964767.html"
     },
-    "https://www.prnewswire.com/news-releases/erie-indemnity-approves-management-fee-rate-and-dividend-increase-declares-regular-dividends-302963845.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 760.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Erie Indemnity Approves Management Fee Rate and Dividend Increase, Declares Regular Dividends",
-      "url": "https://www.prnewswire.com/news-releases/erie-indemnity-approves-management-fee-rate-and-dividend-increase-declares-regular-dividends-302963845.html"
-    },
     "https://www.prnewswire.com/news-releases/exchange-traded-concepts-to-close-and-liquidate-deep-acquirers-small-and-micro-deep-value-etf-nyse-deep-302964705.html": {
       "acquired": "2026-12-11T16:32:34.792175+00:00",
       "acquisition_seconds": 694.792175,
@@ -3528,22 +3480,6 @@
       "title": "Financial Trust Asset Management named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
       "url": "https://www.prnewswire.com/news-releases/financial-trust-asset-management-named-to-psn-top-guns-list-of-best-performing-strategies-for-q3-2026-302964697.html"
     },
-    "https://www.prnewswire.com/news-releases/first-horizon-corporation-to-announce-fourth-quarter-and-full-year-financial-results-on-january-20-2027-302963769.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 160.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "First Horizon Corporation to Announce Fourth Quarter and Full Year Financial Results on January 20, 2027",
-      "url": "https://www.prnewswire.com/news-releases/first-horizon-corporation-to-announce-fourth-quarter-and-full-year-financial-results-on-january-20-2027-302963769.html"
-    },
     "https://www.prnewswire.com/news-releases/first-horizon-operations-earns-2026-achievement-award-from-tncpe-302964856.html": {
       "acquired": "2026-12-11T20:47:26.735387+00:00",
       "acquisition_seconds": 746.735387,
@@ -3607,22 +3543,6 @@
       "status": "SCARTARE",
       "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
       "url": "https://www.prnewswire.com/news-releases/from-fiber-to-nursing-beds-five-companies-sign-deals-worth-billions-in-three-days-302964762.html"
-    },
-    "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 160.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
-      "url": "https://www.prnewswire.com/news-releases/future-standard-announces-proposed-merger-of-fs-credit-opportunities-corp-and-fs-specialty-lending-fund-302963912.html"
     },
     "https://www.prnewswire.com/news-releases/gamg-announces-definitive-agreements-for-25-project-distributed-energy-portfolio-302964035.html": {
       "acquired": "2026-12-11T01:17:35.031280+00:00",
@@ -3928,38 +3848,6 @@
       "title": "IP Atlas Media Unveils Reality IP Gamechangers™ Founding 100, Measuring the Economic Power of Reality Television",
       "url": "https://www.prnewswire.com/news-releases/ip-atlas-media-unveils-reality-ip-gamechangers-founding-100-measuring-the-economic-power-of-reality-television-302964850.html"
     },
-    "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-share-repurchase-program-302963690.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 460.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:10:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "John Hancock Closed-End Funds Share Repurchase Program",
-      "url": "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-share-repurchase-program-302963690.html"
-    },
-    "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-announces-amendment-to-managed-distribution-plan-and-declares-an-increased-quarterly-distribution-302963691.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 460.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:10:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "John Hancock Financial Opportunities Fund Announces Amendment to Managed Distribution Plan and Declares an Increased Quarterly Distribution",
-      "url": "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-announces-amendment-to-managed-distribution-plan-and-declares-an-increased-quarterly-distribution-302963691.html"
-    },
     "https://www.prnewswire.com/news-releases/kancelarie-hogan-lovells-cadwalader-i-cahill-gordon--reindel-informuj-o-zamiarze-poczenia-302964560.html": {
       "acquired": "2026-12-11T13:32:22.395869+00:00",
       "acquisition_seconds": 742.395869,
@@ -3991,22 +3879,6 @@
       "status": "SCARTARE",
       "title": "L'ADSFF 2026 place l'eau, l'inclusion financière et l'égalité des sexes au cœur de l'investissement durable",
       "url": "https://www.prnewswire.com/news-releases/ladsff-2026-place-leau-linclusion-financiere-et-legalite-des-sexes-au-cur-de-linvestissement-durable-302964725.html"
-    },
-    "https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 160.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Lam Research, UC Berkeley Engineering Expand Partnership to Support Semiconductor Innovation and Develop Future Workforce",
-      "url": "https://www.prnewswire.com/news-releases/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce-302963907.html"
     },
     "https://www.prnewswire.com/news-releases/leifras-adss-nasdaq-lfs-to-be-available-for-23-hour-trading-through-sbi-securities-starting-december-14-2026-302964552.html": {
       "acquired": "2026-12-11T13:32:22.395869+00:00",
@@ -4440,22 +4312,6 @@
       "title": "Saul Centers Declares Quarterly Dividends",
       "url": "https://www.prnewswire.com/news-releases/saul-centers-declares-quarterly-dividends-302963930.html"
     },
-    "https://www.prnewswire.com/news-releases/seeburger-named-a-leader-in-two-20262027-idc-marketscape-vendor-assessments-for-managed-file-transfer-302963866.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 220.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:14:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SEEBURGER Named a Leader in Two 2026-2027 IDC MarketScape Vendor Assessments for Managed File Transfer",
-      "url": "https://www.prnewswire.com/news-releases/seeburger-named-a-leader-in-two-20262027-idc-marketscape-vendor-assessments-for-managed-file-transfer-302963866.html"
-    },
     "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html": {
       "acquired": "2026-12-11T18:32:24.798929+00:00",
       "acquisition_seconds": 204.798929,
@@ -4519,22 +4375,6 @@
       "status": "SCARTARE",
       "title": "Tetragon Financial Group Limited Annual General Meeting",
       "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-annual-general-meeting-302963657.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-andersons-inc-declares-cash-dividend-for-first-quarter-2027-302963812.html": {
-      "acquired": "2026-12-10T21:17:40.708043+00:00",
-      "acquisition_seconds": 760.708043,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T21:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Andersons, Inc. Declares Cash Dividend for First Quarter 2027",
-      "url": "https://www.prnewswire.com/news-releases/the-andersons-inc-declares-cash-dividend-for-first-quarter-2027-302963812.html"
     },
     "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html": {
       "acquired": "2026-12-11T19:48:40.208539+00:00",
