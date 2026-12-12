@@ -1219,15 +1219,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T19:30:11.942622+00:00",
+  "updated_at": "2026-12-12T19:32:14.951445+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "39321a25ac4ac414e2b3e67a",
+    "TRUTH_ARCHIVE": "7320838be2b5a6e2950147d8",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "7320838be2b5a6e2950147d8": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 12, 2026, 2:26 PM Original Post Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever Donald J. Trump @realDonaldTrump · December 12, 2026, 1:38 PM Original Post Does anybody really think that the 12-year-old “child” that killed the Chinese chef, Jacky Liang, a wonderful man who was loved by everybody, will turn out to be an outstanding Citizen of the United States of America? It won’t happen, not even a chance, and this sick and demented thug should be dealt with accordingly. Children’s rules must be changed, and changed FAST! A pampered one and a half years, as retribution, is being laughed at all over the World. No matter what is done with him, he will always be a “ticking time bomb.” We’ll be watching him again in five years, ten years",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-12T19:32:14.298850+00:00",
+      "event_id": "7320838be2b5a6e2950147d8",
+      "action_reaction": {
+        "event_id": "7320838be2b5a6e2950147d8",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "a63b270be6cb072d8734c6bd": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8552,29 +8573,6 @@
       "event_id": "26b6bdc55b924c64e32f955d",
       "action_reaction": {
         "event_id": "26b6bdc55b924c64e32f955d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "70157d05abb086852e703a6b": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43476",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552775545165585",
-      "title": "TO THE GREAT PEOPLE OF MONTANA, GET OUT AND VOTE FOR: – Kurt Alme for U.S. Senate– Aaron Flint for U.S. Congress (MT-01)– Troy Downing for U.S. Congress (MT-02) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMPswampthevoteusa.com/mo",
-      "published": "Tue, 03 Nov 2026 13:36:45 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF MONTANA, GET OUT AND VOTE FOR: – Kurt Alme for U.S. Senate– Aaron Flint for U.S. Congress (MT-01)– Troy Downing for U.S. Congress (MT-02) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMPswampthevoteusa.com/mo TO THE GREAT PEOPLE OF MONTANA, GET OUT AND VOTE FOR: – Kurt Alme for U.S. Senate – Aaron Flint for U.S. Congress (MT-01) – Troy Downing for U.S. Congress (MT-02) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/montana/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.994842+00:00",
-      "event_id": "70157d05abb086852e703a6b",
-      "action_reaction": {
-        "event_id": "70157d05abb086852e703a6b",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20731,23 +20729,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-12T19:30:11.927400+00:00",
+      "at": "2026-12-12T19:32:14.939246+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-12T19:30:11.927400+00:00",
+      "at": "2026-12-12T19:32:14.939246+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-12T19:30:11.927400+00:00",
+      "at": "2026-12-12T19:32:14.939246+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
-      "at": "2026-12-12T19:30:11.927400+00:00",
+      "at": "2026-12-12T19:32:14.939246+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43938": {
-      "at": "2026-12-12T19:30:11.927400+00:00",
+      "at": "2026-12-12T19:32:14.939246+00:00",
       "market": false
     }
   },
