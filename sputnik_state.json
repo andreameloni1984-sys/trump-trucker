@@ -1203,9 +1203,23 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "4fdf510767cea5ac390ed05d": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003324",
+      "form": "SCHEDULE 13D/A",
+      "filed_at": "2026-12-11",
+      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003324/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "event_id": "4fdf510767cea5ac390ed05d",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T02:30:10.141217+00:00",
+  "updated_at": "2026-12-12T02:32:17.062189+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -19987,7 +20001,8 @@
     "688e5eced2499be92a6d916a": "2026-12-04T06:49:52.488754+00:00",
     "f9f82da49c68074069356831": "2026-12-09T02:32:20.546086+00:00",
     "241cb5c68986305e8aa60127": "2026-12-09T02:32:20.546086+00:00",
-    "052bb4efd2ee9e190ee56674": "2026-12-09T02:32:20.546086+00:00"
+    "052bb4efd2ee9e190ee56674": "2026-12-09T02:32:20.546086+00:00",
+    "4fdf510767cea5ac390ed05d": "2026-12-12T02:32:14.520961+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -20506,7 +20521,7 @@
   "analyst_counts": {
     "Trump": 28,
     "chiamate al mercato": 0,
-    "quote/comunicati": 6,
+    "quote/comunicati": 7,
     "operazioni miliardari": 5
   },
   "analyst_report_week": "2026-W49",
@@ -20696,7 +20711,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-12T02:30:10.123901+00:00",
+      "at": "2026-12-12T02:32:16.610531+00:00",
       "market": false
     }
   },
@@ -22465,8 +22480,6 @@
   },
   "insiders": {
     "seen": [
-      "0001023731-26-000181",
-      "0002051384-26-000012",
       "0002048500-26-000018",
       "0002048588-26-000022",
       "0002048593-26-000013",
@@ -24464,7 +24477,9 @@
       "0001628280-26-078699",
       "0001193125-26-495008",
       "0001493152-26-056557",
-      "0001493152-26-056555"
+      "0001493152-26-056555",
+      "0001104659-26-136663",
+      "0001123292-26-001661"
     ],
     "queue": [],
     "buys": {
