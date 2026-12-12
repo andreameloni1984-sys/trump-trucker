@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T18:00:11.453517+00:00",
+  "updated_at": "2026-12-12T18:02:14.506958+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1228,6 +1228,29 @@
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "b0bcbe65e93964a39638dfaa": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+      "primary_url": "",
+      "title": "Congressional Bill H.R. 1520 Signed into Law",
+      "published": "Sat, 12 Dec 2026 17:51:38 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "Congressional Bill H.R. 1520 Signed into Law On Saturday, December 12, 2026, the President signed into law: H.R. 1520, the “Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027,” which provides full-year Fiscal Year 2027 appropriations for the legislative branch, military construction, and veterans affairs; provides continuing Fiscal Year 2027 appropriations to other Federal agencies through March 19, 2027; […] The post Congressional Bill H.R. 1520 Signed into Law appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-12T18:02:14.356173+00:00",
+      "event_id": "b0bcbe65e93964a39638dfaa",
+      "action_reaction": {
+        "event_id": "b0bcbe65e93964a39638dfaa",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "753d60fe988f1e9d7c2b612a": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8553,29 +8576,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "b28aa6d93715051e4a61a5b1": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43472",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552781341844180",
-      "title": "TO THE GREAT PEOPLE OF MICHIGAN, GET OUT AND VOTE FOR: – Mike Rogers for U.S. Senate– John James for Governor– Jack Bergman for U.S. Congress (MI-01)– John Moolenaar for U.S. Congress (MI-02)– Bill Huizenga for U.S. Congress (MI-04)– Tim Walberg for U.S. Congress (MI-05)– Tom Barrett for U.S. Congre",
-      "published": "Tue, 03 Nov 2026 13:38:14 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF MICHIGAN, GET OUT AND VOTE FOR: – Mike Rogers for U.S. Senate– John James for Governor– Jack Bergman for U.S. Congress (MI-01)– John Moolenaar for U.S. Congress (MI-02)– Bill Huizenga for U.S. Congress (MI-04)– Tim Walberg for U.S. Congress (MI-05)– Tom Barrett for U.S. Congre TO THE GREAT PEOPLE OF MICHIGAN, GET OUT AND VOTE FOR: – Mike Rogers for U.S. Senate – John James for Governor – Jack Bergman for U.S. Congress (MI-01) – John Moolenaar for U.S. Congress (MI-02) – Bill Huizenga for U.S. Congress (MI-04) – Tim Walberg for U.S. Congress (MI-05) – Tom Barrett for U.S. Congress (MI-07) – Lisa McClain for U.S. Congress (MI-09) – Mike Bouchard for U.S. Congress (MI-10) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/michigan/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.993652+00:00",
-      "event_id": "b28aa6d93715051e4a61a5b1",
-      "action_reaction": {
-        "event_id": "b28aa6d93715051e4a61a5b1",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13820,7 +13820,8 @@
     "2c5e64226c902cc4dd0de062": "2026-12-10T20:47:15.655917+00:00",
     "046df4f295cb45efa3158dc2": "2026-12-11T20:30:09.026502+00:00",
     "09c0ff84ff9aaa08aeefa881": "2026-12-12T15:32:23.855098+00:00",
-    "6219c40d8bd3999b11ac0821": "2026-12-12T15:36:09.167984+00:00"
+    "6219c40d8bd3999b11ac0821": "2026-12-12T15:36:09.167984+00:00",
+    "b0bcbe65e93964a39638dfaa": "2026-12-12T18:02:14.356159+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20725,15 +20726,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-12T18:00:11.436251+00:00",
+      "at": "2026-12-12T18:02:14.491747+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-12T18:00:11.436251+00:00",
+      "at": "2026-12-12T18:02:14.491747+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-12T18:00:11.436251+00:00",
+      "at": "2026-12-12T18:02:14.491747+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
+      "at": "2026-12-12T18:02:14.491747+00:00",
       "market": false
     }
   },
