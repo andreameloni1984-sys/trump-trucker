@@ -1219,15 +1219,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T18:30:08.710351+00:00",
+  "updated_at": "2026-12-12T18:32:12.729132+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "753d60fe988f1e9d7c2b612a",
+    "TRUTH_ARCHIVE": "d24f9f7c5199beb987369486",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "d24f9f7c5199beb987369486": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 12, 2026, 1:30 PM Original Post It was my Great Honor to bring the family of Jacky Liang, the chef who was violently murdered by a 12-year-old thug, to the United States. They have just arrived, and will be at the funeral on Friday. Thank you to President Xi, the President of China, for making this possible. God bless Jacky, and his entire family, who has gone through so much grief and horror. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 12, 2026, 10:31 AM Original Post It is my Great Honor to endorse America First Patriot, Gabe Firment, who is running to represent the wonderful people of Louisiana's 5th Congressional District! A Highly Respected State Representative, Small Business Owner, and Civic Leader, prior to running for Congress, Gabe has dedicated his life to serving his Community. As your next Congressman, Gabe will fight tirelessly to Grow our Economy, Champion our Farmers and",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-12T18:32:12.436418+00:00",
+      "event_id": "d24f9f7c5199beb987369486",
+      "action_reaction": {
+        "event_id": "d24f9f7c5199beb987369486",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "b0bcbe65e93964a39638dfaa": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8548,29 +8577,6 @@
       "event_id": "f29bb4b7939fb300af3596cb",
       "action_reaction": {
         "event_id": "f29bb4b7939fb300af3596cb",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3207f8d2a7386a7670e0e9a6": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43473",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552779865279715",
-      "title": "TO THE GREAT PEOPLE OF MINNESOTA, GET OUT AND VOTE FOR: – Michele Tafoya for U.S. Senate– Brad Finstad for U.S. Congress (MN-01)– Tom Emmer for U.S. Congress (MN-06)– Michelle Fischbach for U.S. Congress (MN-07)– Pete Stauber for U.S. Congress (MN-08) These Great Patriots have my Complete and Total",
-      "published": "Tue, 03 Nov 2026 13:37:51 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF MINNESOTA, GET OUT AND VOTE FOR: – Michele Tafoya for U.S. Senate– Brad Finstad for U.S. Congress (MN-01)– Tom Emmer for U.S. Congress (MN-06)– Michelle Fischbach for U.S. Congress (MN-07)– Pete Stauber for U.S. Congress (MN-08) These Great Patriots have my Complete and Total TO THE GREAT PEOPLE OF MINNESOTA, GET OUT AND VOTE FOR: – Michele Tafoya for U.S. Senate – Brad Finstad for U.S. Congress (MN-01) – Tom Emmer for U.S. Congress (MN-06) – Michelle Fischbach for U.S. Congress (MN-07) – Pete Stauber for U.S. Congress (MN-08) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/minnesota/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.993967+00:00",
-      "event_id": "3207f8d2a7386a7670e0e9a6",
-      "action_reaction": {
-        "event_id": "3207f8d2a7386a7670e0e9a6",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20726,19 +20732,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-12T18:30:08.691955+00:00",
+      "at": "2026-12-12T18:32:12.712356+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-12T18:30:08.691955+00:00",
+      "at": "2026-12-12T18:32:12.712356+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-12T18:30:08.691955+00:00",
+      "at": "2026-12-12T18:32:12.712356+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
-      "at": "2026-12-12T18:30:08.691955+00:00",
+      "at": "2026-12-12T18:32:12.712356+00:00",
       "market": false
     }
   },
