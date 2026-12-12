@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T23:00:12.858538+00:00",
+  "updated_at": "2026-12-12T23:02:19.108041+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13003,7 +13003,7 @@
       "cusip": ""
     }
   },
-  "morning_brief_date": "2026-12-12",
+  "morning_brief_date": "2026-12-13",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
@@ -20733,19 +20733,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-12T23:00:12.846206+00:00",
+      "at": "2026-12-12T23:02:19.096604+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-12T23:00:12.846206+00:00",
+      "at": "2026-12-12T23:02:19.096604+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
-      "at": "2026-12-12T23:00:12.846206+00:00",
+      "at": "2026-12-12T23:02:19.096604+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43938": {
-      "at": "2026-12-12T23:00:12.846206+00:00",
+      "at": "2026-12-12T23:02:19.096604+00:00",
       "market": false
     }
   },
