@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T08:00:10.015679+00:00",
+  "updated_at": "2026-12-12T08:02:18.191092+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20524,7 +20524,7 @@
     "quote/comunicati": 7,
     "operazioni miliardari": 5
   },
-  "analyst_report_week": "2026-W49",
+  "analyst_report_week": "2026-W50",
   "analyst_posts_seen": {
     "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/": {
       "at": "2026-11-26T14:29:46.154159+00:00",
@@ -20711,7 +20711,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-12T08:00:09.998637+00:00",
+      "at": "2026-12-12T08:02:13.663800+00:00",
       "market": false
     }
   },
