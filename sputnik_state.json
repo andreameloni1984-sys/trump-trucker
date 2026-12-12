@@ -126,76 +126,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "a7c6343d8362e5d0f7a83c4a": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-027765",
-      "form": "4",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslF345X06/rdgdoc.xml",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926027765/xslF345X06/rdgdoc.xml",
-      "event_id": "a7c6343d8362e5d0f7a83c4a",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "506368d72c49ecf708730a64": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-027763",
-      "form": "4",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslF345X06/rdgdoc.xml",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926027763/xslF345X06/rdgdoc.xml",
-      "event_id": "506368d72c49ecf708730a64",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "763b4a356079c7eff5cf0c82": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-027761",
-      "form": "4",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslF345X06/rdgdoc.xml",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926027761/xslF345X06/rdgdoc.xml",
-      "event_id": "763b4a356079c7eff5cf0c82",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "f9579e9735da12e6f820aac4": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-027758",
-      "form": "4",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslF345X06/rdgdoc.xml",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926027758/xslF345X06/rdgdoc.xml",
-      "event_id": "f9579e9735da12e6f820aac4",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "3c3971a91c3e1da656c3b08f": {
-      "source": "SEC_EDGAR",
-      "cik": "0001494730",
-      "accession": "0001104659-26-095936",
-      "form": "SCHEDULE 13G",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslSCHEDULE_13G_X02/primary_doc.xml",
-      "company": "Musk Elon",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926095936/xslSCHEDULE_13G_X02/primary_doc.xml",
-      "event_id": "3c3971a91c3e1da656c3b08f",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "821ecbe46353fea6eddf1617": {
       "source": "SEC_EDGAR",
       "cik": "0001067983",
@@ -556,34 +486,6 @@
       "company": "BERKSHIRE HATHAWAY INC",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/xslForm13F_X02/primary_doc.xml",
       "event_id": "8331c86aa98489a3d5edca88",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "6487f2de59bf7022b786c195": {
-      "source": "SEC_EDGAR",
-      "cik": "0001067983",
-      "accession": "0001193125-26-349574",
-      "form": "4",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslF345X06/ownership.xml",
-      "company": "BERKSHIRE HATHAWAY INC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526349574/xslF345X06/ownership.xml",
-      "event_id": "6487f2de59bf7022b786c195",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "3f499fcc741b0dfcb7613f8f": {
-      "source": "SEC_EDGAR",
-      "cik": "0001067983",
-      "accession": "0001193125-26-349555",
-      "form": "4",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslF345X06/ownership.xml",
-      "company": "BERKSHIRE HATHAWAY INC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526349555/xslF345X06/ownership.xml",
-      "event_id": "3f499fcc741b0dfcb7613f8f",
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
@@ -1064,20 +966,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "96b243cf40eb0b35fce65bca": {
-      "source": "SEC_EDGAR",
-      "cik": "0001061768",
-      "accession": "0001061768-26-000010",
-      "form": "13F-HR",
-      "filed_at": "2026-08-13",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "BAUPOST GROUP LLC/MA",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000010/xslForm13F_X02/primary_doc.xml",
-      "event_id": "96b243cf40eb0b35fce65bca",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "416645176a747dcf2e6a1ccb": {
       "source": "SEC_EDGAR",
       "cik": "0001040273",
@@ -1317,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-11T23:57:08.503974+00:00",
+  "updated_at": "2026-12-12T00:00:10.691307+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20808,7 +20696,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-11T23:57:08.486308+00:00",
+      "at": "2026-12-12T00:00:10.676863+00:00",
       "market": false
     }
   },
