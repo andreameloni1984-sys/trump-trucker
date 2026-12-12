@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T19:27:08.892388+00:00",
+  "updated_at": "2026-12-12T19:30:02.571790+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1228,6 +1228,29 @@
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "a63b270be6cb072d8734c6bd": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/43938",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117774979047142021",
+      "title": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever:",
+      "published": "Sat, 12 Dec 2026 19:26:02 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-12T19:30:02.008515+00:00",
+      "event_id": "a63b270be6cb072d8734c6bd",
+      "action_reaction": {
+        "event_id": "a63b270be6cb072d8734c6bd",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "39321a25ac4ac414e2b3e67a": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8557,29 +8580,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "5e6a5f588f15c0cf0e6eb212": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43475",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552777144209024",
-      "title": "TO THE GREAT PEOPLE OF MISSOURI, GET OUT AND VOTE FOR: – Ann Wagner for U.S. Congress (MO-02)– Bob Onder for U.S. Congress (MO-03)– Mark Alford for U.S. Congress (MO-04)– Rick Brattin for U.S. Congress (MO-05)– Eric Burlison for U.S. Congress (MO-07)– Jason Smith for U.S. Congress (MO-08) These Grea",
-      "published": "Tue, 03 Nov 2026 13:37:10 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF MISSOURI, GET OUT AND VOTE FOR: – Ann Wagner for U.S. Congress (MO-02)– Bob Onder for U.S. Congress (MO-03)– Mark Alford for U.S. Congress (MO-04)– Rick Brattin for U.S. Congress (MO-05)– Eric Burlison for U.S. Congress (MO-07)– Jason Smith for U.S. Congress (MO-08) These Grea TO THE GREAT PEOPLE OF MISSOURI, GET OUT AND VOTE FOR: – Ann Wagner for U.S. Congress (MO-02) – Bob Onder for U.S. Congress (MO-03) – Mark Alford for U.S. Congress (MO-04) – Rick Brattin for U.S. Congress (MO-05) – Eric Burlison for U.S. Congress (MO-07) – Jason Smith for U.S. Congress (MO-08) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/missouri/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.994581+00:00",
-      "event_id": "5e6a5f588f15c0cf0e6eb212",
-      "action_reaction": {
-        "event_id": "5e6a5f588f15c0cf0e6eb212",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13825,7 +13825,8 @@
     "046df4f295cb45efa3158dc2": "2026-12-11T20:30:09.026502+00:00",
     "09c0ff84ff9aaa08aeefa881": "2026-12-12T15:32:23.855098+00:00",
     "6219c40d8bd3999b11ac0821": "2026-12-12T15:36:09.167984+00:00",
-    "b0bcbe65e93964a39638dfaa": "2026-12-12T18:02:14.356159+00:00"
+    "b0bcbe65e93964a39638dfaa": "2026-12-12T18:02:14.356159+00:00",
+    "a63b270be6cb072d8734c6bd": "2026-12-12T19:30:02.008498+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20538,7 +20539,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 28,
+    "Trump": 29,
     "chiamate al mercato": 0,
     "quote/comunicati": 7,
     "operazioni miliardari": 5
@@ -20730,19 +20731,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43933": {
-      "at": "2026-12-12T19:27:08.878995+00:00",
+      "at": "2026-12-12T19:30:02.029042+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-12T19:27:08.878995+00:00",
+      "at": "2026-12-12T19:30:02.029042+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-12T19:27:08.878995+00:00",
+      "at": "2026-12-12T19:30:02.029042+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
-      "at": "2026-12-12T19:27:08.878995+00:00",
+      "at": "2026-12-12T19:30:02.029042+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/43938": {
+      "at": "2026-12-12T19:30:02.029042+00:00",
       "market": false
     }
   },
