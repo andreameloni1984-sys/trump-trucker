@@ -2376,22 +2376,6 @@
       "title": "GameStop’s stock drops 13% after the company floats more than double its share count",
       "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df"
     },
-    "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536": {
-      "acquired": "2026-12-10T10:47:24.661366+00:00",
-      "acquisition_seconds": 324.661366,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-10T10:42:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-      "url": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536"
-    },
     "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62": {
       "acquired": "2026-12-10T16:47:34.103558+00:00",
       "acquisition_seconds": 514.103558,
@@ -4503,38 +4487,6 @@
       "status": "SCARTARE",
       "title": "Financial Trust Asset Management named to PSN Top Guns List of Best Performing Strategies for Q3 2026",
       "url": "https://www.prnewswire.com/news-releases/financial-trust-asset-management-named-to-psn-top-guns-list-of-best-performing-strategies-for-q3-2026-302964697.html"
-    },
-    "https://www.prnewswire.com/news-releases/fintech-abu-dhabi-de-adfw-explora-la-proxima-frontera-de-la-innovacion-financiera-302963220.html": {
-      "acquired": "2026-12-10T10:47:24.783644+00:00",
-      "acquisition_seconds": 504.783644,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T10:39:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Fintech Abu Dhabi de ADFW explora la próxima frontera de la innovación financiera",
-      "url": "https://www.prnewswire.com/news-releases/fintech-abu-dhabi-de-adfw-explora-la-proxima-frontera-de-la-innovacion-financiera-302963220.html"
-    },
-    "https://www.prnewswire.com/news-releases/fintech-abu-dhabi-explore-la-prochaine-frontiere-de-linnovation-financiere-a-ladfw-302963215.html": {
-      "acquired": "2026-12-10T10:47:24.783644+00:00",
-      "acquisition_seconds": 744.783644,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T10:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Fintech Abu Dhabi explore la prochaine frontière de l'innovation financière à l'ADFW",
-      "url": "https://www.prnewswire.com/news-releases/fintech-abu-dhabi-explore-la-prochaine-frontiere-de-linnovation-financiere-a-ladfw-302963215.html"
     },
     "https://www.prnewswire.com/news-releases/first-horizon-corporation-to-announce-fourth-quarter-and-full-year-financial-results-on-january-20-2027-302963769.html": {
       "acquired": "2026-12-10T21:17:40.708043+00:00",
