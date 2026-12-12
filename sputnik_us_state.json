@@ -3462,22 +3462,6 @@
       "title": "Egan-Jones Credit Summary Finds Wider Spreads, Steady Coverage",
       "url": "https://www.prnewswire.com/news-releases/egan-jones-credit-summary-finds-wider-spreads-steady-coverage-302963996.html"
     },
-    "https://www.prnewswire.com/news-releases/egan-jones-examines-modernization-of-the-credit-rating-industry-302963404.html": {
-      "acquired": "2026-12-10T18:02:30.163324+00:00",
-      "acquisition_seconds": 150.163324,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T18:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Egan-Jones Examines Modernization of the Credit Rating Industry",
-      "url": "https://www.prnewswire.com/news-releases/egan-jones-examines-modernization-of-the-credit-rating-industry-302963404.html"
-    },
     "https://www.prnewswire.com/news-releases/el-fondo-de-la-opep-aprueba-una-financiacion-record-de-1-850-millones-de-dolares-para-el-cuarto-trimestre-302964429.html": {
       "acquired": "2026-12-11T10:32:23.283376+00:00",
       "acquisition_seconds": 923.283376,
@@ -4165,22 +4149,6 @@
       "status": "SCARTARE",
       "title": "Kancelarie Hogan Lovells Cadwalader i Cahill Gordon & Reindel informują o zamiarze połączenia",
       "url": "https://www.prnewswire.com/news-releases/kancelarie-hogan-lovells-cadwalader-i-cahill-gordon--reindel-informuj-o-zamiarze-poczenia-302964560.html"
-    },
-    "https://www.prnewswire.com/news-releases/la-contralora-malia-m-cohen-lanza-la-primera-edicion-de-la-academia-de-finanzas-publicas-para-directores-financieros-academia-cfo-con-el-fin-de-fortalecer-la-gestion-financiera-de-california-y-formar-futuros-lideres-896638020.html": {
-      "acquired": "2026-12-10T18:02:30.163324+00:00",
-      "acquisition_seconds": 870.163324,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-10T17:48:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "La Contralora Malia M. Cohen Lanza la Primera Edición de la Academia de Finanzas Públicas para Directores Financieros (Academia CFO) con el Fin de Fortalecer la Gestión Financiera de California y Formar Futuros Líderes",
-      "url": "https://www.prnewswire.com/news-releases/la-contralora-malia-m-cohen-lanza-la-primera-edicion-de-la-academia-de-finanzas-publicas-para-directores-financieros-academia-cfo-con-el-fin-de-fortalecer-la-gestion-financiera-de-california-y-formar-futuros-lideres-896638020.html"
     },
     "https://www.prnewswire.com/news-releases/ladsff-2026-place-leau-linclusion-financiere-et-legalite-des-sexes-au-cur-de-linvestissement-durable-302964725.html": {
       "acquired": "2026-12-11T16:47:27.318920+00:00",
@@ -5061,6 +5029,22 @@
       "status": "SCARTARE",
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law": {
+      "acquired": "2026-12-12T18:02:24.060936+00:00",
+      "acquisition_seconds": 646.060936,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-12T17:51:38+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "Congressional Bill H.R. 1520 Signed into Law",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-4624-signed-into-law": {
       "acquired": "2026-12-10T20:32:26.323003+00:00",
