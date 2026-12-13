@@ -315,6 +315,23 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117780226243630053 President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42",
       "url": "https://truthsocial.com/@realDonaldTrump/117780230026294345"
     },
+    "https://truthsocial.com/@realDonaldTrump/117780710360663376": {
+      "acquired": "2026-12-13T19:47:21.886270+00:00",
+      "acquisition_seconds": 227.704078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-13T19:43:35.024000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP",
+      "url": "https://truthsocial.com/@realDonaldTrump/117780710360663376"
+    },
     "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency": {
       "acquired": "2026-12-12T08:17:31.018080+00:00",
       "acquisition_seconds": 35271.01808,
@@ -1818,22 +1835,6 @@
       "status": "SCARTARE",
       "title": "Roche Bobois St. Pete Tower Unveils Sky Penthouse LUXE, a Two-Level Residence on the Tower's Top Two Floors",
       "url": "https://www.prnewswire.com/news-releases/roche-bobois-st-pete-tower-unveils-sky-penthouse-luxe-a-two-level-residence-on-the-towers-top-two-floors-302966054.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html": {
-      "acquired": "2026-12-11T19:48:40.208539+00:00",
-      "acquisition_seconds": 520.208539,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-11T19:40:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Inner Circle Acknowledges Billie Shively for Her Work in Northern Indiana Real Estate",
-      "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html"
     },
     "https://www.prnewswire.com/news-releases/university-credit-union-supports-childrens-hospitals-through-giving-campaigns-at-ucla-and-uc-davis-302964866.html": {
       "acquired": "2026-12-11T21:02:37.775517+00:00",
