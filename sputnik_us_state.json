@@ -1228,8 +1228,8 @@
       "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191"
     },
     "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a": {
-      "acquired": "2026-12-11T15:02:28.745511+00:00",
-      "acquisition_seconds": 448.745511,
+      "acquired": "2026-12-13T15:02:30.639568+00:00",
+      "acquisition_seconds": 75930.639568,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1237,7 +1237,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-11T14:55:00+00:00",
+      "published": "2026-12-12T17:57:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
@@ -1402,6 +1402,22 @@
       "status": "SCARTARE",
       "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
       "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4"
+    },
+    "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc": {
+      "acquired": "2026-12-13T15:02:30.639568+00:00",
+      "acquisition_seconds": 150.639568,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-13T15:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
+      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc"
     },
     "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258": {
       "acquired": "2026-12-11T17:32:25.135763+00:00",
@@ -2091,22 +2107,6 @@
       "title": "Hogan Lovells Cadwalader und Cahill Gordon & Reindel geben ihre Absicht bekannt, sich zusammenzuschließen",
       "url": "https://www.prnewswire.com/news-releases/hogan-lovells-cadwalader-und-cahill-gordon--reindel-geben-ihre-absicht-bekannt-sich-zusammenzuschlieWen-302965983.html"
     },
-    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-marcy-basrawala-examines-the-reality-of-year-round-lake-norman-living-302963999.html": {
-      "acquired": "2026-12-11T15:02:28.763763+00:00",
-      "acquisition_seconds": 268.763763,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-11T14:58:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Real Estate Expert Marcy Basrawala Examines the Reality of Year-Round Lake Norman Living",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-marcy-basrawala-examines-the-reality-of-year-round-lake-norman-living-302963999.html"
-    },
     "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-riz-gilani-explains-what-drives-chicago-home-values-by-neighborhood-302964125.html": {
       "acquired": "2026-12-11T16:02:27.960967+00:00",
       "acquisition_seconds": 387.960967,
@@ -2298,22 +2298,6 @@
       "status": "SCARTARE",
       "title": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
       "url": "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html"
-    },
-    "https://www.prnewswire.com/news-releases/tampa-bay-federal-credit-union-selects-alkami-to-transform-its-digital-banking-experience-302963757.html": {
-      "acquired": "2026-12-11T15:02:28.763763+00:00",
-      "acquisition_seconds": 148.763763,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-11T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Tampa Bay Federal Credit Union Selects Alkami to Transform Its Digital Banking Experience",
-      "url": "https://www.prnewswire.com/news-releases/tampa-bay-federal-credit-union-selects-alkami-to-transform-its-digital-banking-experience-302963757.html"
     },
     "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html": {
       "acquired": "2026-12-11T19:48:40.208539+00:00",
