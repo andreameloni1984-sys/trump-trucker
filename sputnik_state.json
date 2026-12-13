@@ -1051,15 +1051,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-13T19:24:08.520869+00:00",
+  "updated_at": "2026-12-13T19:47:13.618503+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "d34277fe09d1843b7701a674",
+    "TRUTH_ARCHIVE": "02142a9734f55114b8c1d333",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "02142a9734f55114b8c1d333": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 13, 2026, 2:43 PM Original Post Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 13, 2026, 12:41 PM Original Post President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 x.com CobraEmergency (@CobraEmergency) on X President Xi Jinping of China has arrived in Florida aboard a Boeing 747 with Air China. The president will be attending the G20 summit at Trump National Doral golf club. He will also have a private meeting with President Donald Trump (@POTUS). Donald J. Trump @realDonaldTrump · December 13, 2026, 12:40 PM Original Post Donald J. Trump @realDonaldTrump · December 13, 2026, 12:40 PM Original Post Donald J. Trump @realDonaldTrump · December 13, 2026, 12:38 PM Original Post Donald J. Trump @realDonaldTrump ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-13T19:47:13.151463+00:00",
+      "event_id": "02142a9734f55114b8c1d333",
+      "action_reaction": {
+        "event_id": "02142a9734f55114b8c1d333",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "d34277fe09d1843b7701a674": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8383,29 +8412,6 @@
       "event_id": "043dcbb50e386b559757e852",
       "action_reaction": {
         "event_id": "043dcbb50e386b559757e852",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "0a90905d7248c255005f5a22": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43487",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117560785494219046",
-      "title": "Too bad the Senate has not yet approved the Sunshine Protection Act or, the I Don’t Want to Change My Clocks Anymore Act. It’s so dark outside, so early (Sunset was 5:06 P.M., and it was dark by 5:31 P.M. — Isn’t that ridiculous?). Just a few days ago it was so nice and sunny at this same time. In a",
-      "published": "Wed, 04 Nov 2026 23:33:47 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Too bad the Senate has not yet approved the Sunshine Protection Act or, the I Don’t Want to Change My Clocks Anymore Act. It’s so dark outside, so early (Sunset was 5:06 P.M., and it was dark by 5:31 P.M. — Isn’t that ridiculous?). Just a few days ago it was so nice and sunny at this same time. In a Too bad the Senate has not yet approved the Sunshine Protection Act or, the I Don’t Want to Change My Clocks Anymore Act. It’s so dark outside, so early (Sunset was 5:06 P.M., and it was dark by 5:31 P.M. — Isn’t that ridiculous?). Just a few days ago it was so nice and sunny at this same time. In addition, everyone’s been running around changing their clocks all over the place. I didn’t want to make a big deal out of this prior to the Election because I didn’t want to have certain Senators lose their Race, in a landslide, but it is too bad they can’t get it done. The House sent it over to the Senate with great bipartisan support, numerous times (308-117), but the Senate didn’t take it up. We have far bigger priorities, but I will keep fighting for this! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-05T02:54:47.913703+00:00",
-      "event_id": "0a90905d7248c255005f5a22",
-      "action_reaction": {
-        "event_id": "0a90905d7248c255005f5a22",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
