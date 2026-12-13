@@ -448,48 +448,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "6f1e75903aa423cdae66b60a": {
-      "source": "SEC_EDGAR",
-      "cik": "0001067983",
-      "accession": "0001193125-26-352910",
-      "form": "SCHEDULE 13G/A",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslSCHEDULE_13G_X02/primary_doc.xml",
-      "company": "BERKSHIRE HATHAWAY INC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352910/xslSCHEDULE_13G_X02/primary_doc.xml",
-      "event_id": "6f1e75903aa423cdae66b60a",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "11e8f1fdebf1d3a0cf2f4778": {
-      "source": "SEC_EDGAR",
-      "cik": "0001067983",
-      "accession": "0001193125-26-352904",
-      "form": "SCHEDULE 13G",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslSCHEDULE_13G_X02/primary_doc.xml",
-      "company": "BERKSHIRE HATHAWAY INC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352904/xslSCHEDULE_13G_X02/primary_doc.xml",
-      "event_id": "11e8f1fdebf1d3a0cf2f4778",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "8331c86aa98489a3d5edca88": {
-      "source": "SEC_EDGAR",
-      "cik": "0001067983",
-      "accession": "0001193125-26-352200",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "BERKSHIRE HATHAWAY INC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/xslForm13F_X02/primary_doc.xml",
-      "event_id": "8331c86aa98489a3d5edca88",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "9e9658fe064155ed7b317b7e": {
       "source": "SEC_EDGAR",
       "cik": "0001336528",
@@ -644,20 +602,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "8f049cd5e3a204669d98769f": {
-      "source": "SEC_EDGAR",
-      "cik": "0000921669",
-      "accession": "0001539497-26-002243",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "ICAHN CARL C",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002243/xslForm13F_X02/primary_doc.xml",
-      "event_id": "8f049cd5e3a204669d98769f",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "d0ccc9344dace79a7261873a": {
       "source": "SEC_EDGAR",
       "cik": "0001536411",
@@ -700,20 +644,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "7c1c66b5c99c7c8489398fc4": {
-      "source": "SEC_EDGAR",
-      "cik": "0001536411",
-      "accession": "0001536411-26-000006",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "Duquesne Family Office LLC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000006/xslForm13F_X02/primary_doc.xml",
-      "event_id": "7c1c66b5c99c7c8489398fc4",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "12a53628f1ddaccd34f41060": {
       "source": "SEC_EDGAR",
       "cik": "0001035674",
@@ -724,20 +654,6 @@
       "company": "PAULSON & CO. INC.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1035674/000101359426001205/xslForm13F_X02/primary_doc.xml",
       "event_id": "12a53628f1ddaccd34f41060",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "8909fb00255847a169dafbcb": {
-      "source": "SEC_EDGAR",
-      "cik": "0001035674",
-      "accession": "0001013594-26-000913",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "PAULSON & CO. INC.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1035674/000101359426000913/xslForm13F_X02/primary_doc.xml",
-      "event_id": "8909fb00255847a169dafbcb",
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
@@ -784,20 +700,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "d52de757e7a349fa62d0c2ae": {
-      "source": "SEC_EDGAR",
-      "cik": "0001656456",
-      "accession": "0001656456-26-000003",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "Appaloosa LP",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000003/xslForm13F_X02/primary_doc.xml",
-      "event_id": "d52de757e7a349fa62d0c2ae",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "29a1b1029f69249e98ee1f28": {
       "source": "SEC_EDGAR",
       "cik": "0001029160",
@@ -808,34 +710,6 @@
       "company": "SOROS FUND MANAGEMENT LLC",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004530/xslForm13F_X02/primary_doc.xml",
       "event_id": "29a1b1029f69249e98ee1f28",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "5c2f88598923beb73e384d3c": {
-      "source": "SEC_EDGAR",
-      "cik": "0001029160",
-      "accession": "0000902664-26-003512",
-      "form": "SCHEDULE 13G/A",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslSCHEDULE_13G_X02/primary_doc.xml",
-      "company": "SOROS FUND MANAGEMENT LLC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426003512/xslSCHEDULE_13G_X02/primary_doc.xml",
-      "event_id": "5c2f88598923beb73e384d3c",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "bfe1dc8c8d060aedc9118a5a": {
-      "source": "SEC_EDGAR",
-      "cik": "0001029160",
-      "accession": "0000902664-26-003507",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "SOROS FUND MANAGEMENT LLC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426003507/xslForm13F_X02/primary_doc.xml",
-      "event_id": "bfe1dc8c8d060aedc9118a5a",
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
@@ -1064,20 +938,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "bc5900f3f883c61f9fd00f76": {
-      "source": "SEC_EDGAR",
-      "cik": "0001040273",
-      "accession": "0001040273-26-000003",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "Third Point LLC",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000003/xslForm13F_X02/primary_doc.xml",
-      "event_id": "bc5900f3f883c61f9fd00f76",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "9bcd555a27f703efd742d221": {
       "source": "SEC_EDGAR",
       "cik": "0001791786",
@@ -1130,34 +990,6 @@
       "company": "Elliott Investment Management L.P.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/1791786/000091957426006414/xslSCHEDULE_13D_X02/primary_doc.xml",
       "event_id": "beed805fd4670e170569b281",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "339f898356b38fe33ccf7a71": {
-      "source": "SEC_EDGAR",
-      "cik": "0001791786",
-      "accession": "0001013594-26-000915",
-      "form": "13F-HR",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslForm13F_X02/primary_doc.xml",
-      "company": "Elliott Investment Management L.P.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1791786/000101359426000915/xslForm13F_X02/primary_doc.xml",
-      "event_id": "339f898356b38fe33ccf7a71",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
-    "77f6bf466e015cca36e7d37e": {
-      "source": "SEC_EDGAR",
-      "cik": "0001791786",
-      "accession": "0000919574-26-005513",
-      "form": "SCHEDULE 13G",
-      "filed_at": "2026-08-14",
-      "primary_document": "xslSCHEDULE_13G_X02/primary_doc.xml",
-      "company": "Elliott Investment Management L.P.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1791786/000091957426005513/xslSCHEDULE_13G_X02/primary_doc.xml",
-      "event_id": "77f6bf466e015cca36e7d37e",
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
@@ -1219,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-12T23:57:13.690089+00:00",
+  "updated_at": "2026-12-13T00:00:16.784650+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20733,19 +20565,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-12T23:57:13.678620+00:00",
+      "at": "2026-12-13T00:00:16.769854+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-12T23:57:13.678620+00:00",
+      "at": "2026-12-13T00:00:16.769854+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
-      "at": "2026-12-12T23:57:13.678620+00:00",
+      "at": "2026-12-13T00:00:16.769854+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43938": {
-      "at": "2026-12-12T23:57:13.678620+00:00",
+      "at": "2026-12-13T00:00:16.769854+00:00",
       "market": false
     }
   },
