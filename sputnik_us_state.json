@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill": {
-      "acquired": "2026-12-11T22:02:45.031273+00:00",
-      "acquisition_seconds": 4725.031273,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "fda",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "LLY",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-11T20:44:00+00:00",
-      "source": "Eli Lilly Investor Relations",
-      "status": "SCARTARE",
-      "title": "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes",
-      "url": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-foundayo-orforglipron-once-daily-glp-1-pill"
-    },
     "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": {
       "acquired": "2026-12-12T21:17:16.179641+00:00",
       "acquisition_seconds": 4636.179641,
@@ -1451,22 +1435,6 @@
       "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
       "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb"
     },
-    "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07": {
-      "acquired": "2026-12-11T20:47:26.747252+00:00",
-      "acquisition_seconds": 266.747252,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-11T20:43:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07"
-    },
     "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97": {
       "acquired": "2026-12-12T20:02:23.711609+00:00",
       "acquisition_seconds": 743.711609,
@@ -1547,22 +1515,6 @@
       "title": "CNA Appoints Lance Lonergan to its Board of Directors",
       "url": "https://www.prnewswire.com/news-releases/cna-appoints-lance-lonergan-to-its-board-of-directors-302964842.html"
     },
-    "https://www.prnewswire.com/news-releases/curi-responds-to-am-bests-rating-decision-302964816.html": {
-      "acquired": "2026-12-11T20:47:26.735387+00:00",
-      "acquisition_seconds": 746.735387,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-11T20:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Curi Responds to AM Best's Rating Decision",
-      "url": "https://www.prnewswire.com/news-releases/curi-responds-to-am-bests-rating-decision-302964816.html"
-    },
     "https://www.prnewswire.com/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction-302964917.html": {
       "acquired": "2026-12-11T22:47:33.627428+00:00",
       "acquisition_seconds": 693.627428,
@@ -1594,22 +1546,6 @@
       "status": "SCARTARE",
       "title": "Enbridge Inc. and Westcoast Energy Inc. Announce Noteholder Approval of Proposed Debt Exchange Transaction",
       "url": "https://www.prnewswire.com/news-releases/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction-856822362.html"
-    },
-    "https://www.prnewswire.com/news-releases/first-horizon-operations-earns-2026-achievement-award-from-tncpe-302964856.html": {
-      "acquired": "2026-12-11T20:47:26.735387+00:00",
-      "acquisition_seconds": 746.735387,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-11T20:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "First Horizon Operations Earns 2026 Achievement Award from TNCPE",
-      "url": "https://www.prnewswire.com/news-releases/first-horizon-operations-earns-2026-achievement-award-from-tncpe-302964856.html"
     },
     "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-sl-green-on-350-madison-joint-venture-and-500m-loan-for-750-third-avenue-conversion-302964817.html": {
       "acquired": "2026-12-11T21:32:35.243557+00:00",
