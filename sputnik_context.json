@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever:",
+   "published": "2026-12-13T22:14:07+00:00",
+   "url": "https://www.trumpstruth.org/statuses/43951",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "RATES_MACRO"
+   ],
+   "bias": []
+  },
+  {
    "title": "Presidential Message on the 390th Birthday of the National Guard",
    "published": "2026-12-13T21:43:23+00:00",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
@@ -175,5 +185,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-13T22:00:14.118437+00:00"
+ "updated_at": "2026-12-13T22:15:12.159970+00:00"
 }
