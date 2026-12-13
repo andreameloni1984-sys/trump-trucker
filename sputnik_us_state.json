@@ -266,6 +266,38 @@
       "title": "Image post from December 13, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117776886329375484"
     },
+    "https://truthsocial.com/@realDonaldTrump/117780218094948893": {
+      "acquired": "2026-12-13T18:32:25.569708+00:00",
+      "acquisition_seconds": 3242.569708,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-13T17:38:23+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 13, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117780218094948893"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117780226243630053": {
+      "acquired": "2026-12-13T18:32:25.569708+00:00",
+      "acquisition_seconds": 3118.569708,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-13T17:40:27+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 13, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117780226243630053"
+    },
     "https://truthsocial.com/@realDonaldTrump/117780230026294345": {
       "acquired": "2026-12-13T17:47:42.027033+00:00",
       "acquisition_seconds": 377.42014,
@@ -1818,22 +1850,6 @@
       "status": "SCARTARE",
       "title": "Roche Bobois St. Pete Tower Unveils Sky Penthouse LUXE, a Two-Level Residence on the Tower's Top Two Floors",
       "url": "https://www.prnewswire.com/news-releases/roche-bobois-st-pete-tower-unveils-sky-penthouse-luxe-a-two-level-residence-on-the-towers-top-two-floors-302966054.html"
-    },
-    "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html": {
-      "acquired": "2026-12-11T18:32:24.798929+00:00",
-      "acquisition_seconds": 204.798929,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-11T18:29:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Shareholder Returns Kept Climbing in the Week the Fed Lifted Rates",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html"
     },
     "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-billie-shively-for-her-work-in-northern-indiana-real-estate-302964743.html": {
       "acquired": "2026-12-11T19:48:40.208539+00:00",
