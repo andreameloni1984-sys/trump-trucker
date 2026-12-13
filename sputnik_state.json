@@ -1051,15 +1051,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-13T01:30:09.664337+00:00",
+  "updated_at": "2026-12-13T01:32:24.570256+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "906851555f96c88d76abfaf0",
+    "TRUTH_ARCHIVE": "399229e5b730989b535c1a9b",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "399229e5b730989b535c1a9b": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 12, 2026, 8:29 PM Original Post Donald J. Trump @realDonaldTrump · December 12, 2026, 8:14 PM Original Post Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 12, 2026, 8:10 PM Original Post Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really what people want? Jesse Jackson was a friend of mine, he didn’t like Obama, and Obama didn’t like him. Now Obama wants to take off the name, “Andrew Jackson,” one of the most cherished of American Icons, and put Jesse’s name up. I think we can do much better for Jesse than this. If Jesse were here, he wouldn’t want it, and neither should Obama! President DONALD J. TRUMP Donald J. Trump @realDonaldTr",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-13T01:32:23.465779+00:00",
+      "event_id": "399229e5b730989b535c1a9b",
+      "action_reaction": {
+        "event_id": "399229e5b730989b535c1a9b",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "906851555f96c88d76abfaf0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8378,29 +8399,6 @@
       "event_id": "cccdf5e8e6f3a217fe501d03",
       "action_reaction": {
         "event_id": "cccdf5e8e6f3a217fe501d03",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3c36ab1b17181adc8eeb0ece": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43479",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117552769135757700",
-      "title": "TO THE GREAT PEOPLE OF NEW HAMPSHIRE, GET OUT AND VOTE FOR: – John Sununu for U.S. Senate– Anthony DiLorenzo for U.S. Congress (NH-01) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMPswampthevoteusa.com/new-hampshire/",
-      "published": "Tue, 03 Nov 2026 13:35:07 +0000",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "TO THE GREAT PEOPLE OF NEW HAMPSHIRE, GET OUT AND VOTE FOR: – John Sununu for U.S. Senate– Anthony DiLorenzo for U.S. Congress (NH-01) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMPswampthevoteusa.com/new-hampshire/ TO THE GREAT PEOPLE OF NEW HAMPSHIRE, GET OUT AND VOTE FOR: – John Sununu for U.S. Senate – Anthony DiLorenzo for U.S. Congress (NH-01) These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP swampthevoteusa.com/new-hampshire/ View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-04T09:31:38.995703+00:00",
-      "event_id": "3c36ab1b17181adc8eeb0ece",
-      "action_reaction": {
-        "event_id": "3c36ab1b17181adc8eeb0ece",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20561,19 +20559,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43934": {
-      "at": "2026-12-13T01:30:09.648793+00:00",
+      "at": "2026-12-13T01:32:24.558809+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43935": {
-      "at": "2026-12-13T01:30:09.648793+00:00",
+      "at": "2026-12-13T01:32:24.558809+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/": {
-      "at": "2026-12-13T01:30:09.648793+00:00",
+      "at": "2026-12-13T01:32:24.558809+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43938": {
-      "at": "2026-12-13T01:30:09.648793+00:00",
+      "at": "2026-12-13T01:32:24.558809+00:00",
       "market": false
     }
   },
