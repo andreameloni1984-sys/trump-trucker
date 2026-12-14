@@ -32,23 +32,6 @@
       "title": "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
       "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class"
     },
-    "https://truthsocial.com/@realDonaldTrump/117774979047142021": {
-      "acquired": "2026-12-12T19:32:23.228850+00:00",
-      "acquisition_seconds": 382.374699,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-12T19:26:02.120000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever",
-      "url": "https://truthsocial.com/@realDonaldTrump/117774979047142021"
-    },
     "https://truthsocial.com/@realDonaldTrump/117776272200977154": {
       "acquired": "2026-12-13T01:47:27.522387+00:00",
       "acquisition_seconds": 3153.522387,
@@ -551,6 +534,22 @@
       "status": "SCARTARE",
       "title": "Bill Ackman is steering clear of Nvidia’s stock — and says these three tech giants are much easier to bet on",
       "url": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c"
+    },
+    "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903": {
+      "acquired": "2026-12-14T19:32:23.479054+00:00",
+      "acquisition_seconds": 803.479054,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T19:19:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Feeling checked out at work? Here’s how to get your spark back.",
+      "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903"
     },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
       "acquired": "2026-12-14T02:02:22.169436+00:00",
@@ -1735,6 +1734,22 @@
       "status": "SCARTARE",
       "title": "GiGi's Playhouse Launches Safe Together, a New Safety Education Program for Adults with Down Syndrome, Presented by Sunbelt Rentals",
       "url": "https://www.prnewswire.com/news-releases/gigis-playhouse-launches-safe-together-a-new-safety-education-program-for-adults-with-down-syndrome-presented-by-sunbelt-rentals-302966729.html"
+    },
+    "https://www.prnewswire.com/news-releases/giving-back-a-holiday-tradition-at-spectrum-investment-advisors-302966920.html": {
+      "acquired": "2026-12-14T19:32:23.518856+00:00",
+      "acquisition_seconds": 623.518856,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T19:22:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Giving Back: A Holiday Tradition at Spectrum Investment Advisors",
+      "url": "https://www.prnewswire.com/news-releases/giving-back-a-holiday-tradition-at-spectrum-investment-advisors-302966920.html"
     },
     "https://www.prnewswire.com/news-releases/global-ma-on-track-for-5-6-trillion-in-2026-as-first-wave-of-ai-deals-arrivesbain--company-302964894.html": {
       "acquired": "2026-12-14T11:17:21.990056+00:00",
