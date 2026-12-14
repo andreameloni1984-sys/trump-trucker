@@ -860,6 +860,22 @@
       "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
       "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4"
     },
+    "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f": {
+      "acquired": "2026-12-14T10:02:37.305832+00:00",
+      "acquisition_seconds": 817.305832,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T09:49:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+      "url": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f"
+    },
     "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b": {
       "acquired": "2026-12-13T18:02:35.576702+00:00",
       "acquisition_seconds": 7595.576702,
@@ -907,6 +923,22 @@
       "status": "SCARTARE",
       "title": "DAR GLOBAL APPOINTS MAIN CONTRACTORS FOR TRUMP PLAZA JEDDAH",
       "url": "https://www.prnewswire.com/news-releases/dar-global-appoints-main-contractors-for-trump-plaza-jeddah-302966417.html"
+    },
+    "https://www.prnewswire.com/news-releases/elron-ventures-announces-the-appointment-of-ran-tal-as-chief-financial-officer-302966489.html": {
+      "acquired": "2026-12-14T10:02:37.318756+00:00",
+      "acquisition_seconds": 397.318756,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T09:56:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Elron Ventures Announces the Appointment of Ran Tal as Chief Financial Officer",
+      "url": "https://www.prnewswire.com/news-releases/elron-ventures-announces-the-appointment-of-ran-tal-as-chief-financial-officer-302966489.html"
     },
     "https://www.prnewswire.com/news-releases/g20-should-drive-growth-enhance-global-governance-by-promoting-cooperation-china-daily-editorial-302966182.html": {
       "acquired": "2026-12-14T00:17:21.875831+00:00",
