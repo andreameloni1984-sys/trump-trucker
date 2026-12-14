@@ -732,6 +732,22 @@
       "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
       "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5"
     },
+    "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe": {
+      "acquired": "2026-12-14T13:17:28.240542+00:00",
+      "acquisition_seconds": 388.240542,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T13:11:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The S&P 500 will rise 21% next year, according to these strategists. Here’s what investors are getting wrong about tech stocks.",
+      "url": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe"
+    },
     "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f": {
       "acquired": "2026-12-14T10:02:37.305832+00:00",
       "acquisition_seconds": 817.305832,
@@ -811,6 +827,22 @@
       "status": "SCARTARE",
       "title": "Aflac Incorporated Announces Management Changes",
       "url": "https://www.prnewswire.com/news-releases/aflac-incorporated-announces-management-changes-302966528.html"
+    },
+    "https://www.prnewswire.com/news-releases/arcline-completes-first-follow-on-offering-of-arxis-with-1-4-billion-investor-distribution-302966601.html": {
+      "acquired": "2026-12-14T13:17:28.320616+00:00",
+      "acquisition_seconds": 448.320616,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:10:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Arcline Completes First Follow-On Offering of Arxis with $1.4 Billion Investor Distribution",
+      "url": "https://www.prnewswire.com/news-releases/arcline-completes-first-follow-on-offering-of-arxis-with-1-4-billion-investor-distribution-302966601.html"
     },
     "https://www.prnewswire.com/news-releases/as-financial-strain-grows-for-military-families-operation-homefront-and-csx-answer-the-call-302964784.html": {
       "acquired": "2026-12-14T11:02:31.607861+00:00",
