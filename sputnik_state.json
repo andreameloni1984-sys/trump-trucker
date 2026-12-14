@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T13:15:09.107562+00:00",
+  "updated_at": "2026-12-14T13:17:19.591220+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20605,11 +20605,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T13:15:09.091976+00:00",
+      "at": "2026-12-14T13:17:19.582975+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T13:15:09.091976+00:00",
+      "at": "2026-12-14T13:17:19.582975+00:00",
       "market": false
     }
   },
@@ -22378,7 +22378,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-077968",
       "0002021736-26-000002",
       "0001193125-26-491123",
       "0001104659-26-135638",
@@ -24377,7 +24376,8 @@
       "0001781319-26-000014",
       "0002069480-26-000016",
       "0001581001-26-000014",
-      "0001193125-26-495264"
+      "0001193125-26-495264",
+      "0001753926-26-002406"
     ],
     "queue": [],
     "buys": {
