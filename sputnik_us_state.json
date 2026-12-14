@@ -364,21 +364,69 @@
       "title": "ABO-Group Environment werd geïnformeerd over de voorgenomen gedwongen verkoop van aandelen",
       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420436/0/nl/abo-group-environment-werd-ge%C3%AFnformeerd-over-de-voorgenomen-gedwongen-verkoop-van-aandelen.html"
     },
-    "https://www.govinfo.gov/app/details/BILLS-115hr5447rds": {
-      "acquired": "2026-12-12T14:02:20.927684+00:00",
-      "acquisition_seconds": 680.927684,
+    "https://www.globenewswire.com/news-release/2026/12/14/3420638/0/en/defi-development-corp-extends-sol-accumulation-streak-to-14-weeks-as-chad-completes-its-50th-consecutive-business-day-dividend-payment.html": {
+      "acquired": "2026-12-14T14:02:34.437689+00:00",
+      "acquisition_seconds": 3754.437689,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
       "evidence": "direzione o conferma insufficiente",
       "issuer": "",
-      "kind": "bills",
+      "kind": "wire",
       "penalized": [],
-      "published": "2026-12-12T13:51:00+00:00",
-      "source": "Congresso / GovInfo",
+      "published": "2026-12-14T13:00:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "H.R. 5447 (RDS) - Music Modernization Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-115hr5447rds"
+      "title": "DeFi Development Corp. Extends SOL Accumulation Streak to 14 Weeks as CHAD Completes Its 50th Consecutive Business-Day Dividend Payment",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420638/0/en/defi-development-corp-extends-sol-accumulation-streak-to-14-weeks-as-chad-completes-its-50th-consecutive-business-day-dividend-payment.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/14/3420687/0/en/reliance-global-group-announces-fda-breakthrough-therapy-designation-for-innervate-radiopharmaceuticals-pediatric-cancer-imaging-drug.html": {
+      "acquired": "2026-12-14T14:02:34.437689+00:00",
+      "acquisition_seconds": 1954.437689,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fda",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:30:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Reliance Global Group Announces FDA Breakthrough Therapy Designation for Innervate Radiopharmaceuticals’ Pediatric Cancer Imaging Drug",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420687/0/en/reliance-global-group-announces-fda-breakthrough-therapy-designation-for-innervate-radiopharmaceuticals-pediatric-cancer-imaging-drug.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/14/3420713/0/en/nuvectis-pharma-highlights-48-week-phase-3-data-for-ciprocopan-nxp100-in-patients-with-pnh-presented-at-the-ash-annual-meeting.html": {
+      "acquired": "2026-12-14T14:02:34.437689+00:00",
+      "acquisition_seconds": 1654.437689,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:35:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Nuvectis Pharma Highlights 48-Week Phase 3 Data for Ciprocopan (NXP100) in Patients with PNH Presented at the ASH Annual Meeting",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420713/0/en/nuvectis-pharma-highlights-48-week-phase-3-data-for-ciprocopan-nxp100-in-patients-with-pnh-presented-at-the-ash-annual-meeting.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/14/3420735/0/en/payrewards-teams-up-with-frequentfan-to-turn-business-bills-into-courtside-seats-suites-and-vip-experiences.html": {
+      "acquired": "2026-12-14T14:02:34.437689+00:00",
+      "acquisition_seconds": 154.437689,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PayRewards Teams Up With FrequentFan to Turn Business Bills Into Courtside Seats, Suites and VIP Experiences",
+      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420735/0/en/payrewards-teams-up-with-frequentfan-to-turn-business-bills-into-courtside-seats-suites-and-vip-experiences.html"
     },
     "https://www.govinfo.gov/app/details/PLAW-119publ152": {
       "acquired": "2026-12-14T13:22:01.838804+00:00",
@@ -940,6 +988,22 @@
       "title": "Ascentix Partners Continues Expansion of Team of Senior Professionals with Addition of Dr. Alex David as Partner",
       "url": "https://www.prnewswire.com/news-releases/ascentix-partners-continues-expansion-of-team-of-senior-professionals-with-addition-of-dr-alex-david-as-partner-302964157.html"
     },
+    "https://www.prnewswire.com/news-releases/avalara-named-a-leader-in-three-idc-marketscapes-on-worldwide-ai-enabled-saas-and-use-tax-automation-and-value-added-tax-management-applications-302966191.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Avalara Named a Leader in Three IDC MarketScapes on Worldwide AI-Enabled SaaS and Use Tax Automation, and Value-Added Tax Management Applications",
+      "url": "https://www.prnewswire.com/news-releases/avalara-named-a-leader-in-three-idc-marketscapes-on-worldwide-ai-enabled-saas-and-use-tax-automation-and-value-added-tax-management-applications-302966191.html"
+    },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html": {
       "acquired": "2026-12-14T13:32:23.088555+00:00",
       "acquisition_seconds": 143.088555,
@@ -987,6 +1051,22 @@
       "status": "SCARTARE",
       "title": "Capital Group Launches New Initiatives to Expand Retirement Access for Small Businesses",
       "url": "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html"
+    },
+    "https://www.prnewswire.com/news-releases/cocc-and-baker-hill-partner-to-advance-commercial-lending-302964696.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 814.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:49:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "COCC and Baker Hill Partner to Advance Commercial Lending",
+      "url": "https://www.prnewswire.com/news-releases/cocc-and-baker-hill-partner-to-advance-commercial-lending-302964696.html"
     },
     "https://www.prnewswire.com/news-releases/coldstream-advances-its-full-financial-service-model-with-expansion-of-coldstream-tax--consulting-302966013.html": {
       "acquired": "2026-12-14T11:02:31.607861+00:00",
@@ -1116,6 +1196,22 @@
       "title": "Elron Ventures Announces the Appointment of Ran Tal as Chief Financial Officer",
       "url": "https://www.prnewswire.com/news-releases/elron-ventures-announces-the-appointment-of-ran-tal-as-chief-financial-officer-302966489.html"
     },
+    "https://www.prnewswire.com/news-releases/erin-donnelly-joins-guardian-as-head-of-annuities-focused-on-helping-more-americans-turn-savings-into-lasting-retirement-income-302964871.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Erin Donnelly joins Guardian as Head of Annuities, focused on helping more Americans turn savings into lasting retirement income",
+      "url": "https://www.prnewswire.com/news-releases/erin-donnelly-joins-guardian-as-head-of-annuities-focused-on-helping-more-americans-turn-savings-into-lasting-retirement-income-302964871.html"
+    },
     "https://www.prnewswire.com/news-releases/finastra-universal-banking-essence-positioned-as-a-leader-in-the-spark-matrix-retail-core-banking-systems-emea-2026-by-qks-group-302966556.html": {
       "acquired": "2026-12-14T11:47:26.978444+00:00",
       "acquisition_seconds": 746.978444,
@@ -1131,6 +1227,22 @@
       "status": "SCARTARE",
       "title": "Finastra Universal Banking (Essence) positioned as a Leader in the SPARK Matrix™: Retail Core Banking Systems, EMEA 2026 by QKS Group",
       "url": "https://www.prnewswire.com/news-releases/finastra-universal-banking-essence-positioned-as-a-leader-in-the-spark-matrix-retail-core-banking-systems-emea-2026-by-qks-group-302966556.html"
+    },
+    "https://www.prnewswire.com/news-releases/g-3-chickadee-rebrands-as-nexomer-engineered-materials-302966621.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 454.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "G-3 Chickadee Rebrands as NEXOMER Engineered Materials",
+      "url": "https://www.prnewswire.com/news-releases/g-3-chickadee-rebrands-as-nexomer-engineered-materials-302966621.html"
     },
     "https://www.prnewswire.com/news-releases/g20-should-drive-growth-enhance-global-governance-by-promoting-cooperation-china-daily-editorial-302966182.html": {
       "acquired": "2026-12-14T00:17:21.875831+00:00",
@@ -1212,6 +1324,22 @@
       "title": "'I Lost Everything' -- Jim Rogers on AI, Gold and the Cost of Overconfidence",
       "url": "https://www.prnewswire.com/news-releases/i-lost-everything--jim-rogers-on-ai-gold-and-the-cost-of-overconfidence-302966575.html"
     },
+    "https://www.prnewswire.com/news-releases/in-hellonation-tax-planning--bookkeeping-experts-jake-flader--jonathan-williams-explain-how-clean-books-strengthen-tax-planning-302960140.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 754.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:50:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Tax Planning & Bookkeeping Experts Jake Flader & Jonathan Williams Explain How Clean Books Strengthen Tax Planning",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-tax-planning--bookkeeping-experts-jake-flader--jonathan-williams-explain-how-clean-books-strengthen-tax-planning-302960140.html"
+    },
     "https://www.prnewswire.com/news-releases/indices-claw-back-some-losses-friday-after-a-rough-week-of-selling-302966610.html": {
       "acquired": "2026-12-14T13:22:01.888058+00:00",
       "acquisition_seconds": 241.888058,
@@ -1243,6 +1371,22 @@
       "status": "SCARTARE",
       "title": "IQST - IQSTEL Highlights 2027 Growth Catalysts at Emerging Growth Conference: Microdrama Launch, Non-Dilutive Ultranet Acquisition and $15 Million EBITDA Run Rate Target",
       "url": "https://www.prnewswire.com/news-releases/iqst--iqstel-highlights-2027-growth-catalysts-at-emerging-growth-conference-microdrama-launch-non-dilutive-ultranet-acquisition-and-15-million-ebitda-run-rate-target-302966141.html"
+    },
+    "https://www.prnewswire.com/news-releases/john-j-malm--associates-secures-230-000-settlement-for-illinois-family-injured-when-suv-struck-stopped-utvs-302964738.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "John J. Malm & Associates Secures $230,000 Settlement for Illinois Family Injured When SUV Struck Stopped UTVs",
+      "url": "https://www.prnewswire.com/news-releases/john-j-malm--associates-secures-230-000-settlement-for-illinois-family-injured-when-suv-struck-stopped-utvs-302964738.html"
     },
     "https://www.prnewswire.com/news-releases/jt-crop-annonce-lacquisition-dascenza-aupres-du-groupe-rovensa-302966554.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
@@ -1500,6 +1644,54 @@
       "title": "Pappas Study Shows Glut of TIF Districts Make Taxes Soar",
       "url": "https://www.prnewswire.com/news-releases/pappas-study-shows-glut-of-tif-districts-make-taxes-soar-302964811.html"
     },
+    "https://www.prnewswire.com/news-releases/peter-ramsumair-joins-ridgewood-infrastructure-as-partner-302966042.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Peter Ramsumair Joins Ridgewood Infrastructure as Partner",
+      "url": "https://www.prnewswire.com/news-releases/peter-ramsumair-joins-ridgewood-infrastructure-as-partner-302966042.html"
+    },
+    "https://www.prnewswire.com/news-releases/peter-ramsumair-joins-ridgewood-infrastructure-as-partner-302966046.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Peter Ramsumair Joins Ridgewood Infrastructure as Partner",
+      "url": "https://www.prnewswire.com/news-releases/peter-ramsumair-joins-ridgewood-infrastructure-as-partner-302966046.html"
+    },
+    "https://www.prnewswire.com/news-releases/reliever-raises-3-million-seed-round-led-by-rally-ventures-to-modernize-financial-back-office-for-youth-sports-302964756.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Reliever Raises $3 Million Seed Round Led by Rally Ventures to Modernize Financial Back Office for Youth Sports",
+      "url": "https://www.prnewswire.com/news-releases/reliever-raises-3-million-seed-round-led-by-rally-ventures-to-modernize-financial-back-office-for-youth-sports-302964756.html"
+    },
     "https://www.prnewswire.com/news-releases/roche-bobois-st-pete-tower-unveils-sky-penthouse-luxe-a-two-level-residence-on-the-towers-top-two-floors-302966054.html": {
       "acquired": "2026-12-12T18:32:20.003058+00:00",
       "acquisition_seconds": 140.003058,
@@ -1548,6 +1740,22 @@
       "title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Whirlpool Corporation (NYSE: WHR)",
       "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-whirlpool-corporation-nyse-whr-302966286.html"
     },
+    "https://www.prnewswire.com/news-releases/sky-harbour-completes-40m-hangar-campus-at-bradley-airport-nyse-content-update-302966628.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 454.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Sky Harbour Completes $40M Hangar Campus at Bradley Airport: NYSE Content Update",
+      "url": "https://www.prnewswire.com/news-releases/sky-harbour-completes-40m-hangar-campus-at-bradley-airport-nyse-content-update-302966628.html"
+    },
     "https://www.prnewswire.com/news-releases/sokin-passes-120-million-in-annualized-net-revenue-doubling-in-a-year-while-staying-profitable-302966134.html": {
       "acquired": "2026-12-14T12:02:31.141594+00:00",
       "acquisition_seconds": 91.141594,
@@ -1563,6 +1771,22 @@
       "status": "SCARTARE",
       "title": "Sokin passes $120 million in annualized net revenue, doubling in a year while staying profitable",
       "url": "https://www.prnewswire.com/news-releases/sokin-passes-120-million-in-annualized-net-revenue-doubling-in-a-year-while-staying-profitable-302966134.html"
+    },
+    "https://www.prnewswire.com/news-releases/soundcore-welcomes-dan-strong-as-senior-managing-director-302966194.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Soundcore Welcomes Dan Strong as Senior Managing Director",
+      "url": "https://www.prnewswire.com/news-releases/soundcore-welcomes-dan-strong-as-senior-managing-director-302966194.html"
     },
     "https://www.prnewswire.com/news-releases/sp-global-completes-majority-stake-investment-in-agusto--company-limited-expanding-ratings-presence-in-africas-debt-markets-302966572.html": {
       "acquired": "2026-12-14T12:28:06.763827+00:00",
@@ -1628,6 +1852,22 @@
       "title": "The Bascom Group Completes Sale of Camden Village, Final Property in Bascom Value-Add Apartment Investors Fund III",
       "url": "https://www.prnewswire.com/news-releases/the-bascom-group-completes-sale-of-camden-village-final-property-in-bascom-value-add-apartment-investors-fund-iii-302966296.html"
     },
+    "https://www.prnewswire.com/news-releases/the-home-warranty-rebuilt-as-technology-empire-home-protect-publishes-the-price-the-terms-and-the-contract-302965994.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 574.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "contract",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:53:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The Home Warranty, Rebuilt as Technology: Empire Home Protect Publishes the Price, the Terms and the Contract",
+      "url": "https://www.prnewswire.com/news-releases/the-home-warranty-rebuilt-as-technology-empire-home-protect-publishes-the-price-the-terms-and-the-contract-302965994.html"
+    },
     "https://www.prnewswire.com/news-releases/two-full-time-minimum-wage-workers-can-afford-the-median-rent-in-just-1-in-5-major-us-metros-realtorcom-november-rent-report-302964688.html": {
       "acquired": "2026-12-14T11:02:31.607861+00:00",
       "acquisition_seconds": 151.607861,
@@ -1643,6 +1883,22 @@
       "status": "SCARTARE",
       "title": "Two Full-Time Minimum-Wage Workers Can Afford the Median Rent in Just 1 in 5 Major U.S. Metros: Realtor.com® November Rent Report",
       "url": "https://www.prnewswire.com/news-releases/two-full-time-minimum-wage-workers-can-afford-the-median-rent-in-just-1-in-5-major-us-metros-realtorcom-november-rent-report-302964688.html"
+    },
+    "https://www.prnewswire.com/news-releases/vanguard-announces-advisory-changes-to-vanguard-international-value-fund-302966620.html": {
+      "acquired": "2026-12-14T14:02:34.063634+00:00",
+      "acquisition_seconds": 154.063634,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Vanguard Announces Advisory Changes to Vanguard International Value Fund",
+      "url": "https://www.prnewswire.com/news-releases/vanguard-announces-advisory-changes-to-vanguard-international-value-fund-302966620.html"
     },
     "https://www.prnewswire.com/news-releases/vantage-and-verichains-sign-strategic-partnership-agreement-to-strengthen-trading-platform-security-302966395.html": {
       "acquired": "2026-12-14T07:30:44.118628+00:00",
