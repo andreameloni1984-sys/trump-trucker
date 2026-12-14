@@ -759,6 +759,22 @@
       "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
       "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd"
     },
+    "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981": {
+      "acquired": "2026-12-14T21:32:36.289227+00:00",
+      "acquisition_seconds": 156.289227,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T21:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+      "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981"
+    },
     "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1": {
       "acquired": "2026-12-14T19:17:01.603339+00:00",
       "acquisition_seconds": 601.603339,
@@ -2742,6 +2758,22 @@
       "status": "SCARTARE",
       "title": "Vantage and Verichains Sign Strategic Partnership Agreement to Strengthen Trading Platform Security",
       "url": "https://www.prnewswire.com/news-releases/vantage-and-verichains-sign-strategic-partnership-agreement-to-strengthen-trading-platform-security-302966395.html"
+    },
+    "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html": {
+      "acquired": "2026-12-14T21:32:36.305693+00:00",
+      "acquisition_seconds": 216.305693,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T21:29:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Yatra to Sell Controlling Stake to ixigo",
+      "url": "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html"
     },
     "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html": {
       "acquired": "2026-12-14T02:02:22.173711+00:00",
