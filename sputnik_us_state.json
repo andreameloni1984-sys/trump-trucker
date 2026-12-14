@@ -616,8 +616,8 @@
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac"
     },
     "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123": {
-      "acquired": "2026-12-12T23:02:29.162639+00:00",
-      "acquisition_seconds": 1049.162639,
+      "acquired": "2026-12-14T22:47:37.591760+00:00",
+      "acquisition_seconds": 8257.59176,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -625,7 +625,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-12T22:45:00+00:00",
+      "published": "2026-12-14T20:30:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
@@ -1414,6 +1414,22 @@
       "status": "SCARTARE",
       "title": "Capital Group Launches New Initiatives to Expand Retirement Access for Small Businesses",
       "url": "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html"
+    },
+    "https://www.prnewswire.com/news-releases/car-insurance-factors-explained-by-insurance-expert-jamie-smith-in-hellonation-feature-302828155.html": {
+      "acquired": "2026-12-14T22:47:37.634556+00:00",
+      "acquisition_seconds": 397.634556,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T22:41:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Car Insurance Factors Explained by Insurance Expert Jamie Smith in HelloNation Feature",
+      "url": "https://www.prnewswire.com/news-releases/car-insurance-factors-explained-by-insurance-expert-jamie-smith-in-hellonation-feature-302828155.html"
     },
     "https://www.prnewswire.com/news-releases/century-communities-elects-wendy-forsythe-to-board-of-directors-302966878.html": {
       "acquired": "2026-12-14T21:17:48.249317+00:00",
