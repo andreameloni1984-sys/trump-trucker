@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T20:18:08.820102+00:00",
+  "updated_at": "2026-12-14T20:18:50.702022+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20610,15 +20610,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T20:18:08.808637+00:00",
+      "at": "2026-12-14T20:18:50.686212+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T20:18:08.808637+00:00",
+      "at": "2026-12-14T20:18:50.686212+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T20:18:08.808637+00:00",
+      "at": "2026-12-14T20:18:50.686212+00:00",
       "market": false
     }
   },
@@ -22419,7 +22419,6 @@
   },
   "insiders": {
     "seen": [
-      "0001778564-26-000225",
       "0001509282-26-000010",
       "0001831608-26-000006",
       "0001666669-26-000011",
@@ -24418,7 +24417,8 @@
       "0001193125-26-495824",
       "0001193125-26-495822",
       "0002133005-26-000008",
-      "0000882184-26-000199"
+      "0000882184-26-000199",
+      "0001530997-26-000016"
     ],
     "queue": [],
     "buys": {
