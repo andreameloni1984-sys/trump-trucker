@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T18:45:17.612982+00:00",
+  "updated_at": "2026-12-14T18:47:18.724061+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20338,9 +20338,7 @@
     }
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
-  "analyst_outbox": [
-    "🇺🇸 SPUTNIK — TRUMP\n📰 First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes\n📡 Casa Bianca · 🕒 Mon, 14 Dec 2026 18:07:04 +0000\n🧩 Temi: energia/petrolio\n\n💰 Miliardari già esposti a questi temi (ultimi 90 giorni):\n• Warren Buffett · Berkshire Hathaway: portafoglio trimestrale (89 titoli; primi: AMERICAN EXPRESS CO COM, APPLE INC COM, COCA COLA CO COM) · 2026-11-16\n• David Tepper · Appaloosa: portafoglio trimestrale (24 titoli; primi: MICRON TECHNOLOGY INC COM, AMAZON COM INC COM, TAIWAN SEMICONDUCTOR MANUFAC SPONSORED ADS) · 2026-11-16\n• Carl Icahn: portafoglio trimestrale (16 titoli; primi: CVR Energy Inc COM, Icahn Enterprises LP DEPOSITARY UNIT, Icahn Enterprises LP DEPOSITARY UNIT) · 2026-11-13\n\n🔗 https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/\nℹ️ Analisi informativa da fonti pubbliche, non è un segnale operativo né una consulenza."
-  ],
+  "analyst_outbox": [],
   "analyst_brief_date": "2026-12-14",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
@@ -20612,15 +20610,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T18:45:17.599520+00:00",
+      "at": "2026-12-14T18:47:18.265043+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T18:45:17.599520+00:00",
+      "at": "2026-12-14T18:47:18.265043+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T18:45:17.599520+00:00",
+      "at": "2026-12-14T18:47:18.265043+00:00",
       "market": false
     }
   },
@@ -22406,9 +22404,6 @@
   },
   "insiders": {
     "seen": [
-      "0001203561-26-000037",
-      "0001834988-26-000010",
-      "0001225208-26-009516",
       "0001225208-26-009517",
       "0001225208-26-009515",
       "0001225208-26-009514",
@@ -24405,7 +24400,10 @@
       "0001628280-26-078821",
       "0001628280-26-078820",
       "0001628280-26-078819",
-      "0001628280-26-078818"
+      "0001628280-26-078818",
+      "0001437749-26-039662",
+      "0001242686-26-000006",
+      "0000895345-26-000521"
     ],
     "queue": [],
     "buys": {
@@ -28820,6 +28818,17 @@
           "price": 6.4623,
           "value": 11000055.9747,
           "acc": "0000895345-26-000520"
+        },
+        {
+          "ticker": "SKYD",
+          "issuer": "Skydance Corp",
+          "owner": "Cardinale Gerald J.",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 597887.0,
+          "price": 6.9605,
+          "value": 4161592.4634999996,
+          "acc": "0000895345-26-000521"
         }
       ],
       "CDR": [
