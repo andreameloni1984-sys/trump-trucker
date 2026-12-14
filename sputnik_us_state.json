@@ -586,22 +586,6 @@
       "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
       "url": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488"
     },
-    "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf": {
-      "acquired": "2026-12-12T17:16:41.310069+00:00",
-      "acquisition_seconds": 1001.310069,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-12T17:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Is tax-loss harvesting worth it as markets dip? Here’s when this tax play makes sense.",
-      "url": "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf"
-    },
     "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4": {
       "acquired": "2026-12-13T14:17:22.294276+00:00",
       "acquisition_seconds": 1042.294276,
@@ -874,6 +858,22 @@
       "title": "Account takeover and payment scams now lead financial fraud, even as AI has become standard in prevention, new Alloy report finds",
       "url": "https://www.prnewswire.com/news-releases/account-takeover-and-payment-scams-now-lead-financial-fraud-even-as-ai-has-become-standard-in-prevention-new-alloy-report-finds-302966186.html"
     },
+    "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html": {
+      "acquired": "2026-12-14T17:02:34.520505+00:00",
+      "acquisition_seconds": 154.520505,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Aceable Begins Next Chapter in Growth Story Following Acquisition by Mill Point Capital",
+      "url": "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html"
+    },
     "https://www.prnewswire.com/news-releases/aflac-incorporated-announces-management-changes-302966528.html": {
       "acquired": "2026-12-14T11:02:31.607861+00:00",
       "acquisition_seconds": 151.607861,
@@ -1017,6 +1017,22 @@
       "status": "SCARTARE",
       "title": "Banks Shared Social Security Numbers With Advertisers: Edelson Lechtzin LLP Investigates Nationwide Class Action Claims Against U.S. Banks",
       "url": "https://www.prnewswire.com/news-releases/banks-shared-social-security-numbers-with-advertisers-edelson-lechtzin-llp-investigates-nationwide-class-action-claims-against-us-banks-302966670.html"
+    },
+    "https://www.prnewswire.com/news-releases/becus-people-helping-people-awards-build-on-a-historic-year-of-local-nonprofit-investment-302964950.html": {
+      "acquired": "2026-12-14T17:02:34.520505+00:00",
+      "acquisition_seconds": 154.520505,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BECU's People Helping People Awards Build on a Historic Year of Local Nonprofit Investment",
+      "url": "https://www.prnewswire.com/news-releases/becus-people-helping-people-awards-build-on-a-historic-year-of-local-nonprofit-investment-302964950.html"
     },
     "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html": {
       "acquired": "2026-12-14T15:32:29.368447+00:00",
@@ -1434,6 +1450,22 @@
       "title": "Finastra Universal Banking (Essence) positioned as a Leader in the SPARK Matrix™: Retail Core Banking Systems, EMEA 2026 by QKS Group",
       "url": "https://www.prnewswire.com/news-releases/finastra-universal-banking-essence-positioned-as-a-leader-in-the-spark-matrix-retail-core-banking-systems-emea-2026-by-qks-group-302966556.html"
     },
+    "https://www.prnewswire.com/news-releases/finseca-surpasses-16-000-members-in-record-year-sets-sights-on-40-000-by-2030--302966803.html": {
+      "acquired": "2026-12-14T17:02:34.520505+00:00",
+      "acquisition_seconds": 514.520505,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T16:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Finseca Surpasses 16,000 Members in Record Year, Sets Sights on 40,000 by 2030",
+      "url": "https://www.prnewswire.com/news-releases/finseca-surpasses-16-000-members-in-record-year-sets-sights-on-40-000-by-2030--302966803.html"
+    },
     "https://www.prnewswire.com/news-releases/firstservice-residential-named-miami-dades-favorite-property-management-company-for-fourth-consecutive-year-302966143.html": {
       "acquired": "2026-12-14T15:02:30.341750+00:00",
       "acquisition_seconds": 990.34175,
@@ -1833,6 +1865,22 @@
       "status": "SCARTARE",
       "title": "Kinterra Capital Signs MoU with Coal India to Develop Integrated Nickel Supply Chain",
       "url": "https://www.prnewswire.com/news-releases/kinterra-capital-signs-mou-with-coal-india-to-develop-integrated-nickel-supply-chain-302966264.html"
+    },
+    "https://www.prnewswire.com/news-releases/largest-ever-adfw-welcomes-over-43-000-attendees-and-financial-leaders-managing-more-than-usd-72-trillion-in-assets-to-abu-dhabi-302966800.html": {
+      "acquired": "2026-12-14T17:02:34.520505+00:00",
+      "acquisition_seconds": 754.520505,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T16:50:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Largest-Ever ADFW Welcomes Over 43,000 Attendees, and Financial Leaders Managing More Than USD 72 Trillion in Assets to Abu Dhabi",
+      "url": "https://www.prnewswire.com/news-releases/largest-ever-adfw-welcomes-over-43-000-attendees-and-financial-leaders-managing-more-than-usd-72-trillion-in-assets-to-abu-dhabi-302966800.html"
     },
     "https://www.prnewswire.com/news-releases/made-in-chinacom-combines-ai-assisted-sourcing-and-audited-supplier-verification-to-support-global-buyers-302964553.html": {
       "acquired": "2026-12-14T13:47:27.696904+00:00",
@@ -2361,6 +2409,22 @@
       "status": "SCARTARE",
       "title": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
       "url": "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961640.html"
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee": {
+      "acquired": "2026-12-14T17:02:34.771487+00:00",
+      "acquisition_seconds": 1054.771487,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-14T16:45:00+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law": {
       "acquired": "2026-12-12T18:02:24.060936+00:00",
