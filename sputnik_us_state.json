@@ -551,6 +551,22 @@
       "title": "Feeling checked out at work? Here’s how to get your spark back.",
       "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903"
     },
+    "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b": {
+      "acquired": "2026-12-14T20:32:25.383633+00:00",
+      "acquisition_seconds": 505.383633,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T20:24:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Here’s how we will know if know U.S. inflation is starting to slow",
+      "url": "https://www.marketwatch.com/story/heres-how-we-will-know-if-know-u-s-inflation-is-starting-to-slow-d36c927b"
+    },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
       "acquired": "2026-12-14T02:02:22.169436+00:00",
       "acquisition_seconds": 28042.169436,
@@ -2342,6 +2358,22 @@
       "status": "SCARTARE",
       "title": "Peter Ramsumair Joins Ridgewood Infrastructure as Partner",
       "url": "https://www.prnewswire.com/news-releases/peter-ramsumair-joins-ridgewood-infrastructure-as-partner-302966046.html"
+    },
+    "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html": {
+      "acquired": "2026-12-14T20:32:25.413430+00:00",
+      "acquisition_seconds": 445.41343,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T20:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
+      "url": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html"
     },
     "https://www.prnewswire.com/news-releases/reliever-raises-3-million-seed-round-led-by-rally-ventures-to-modernize-financial-back-office-for-youth-sports-302964756.html": {
       "acquired": "2026-12-14T14:02:34.063634+00:00",
