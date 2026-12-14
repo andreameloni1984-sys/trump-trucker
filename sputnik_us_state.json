@@ -16,22 +16,6 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
     },
-    "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": {
-      "acquired": "2026-12-12T21:17:16.179641+00:00",
-      "acquisition_seconds": 4636.179641,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "LLY",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-12T20:00:00+00:00",
-      "source": "Eli Lilly Investor Relations",
-      "status": "SCARTARE",
-      "title": "Lilly to present Phase 1 findings for its investigational, first-in-class type II JAK2 inhibitor in patients with previously treated myelofibrosis at the 2026 ASH Annual Meeting",
-      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class"
-    },
     "https://truthsocial.com/@realDonaldTrump/117776272200977154": {
       "acquired": "2026-12-13T01:47:27.522387+00:00",
       "acquisition_seconds": 3153.522387,
@@ -679,6 +663,22 @@
       "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
       "url": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e"
     },
+    "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304": {
+      "acquired": "2026-12-14T20:02:31.349355+00:00",
+      "acquisition_seconds": 151.349355,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T20:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304"
+    },
     "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04": {
       "acquired": "2026-12-14T11:20:07.709717+00:00",
       "acquisition_seconds": 307.709717,
@@ -790,22 +790,6 @@
       "status": "SCARTARE",
       "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
       "url": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5"
-    },
-    "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97": {
-      "acquired": "2026-12-12T20:02:23.711609+00:00",
-      "acquisition_seconds": 743.711609,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-12T19:50:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
     },
     "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5": {
       "acquired": "2026-12-14T12:17:40.633575+00:00",
