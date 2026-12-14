@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T18:33:10.689572+00:00",
+  "updated_at": "2026-12-14T18:36:10.395706+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1060,6 +1060,29 @@
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "a30917d084bc1ecb1fc3940c": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
+      "primary_url": "",
+      "title": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
+      "published": "Mon, 14 Dec 2026 18:07:04 +0000",
+      "domains": [
+        "ENERGY"
+      ],
+      "text": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes First Lady Melania Trump and International Atomic Energy Agency (IAEA) Director General Rafael Mariano Grossi today announced a new global educational initiative, Fostering the Future Together’s Atoms for the Next Generation, with the goal of inspiring young people in America and around the world to learn about the peaceful applications of nuclear science and technology. […] The post First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-14T18:36:08.726206+00:00",
+      "event_id": "a30917d084bc1ecb1fc3940c",
+      "action_reaction": {
+        "event_id": "a30917d084bc1ecb1fc3940c",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "7da584c3d9bbac27690ed7b0": {
       "source": "WHITE_HOUSE",
       "url": "https://www.whitehouse.gov/",
@@ -8413,29 +8436,6 @@
         },
         "evidence": "HISTORICAL_ANALOGUE"
       }
-    },
-    "29a7848dcf26419163b5fab4": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43491",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117566389105992268",
-      "title": "The Stock Market suffered one of the Worst Days in History based on the results of the Election. Such a sad thing to watch! It took so much work to get us to a level that no one has ever seen before, and then this. Your 401(k)s have, therefore, dropped. Remember, it wasn’t Republicans, it was Dumocr",
-      "published": "Thu, 05 Nov 2026 23:18:52 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "The Stock Market suffered one of the Worst Days in History based on the results of the Election. Such a sad thing to watch! It took so much work to get us to a level that no one has ever seen before, and then this. Your 401(k)s have, therefore, dropped. Remember, it wasn’t Republicans, it was Dumocr The Stock Market suffered one of the Worst Days in History based on the results of the Election. Such a sad thing to watch! It took so much work to get us to a level that no one has ever seen before, and then this. Your 401(k)s have, therefore, dropped. Remember, it wasn’t Republicans, it was Dumocrats. Do not fear, however, we will soon, one way or the other, be BIGGER AND STRONGER THAN EVER BEFORE. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-06T03:39:51.998717+00:00",
-      "event_id": "29a7848dcf26419163b5fab4",
-      "action_reaction": {
-        "event_id": "29a7848dcf26419163b5fab4",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13684,7 +13684,8 @@
     "b0bcbe65e93964a39638dfaa": "2026-12-12T18:02:14.356159+00:00",
     "a63b270be6cb072d8734c6bd": "2026-12-12T19:30:02.008498+00:00",
     "aa5d7b63770c1947d70e998f": "2026-12-13T22:00:13.973757+00:00",
-    "a4f2c6a03e24f3f30399897f": "2026-12-13T22:15:12.138576+00:00"
+    "a4f2c6a03e24f3f30399897f": "2026-12-13T22:15:12.138576+00:00",
+    "a30917d084bc1ecb1fc3940c": "2026-12-14T18:36:08.726188+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20337,7 +20338,9 @@
     }
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
-  "analyst_outbox": [],
+  "analyst_outbox": [
+    "🇺🇸 SPUTNIK — TRUMP\n📰 First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes\n📡 Casa Bianca · 🕒 Mon, 14 Dec 2026 18:07:04 +0000\n🧩 Temi: energia/petrolio\n\n💰 Miliardari già esposti a questi temi (ultimi 90 giorni):\n• Warren Buffett · Berkshire Hathaway: portafoglio trimestrale (89 titoli; primi: AMERICAN EXPRESS CO COM, APPLE INC COM, COCA COLA CO COM) · 2026-11-16\n• David Tepper · Appaloosa: portafoglio trimestrale (24 titoli; primi: MICRON TECHNOLOGY INC COM, AMAZON COM INC COM, TAIWAN SEMICONDUCTOR MANUFAC SPONSORED ADS) · 2026-11-16\n• Carl Icahn: portafoglio trimestrale (16 titoli; primi: CVR Energy Inc COM, Icahn Enterprises LP DEPOSITARY UNIT, Icahn Enterprises LP DEPOSITARY UNIT) · 2026-11-13\n\n🔗 https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/\nℹ️ Analisi informativa da fonti pubbliche, non è un segnale operativo né una consulenza."
+  ],
   "analyst_brief_date": "2026-12-14",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
@@ -20397,7 +20400,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 30,
+    "Trump": 31,
     "chiamate al mercato": 0,
     "quote/comunicati": 7,
     "operazioni miliardari": 5
@@ -20609,11 +20612,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T18:33:10.677443+00:00",
+      "at": "2026-12-14T18:36:08.886708+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T18:33:10.677443+00:00",
+      "at": "2026-12-14T18:36:08.886708+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
+      "at": "2026-12-14T18:36:08.886708+00:00",
       "market": false
     }
   },
