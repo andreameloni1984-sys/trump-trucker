@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T16:00:10.716999+00:00",
+  "updated_at": "2026-12-14T16:02:19.671988+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20609,11 +20609,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T16:00:10.702157+00:00",
+      "at": "2026-12-14T16:02:19.311244+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T16:00:10.702157+00:00",
+      "at": "2026-12-14T16:02:19.311244+00:00",
       "market": false
     }
   },
@@ -21199,6 +21199,21 @@
         "shares": 11.006185532259154,
         "checks": {},
         "bench_price": 705.29
+      },
+      "CLUSTER|GRNT|2026-12-14": {
+        "key": "CLUSTER|GRNT|2026-12-14",
+        "who": "2 dirigenti di Granite Ridge Resources, Inc.",
+        "ticker": "GRNT",
+        "name": "Granite Ridge Resources, Inc.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 95 mila $, consigliere 11 mila $",
+        "opened_at": "2026-12-14T16:02:18.401287+00:00",
+        "price": 4.79,
+        "eurusd": 1.0743,
+        "eur": 100.0,
+        "shares": 22.371961024361863,
+        "checks": {},
+        "bench_price": 707.77
       }
     },
     "closed": [],
@@ -22382,14 +22397,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-491180",
-      "0001193125-26-491177",
-      "0001193125-26-491179",
-      "0001493152-26-055906",
-      "0001193125-26-491173",
-      "0001815638-26-000017",
-      "0001193125-26-491169",
-      "0000902664-26-004782",
       "0002040705-26-000010",
       "0000009389-26-000132",
       "0001716677-26-000013",
@@ -24381,7 +24388,15 @@
       "0001437749-26-039585",
       "0001437749-26-039583",
       "0000912282-26-001647",
-      "0001437749-26-039580"
+      "0001437749-26-039580",
+      "0000912282-26-001651",
+      "0001638509-26-000011",
+      "0001805597-26-000005",
+      "0000912282-26-001649",
+      "0001214659-26-015393",
+      "0001628280-26-078761",
+      "0001225208-26-009654",
+      "0001512301-26-000002"
     ],
     "queue": [],
     "buys": {
@@ -28298,6 +28313,17 @@
           "price": 5.33,
           "value": 10660.0,
           "acc": "0001628280-26-078091"
+        },
+        {
+          "ticker": "GRNT",
+          "issuer": "Granite Ridge Resources, Inc.",
+          "owner": "Perry Griffin",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 20000.0,
+          "price": 4.74,
+          "value": 94800.0,
+          "acc": "0001628280-26-078761"
         }
       ],
       "CWGL": [
@@ -29703,6 +29729,32 @@
           "value": 248107.09999999998,
           "acc": "0001225208-26-009652"
         }
+      ],
+      "NCV": [
+        {
+          "ticker": "NCV",
+          "issuer": "Virtus Convertible & Income Fund",
+          "owner": "Drummond F Ford",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 366.499,
+          "price": 13.6426,
+          "value": 4999.999257400001,
+          "acc": "0001512301-26-000002"
+        }
+      ],
+      "BGH": [
+        {
+          "ticker": "BGH",
+          "issuer": "BARINGS GLOBAL SHORT DURATION HIGH YIELD FUND",
+          "owner": "Mulhern Mark F",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 21000.0,
+          "price": 11.91,
+          "value": 250110.0,
+          "acc": "0001225208-26-009654"
+        }
       ]
     },
     "signals": {
@@ -29738,10 +29790,11 @@
       "CWGL": "2026-12-11",
       "PFLT": "2026-12-11",
       "GAM": "2026-12-11",
-      "GAIIX": "2026-12-11"
+      "GAIIX": "2026-12-11",
+      "GRNT": "2026-12-14"
     },
     "msg_day": {
-      "2026-12-11": 10
+      "2026-12-14": 1
     }
   }
 }
