@@ -396,6 +396,22 @@
       "title": "Public Law 119 - 152 - Gateway Partnership Act",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ152"
     },
+    "https://www.govinfo.gov/app/details/PLAW-119publ154": {
+      "acquired": "2026-12-14T13:32:23.044771+00:00",
+      "acquisition_seconds": 263.044771,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-14T13:28:00+00:00",
+      "source": "Leggi federali / GovInfo",
+      "status": "SCARTARE",
+      "title": "Public Law 119 - 154 - An act to provide for the transfer of administrative jurisdiction over certain Federal land in the State of California, and for other purposes.",
+      "url": "https://www.govinfo.gov/app/details/PLAW-119publ154"
+    },
     "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4": {
       "acquired": "2026-12-14T10:17:23.652274+00:00",
       "acquisition_seconds": 803.652274,
@@ -716,22 +732,6 @@
       "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
       "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97"
     },
-    "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4": {
-      "acquired": "2026-12-12T13:47:26.324850+00:00",
-      "acquisition_seconds": 1046.32485,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-12T13:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
-      "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4"
-    },
     "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5": {
       "acquired": "2026-12-14T12:17:40.633575+00:00",
       "acquisition_seconds": 640.633575,
@@ -892,6 +892,38 @@
       "title": "Ascentix Partners Continues Expansion of Team of Senior Professionals with Addition of Dr. Alex David as Partner",
       "url": "https://www.prnewswire.com/news-releases/ascentix-partners-continues-expansion-of-team-of-senior-professionals-with-addition-of-dr-alex-david-as-partner-302964157.html"
     },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html": {
+      "acquired": "2026-12-14T13:32:23.088555+00:00",
+      "acquisition_seconds": 143.088555,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html"
+    },
+    "https://www.prnewswire.com/news-releases/caladan-integrates-with-onezeros-ecosystem-to-broaden-institutional-access-to-crypto-spot-and-cfd-liquidity-302966588.html": {
+      "acquired": "2026-12-14T13:32:23.088555+00:00",
+      "acquisition_seconds": 143.088555,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Caladan Integrates with oneZero's Ecosystem to Broaden Institutional Access to Crypto Spot and CFD Liquidity",
+      "url": "https://www.prnewswire.com/news-releases/caladan-integrates-with-onezeros-ecosystem-to-broaden-institutional-access-to-crypto-spot-and-cfd-liquidity-302966588.html"
+    },
     "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
       "acquisition_seconds": 143.274899,
@@ -1003,6 +1035,22 @@
       "status": "SCARTARE",
       "title": "Deck the halls with deals: Rental concessions hit a 20-month high",
       "url": "https://www.prnewswire.com/news-releases/deck-the-halls-with-deals-rental-concessions-hit-a-20-month-high-302966089.html"
+    },
+    "https://www.prnewswire.com/news-releases/elah-holdings-announces-transformative-acquisition-and-partnership-302966617.html": {
+      "acquired": "2026-12-14T13:32:23.088555+00:00",
+      "acquisition_seconds": 323.088555,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:27:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Elah Holdings Announces Transformative Acquisition and Partnership",
+      "url": "https://www.prnewswire.com/news-releases/elah-holdings-announces-transformative-acquisition-and-partnership-302966617.html"
     },
     "https://www.prnewswire.com/news-releases/elron-ventures-announces-the-appointment-of-ran-tal-as-chief-financial-officer-302966489.html": {
       "acquired": "2026-12-14T10:02:37.318756+00:00",
@@ -1276,6 +1324,22 @@
       "title": "New International Study Finds No Clear Evidence Wealth Taxes Reduce Wealth Inequality",
       "url": "https://www.prnewswire.com/news-releases/new-international-study-finds-no-clear-evidence-wealth-taxes-reduce-wealth-inequality-302966167.html"
     },
+    "https://www.prnewswire.com/news-releases/nomadar-fully-repays-yorkville-advisors-convertible-notes-amid-global-expansion-302966140.html": {
+      "acquired": "2026-12-14T13:32:23.088555+00:00",
+      "acquisition_seconds": 143.088555,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Nomadar Fully Repays Yorkville Advisors Convertible Notes Amid Global Expansion",
+      "url": "https://www.prnewswire.com/news-releases/nomadar-fully-repays-yorkville-advisors-convertible-notes-amid-global-expansion-302966140.html"
+    },
     "https://www.prnewswire.com/news-releases/northwestern-mutual-extends-support-to-childhood-cancer-survivors-and-siblings-with-500-000-in-college-scholarships-and-book-donation-to-childrens-hospitals-302964923.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
       "acquisition_seconds": 143.274899,
@@ -1355,6 +1419,22 @@
       "status": "SCARTARE",
       "title": "ServiceNow, Inc. (NYSE: NOW) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 9, 2027 - Contact Bronstein, Gewirtz & Grossman",
       "url": "https://www.prnewswire.com/news-releases/servicenow-inc-nyse-now-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-9-2027--contact-bronstein-gewirtz--grossman-302964965.html"
+    },
+    "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-whirlpool-corporation-nyse-whr-302966286.html": {
+      "acquired": "2026-12-14T13:32:23.088555+00:00",
+      "acquisition_seconds": 143.088555,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Whirlpool Corporation (NYSE: WHR)",
+      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-whirlpool-corporation-nyse-whr-302966286.html"
     },
     "https://www.prnewswire.com/news-releases/sokin-passes-120-million-in-annualized-net-revenue-doubling-in-a-year-while-staying-profitable-302966134.html": {
       "acquired": "2026-12-14T12:02:31.141594+00:00",
