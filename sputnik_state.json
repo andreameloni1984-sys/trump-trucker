@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T22:12:09.350735+00:00",
+  "updated_at": "2026-12-14T22:15:10.926381+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20627,11 +20627,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T22:12:09.336413+00:00",
+      "at": "2026-12-14T22:15:10.907887+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-14T22:12:09.336413+00:00",
+      "at": "2026-12-14T22:15:10.907887+00:00",
       "market": true
     }
   },
