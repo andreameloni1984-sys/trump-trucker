@@ -1181,8 +1181,8 @@
       "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8"
     },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
-      "acquired": "2026-12-12T10:17:23.158875+00:00",
-      "acquisition_seconds": 29783.158875,
+      "acquired": "2026-12-14T02:02:22.169436+00:00",
+      "acquisition_seconds": 28042.169436,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1190,7 +1190,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-12T02:01:00+00:00",
+      "published": "2026-12-13T18:15:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -1499,6 +1499,38 @@
       "status": "SCARTARE",
       "title": "University of Toledo offensive lineman Matt Hofer receives 2026 Allstate Wuerffel Trophy for leadership in community service",
       "url": "https://www.prnewswire.com/news-releases/university-of-toledo-offensive-lineman-matt-hofer-receives-2026-allstate-wuerffel-trophy-for-leadership-in-community-service-302964791.html"
+    },
+    "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html": {
+      "acquired": "2026-12-14T02:02:22.173711+00:00",
+      "acquisition_seconds": 142.173711,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T02:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
+      "url": "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html"
+    },
+    "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961640.html": {
+      "acquired": "2026-12-14T02:02:22.173711+00:00",
+      "acquisition_seconds": 142.173711,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T02:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Zanaco and RD Technologies Sign Term Sheet to Explore More Efficient Zambia-Asia Trade Settlement",
+      "url": "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961640.html"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law": {
       "acquired": "2026-12-12T18:02:24.060936+00:00",
