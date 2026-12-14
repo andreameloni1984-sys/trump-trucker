@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T19:00:12.663265+00:00",
+  "updated_at": "2026-12-14T19:02:16.071397+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20610,15 +20610,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T19:00:12.653283+00:00",
+      "at": "2026-12-14T19:02:16.059177+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T19:00:12.653283+00:00",
+      "at": "2026-12-14T19:02:16.059177+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T19:00:12.653283+00:00",
+      "at": "2026-12-14T19:02:16.059177+00:00",
       "market": false
     }
   },
@@ -22404,10 +22404,6 @@
   },
   "insiders": {
     "seen": [
-      "0001225208-26-009517",
-      "0001225208-26-009515",
-      "0001225208-26-009514",
-      "0001628280-26-077985",
       "0000950142-26-003223",
       "0001193125-26-491221",
       "0001193125-26-491220",
@@ -24403,7 +24399,11 @@
       "0001628280-26-078818",
       "0001437749-26-039662",
       "0001242686-26-000006",
-      "0000895345-26-000521"
+      "0000895345-26-000521",
+      "0000040417-26-000061",
+      "0001193125-26-495695",
+      "0001628280-26-078850",
+      "0001628280-26-078846"
     ],
     "queue": [],
     "buys": {
@@ -24556,6 +24556,17 @@
           "price": 23.035,
           "value": 46070.0,
           "acc": "0001628280-26-077908"
+        },
+        {
+          "ticker": "CWBC",
+          "issuer": "Community West Bancshares",
+          "owner": "BARTLEIN ROBERT",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2000.0,
+          "price": 21.9,
+          "value": 43800.0,
+          "acc": "0001628280-26-078846"
         }
       ],
       "PFIS": [
