@@ -604,22 +604,6 @@
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6"
     },
-    "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8": {
-      "acquired": "2026-12-12T14:32:22.386804+00:00",
-      "acquisition_seconds": 142.386804,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-12T14:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8"
-    },
     "https://www.marketwatch.com/story/is-tax-loss-harvesting-worth-it-as-markets-dip-heres-when-this-tax-play-makes-sense-17fa8fcf": {
       "acquired": "2026-12-12T17:16:41.310069+00:00",
       "acquisition_seconds": 1001.310069,
@@ -859,6 +843,22 @@
       "status": "SCARTARE",
       "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
       "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30"
+    },
+    "https://www.prnewswire.com/news-releases/27-days-left-qtonic-quantum-is-first-to-cover-nspm-19-and-eo-14412-302966678.html": {
+      "acquired": "2026-12-14T14:32:31.878428+00:00",
+      "acquisition_seconds": 271.878428,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:28:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "27 Days Left: Qtonic Quantum Is First to Cover NSPM-19 and EO 14412",
+      "url": "https://www.prnewswire.com/news-releases/27-days-left-qtonic-quantum-is-first-to-cover-nspm-19-and-eo-14412-302966678.html"
     },
     "https://www.prnewswire.com/news-releases/account-takeover-and-payment-scams-now-lead-financial-fraud-even-as-ai-has-become-standard-in-prevention-new-alloy-report-finds-302966186.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
@@ -1211,6 +1211,22 @@
       "status": "SCARTARE",
       "title": "Deck the halls with deals: Rental concessions hit a 20-month high",
       "url": "https://www.prnewswire.com/news-releases/deck-the-halls-with-deals-rental-concessions-hit-a-20-month-high-302966089.html"
+    },
+    "https://www.prnewswire.com/news-releases/discovery-place-introduces-27-annual-welcome-membership-for-families-receiving-wic-or-ebt-benefits-302964830.html": {
+      "acquired": "2026-12-14T14:32:31.878428+00:00",
+      "acquisition_seconds": 151.878428,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Discovery Place Introduces $27 Annual Welcome Membership for Families Receiving WIC or EBT Benefits",
+      "url": "https://www.prnewswire.com/news-releases/discovery-place-introduces-27-annual-welcome-membership-for-families-receiving-wic-or-ebt-benefits-302964830.html"
     },
     "https://www.prnewswire.com/news-releases/elah-holdings-announces-transformative-acquisition-and-partnership-302966617.html": {
       "acquired": "2026-12-14T13:32:23.088555+00:00",
