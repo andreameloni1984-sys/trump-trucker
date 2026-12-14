@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T19:15:10.172852+00:00",
+  "updated_at": "2026-12-14T19:16:52.268861+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20610,15 +20610,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T19:15:10.155427+00:00",
+      "at": "2026-12-14T19:16:51.926303+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T19:15:10.155427+00:00",
+      "at": "2026-12-14T19:16:51.926303+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T19:15:10.155427+00:00",
+      "at": "2026-12-14T19:16:51.926303+00:00",
       "market": false
     }
   },
@@ -21221,6 +21221,21 @@
         "shares": 22.371961024361863,
         "checks": {},
         "bench_price": 707.77
+      },
+      "CLUSTER|MPB|2026-12-14": {
+        "key": "CLUSTER|MPB|2026-12-14",
+        "who": "2 dirigenti di Mid Penn Bancorp Inc",
+        "ticker": "MPB",
+        "name": "Mid Penn Bancorp Inc",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 99 mila $, consigliere 32 mila $",
+        "opened_at": "2026-12-14T19:16:50.395125+00:00",
+        "price": 30.48,
+        "eurusd": 1.0748,
+        "eur": 100.0,
+        "shares": 3.517439909172193,
+        "checks": {},
+        "bench_price": 702.22
       }
     },
     "closed": [],
@@ -22404,10 +22419,6 @@
   },
   "insiders": {
     "seen": [
-      "0000950142-26-003223",
-      "0001193125-26-491221",
-      "0001193125-26-491220",
-      "0001193125-26-491219",
       "0001104659-26-135667",
       "0001225208-26-009522",
       "0001225208-26-009521",
@@ -24403,7 +24414,11 @@
       "0000040417-26-000061",
       "0001193125-26-495695",
       "0001628280-26-078850",
-      "0001628280-26-078846"
+      "0001628280-26-078846",
+      "0001785665-26-000010",
+      "0001193125-26-495716",
+      "0001557321-26-000010",
+      "0001193125-26-495713"
     ],
     "queue": [],
     "buys": {
@@ -26175,6 +26190,39 @@
           "price": 32.0,
           "value": 32000.0,
           "acc": "0001511696-26-000012"
+        },
+        {
+          "ticker": "MPB",
+          "issuer": "MID PENN BANCORP INC",
+          "owner": "Noone John E",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 1000.0,
+          "price": 31.0246,
+          "value": 31024.6,
+          "acc": "0001557321-26-000010"
+        },
+        {
+          "ticker": "MPB",
+          "issuer": "MID PENN BANCORP INC",
+          "owner": "Noone John E",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 644.0,
+          "price": 30.99,
+          "value": 19957.559999999998,
+          "acc": "0001557321-26-000010"
+        },
+        {
+          "ticker": "MPB",
+          "issuer": "MID PENN BANCORP INC",
+          "owner": "Noone John E",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 483.0,
+          "price": 31.0492,
+          "value": 14996.7636,
+          "acc": "0001557321-26-000010"
         }
       ],
       "USCB": [
@@ -29830,6 +29878,19 @@
           "value": 27550.0,
           "acc": "0001628280-26-078814"
         }
+      ],
+      "NWBI": [
+        {
+          "ticker": "NWBI",
+          "issuer": "Northwest Bancshares, Inc.",
+          "owner": "Kranich Charles E.",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 1500.0,
+          "price": 13.265,
+          "value": 19897.5,
+          "acc": "0001785665-26-000010"
+        }
       ]
     },
     "signals": {
@@ -29866,10 +29927,11 @@
       "PFLT": "2026-12-11",
       "GAM": "2026-12-11",
       "GAIIX": "2026-12-11",
-      "GRNT": "2026-12-14"
+      "GRNT": "2026-12-14",
+      "MPB": "2026-12-14"
     },
     "msg_day": {
-      "2026-12-14": 1
+      "2026-12-14": 2
     }
   }
 }
