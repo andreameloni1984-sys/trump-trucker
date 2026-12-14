@@ -1051,15 +1051,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T11:15:10.378480+00:00",
+  "updated_at": "2026-12-14T11:17:14.748279+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "6c4adb0397a3be27a41bb454",
-    "TRUTH_ARCHIVE": "8a0336409863fd77a3effeb3",
+    "TRUTH_ARCHIVE": "32ca5c751efc99543d7efa87",
     "OGE": "19c28a937156c3aa505e610e"
   },
   "intelligence_history": {
+    "32ca5c751efc99543d7efa87": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 14, 2026, 6:11 AM Original Post Donald J. Trump @realDonaldTrump · December 13, 2026, 5:14 PM Original Post Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever Donald J. Trump @realDonaldTrump · December 13, 2026, 2:43 PM Original Post Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 13, 2026, 12:41 PM Original Post President Xi arriving in Florida for the Big G20 tomorrow — An Honor to have him! President DONALD J. TRUMP https:// x.com/cobraemergency/status/21 32159566653620389?s=42 x.com CobraEmergency (@CobraEmergency) on X President Xi Jinping of China has arrived in Florida aboard a Boeing 747 with Air China. The president will be attending the G2",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-14T11:17:14.455087+00:00",
+      "event_id": "32ca5c751efc99543d7efa87",
+      "action_reaction": {
+        "event_id": "32ca5c751efc99543d7efa87",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "8a0336409863fd77a3effeb3": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8397,29 +8427,6 @@
       "event_id": "73e28085eb0315cd4aaa578d",
       "action_reaction": {
         "event_id": "73e28085eb0315cd4aaa578d",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3e3c365a6e4d713bcf628c56": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43489",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117564043402069442",
-      "title": "Post from November 5, 2026",
-      "published": "Thu, 05 Nov 2026 13:22:19 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Post from November 5, 2026 https:// truthsocial.com/@WhiteHouse/11 7550235500967429",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-05T18:10:15.164416+00:00",
-      "event_id": "3e3c365a6e4d713bcf628c56",
-      "action_reaction": {
-        "event_id": "3e3c365a6e4d713bcf628c56",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20598,11 +20605,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T11:15:10.364372+00:00",
+      "at": "2026-12-14T11:17:14.734436+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T11:15:10.364372+00:00",
+      "at": "2026-12-14T11:17:14.734436+00:00",
       "market": false
     }
   },
@@ -22371,8 +22378,6 @@
   },
   "insiders": {
     "seen": [
-      "0001444158-26-000022",
-      "0001628280-26-077971",
       "0000935703-26-000139",
       "0001225208-26-009513",
       "0001225208-26-009512",
@@ -24370,7 +24375,9 @@
       "0001193125-26-495027",
       "0001193125-26-495025",
       "0001193125-26-495024",
-      "0001193125-26-495022"
+      "0001193125-26-495022",
+      "0001104659-26-136711",
+      "0001213900-26-129083"
     ],
     "queue": [],
     "buys": {
@@ -24442,6 +24449,28 @@
           "price": 3.07,
           "value": 19801.5,
           "acc": "0001104659-26-136076"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-10",
+          "shares": 6100.0,
+          "price": 3.17,
+          "value": 19337.0,
+          "acc": "0001104659-26-136711"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-11",
+          "shares": 6250.0,
+          "price": 3.25,
+          "value": 20312.5,
+          "acc": "0001104659-26-136711"
         }
       ],
       "FCCO": [
