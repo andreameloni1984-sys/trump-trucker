@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T17:21:09.557577+00:00",
+  "updated_at": "2026-12-14T17:24:09.102166+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20609,11 +20609,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T17:21:09.541589+00:00",
+      "at": "2026-12-14T17:24:09.088046+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T17:21:09.541589+00:00",
+      "at": "2026-12-14T17:24:09.088046+00:00",
       "market": false
     }
   },
