@@ -1,5 +1,21 @@
 {
   "invest_events": {
+    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
+      "acquired": "2026-12-14T17:17:23.001846+00:00",
+      "acquisition_seconds": 986.001846,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-14T17:00:57+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
+    },
     "https://investor.lilly.com/news-releases/news-release-details/lilly-present-phase-1-findings-its-investigational-first-class": {
       "acquired": "2026-12-12T21:17:16.179641+00:00",
       "acquisition_seconds": 4636.179641,
@@ -393,6 +409,22 @@
       "status": "SCARTARE",
       "title": "PayRewards Teams Up With FrequentFan to Turn Business Bills Into Courtside Seats, Suites and VIP Experiences",
       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420735/0/en/payrewards-teams-up-with-frequentfan-to-turn-business-bills-into-courtside-seats-suites-and-vip-experiences.html"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11270rds": {
+      "acquired": "2026-12-14T17:17:23.050273+00:00",
+      "acquisition_seconds": 83.050273,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-14T17:16:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11270 (RDS) - Farm, Food, and National Security Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11270rds"
     },
     "https://www.govinfo.gov/app/details/PLAW-119publ152": {
       "acquired": "2026-12-14T13:22:01.838804+00:00",
@@ -1994,6 +2026,22 @@
       "title": "New International Study Finds No Clear Evidence Wealth Taxes Reduce Wealth Inequality",
       "url": "https://www.prnewswire.com/news-releases/new-international-study-finds-no-clear-evidence-wealth-taxes-reduce-wealth-inequality-302966167.html"
     },
+    "https://www.prnewswire.com/news-releases/newsweek-names-veridian-among-americas-best-credit-unions-for-2027-302966814.html": {
+      "acquired": "2026-12-14T17:17:22.958215+00:00",
+      "acquisition_seconds": 502.958215,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T17:09:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Newsweek names Veridian among America's Best Credit Unions for 2027",
+      "url": "https://www.prnewswire.com/news-releases/newsweek-names-veridian-among-americas-best-credit-unions-for-2027-302966814.html"
+    },
     "https://www.prnewswire.com/news-releases/nomadar-fully-repays-yorkville-advisors-convertible-notes-amid-global-expansion-302966140.html": {
       "acquired": "2026-12-14T13:32:23.088555+00:00",
       "acquisition_seconds": 143.088555,
@@ -2457,22 +2505,6 @@
       "status": "SCARTARE",
       "title": "Presidential Message on the 390th Birthday of the National Guard",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard"
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe": {
-      "acquired": "2026-12-12T17:16:41.236985+00:00",
-      "acquisition_seconds": 461.236985,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-12T17:09:00+00:00",
-      "source": "Casa Bianca – comunicati",
-      "status": "SCARTARE",
-      "title": "Presidential Message on the Feast of Our Lady of Guadalupe",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe"
     }
   },
   "pravda": [],
