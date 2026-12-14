@@ -712,9 +712,9 @@
       "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
       "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd"
     },
-    "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a": {
-      "acquired": "2026-12-12T19:32:23.312365+00:00",
-      "acquisition_seconds": 983.312365,
+    "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1": {
+      "acquired": "2026-12-14T19:17:01.603339+00:00",
+      "acquisition_seconds": 601.603339,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -722,11 +722,11 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-12T19:16:00+00:00",
+      "published": "2026-12-14T19:07:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a"
+      "title": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+      "url": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1"
     },
     "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88": {
       "acquired": "2026-12-14T12:17:40.633575+00:00",
@@ -743,6 +743,22 @@
       "status": "SCARTARE",
       "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
       "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88"
+    },
+    "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5": {
+      "acquired": "2026-12-14T19:17:01.603339+00:00",
+      "acquisition_seconds": 121.603339,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T19:15:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
+      "url": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5"
     },
     "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97": {
       "acquired": "2026-12-12T20:02:23.711609+00:00",
@@ -999,6 +1015,22 @@
       "status": "SCARTARE",
       "title": "Arcline Completes First Follow-On Offering of Arxis with $1.4 Billion Investor Distribution",
       "url": "https://www.prnewswire.com/news-releases/arcline-completes-first-follow-on-offering-of-arxis-with-1-4-billion-investor-distribution-302966601.html"
+    },
+    "https://www.prnewswire.com/news-releases/ares-dynamic-credit-allocation-fund-declares-a-monthly-distribution-of-0-1125-per-share-302966907.html": {
+      "acquired": "2026-12-14T19:17:01.705184+00:00",
+      "acquisition_seconds": 481.705184,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T19:09:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ARES DYNAMIC CREDIT ALLOCATION FUND DECLARES A MONTHLY DISTRIBUTION OF $0.1125 PER SHARE",
+      "url": "https://www.prnewswire.com/news-releases/ares-dynamic-credit-allocation-fund-declares-a-monthly-distribution-of-0-1125-per-share-302966907.html"
     },
     "https://www.prnewswire.com/news-releases/artema-labs-inc-announces-breakthrough-quantum-secure-signature-scheme-offers-royalty-free-license-to-bitcoin-302966755.html": {
       "acquired": "2026-12-14T16:17:29.706996+00:00",
