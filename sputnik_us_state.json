@@ -682,6 +682,22 @@
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1"
     },
+    "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd": {
+      "acquired": "2026-12-14T15:47:23.795667+00:00",
+      "acquisition_seconds": 503.795667,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-14T15:39:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+      "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd"
+    },
     "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a": {
       "acquired": "2026-12-12T19:32:23.312365+00:00",
       "acquisition_seconds": 983.312365,
@@ -825,22 +841,6 @@
       "status": "SCARTARE",
       "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
       "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b"
-    },
-    "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30": {
-      "acquired": "2026-12-12T15:47:23.896874+00:00",
-      "acquisition_seconds": 863.896874,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "contract",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-12T15:33:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-      "url": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30"
     },
     "https://www.prnewswire.com/news-releases/27-days-left-qtonic-quantum-is-first-to-cover-nspm-19-and-eo-14412-302966678.html": {
       "acquired": "2026-12-14T14:32:31.878428+00:00",
@@ -1434,6 +1434,22 @@
       "title": "G20 should drive growth, enhance global governance by promoting cooperation: China Daily editorial",
       "url": "https://www.prnewswire.com/news-releases/g20-should-drive-growth-enhance-global-governance-by-promoting-cooperation-china-daily-editorial-302966182.html"
     },
+    "https://www.prnewswire.com/news-releases/gigis-playhouse-launches-safe-together-a-new-safety-education-program-for-adults-with-down-syndrome-presented-by-sunbelt-rentals-302966729.html": {
+      "acquired": "2026-12-14T15:47:23.793826+00:00",
+      "acquisition_seconds": 683.793826,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T15:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "GiGi's Playhouse Launches Safe Together, a New Safety Education Program for Adults with Down Syndrome, Presented by Sunbelt Rentals",
+      "url": "https://www.prnewswire.com/news-releases/gigis-playhouse-launches-safe-together-a-new-safety-education-program-for-adults-with-down-syndrome-presented-by-sunbelt-rentals-302966729.html"
+    },
     "https://www.prnewswire.com/news-releases/global-ma-on-track-for-5-6-trillion-in-2026-as-first-wave-of-ai-deals-arrivesbain--company-302964894.html": {
       "acquired": "2026-12-14T11:17:21.990056+00:00",
       "acquisition_seconds": 141.990056,
@@ -1545,6 +1561,22 @@
       "status": "SCARTARE",
       "title": "Insurance Agent Nick Hogan Explains Preparing for Storm Season Before You Need to File a Claim",
       "url": "https://www.prnewswire.com/news-releases/insurance-agent-nick-hogan-explains-preparing-for-storm-season-before-you-need-to-file-a-claim-302966680.html"
+    },
+    "https://www.prnewswire.com/news-releases/insurance-agent-steven-barber-explains-how-to-update-car-insurance-when-moving-to-texas-302966728.html": {
+      "acquired": "2026-12-14T15:47:23.793826+00:00",
+      "acquisition_seconds": 743.793826,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T15:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Insurance Agent Steven Barber Explains How to Update Car Insurance When Moving to Texas",
+      "url": "https://www.prnewswire.com/news-releases/insurance-agent-steven-barber-explains-how-to-update-car-insurance-when-moving-to-texas-302966728.html"
     },
     "https://www.prnewswire.com/news-releases/insurance-agent-teri-cappadona-explains-term-life-insurance-and-whole-life-insurance-in-hellonation-302966709.html": {
       "acquired": "2026-12-14T15:17:26.442473+00:00",
