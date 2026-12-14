@@ -1051,7 +1051,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T20:45:10.493424+00:00",
+  "updated_at": "2026-12-14T20:47:20.123550+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20610,15 +20610,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T20:45:10.475548+00:00",
+      "at": "2026-12-14T20:47:20.108169+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T20:45:10.475548+00:00",
+      "at": "2026-12-14T20:47:20.108169+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T20:45:10.475548+00:00",
+      "at": "2026-12-14T20:47:20.108169+00:00",
       "market": false
     }
   },
@@ -22419,10 +22419,6 @@
   },
   "insiders": {
     "seen": [
-      "0001772837-26-000009",
-      "0001510281-26-000522",
-      "0001885246-26-000010",
-      "0001628280-26-078012",
       "0001012975-26-001154",
       "0001183010-26-000079",
       "0001225208-26-009524",
@@ -24418,7 +24414,11 @@
       "0001437749-26-039685",
       "0001225208-26-009657",
       "0001999703-26-000004",
-      "0001953147-26-000004"
+      "0001953147-26-000004",
+      "0000079879-26-000346",
+      "0000928054-26-000122",
+      "0001292814-26-005526",
+      "0000739421-26-000094"
     ],
     "queue": [],
     "buys": {
@@ -29986,6 +29986,19 @@
           "price": 28.9,
           "value": 14450.0,
           "acc": "0001437749-26-039685"
+        }
+      ],
+      "CSANY": [
+        {
+          "ticker": "CSANY",
+          "issuer": "Cosan S.A.",
+          "owner": "Cordes Burkhard Otto",
+          "title": "consigliere",
+          "date": "2026-12-10",
+          "shares": 160000.0,
+          "price": 3.14,
+          "value": 502400.0,
+          "acc": "0001292814-26-005526"
         }
       ]
     },
