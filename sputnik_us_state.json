@@ -540,22 +540,6 @@
       "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
       "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a"
     },
-    "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8": {
-      "acquired": "2026-12-12T14:18:20.606214+00:00",
-      "acquisition_seconds": 140.606214,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-12T14:16:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8"
-    },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
       "acquired": "2026-12-14T02:02:22.169436+00:00",
       "acquisition_seconds": 28042.169436,
@@ -1020,6 +1004,22 @@
       "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.109 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $9.5 Billion",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html"
     },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-109-millones-de-tokens-302966666.html": {
+      "acquired": "2026-12-14T14:17:24.394675+00:00",
+      "acquisition_seconds": 204.394675,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:14:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) anuncia que sus tenencias de ETH alcanzan los 6,109 millones de tokens",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-109-millones-de-tokens-302966666.html"
+    },
     "https://www.prnewswire.com/news-releases/caladan-integrates-with-onezeros-ecosystem-to-broaden-institutional-access-to-crypto-spot-and-cfd-liquidity-302966588.html": {
       "acquired": "2026-12-14T13:32:23.088555+00:00",
       "acquisition_seconds": 143.088555,
@@ -1036,6 +1036,22 @@
       "title": "Caladan Integrates with oneZero's Ecosystem to Broaden Institutional Access to Crypto Spot and CFD Liquidity",
       "url": "https://www.prnewswire.com/news-releases/caladan-integrates-with-onezeros-ecosystem-to-broaden-institutional-access-to-crypto-spot-and-cfd-liquidity-302966588.html"
     },
+    "https://www.prnewswire.com/news-releases/canaan-inc-to-unveil-its-latest-consumer-innovations-at-ces-2027-302966393.html": {
+      "acquired": "2026-12-14T14:17:24.394675+00:00",
+      "acquisition_seconds": 744.394675,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Canaan Inc. to Unveil Its Latest Consumer Innovations at CES 2027",
+      "url": "https://www.prnewswire.com/news-releases/canaan-inc-to-unveil-its-latest-consumer-innovations-at-ces-2027-302966393.html"
+    },
     "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
       "acquisition_seconds": 143.274899,
@@ -1051,6 +1067,22 @@
       "status": "SCARTARE",
       "title": "Capital Group Launches New Initiatives to Expand Retirement Access for Small Businesses",
       "url": "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html"
+    },
+    "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html": {
+      "acquired": "2026-12-14T14:17:24.394675+00:00",
+      "acquisition_seconds": 144.394675,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-14T14:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Civista Bancshares, Inc. and Farmers Financial Corporation Announce Agreement for Civista to Acquire The Farmers Bank of Milton",
+      "url": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html"
     },
     "https://www.prnewswire.com/news-releases/cocc-and-baker-hill-partner-to-advance-commercial-lending-302964696.html": {
       "acquired": "2026-12-14T14:02:34.063634+00:00",
