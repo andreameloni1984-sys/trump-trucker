@@ -1051,13 +1051,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-14T19:45:14.285479+00:00",
+  "updated_at": "2026-12-14T19:47:22.697117+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
     "TRUTH_ARCHIVE": "32ca5c751efc99543d7efa87",
-    "OGE": "19c28a937156c3aa505e610e"
+    "OGE": "6a6ca935d2636954aca5b7e5"
   },
   "intelligence_history": {
     "a30917d084bc1ecb1fc3940c": {
@@ -20610,15 +20610,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/": {
-      "at": "2026-12-14T19:45:14.273053+00:00",
+      "at": "2026-12-14T19:47:22.685710+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43951": {
-      "at": "2026-12-14T19:45:14.273053+00:00",
+      "at": "2026-12-14T19:47:22.685710+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-14T19:45:14.273053+00:00",
+      "at": "2026-12-14T19:47:22.685710+00:00",
       "market": false
     }
   },
@@ -22419,12 +22419,6 @@
   },
   "insiders": {
     "seen": [
-      "0001213900-26-127782",
-      "0001213900-26-127781",
-      "0001193125-26-491217",
-      "0001510281-26-000518",
-      "0001785783-26-000026",
-      "0001895148-26-000020",
       "0001193125-26-491230",
       "0001601099-26-000080",
       "0001653242-26-000186",
@@ -24418,9 +24412,20 @@
       "0001820740-26-000008",
       "0001820738-26-000004",
       "0001921069-26-000007",
-      "0002046568-26-000004"
+      "0002046568-26-000004",
+      "0001196018-26-000004",
+      "0001193125-26-495782",
+      "0001193125-26-495778",
+      "0001193125-26-495774",
+      "0001185533-26-000013",
+      "0001193125-26-495767"
     ],
-    "queue": [],
+    "queue": [
+      [
+        "893847",
+        "0001196018-26-000004"
+      ]
+    ],
     "buys": {
       "NTHI": [
         {
