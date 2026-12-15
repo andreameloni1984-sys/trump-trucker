@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T16:00:35.078657+00:00",
+  "updated_at": "2026-12-15T16:02:19.410768+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T16:00:35.062634+00:00",
+      "at": "2026-12-15T16:02:19.033318+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T16:00:35.062634+00:00",
+      "at": "2026-12-15T16:02:19.033318+00:00",
       "market": true
     }
   },
@@ -21317,6 +21317,21 @@
         "shares": 2.7528611019370777,
         "checks": {},
         "bench_price": 695.12
+      },
+      "CLUSTER|EQBK|2026-12-15": {
+        "key": "CLUSTER|EQBK|2026-12-15",
+        "who": "2 dirigenti di Equity Bancshares Inc",
+        "ticker": "EQBK",
+        "name": "Equity Bancshares Inc",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 200 mila $, Chief Executive Officer, Bank 30 mila $",
+        "opened_at": "2026-12-15T16:02:17.850696+00:00",
+        "price": 42.1,
+        "eurusd": 1.0753,
+        "eur": 100.0,
+        "shares": 2.5477777566851203,
+        "checks": {},
+        "bench_price": 693.915
       }
     },
     "closed": [],
@@ -22500,16 +22515,6 @@
   },
   "insiders": {
     "seen": [
-      "0000080424-26-000285",
-      "0001193125-26-492736",
-      "0000080424-26-000289",
-      "0000080424-26-000288",
-      "0000080424-26-000287",
-      "0000080424-26-000290",
-      "0002012179-26-000006",
-      "0001237860-26-000023",
-      "0002000023-26-000004",
-      "0002037890-26-000002",
       "0002165369-26-000006",
       "0001962469-26-000002",
       "0002024395-26-000003",
@@ -24499,7 +24504,17 @@
       "0001663577-26-000404",
       "0000007789-26-000273",
       "0000819793-26-000060",
-      "0001445546-26-009456"
+      "0001445546-26-009456",
+      "0002133572-26-000005",
+      "0001193125-26-496949",
+      "0001193125-26-496943",
+      "0001193125-26-496938",
+      "0001193125-26-496934",
+      "0001193125-26-496931",
+      "0001193125-26-496928",
+      "0001193125-26-496926",
+      "0001193125-26-496924",
+      "0001663577-26-000408"
     ],
     "queue": [],
     "buys": {
@@ -25044,6 +25059,28 @@
           "price": 14.41,
           "value": 13545.4,
           "acc": "0001193125-26-494753"
+        },
+        {
+          "ticker": "WSBK",
+          "issuer": "Winchester Bancorp, Inc./MD/",
+          "owner": "Snow John Ingalls III",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 940.0,
+          "price": 14.22,
+          "value": 13366.800000000001,
+          "acc": "0001193125-26-496949"
+        },
+        {
+          "ticker": "WSBK",
+          "issuer": "Winchester Bancorp, Inc./MD/",
+          "owner": "Snow John Ingalls III",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 940.0,
+          "price": 14.19,
+          "value": 13338.6,
+          "acc": "0001193125-26-496949"
         }
       ],
       "HSIC": [
@@ -28893,6 +28930,28 @@
           "price": 43.66,
           "value": 24886.199999999997,
           "acc": "0001976329-26-000006"
+        },
+        {
+          "ticker": "EQBK",
+          "issuer": "EQUITY BANCSHARES INC",
+          "owner": "Schlehuber Lisa Ann",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 4350.0,
+          "price": 44.0,
+          "value": 191400.0,
+          "acc": "0002133572-26-000005"
+        },
+        {
+          "ticker": "EQBK",
+          "issuer": "EQUITY BANCSHARES INC",
+          "owner": "Schlehuber Lisa Ann",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 200.0,
+          "price": 43.98,
+          "value": 8796.0,
+          "acc": "0002133572-26-000005"
         }
       ],
       "OFLX": [
@@ -30952,10 +31011,11 @@
       "MPB": "2026-12-14",
       "LOGC": "2026-12-14",
       "CECO": "2026-12-14",
-      "BLBD": "2026-12-15"
+      "BLBD": "2026-12-15",
+      "EQBK": "2026-12-15"
     },
     "msg_day": {
-      "2026-12-15": 1
+      "2026-12-15": 2
     }
   }
 }
