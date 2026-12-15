@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T13:45:09.000793+00:00",
+  "updated_at": "2026-12-15T13:47:21.067962+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T13:45:08.973264+00:00",
+      "at": "2026-12-15T13:47:21.056456+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T13:45:08.973264+00:00",
+      "at": "2026-12-15T13:47:21.056456+00:00",
       "market": true
     }
   },
@@ -22485,11 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0000038777-26-000320",
-      "0000038777-26-000319",
-      "0000038777-26-000318",
-      "0001628280-26-078265",
-      "0001423029-26-000003",
       "0001553599-26-000004",
       "0001193125-26-492366",
       "0000905148-26-005268",
@@ -24484,7 +24479,12 @@
       "0001670477-26-000015",
       "0001543789-26-000014",
       "0001550029-26-000011",
-      "0001861118-26-000010"
+      "0001861118-26-000010",
+      "0001628280-26-079086",
+      "0001140361-26-048100",
+      "0001140361-26-048098",
+      "0001860008-26-000005",
+      "0001186836-26-000013"
     ],
     "queue": [],
     "buys": {
@@ -30767,6 +30767,30 @@
           "price": 32.4087,
           "value": 1028911.4076000002,
           "acc": "0001628280-26-079062"
+        }
+      ],
+      "COFS": [
+        {
+          "ticker": "COFS",
+          "issuer": "CHOICEONE FINANCIAL SERVICES INC",
+          "owner": "Burke Michael J. Jr.",
+          "title": "President",
+          "date": "2026-12-11",
+          "shares": 150.0,
+          "price": 32.1,
+          "value": 4815.0,
+          "acc": "0001140361-26-048098"
+        },
+        {
+          "ticker": "COFS",
+          "issuer": "CHOICEONE FINANCIAL SERVICES INC",
+          "owner": "McConnell Gregory A",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 1000.0,
+          "price": 32.2,
+          "value": 32200.000000000004,
+          "acc": "0001140361-26-048100"
         }
       ]
     },
