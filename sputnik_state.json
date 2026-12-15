@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T01:30:14.394989+00:00",
+  "updated_at": "2026-12-15T01:32:21.765141+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T01:30:14.381756+00:00",
+      "at": "2026-12-15T01:32:21.754313+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T01:30:14.381756+00:00",
+      "at": "2026-12-15T01:32:21.754313+00:00",
       "market": true
     }
   },
@@ -22485,10 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001213900-26-128093",
-      "0001012975-26-001159",
-      "0000029534-26-000090",
-      "0000029534-26-000088",
       "0001563458-26-000020",
       "0000950103-26-019066",
       "0000950142-26-003246",
@@ -24484,7 +24480,11 @@
       "0001615515-26-000036",
       "0001628280-26-079048",
       "0001840425-26-000035",
-      "0001791855-26-000008"
+      "0001791855-26-000008",
+      "0001973680-26-000004",
+      "0001666120-26-000054",
+      "0001666121-26-000039",
+      "0001717861-26-000019"
     ],
     "queue": [],
     "buys": {
@@ -25497,6 +25497,72 @@
           "price": 131.4164,
           "value": 276500.1056,
           "acc": "0001666120-26-000053"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-11",
+          "shares": 899.0,
+          "price": 123.698,
+          "value": 111204.502,
+          "acc": "0001666120-26-000054"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-11",
+          "shares": 4718.0,
+          "price": 127.0434,
+          "value": 599390.7612000001,
+          "acc": "0001666120-26-000054"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-11",
+          "shares": 3313.0,
+          "price": 125.2187,
+          "value": 414849.5531,
+          "acc": "0001666120-26-000054"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-11",
+          "shares": 3269.0,
+          "price": 126.2453,
+          "value": 412695.8857,
+          "acc": "0001666120-26-000054"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-11",
+          "shares": 600.0,
+          "price": 128.027,
+          "value": 76816.2,
+          "acc": "0001666120-26-000054"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-11",
+          "shares": 601.0,
+          "price": 122.5238,
+          "value": 73636.8038,
+          "acc": "0001666120-26-000054"
         }
       ],
       "DCM": [
