@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Doral Declaration",
+   "published": "2026-12-15T19:34:10+00:00",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "source": "Casa Bianca",
+   "domains": [
+    "ENERGY"
+   ],
+   "bias": []
+  },
+  {
    "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
    "published": "2026-12-15T17:58:10+00:00",
    "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
@@ -196,5 +206,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-15T18:09:10.176811+00:00"
+ "updated_at": "2026-12-15T19:39:09.183886+00:00"
 }
