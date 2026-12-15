@@ -16,22 +16,6 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
     },
-    "https://truthsocial.com/@realDonaldTrump/117776407512352810": {
-      "acquired": "2026-12-13T02:17:23.820293+00:00",
-      "acquisition_seconds": 2885.820293,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-13T01:29:18+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 13, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117776407512352810"
-    },
     "https://truthsocial.com/@realDonaldTrump/117776436242262379": {
       "acquired": "2026-12-13T01:47:27.522387+00:00",
       "acquisition_seconds": 654.802843,
@@ -1524,6 +1508,22 @@
       "status": "SCARTARE",
       "title": "COCC and Baker Hill Partner to Advance Commercial Lending",
       "url": "https://www.prnewswire.com/news-releases/cocc-and-baker-hill-partner-to-advance-commercial-lending-302964696.html"
+    },
+    "https://www.prnewswire.com/news-releases/coda-partners-with-roblox-to-expand-access-to-robux-across-southeast-asia-302967137.html": {
+      "acquired": "2026-12-15T01:32:32.058389+00:00",
+      "acquisition_seconds": 152.058389,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T01:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Coda partners with Roblox to expand access to Robux across Southeast Asia",
+      "url": "https://www.prnewswire.com/news-releases/coda-partners-with-roblox-to-expand-access-to-robux-across-southeast-asia-302967137.html"
     },
     "https://www.prnewswire.com/news-releases/coldstream-advances-its-full-financial-service-model-with-expansion-of-coldstream-tax--consulting-302966013.html": {
       "acquired": "2026-12-14T11:02:31.607861+00:00",
