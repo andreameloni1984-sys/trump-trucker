@@ -1379,22 +1379,6 @@
       "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
       "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160"
     },
-    "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4": {
-      "acquired": "2026-12-13T14:17:22.294276+00:00",
-      "acquisition_seconds": 1042.294276,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-13T14:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
-      "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4"
-    },
     "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc": {
       "acquired": "2026-12-13T15:02:30.639568+00:00",
       "acquisition_seconds": 150.639568,
@@ -1843,6 +1827,22 @@
       "title": "27 Days Left: Qtonic Quantum Is First to Cover NSPM-19 and EO 14412",
       "url": "https://www.prnewswire.com/news-releases/27-days-left-qtonic-quantum-is-first-to-cover-nspm-19-and-eo-14412-302966678.html"
     },
+    "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 392.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T13:56:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "77% of Home Buyers and Sellers Don't Expect the Housing Market to Improve in 2027",
+      "url": "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html"
+    },
     "https://www.prnewswire.com/news-releases/a-401k-alone-isnt-enough-to-meet-employees-financial-needs-betterment-at-work-report-finds-302967302.html": {
       "acquired": "2026-12-15T13:02:28.792700+00:00",
       "acquisition_seconds": 148.7927,
@@ -1858,6 +1858,22 @@
       "status": "SCARTARE",
       "title": "A 401(k) Alone Isn't Enough to Meet Employees' Financial Needs, Betterment at Work Report Finds",
       "url": "https://www.prnewswire.com/news-releases/a-401k-alone-isnt-enough-to-meet-employees-financial-needs-betterment-at-work-report-finds-302967302.html"
+    },
+    "https://www.prnewswire.com/news-releases/a-new-way-to-pay-tokyos-matsuya-ginza-trials-stablecoin-payments-for-international-visitors-302967758.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 452.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "A New Way to Pay: Tokyo's Matsuya Ginza Trials Stablecoin Payments for International Visitors",
+      "url": "https://www.prnewswire.com/news-releases/a-new-way-to-pay-tokyos-matsuya-ginza-trials-stablecoin-payments-for-international-visitors-302967758.html"
     },
     "https://www.prnewswire.com/news-releases/account-takeover-and-payment-scams-now-lead-financial-fraud-even-as-ai-has-become-standard-in-prevention-new-alloy-report-finds-302966186.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
@@ -1955,6 +1971,22 @@
       "title": "Alger Russell Innovation Index Updates for Fourth Quarter 2026",
       "url": "https://www.prnewswire.com/news-releases/alger-russell-innovation-index-updates-for-fourth-quarter-2026-302966716.html"
     },
+    "https://www.prnewswire.com/news-releases/aline-accounting-partners-announces-strategic-partnership-with-fieldguide-to-advance-audit-innovation-302963585.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Aline Accounting Partners Announces Strategic Partnership with Fieldguide to Advance Audit Innovation",
+      "url": "https://www.prnewswire.com/news-releases/aline-accounting-partners-announces-strategic-partnership-with-fieldguide-to-advance-audit-innovation-302963585.html"
+    },
     "https://www.prnewswire.com/news-releases/allied-title--escrow-introduces-a-smarter-safer-way-to-close-with-cash-to-close-powered-by-earnnest-302964689.html": {
       "acquired": "2026-12-14T13:47:27.696904+00:00",
       "acquisition_seconds": 327.696904,
@@ -1986,6 +2018,22 @@
       "status": "SCARTARE",
       "title": "American Industrial Partners Closes Ninth Fund at $8 Billion",
       "url": "https://www.prnewswire.com/news-releases/american-industrial-partners-closes-ninth-fund-at-8-billion-302967074.html"
+    },
+    "https://www.prnewswire.com/news-releases/american-share-insurance-returns-4-million-to-members-in-2026-302967871.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "American Share Insurance Returns $4 million to Members in 2026",
+      "url": "https://www.prnewswire.com/news-releases/american-share-insurance-returns-4-million-to-members-in-2026-302967871.html"
     },
     "https://www.prnewswire.com/news-releases/appzen-expands-its-relationship-with-mastercard-to-bring-ai-powered-card-spend-intelligence-to-businesses-worldwide-302966886.html": {
       "acquired": "2026-12-15T12:02:28.823177+00:00",
@@ -2162,6 +2210,22 @@
       "status": "SCARTARE",
       "title": "AZZ Inc. to Review Third Quarter Fiscal Year 2027 Financial Results on Thursday, January 7, 2027",
       "url": "https://www.prnewswire.com/news-releases/azz-inc-to-review-third-quarter-fiscal-year-2027-financial-results-on-thursday-january-7-2027-302967336.html"
+    },
+    "https://www.prnewswire.com/news-releases/backcast-partners-provides-senior-secured-debt-investment-to-support-the-refinancing-of-snap-fitness-302967907.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Backcast Partners Provides Senior Secured Debt Investment to Support the Refinancing of Snap Fitness",
+      "url": "https://www.prnewswire.com/news-releases/backcast-partners-provides-senior-secured-debt-investment-to-support-the-refinancing-of-snap-fitness-302967907.html"
     },
     "https://www.prnewswire.com/news-releases/banks-shared-social-security-numbers-with-advertisers-edelson-lechtzin-llp-investigates-nationwide-class-action-claims-against-us-banks-302966670.html": {
       "acquired": "2026-12-14T14:22:26.571123+00:00",
@@ -2403,6 +2467,22 @@
       "title": "Brennan Investment Group Promotes Fred Hicks to Vice President",
       "url": "https://www.prnewswire.com/news-releases/brennan-investment-group-promotes-fred-hicks-to-vice-president-302967285.html"
     },
+    "https://www.prnewswire.com/news-releases/bridge-tower-celebrates-the-grand-opening-of-88-home-luxury-build-to-rent-community-in-richardson-302967063.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bridge Tower Celebrates The Grand Opening of 88-Home Luxury Build-to-Rent Community in Richardson",
+      "url": "https://www.prnewswire.com/news-releases/bridge-tower-celebrates-the-grand-opening-of-88-home-luxury-build-to-rent-community-in-richardson-302967063.html"
+    },
     "https://www.prnewswire.com/news-releases/broadridge-and-superstate-agree-to-collaborate-on-tokenized-securities-starting-with-onchain-proxy-and-governance-302967863.html": {
       "acquired": "2026-12-15T13:32:32.506576+00:00",
       "acquisition_seconds": 332.506576,
@@ -2595,6 +2675,22 @@
       "title": "Chainlink Brings NYSE's Real-Time Data Onchain for $30+ Trillion in U.S. Stocks and ETFs",
       "url": "https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-for-30-trillion-in-us-stocks-and-etfs-302967174.html"
     },
+    "https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-nyse-content-update-302967889.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 452.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Chainlink Brings NYSE's Real-Time Data Onchain: NYSE Content Update",
+      "url": "https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-nyse-content-update-302967889.html"
+    },
     "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html": {
       "acquired": "2026-12-14T14:17:24.394675+00:00",
       "acquisition_seconds": 144.394675,
@@ -2626,6 +2722,22 @@
       "status": "SCARTARE",
       "title": "/C O R R E C T I O N - CIVITAS CAPITAL GROUP/",
       "url": "https://www.prnewswire.com/news-releases/civitas-repays-in-full-550-million-senior-loan-on-200-liberty-street-302964751.html"
+    },
+    "https://www.prnewswire.com/news-releases/clearco-survey-finds-most-holiday-shoppers-walked-away-from-a-black-friday-deal-that-wasnt-deep-enough-302967195.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Clearco Survey Finds Most Holiday Shoppers Walked Away From a Black Friday Deal That Wasn't Deep Enough",
+      "url": "https://www.prnewswire.com/news-releases/clearco-survey-finds-most-holiday-shoppers-walked-away-from-a-black-friday-deal-that-wasnt-deep-enough-302967195.html"
     },
     "https://www.prnewswire.com/news-releases/cme-group-announces-2027-annual-meeting-date-302966850.html": {
       "acquired": "2026-12-14T18:02:34.129045+00:00",
@@ -3251,6 +3363,22 @@
       "title": "Future Standard Releases 2027 Private Markets Outlook \"Sharper Edges\", Highlighting Opportunities Beyond Crowded Investment Themes",
       "url": "https://www.prnewswire.com/news-releases/future-standard-releases-2027-private-markets-outlook-sharper-edges-highlighting-opportunities-beyond-crowded-investment-themes-302966672.html"
     },
+    "https://www.prnewswire.com/news-releases/fvf-law-commits-60-000-annually-to-help-central-texas-nonprofits-navigate-emergencies-302967514.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FVF Law commits $60,000 annually to help Central Texas nonprofits navigate emergencies",
+      "url": "https://www.prnewswire.com/news-releases/fvf-law-commits-60-000-annually-to-help-central-texas-nonprofits-navigate-emergencies-302967514.html"
+    },
     "https://www.prnewswire.com/news-releases/g-3-chickadee-rebrands-as-nexomer-engineered-materials-302966621.html": {
       "acquired": "2026-12-14T14:02:34.063634+00:00",
       "acquisition_seconds": 454.063634,
@@ -3363,6 +3491,22 @@
       "title": "Global M&A on track for $5.6 trillion in 2026 as first wave of AI deals arrives--Bain & Company",
       "url": "https://www.prnewswire.com/news-releases/global-ma-on-track-for-5-6-trillion-in-2026-as-first-wave-of-ai-deals-arrivesbain--company-302964894.html"
     },
+    "https://www.prnewswire.com/news-releases/goodwill-industries-of-eastern-north-carolina-inc-gienc-funds-construction-of-a-rental-home-for-adults-with-disabilities-302967866.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Goodwill Industries of Eastern North Carolina, Inc. (GIENC®) Funds Construction of a Rental Home for Adults with Disabilities",
+      "url": "https://www.prnewswire.com/news-releases/goodwill-industries-of-eastern-north-carolina-inc-gienc-funds-construction-of-a-rental-home-for-adults-with-disabilities-302967866.html"
+    },
     "https://www.prnewswire.com/news-releases/greenpointe-celebrates-groundbreaking-at-treasure-cay-302967039.html": {
       "acquired": "2026-12-14T22:32:35.443160+00:00",
       "acquisition_seconds": 695.44316,
@@ -3394,6 +3538,22 @@
       "status": "SCARTARE",
       "title": "Health In Tech Completes HitChain's Core Blockchain Infrastructure, Advancing Privacy-Preserving Healthcare Claims and Payment Solutions Platform Toward Commercialization",
       "url": "https://www.prnewswire.com/news-releases/health-in-tech-completes-hitchains-core-blockchain-infrastructure-advancing-privacy-preserving-healthcare-claims-and-payment-solutions-platform-toward-commercialization-302964925.html"
+    },
+    "https://www.prnewswire.com/news-releases/holiday-spending-is-up-and-so-is-debt-greenpath-clients-carry-nearly-4-000-more-credit-card-debt-than-two-years-ago-302967412.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Holiday Spending is Up, and So is Debt: GreenPath Clients Carry Nearly $4,000 More Credit Card Debt Than Two Years Ago",
+      "url": "https://www.prnewswire.com/news-releases/holiday-spending-is-up-and-so-is-debt-greenpath-clients-carry-nearly-4-000-more-credit-card-debt-than-two-years-ago-302967412.html"
     },
     "https://www.prnewswire.com/news-releases/hometown-hip-hop-legend-nelly-backs-the-skilled-trades-partners-with-longtime-friend-to-award-scholarships-to-st-louis-students-302966753.html": {
       "acquired": "2026-12-14T16:02:28.712233+00:00",
@@ -4083,6 +4243,22 @@
       "title": "NC Mountain Home in The Cliffs at Walnut Cove Golf & Club Community Set for Dec 17 Luxury Auction®",
       "url": "https://www.prnewswire.com/news-releases/nc-mountain-home-in-the-cliffs-at-walnut-cove-golf--club-community-set-for-dec-17-luxury-auction-302967440.html"
     },
+    "https://www.prnewswire.com/news-releases/nearly-half-of-parents-are-making-financial-tradeoffs-to-pay-for-college-new-college-ave-survey-finds-302967206.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Nearly Half of Parents are Making Financial Tradeoffs to Pay for College, New College Ave Survey Finds",
+      "url": "https://www.prnewswire.com/news-releases/nearly-half-of-parents-are-making-financial-tradeoffs-to-pay-for-college-new-college-ave-survey-finds-302967206.html"
+    },
     "https://www.prnewswire.com/news-releases/new-international-study-finds-no-clear-evidence-wealth-taxes-reduce-wealth-inequality-302966167.html": {
       "acquired": "2026-12-14T13:02:23.274899+00:00",
       "acquisition_seconds": 143.274899,
@@ -4098,6 +4274,22 @@
       "status": "SCARTARE",
       "title": "New International Study Finds No Clear Evidence Wealth Taxes Reduce Wealth Inequality",
       "url": "https://www.prnewswire.com/news-releases/new-international-study-finds-no-clear-evidence-wealth-taxes-reduce-wealth-inequality-302966167.html"
+    },
+    "https://www.prnewswire.com/news-releases/new-soa-research-reveals-generational-differences-in-financial-priorities-challenges-and-planning-302966775.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New SOA Research Reveals Generational Differences in Financial Priorities, Challenges and Planning",
+      "url": "https://www.prnewswire.com/news-releases/new-soa-research-reveals-generational-differences-in-financial-priorities-challenges-and-planning-302966775.html"
     },
     "https://www.prnewswire.com/news-releases/newsweek-names-veridian-among-americas-best-credit-unions-for-2027-302966814.html": {
       "acquired": "2026-12-14T17:17:22.958215+00:00",
@@ -4210,6 +4402,22 @@
       "status": "SCARTARE",
       "title": "Osceola Capital-Backed Fortify Restoration Acquires North Star Contractors",
       "url": "https://www.prnewswire.com/news-releases/osceola-capital-backed-fortify-restoration-acquires-north-star-contractors-302967188.html"
+    },
+    "https://www.prnewswire.com/news-releases/oxford-financial-group-receives-national-recognition-across-2026-industry-awards-and-rankings-302967242.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Oxford Financial Group Receives National Recognition Across 2026 Industry Awards and Rankings",
+      "url": "https://www.prnewswire.com/news-releases/oxford-financial-group-receives-national-recognition-across-2026-industry-awards-and-rankings-302967242.html"
     },
     "https://www.prnewswire.com/news-releases/pappas-study-shows-glut-of-tif-districts-make-taxes-soar-302964811.html": {
       "acquired": "2026-12-14T11:02:31.607861+00:00",
@@ -4418,6 +4626,22 @@
       "status": "SCARTARE",
       "title": "Rho Launches SAFEs to Help Startups Raise Capital and Collect Investor Funds in One Place",
       "url": "https://www.prnewswire.com/news-releases/rho-launches-safes-to-help-startups-raise-capital-and-collect-investor-funds-in-one-place-302966793.html"
+    },
+    "https://www.prnewswire.com/news-releases/roamly-launches-insurance-offering-for-the-crews-building-americas-infrastructure-302967472.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Roamly Launches Insurance Offering for the Crews Building America's Infrastructure",
+      "url": "https://www.prnewswire.com/news-releases/roamly-launches-insurance-offering-for-the-crews-building-americas-infrastructure-302967472.html"
     },
     "https://www.prnewswire.com/news-releases/roofsmart-publishes-seattle-roofer-hire-scorecard-built-from-public-records-302967343.html": {
       "acquired": "2026-12-15T13:47:34.910743+00:00",
@@ -4707,6 +4931,22 @@
       "title": "Strada achieves major global payroll cloud migration milestone, transitioning 150+ customers to SAP S/4HANA Private Cloud",
       "url": "https://www.prnewswire.com/news-releases/strada-achieves-major-global-payroll-cloud-migration-milestone-transitioning-150-customers-to-sap-s4hana-private-cloud-302967734.html"
     },
+    "https://www.prnewswire.com/news-releases/summit-financial-launches-the-summit-challenge-calling-on-wealth-management-industry-to-give-back-302967426.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Summit Financial Launches The Summit Challenge, Calling on Wealth Management Industry to Give Back",
+      "url": "https://www.prnewswire.com/news-releases/summit-financial-launches-the-summit-challenge-calling-on-wealth-management-industry-to-give-back-302967426.html"
+    },
     "https://www.prnewswire.com/news-releases/tampa-bay-area-real-estate-media-company-febre-frameworks-acquired-by-rk-equity-302967021.html": {
       "acquired": "2026-12-15T13:47:34.910743+00:00",
       "acquisition_seconds": 154.910743,
@@ -4947,6 +5187,22 @@
       "title": "Vanguard Announces Advisory Changes to Vanguard International Value Fund",
       "url": "https://www.prnewswire.com/news-releases/vanguard-announces-advisory-changes-to-vanguard-international-value-fund-302966620.html"
     },
+    "https://www.prnewswire.com/news-releases/vanguard-releases-2027-economic-and-market-outlook-302966915.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 92.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Vanguard Releases 2027 Economic and Market Outlook",
+      "url": "https://www.prnewswire.com/news-releases/vanguard-releases-2027-economic-and-market-outlook-302966915.html"
+    },
     "https://www.prnewswire.com/news-releases/vantage-and-verichains-sign-strategic-partnership-agreement-to-strengthen-trading-platform-security-302966395.html": {
       "acquired": "2026-12-14T07:30:44.118628+00:00",
       "acquisition_seconds": 284.118628,
@@ -4962,6 +5218,22 @@
       "status": "SCARTARE",
       "title": "Vantage and Verichains Sign Strategic Partnership Agreement to Strengthen Trading Platform Security",
       "url": "https://www.prnewswire.com/news-releases/vantage-and-verichains-sign-strategic-partnership-agreement-to-strengthen-trading-platform-security-302966395.html"
+    },
+    "https://www.prnewswire.com/news-releases/virginia-housing-announces-new-board-of-commissioner-302966844.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Virginia Housing Announces New Board of Commissioner",
+      "url": "https://www.prnewswire.com/news-releases/virginia-housing-announces-new-board-of-commissioner-302966844.html"
     },
     "https://www.prnewswire.com/news-releases/virtusa-acquires-boutique-insurtech-yovant-to-accelerate-ai-native-transformations-in-property--casualty-insurance-302966507.html": {
       "acquired": "2026-12-15T13:02:28.792700+00:00",
@@ -4994,6 +5266,22 @@
       "status": "SCARTARE",
       "title": "Volition's Nu.Q® NETs Test Enters 1,000-Patient Prospective Clinical Investigation in Intensive Care",
       "url": "https://www.prnewswire.com/news-releases/volitions-nuq-nets-test-enters-1-000-patient-prospective-clinical-investigation-in-intensive-care-302966894.html"
+    },
+    "https://www.prnewswire.com/news-releases/websites-with-bluevine-x-wix-launches-to-help-smbs-quickly-grow-their-sales-online-302967048.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Websites with Bluevine x Wix Launches to Help SMBs Quickly Grow Their Sales Online",
+      "url": "https://www.prnewswire.com/news-releases/websites-with-bluevine-x-wix-launches-to-help-smbs-quickly-grow-their-sales-online-302967048.html"
     },
     "https://www.prnewswire.com/news-releases/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct-302966983.html": {
       "acquired": "2026-12-15T13:17:28.162755+00:00",
@@ -5074,6 +5362,22 @@
       "status": "SCARTARE",
       "title": "YYForce Inc. (NASDAQ: YFOR) Announces Repurchase of 75,748 Class A Ordinary Shares",
       "url": "https://www.prnewswire.com/news-releases/yyforce-inc-nasdaq-yfor-announces-repurchase-of-75-748-class-a-ordinary-shares-302967360.html"
+    },
+    "https://www.prnewswire.com/news-releases/zamansky-llc-alerts-easterly-rocmuni-fund-investors-to-potential-finra-arbitration-losses-recovery-302966967.html": {
+      "acquired": "2026-12-15T14:02:32.074078+00:00",
+      "acquisition_seconds": 152.074078,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Zamansky LLC Alerts Easterly ROCMuni Fund Investors to Potential FINRA Arbitration Losses Recovery",
+      "url": "https://www.prnewswire.com/news-releases/zamansky-llc-alerts-easterly-rocmuni-fund-investors-to-potential-finra-arbitration-losses-recovery-302966967.html"
     },
     "https://www.prnewswire.com/news-releases/zanaco-and-rd-technologies-sign-term-sheet-to-explore-more-efficient-zambiaasia-trade-settlement-302961615.html": {
       "acquired": "2026-12-14T02:02:22.173711+00:00",
