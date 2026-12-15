@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T20:15:10.300503+00:00",
+  "updated_at": "2026-12-15T20:17:30.609016+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20650,15 +20650,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T20:15:10.283934+00:00",
+      "at": "2026-12-15T20:17:30.597630+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T20:15:10.283934+00:00",
+      "at": "2026-12-15T20:17:30.597630+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T20:15:10.283934+00:00",
+      "at": "2026-12-15T20:17:30.597630+00:00",
       "market": false
     }
   },
@@ -22559,13 +22559,6 @@
   },
   "insiders": {
     "seen": [
-      "0001964493-26-000014",
-      "0001767838-26-000003",
-      "0001104659-26-136209",
-      "0001660737-26-000003",
-      "0001732772-26-000001",
-      "0001745417-26-000004",
-      "0001413122-26-000004",
       "0001490478-26-000009",
       "0001237305-26-000001",
       "0001418276-26-000003",
@@ -24558,7 +24551,14 @@
       "0001653558-26-000170",
       "0001964243-26-000002",
       "0001653558-26-000168",
-      "0001761460-26-000003"
+      "0001761460-26-000003",
+      "0001162953-26-000009",
+      "0001841761-26-000137",
+      "0001493152-26-056835",
+      "0001628280-26-079188",
+      "0001193125-26-497356",
+      "0001193125-26-497351",
+      "0001732485-26-000006"
     ],
     "queue": [],
     "buys": {
@@ -31196,6 +31196,17 @@
           "price": 71.1386,
           "value": 423132.3928,
           "acc": "0001732485-26-000004"
+        },
+        {
+          "ticker": "CHMG",
+          "issuer": "CHEMUNG FINANCIAL CORP",
+          "owner": "STREETER JEFFREY B",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 914.0,
+          "price": 69.9952,
+          "value": 63975.612799999995,
+          "acc": "0001732485-26-000006"
         }
       ],
       "CULP": [
@@ -31259,6 +31270,19 @@
           "price": 15.68,
           "value": 190072.96,
           "acc": "0001556587-26-000002"
+        }
+      ],
+      "DXR": [
+        {
+          "ticker": "DXR",
+          "issuer": "DAXOR CORP",
+          "owner": "Michel Robert J",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-15",
+          "shares": 1200.0,
+          "price": 6.75,
+          "value": 8100.0,
+          "acc": "0001493152-26-056835"
         }
       ]
     },
