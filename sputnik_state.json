@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T20:00:10.974080+00:00",
+  "updated_at": "2026-12-15T20:02:18.040033+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20650,15 +20650,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T20:00:10.963329+00:00",
+      "at": "2026-12-15T20:02:18.027231+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T20:00:10.963329+00:00",
+      "at": "2026-12-15T20:02:18.027231+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T20:00:10.963329+00:00",
+      "at": "2026-12-15T20:02:18.027231+00:00",
       "market": false
     }
   },
@@ -22559,12 +22559,6 @@
   },
   "insiders": {
     "seen": [
-      "0001034957-26-000087",
-      "0001628280-26-078344",
-      "0002117905-26-000062",
-      "0001275681-26-000003",
-      "0001193125-26-493020",
-      "0001042873-26-000007",
       "0001964493-26-000014",
       "0001767838-26-000003",
       "0001104659-26-136209",
@@ -24558,7 +24552,13 @@
       "0000014707-26-000183",
       "0001193125-26-497320",
       "0001464630-26-000003",
-      "0001192952-26-000012"
+      "0001192952-26-000012",
+      "0001653558-26-000172",
+      "0001556587-26-000002",
+      "0001653558-26-000170",
+      "0001964243-26-000002",
+      "0001653558-26-000168",
+      "0001761460-26-000003"
     ],
     "queue": [],
     "buys": {
@@ -24838,6 +24838,17 @@
           "price": 20.26,
           "value": 10130.0,
           "acc": "0001464630-26-000003"
+        },
+        {
+          "ticker": "EMYB",
+          "issuer": "Embassy Bancorp, Inc.",
+          "owner": "Skumin Jeffrey C.",
+          "title": "EVP, CFO",
+          "date": "2026-12-11",
+          "shares": 250.0,
+          "price": 20.26,
+          "value": 5065.0,
+          "acc": "0001761460-26-000003"
         }
       ],
       "OBK": [
@@ -31224,6 +31235,30 @@
           "price": 78.81,
           "value": 21250.903713,
           "acc": "0001193125-26-497294"
+        }
+      ],
+      "CAPL": [
+        {
+          "ticker": "CAPL",
+          "issuer": "CrossAmerica Partners LP",
+          "owner": "Kelso Thomas E",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 320.0,
+          "price": 15.603,
+          "value": 4992.96,
+          "acc": "0001964243-26-000002"
+        },
+        {
+          "ticker": "CAPL",
+          "issuer": "CrossAmerica Partners LP",
+          "owner": "Topper Joseph V. Jr.",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 12122.0,
+          "price": 15.68,
+          "value": 190072.96,
+          "acc": "0001556587-26-000002"
         }
       ]
     },
