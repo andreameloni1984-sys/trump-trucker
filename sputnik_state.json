@@ -1065,13 +1065,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T17:00:12.558239+00:00",
+  "updated_at": "2026-12-15T17:02:21.746654+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
     "TRUTH_ARCHIVE": "32ca5c751efc99543d7efa87",
-    "OGE": "6a6ca935d2636954aca5b7e5"
+    "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
     "220e031280a3b4b489aeb7b8": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T17:00:12.539890+00:00",
+      "at": "2026-12-15T17:02:21.729941+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T17:00:12.539890+00:00",
+      "at": "2026-12-15T17:02:21.729941+00:00",
       "market": true
     }
   },
@@ -22530,14 +22530,6 @@
   },
   "insiders": {
     "seen": [
-      "0001673834-26-000002",
-      "0001785851-26-000002",
-      "0001826563-26-000002",
-      "0001224838-26-000002",
-      "0001533996-26-000002",
-      "0001336088-26-000012",
-      "0001775877-26-000011",
-      "0001437749-26-039314",
       "0001619963-26-000002",
       "0001235612-26-000004",
       "0001521439-26-000002",
@@ -24529,7 +24521,15 @@
       "0001437749-26-039817",
       "0001803365-26-000011",
       "0001732485-26-000004",
-      "0002141866-26-000012"
+      "0002141866-26-000012",
+      "0001628280-26-079130",
+      "0001628280-26-079128",
+      "0001628280-26-079126",
+      "0001294280-26-000008",
+      "0001628280-26-079124",
+      "0001628280-26-079122",
+      "0001628280-26-079120",
+      "0001628280-26-079118"
     ],
     "queue": [],
     "buys": {
@@ -31035,6 +31035,19 @@
           "price": 71.1386,
           "value": 423132.3928,
           "acc": "0001732485-26-000004"
+        }
+      ],
+      "CULP": [
+        {
+          "ticker": "CULP",
+          "issuer": "CULP INC",
+          "owner": "CULP ROBERT GEORGE IV",
+          "title": "President & CEO",
+          "date": "2026-12-14",
+          "shares": 5011.0,
+          "price": 3.68,
+          "value": 18440.48,
+          "acc": "0001294280-26-000008"
         }
       ]
     },
