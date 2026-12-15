@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T21:03:09.870338+00:00",
+  "updated_at": "2026-12-15T21:06:10.949335+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20415,14 +20415,22 @@
       "bias": "LONG_BIAS",
       "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening Ameri",
       "first_seen": "2026-12-14T21:06:09.861790+00:00",
-      "entry": 26315.25
+      "entry": 26315.25,
+      "exit": 26092.25,
+      "move": -0.00847,
+      "correct": false,
+      "checked_at": "2026-12-15T21:06:10.699001+00:00"
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/|GOLD": {
       "instrument": "GOLD",
       "bias": "SHORT_BIAS",
       "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening Ameri",
       "first_seen": "2026-12-14T21:06:09.861790+00:00",
-      "entry": 3684.3
+      "entry": 3684.3,
+      "exit": 3728.3,
+      "move": 0.01194,
+      "correct": false,
+      "checked_at": "2026-12-15T21:06:10.699001+00:00"
     }
   },
   "analyst_counts": {
@@ -20654,11 +20662,11 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T21:03:09.853008+00:00",
+      "at": "2026-12-15T21:06:10.699001+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T21:03:09.853008+00:00",
+      "at": "2026-12-15T21:06:10.699001+00:00",
       "market": false
     }
   },
