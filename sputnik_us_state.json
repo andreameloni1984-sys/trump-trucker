@@ -66,6 +66,38 @@
       "title": "Image post from December 14, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117784359295187234"
     },
+    "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition": {
+      "acquired": "2026-12-15T19:02:29.730003+00:00",
+      "acquisition_seconds": 15002.730003,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fda",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fda",
+      "penalized": [],
+      "published": "2026-12-15T14:52:27+00:00",
+      "source": "FDA",
+      "status": "SCARTARE",
+      "title": "FDA Approves First Treatment for Severe Sjögren’s Disease, a Chronic Autoimmune Condition",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+    },
+    "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older": {
+      "acquired": "2026-12-15T19:02:29.730003+00:00",
+      "acquisition_seconds": 8689.730003,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fda",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fda",
+      "penalized": [],
+      "published": "2026-12-15T16:37:40+00:00",
+      "source": "FDA",
+      "status": "SCARTARE",
+      "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
+    },
     "https://www.globenewswire.com/news-release/2026/12/14/3420436/0/fr/abo-group-environment-a-%C3%A9t%C3%A9-inform%C3%A9e-de-l-intention-d-une-vente-forc%C3%A9e-d-actions.html": {
       "acquired": "2026-12-14T08:27:42.299223+00:00",
       "acquisition_seconds": 1962.299223,
@@ -2881,6 +2913,22 @@
       "status": "SCARTARE",
       "title": "Chainlink Brings NYSE's Real-Time Data Onchain: NYSE Content Update",
       "url": "https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-nyse-content-update-302967889.html"
+    },
+    "https://www.prnewswire.com/news-releases/choiceone-bank-expands-into-oakland-county-with-new-troy-branch-302968237.html": {
+      "acquired": "2026-12-15T19:02:29.747231+00:00",
+      "acquisition_seconds": 149.747231,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T19:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ChoiceOne Bank Expands Into Oakland County With New Troy Branch",
+      "url": "https://www.prnewswire.com/news-releases/choiceone-bank-expands-into-oakland-county-with-new-troy-branch-302968237.html"
     },
     "https://www.prnewswire.com/news-releases/chris-strom-to-become-chief-investment-officer-of-mairs--power-302967519.html": {
       "acquired": "2026-12-15T15:02:22.386422+00:00",
@@ -6481,6 +6529,22 @@
       "status": "SCARTARE",
       "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa": {
+      "acquired": "2026-12-15T19:02:29.731937+00:00",
+      "acquisition_seconds": 3735.731937,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-15T18:00:14+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes": {
       "acquired": "2026-12-14T18:17:29.630437+00:00",
