@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T14:15:18.934610+00:00",
+  "updated_at": "2026-12-15T14:17:24.175764+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T14:15:18.922207+00:00",
+      "at": "2026-12-15T14:17:24.165089+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T14:15:18.922207+00:00",
+      "at": "2026-12-15T14:17:24.165089+00:00",
       "market": true
     }
   },
@@ -22485,14 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001493152-26-056076",
-      "0001104659-26-136043",
-      "0001140361-26-047587",
-      "0001193125-26-492395",
-      "0001193125-26-492394",
-      "0001193125-26-492388",
-      "0002019143-26-000027",
-      "0001104659-26-136044",
       "0001231919-26-001694",
       "0001193125-26-492416",
       "0001193125-26-492415",
@@ -24484,7 +24476,15 @@
       "0001937796-26-000013",
       "0001593260-26-000014",
       "0001493152-26-056789",
-      "0001654954-26-010547"
+      "0001654954-26-010547",
+      "0001193125-26-496797",
+      "0001493152-26-056792",
+      "0001213900-26-129505",
+      "0001213900-26-129504",
+      "0001213900-26-129503",
+      "0001213900-26-129502",
+      "0001213900-26-129501",
+      "0001213900-26-129499"
     ],
     "queue": [],
     "buys": {
