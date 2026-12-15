@@ -1427,6 +1427,22 @@
       "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
       "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd"
     },
+    "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813": {
+      "acquired": "2026-12-15T12:27:09.980261+00:00",
+      "acquisition_seconds": 549.980261,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "indiscrezione",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-15T12:18:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
+      "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813"
+    },
     "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981": {
       "acquired": "2026-12-14T21:32:36.289227+00:00",
       "acquisition_seconds": 156.289227,
@@ -2066,6 +2082,22 @@
       "status": "SCARTARE",
       "title": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
       "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html"
+    },
+    "https://www.prnewswire.com/news-releases/bingx-launches-super-partner-hub-to-empower-partners-and-drive-long-term-growth-302967771.html": {
+      "acquired": "2026-12-15T12:27:09.983326+00:00",
+      "acquisition_seconds": 369.983326,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T12:21:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BingX Launches Super Partner Hub to Empower Partners and Drive Long-Term Growth",
+      "url": "https://www.prnewswire.com/news-releases/bingx-launches-super-partner-hub-to-empower-partners-and-drive-long-term-growth-302967771.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-109-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302967120.html": {
       "acquired": "2026-12-15T01:17:23.223568+00:00",
