@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T15:30:23.467768+00:00",
+  "updated_at": "2026-12-15T15:32:28.467140+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T15:30:23.456166+00:00",
+      "at": "2026-12-15T15:32:28.454160+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T15:30:23.456166+00:00",
+      "at": "2026-12-15T15:32:28.454160+00:00",
       "market": true
     }
   },
@@ -22500,11 +22500,6 @@
   },
   "insiders": {
     "seen": [
-      "0001213900-26-128153",
-      "0001753926-26-002370",
-      "0001493152-26-056106",
-      "0001628280-26-078289",
-      "0001213900-26-128150",
       "0001697904-26-000009",
       "0002007349-26-000002",
       "0001178913-26-005638",
@@ -24499,7 +24494,12 @@
       "0000796505-26-000032",
       "0001626076-26-000007",
       "0001437749-26-039800",
-      "0002055903-26-000004"
+      "0002055903-26-000004",
+      "0001628280-26-079098",
+      "0001225208-26-009666",
+      "0001628280-26-079097",
+      "0001225208-26-009665",
+      "0001225208-26-009664"
     ],
     "queue": [],
     "buys": {
@@ -30852,6 +30852,52 @@
           "price": 26.18,
           "value": 49742.0,
           "acc": "0000796505-26-000032"
+        }
+      ],
+      "DAKT": [
+        {
+          "ticker": "DAKT",
+          "issuer": "DAKTRONICS INC /SD/",
+          "owner": "Sriram Vandana",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-14",
+          "shares": 1400.0,
+          "price": 14.55,
+          "value": 20370.0,
+          "acc": "0001628280-26-079097"
+        },
+        {
+          "ticker": "DAKT",
+          "issuer": "DAKTRONICS INC /SD/",
+          "owner": "Jayaraman Ramesh",
+          "title": "President and CEO",
+          "date": "2026-12-14",
+          "shares": 1000.0,
+          "price": 14.605,
+          "value": 14605.0,
+          "acc": "0001628280-26-079098"
+        },
+        {
+          "ticker": "DAKT",
+          "issuer": "DAKTRONICS INC /SD/",
+          "owner": "Jayaraman Ramesh",
+          "title": "President and CEO",
+          "date": "2026-12-14",
+          "shares": 1500.0,
+          "price": 14.61,
+          "value": 21915.0,
+          "acc": "0001628280-26-079098"
+        },
+        {
+          "ticker": "DAKT",
+          "issuer": "DAKTRONICS INC /SD/",
+          "owner": "Jayaraman Ramesh",
+          "title": "President and CEO",
+          "date": "2026-12-14",
+          "shares": 1000.0,
+          "price": 14.68,
+          "value": 14680.0,
+          "acc": "0001628280-26-079098"
         }
       ]
     },
