@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T00:45:10.197260+00:00",
+  "updated_at": "2026-12-15T00:47:17.418628+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T00:45:10.179126+00:00",
+      "at": "2026-12-15T00:47:17.402647+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T00:45:10.179126+00:00",
+      "at": "2026-12-15T00:47:17.402647+00:00",
       "market": true
     }
   },
@@ -22485,10 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001437749-26-039269",
-      "0000105770-26-000124",
-      "0001624651-26-000063",
-      "0001214659-26-015294",
       "0001899288-26-000007",
       "0001506307-26-000153",
       "0001104659-26-136009",
@@ -24484,7 +24480,11 @@
       "0001062993-26-006524",
       "0001202557-26-000013",
       "0001610717-26-000499",
-      "0001193125-26-496430"
+      "0001193125-26-496430",
+      "0001079973-26-001618",
+      "0001720770-26-000004",
+      "0002130310-26-000009",
+      "0001193125-26-496474"
     ],
     "queue": [],
     "buys": {
@@ -30640,6 +30640,19 @@
           "price": 4.2999,
           "value": 5146.9803,
           "acc": "0001104659-26-137054"
+        }
+      ],
+      "MCB": [
+        {
+          "ticker": "MCB",
+          "issuer": "Metropolitan Bank Holding Corp.",
+          "owner": "Wolf George J Jr",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 2000.0,
+          "price": 82.1915,
+          "value": 164383.0,
+          "acc": "0001720770-26-000004"
         }
       ]
     },
