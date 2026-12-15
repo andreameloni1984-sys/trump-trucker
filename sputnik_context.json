@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Through Strong Leadership, President Trump Delivers American Energy Dominance and Unleashes American Innovation",
+   "published": "2026-12-15T17:58:10+00:00",
+   "url": "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/",
+   "source": "Casa Bianca",
+   "domains": [
+    "ENERGY"
+   ],
+   "bias": []
+  },
+  {
    "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
    "published": "2026-12-14T20:57:40+00:00",
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
@@ -21,16 +31,6 @@
      "reason": "trade de-escalation may support risk appetite and reduce defensive demand"
     }
    ]
-  },
-  {
-   "title": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
-   "published": "2026-12-14T18:07:04+00:00",
-   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
-   "source": "Casa Bianca",
-   "domains": [
-    "ENERGY"
-   ],
-   "bias": []
   }
  ],
  "money": [
@@ -196,5 +196,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-14T22:15:10.911334+00:00"
+ "updated_at": "2026-12-15T18:09:10.176811+00:00"
 }
