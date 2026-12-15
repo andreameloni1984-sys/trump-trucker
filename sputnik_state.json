@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T14:00:10.769453+00:00",
+  "updated_at": "2026-12-15T14:02:20.433490+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T14:00:10.758670+00:00",
+      "at": "2026-12-15T14:02:20.422745+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T14:00:10.758670+00:00",
+      "at": "2026-12-15T14:02:20.422745+00:00",
       "market": true
     }
   },
@@ -22485,12 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001553599-26-000004",
-      "0001193125-26-492366",
-      "0000905148-26-005268",
-      "0002089246-26-000003",
-      "0001193125-26-492373",
-      "0001193125-26-492387",
       "0001493152-26-056076",
       "0001104659-26-136043",
       "0001140361-26-047587",
@@ -24484,7 +24478,13 @@
       "0001140361-26-048100",
       "0001140361-26-048098",
       "0001860008-26-000005",
-      "0001186836-26-000013"
+      "0001186836-26-000013",
+      "0001193125-26-496766",
+      "0001493152-26-056790",
+      "0001937796-26-000013",
+      "0001593260-26-000014",
+      "0001493152-26-056789",
+      "0001654954-26-010547"
     ],
     "queue": [],
     "buys": {
@@ -26846,6 +26846,17 @@
           "price": 45.1,
           "value": 400550.3733,
           "acc": "0001425324-26-000005"
+        },
+        {
+          "ticker": "FRME",
+          "issuer": "FIRST MERCHANTS CORP",
+          "owner": "Halderman Howard",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 725.0,
+          "price": 34.525,
+          "value": 25030.625,
+          "acc": "0001593260-26-000014"
         }
       ],
       "OTF": [
