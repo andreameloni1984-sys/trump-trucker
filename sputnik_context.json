@@ -20,27 +20,6 @@
     "ENERGY"
    ],
    "bias": []
-  },
-  {
-   "title": "Fact Sheet: President Donald J. Trump Bolsters United States’ Economic Relationship with Vietnam in Historic Trade Deal, Strengthening American Workers",
-   "published": "2026-12-14T20:57:40+00:00",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
-   "source": "Casa Bianca",
-   "domains": [
-    "TRADE_POLICY"
-   ],
-   "bias": [
-    {
-     "instrument": "NASDAQ100",
-     "bias": "LONG_BIAS",
-     "reason": "trade de-escalation may support risk appetite and reduce defensive demand"
-    },
-    {
-     "instrument": "GOLD",
-     "bias": "SHORT_BIAS",
-     "reason": "trade de-escalation may support risk appetite and reduce defensive demand"
-    }
-   ]
   }
  ],
  "money": [
@@ -206,5 +185,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-15T19:39:09.183886+00:00"
+ "updated_at": "2026-12-15T21:00:10.190568+00:00"
 }
