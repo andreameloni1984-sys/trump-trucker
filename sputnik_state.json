@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T00:39:09.661050+00:00",
+  "updated_at": "2026-12-15T00:42:13.667548+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T00:39:09.649965+00:00",
+      "at": "2026-12-15T00:42:13.654704+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T00:39:09.649965+00:00",
+      "at": "2026-12-15T00:42:13.654704+00:00",
       "market": true
     }
   },
@@ -20848,7 +20848,9 @@
         "eurusd": 1.0875,
         "eur": 100.0,
         "shares": 32.92212340012037,
-        "checks": {},
+        "checks": {
+          "1 settimana": 6.7
+        },
         "bench_price": 721.14
       },
       "CLUSTER|AUGO|2026-12-08": {
@@ -22483,13 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0000882184-26-000192",
-      "0001628280-26-078234",
-      "0001024478-26-000079",
-      "0001193125-26-492225",
-      "0001193125-26-492224",
-      "0001024478-26-000078",
-      "0002039454-26-000007",
       "0001437749-26-039269",
       "0000105770-26-000124",
       "0001624651-26-000063",
@@ -24482,7 +24477,14 @@
       "0001193125-26-496427",
       "0001193125-26-496425",
       "0001202557-26-000012",
-      "0001104659-26-137054"
+      "0001104659-26-137054",
+      "0001628280-26-079047",
+      "0001202557-26-000014",
+      "0001628280-26-079046",
+      "0001062993-26-006524",
+      "0001202557-26-000013",
+      "0001610717-26-000499",
+      "0001193125-26-496430"
     ],
     "queue": [],
     "buys": {
