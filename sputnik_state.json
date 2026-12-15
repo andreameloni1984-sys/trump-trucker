@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T02:15:09.131055+00:00",
+  "updated_at": "2026-12-15T02:17:18.304617+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T02:15:09.119302+00:00",
+      "at": "2026-12-15T02:17:18.288744+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T02:15:09.119302+00:00",
+      "at": "2026-12-15T02:17:18.288744+00:00",
       "market": true
     }
   },
@@ -22485,9 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001999488-26-000019",
-      "0001554614-26-000010",
-      "0001242648-26-000077",
       "0001610717-26-000496",
       "0001213900-26-128106",
       "0001022079-26-000133",
@@ -24484,7 +24481,10 @@
       "0001193125-26-496516",
       "0001193125-26-496515",
       "0001193125-26-496509",
-      "0001193125-26-496508"
+      "0001193125-26-496508",
+      "0001193125-26-496528",
+      "0000898243-26-000038",
+      "0001739974-26-000009"
     ],
     "queue": [],
     "buys": {
@@ -30719,6 +30719,19 @@
           "price": 82.1915,
           "value": 164383.0,
           "acc": "0001720770-26-000004"
+        }
+      ],
+      "NMM": [
+        {
+          "ticker": "NMM",
+          "issuer": "Navios Maritime Partners L.P.",
+          "owner": "Frangou Angeliki",
+          "title": "See Remarks",
+          "date": "2026-12-10",
+          "shares": 17082.0,
+          "price": 86.7162,
+          "value": 1481286.1284,
+          "acc": "0001193125-26-496528"
         }
       ]
     },
