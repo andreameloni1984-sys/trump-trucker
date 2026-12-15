@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T20:45:10.038043+00:00",
+  "updated_at": "2026-12-15T20:47:22.586630+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20650,15 +20650,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T20:45:10.024221+00:00",
+      "at": "2026-12-15T20:47:22.573777+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T20:45:10.024221+00:00",
+      "at": "2026-12-15T20:47:22.573777+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T20:45:10.024221+00:00",
+      "at": "2026-12-15T20:47:22.573777+00:00",
       "market": false
     }
   },
@@ -22559,8 +22559,6 @@
   },
   "insiders": {
     "seen": [
-      "0000731802-26-000153",
-      "0001162953-26-000006",
       "0002086739-26-000003",
       "0002087255-26-000003",
       "0001527678-26-000010",
@@ -24558,7 +24556,9 @@
       "0001732485-26-000006",
       "0001796092-26-000006",
       "0000922147-26-000037",
-      "0001185533-26-000016"
+      "0001185533-26-000016",
+      "0001437749-26-039856",
+      "0002047489-26-000006"
     ],
     "queue": [],
     "buys": {
@@ -31283,6 +31283,19 @@
           "price": 6.75,
           "value": 8100.0,
           "acc": "0001493152-26-056835"
+        }
+      ],
+      "FLNT": [
+        {
+          "ticker": "FLNT",
+          "issuer": "Fluent, Inc.",
+          "owner": "Conlin Matthew",
+          "title": "Chief Customer Officer",
+          "date": "2026-12-14",
+          "shares": 3333.0,
+          "price": 3.146,
+          "value": 10485.618,
+          "acc": "0001437749-26-039856"
         }
       ]
     },
