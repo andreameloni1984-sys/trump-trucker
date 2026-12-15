@@ -1379,22 +1379,6 @@
       "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
       "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160"
     },
-    "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc": {
-      "acquired": "2026-12-13T15:02:30.639568+00:00",
-      "acquisition_seconds": 150.639568,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-13T15:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Micron could bump Nvidia as the S&P 500’s top profit grower this year. Its next big test is this week.",
-      "url": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc"
-    },
     "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e": {
       "acquired": "2026-12-14T11:17:22.006906+00:00",
       "acquisition_seconds": 802.006906,
@@ -2083,6 +2067,22 @@
       "title": "American Share Insurance Returns $4 million to Members in 2026",
       "url": "https://www.prnewswire.com/news-releases/american-share-insurance-returns-4-million-to-members-in-2026-302967871.html"
     },
+    "https://www.prnewswire.com/news-releases/anbc-joins-fiba-strengthening-ties-with-the-international-financial-sector-302967997.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 862.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:48:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ANBC joins FIBA, strengthening ties with the international financial sector",
+      "url": "https://www.prnewswire.com/news-releases/anbc-joins-fiba-strengthening-ties-with-the-international-financial-sector-302967997.html"
+    },
     "https://www.prnewswire.com/news-releases/appzen-expands-its-relationship-with-mastercard-to-bring-ai-powered-card-spend-intelligence-to-businesses-worldwide-302966886.html": {
       "acquired": "2026-12-15T12:02:28.823177+00:00",
       "acquisition_seconds": 148.823177,
@@ -2290,6 +2290,22 @@
       "status": "SCARTARE",
       "title": "Banks Shared Social Security Numbers With Advertisers: Edelson Lechtzin LLP Investigates Nationwide Class Action Claims Against U.S. Banks",
       "url": "https://www.prnewswire.com/news-releases/banks-shared-social-security-numbers-with-advertisers-edelson-lechtzin-llp-investigates-nationwide-class-action-claims-against-us-banks-302966670.html"
+    },
+    "https://www.prnewswire.com/news-releases/beal-bank-usa-lends-up-to-75-000-000-to-union-technologies-302966992.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Beal Bank USA Lends up to $75,000,000 to UNION Technologies",
+      "url": "https://www.prnewswire.com/news-releases/beal-bank-usa-lends-up-to-75-000-000-to-union-technologies-302966992.html"
     },
     "https://www.prnewswire.com/news-releases/becus-people-helping-people-awards-build-on-a-historic-year-of-local-nonprofit-investment-302964950.html": {
       "acquired": "2026-12-14T17:02:34.520505+00:00",
@@ -2786,6 +2802,22 @@
       "status": "SCARTARE",
       "title": "Chainlink Brings NYSE's Real-Time Data Onchain: NYSE Content Update",
       "url": "https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-nyse-content-update-302967889.html"
+    },
+    "https://www.prnewswire.com/news-releases/chris-strom-to-become-chief-investment-officer-of-mairs--power-302967519.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Chris Strom to Become Chief Investment Officer of Mairs & Power",
+      "url": "https://www.prnewswire.com/news-releases/chris-strom-to-become-chief-investment-officer-of-mairs--power-302967519.html"
     },
     "https://www.prnewswire.com/news-releases/civista-bancshares-inc-and-farmers-financial-corporation-announce-agreement-for-civista-to-acquire-the-farmers-bank-of-milton-302966650.html": {
       "acquired": "2026-12-14T14:17:24.394675+00:00",
@@ -3411,6 +3443,22 @@
       "title": "Fortrade Offers Free Trading Webinars to Help Traders Build Their Market Knowledge",
       "url": "https://www.prnewswire.com/news-releases/fortrade-offers-free-trading-webinars-to-help-traders-build-their-market-knowledge-302967725.html"
     },
+    "https://www.prnewswire.com/news-releases/fortune-house-opens-at-preston-hollow-village-bringing-shanghai-style-dumplings-to-dallas-most-walkable-dining-destination-302967538.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Fortune House Opens at Preston Hollow Village, Bringing Shanghai-Style Dumplings to Dallas' Most Walkable Dining Destination",
+      "url": "https://www.prnewswire.com/news-releases/fortune-house-opens-at-preston-hollow-village-bringing-shanghai-style-dumplings-to-dallas-most-walkable-dining-destination-302967538.html"
+    },
     "https://www.prnewswire.com/news-releases/free-care-desert-mapping-tool-expands-on-data-usa-to-help-public-officials-pinpoint-health-care-shortages-302966918.html": {
       "acquired": "2026-12-15T13:02:28.792700+00:00",
       "acquisition_seconds": 148.7927,
@@ -3683,6 +3731,22 @@
       "title": "Health In Tech Completes HitChain's Core Blockchain Infrastructure, Advancing Privacy-Preserving Healthcare Claims and Payment Solutions Platform Toward Commercialization",
       "url": "https://www.prnewswire.com/news-releases/health-in-tech-completes-hitchains-core-blockchain-infrastructure-advancing-privacy-preserving-healthcare-claims-and-payment-solutions-platform-toward-commercialization-302964925.html"
     },
+    "https://www.prnewswire.com/news-releases/health-net-invests-2-million-to-help-bring-55-affordable-homes-for-lodi-seniors-302964028.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Health Net Invests $2 Million to Help Bring 55 Affordable Homes for Lodi Seniors",
+      "url": "https://www.prnewswire.com/news-releases/health-net-invests-2-million-to-help-bring-55-affordable-homes-for-lodi-seniors-302964028.html"
+    },
     "https://www.prnewswire.com/news-releases/holiday-spending-is-up-and-so-is-debt-greenpath-clients-carry-nearly-4-000-more-credit-card-debt-than-two-years-ago-302967412.html": {
       "acquired": "2026-12-15T14:02:32.074078+00:00",
       "acquisition_seconds": 152.074078,
@@ -3811,6 +3875,38 @@
       "title": "Indices Claw Back Some Losses Friday After a Rough Week of Selling",
       "url": "https://www.prnewswire.com/news-releases/indices-claw-back-some-losses-friday-after-a-rough-week-of-selling-302966610.html"
     },
+    "https://www.prnewswire.com/news-releases/insurance-agent-brigit-smallridge-identifies-what-minimum-liability-insurance-wont-cover-302967492.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 742.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:50:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Insurance Agent Brigit Smallridge Identifies What Minimum Liability Insurance Won't Cover",
+      "url": "https://www.prnewswire.com/news-releases/insurance-agent-brigit-smallridge-identifies-what-minimum-liability-insurance-wont-cover-302967492.html"
+    },
+    "https://www.prnewswire.com/news-releases/insurance-agent-brigit-smallridge-shows-how-hurricane-deductibles-rise-with-dwelling-coverage-302967500.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 262.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T14:58:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Insurance Agent Brigit Smallridge Shows How Hurricane Deductibles Rise with Dwelling Coverage",
+      "url": "https://www.prnewswire.com/news-releases/insurance-agent-brigit-smallridge-shows-how-hurricane-deductibles-rise-with-dwelling-coverage-302967500.html"
+    },
     "https://www.prnewswire.com/news-releases/insurance-agent-nick-hogan-explains-preparing-for-storm-season-before-you-need-to-file-a-claim-302966680.html": {
       "acquired": "2026-12-14T14:47:26.110948+00:00",
       "acquisition_seconds": 926.110948,
@@ -3874,6 +3970,38 @@
       "status": "SCARTARE",
       "title": "Insurance Expert Ryan Lillig Identifies Homeowners Insurance Exclusions That Leave Coverage Gaps",
       "url": "https://www.prnewswire.com/news-releases/insurance-expert-ryan-lillig-identifies-homeowners-insurance-exclusions-that-leave-coverage-gaps-302964129.html"
+    },
+    "https://www.prnewswire.com/news-releases/integrity-named-company-of-the-year-in-insurance-by-the-american-business-awards-for-industry-transformation-302967266.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Integrity Named Company of the Year in Insurance by The American Business Awards® for Industry Transformation",
+      "url": "https://www.prnewswire.com/news-releases/integrity-named-company-of-the-year-in-insurance-by-the-american-business-awards-for-industry-transformation-302967266.html"
+    },
+    "https://www.prnewswire.com/news-releases/intelligrated-and-trew-establish-global-headquarters-in-mason-ohio-302967882.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Intelligrated and Trew Establish Global Headquarters in Mason, Ohio",
+      "url": "https://www.prnewswire.com/news-releases/intelligrated-and-trew-establish-global-headquarters-in-mason-ohio-302967882.html"
     },
     "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-december-2026-dividend-announcement-and-november-financial-update-302966950.html": {
       "acquired": "2026-12-14T21:17:48.249317+00:00",
@@ -4099,6 +4227,22 @@
       "title": "Largest-Ever ADFW Welcomes Over 43,000 Attendees, and Financial Leaders Managing More Than USD 72 Trillion in Assets to Abu Dhabi",
       "url": "https://www.prnewswire.com/news-releases/largest-ever-adfw-welcomes-over-43-000-attendees-and-financial-leaders-managing-more-than-usd-72-trillion-in-assets-to-abu-dhabi-302966800.html"
     },
+    "https://www.prnewswire.com/news-releases/limestone-networks-and-overwatch-capital-announce-strategic-joint-venture-to-develop-integrated-ai-infrastructure-in-plano-texas-302967505.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Limestone Networks and Overwatch Capital Announce Strategic Joint Venture to Develop Integrated AI Infrastructure in Plano, Texas",
+      "url": "https://www.prnewswire.com/news-releases/limestone-networks-and-overwatch-capital-announce-strategic-joint-venture-to-develop-integrated-ai-infrastructure-in-plano-texas-302967505.html"
+    },
     "https://www.prnewswire.com/news-releases/lodas-markets-announces-blackstone-and-apollo-fund-auctions-launches-public-auction-calendar-302967132.html": {
       "acquired": "2026-12-15T13:02:28.792700+00:00",
       "acquisition_seconds": 148.7927,
@@ -4307,6 +4451,22 @@
       "title": "Meet Ask Redfin: A Search Companion That Finds Homes for You",
       "url": "https://www.prnewswire.com/news-releases/meet-ask-redfin-a-search-companion-that-finds-homes-for-you-302967339.html"
     },
+    "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-national-society-of-accountants-launch-a-small-business-credit-card-302967508.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mercantile Partners with American Express and the National Society of Accountants Launch a Small Business Credit Card",
+      "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-national-society-of-accountants-launch-a-small-business-credit-card-302967508.html"
+    },
     "https://www.prnewswire.com/news-releases/mngu-update-anthropic-exposure-added-to-the-first-us-mangos-themed-exchange-traded-product-302966683.html": {
       "acquired": "2026-12-14T14:47:26.110948+00:00",
       "acquisition_seconds": 746.110948,
@@ -4354,6 +4514,22 @@
       "status": "SCARTARE",
       "title": "MoreThan Capital Appoints Liam Mallon, Former President of ExxonMobil Upstream, to Its Global Advisory Board",
       "url": "https://www.prnewswire.com/news-releases/morethan-capital-appoints-liam-mallon-former-president-of-exxonmobil-upstream-to-its-global-advisory-board-302966353.html"
+    },
+    "https://www.prnewswire.com/news-releases/mysherpas-and-protext-accelerate-commercial-and-sba-loan-closings-up-to-12x-with-native-doc-automation-302967126.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "mysherpas and ProText Accelerate Commercial and SBA Loan Closings Up to 12x With Native Doc Automation",
+      "url": "https://www.prnewswire.com/news-releases/mysherpas-and-protext-accelerate-commercial-and-sba-loan-closings-up-to-12x-with-native-doc-automation-302967126.html"
     },
     "https://www.prnewswire.com/news-releases/namesilo-launches-redesigned-website-in-beta-to-drive-organic-growth-302966287.html": {
       "acquired": "2026-12-14T12:02:31.141594+00:00",
@@ -4514,6 +4690,22 @@
       "status": "SCARTARE",
       "title": "Newsweek names Veridian among America's Best Credit Unions for 2027",
       "url": "https://www.prnewswire.com/news-releases/newsweek-names-veridian-among-americas-best-credit-unions-for-2027-302966814.html"
+    },
+    "https://www.prnewswire.com/news-releases/njm-earns-american-heart-association-gold-recognition-302966726.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "NJM Earns American Heart Association Gold Recognition",
+      "url": "https://www.prnewswire.com/news-releases/njm-earns-american-heart-association-gold-recognition-302966726.html"
     },
     "https://www.prnewswire.com/news-releases/nomadar-fully-repays-yorkville-advisors-convertible-notes-amid-global-expansion-302966140.html": {
       "acquired": "2026-12-14T13:32:23.088555+00:00",
@@ -4963,6 +5155,22 @@
       "title": "Sapiens Unveils 2026 North American Insurance AI Maturity Index, Revealing Gaps in Adoption and Governance",
       "url": "https://www.prnewswire.com/news-releases/sapiens-unveils-2026-north-american-insurance-ai-maturity-index-revealing-gaps-in-adoption-and-governance-302967786.html"
     },
+    "https://www.prnewswire.com/news-releases/saranac-advisors-welcomes-patricia-m-curthoys-cpa-pllc-in-rhinebeck-new-york-302967011.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Saranac Advisors Welcomes Patricia M. Curthoys, CPA, PLLC in Rhinebeck, New York",
+      "url": "https://www.prnewswire.com/news-releases/saranac-advisors-welcomes-patricia-m-curthoys-cpa-pllc-in-rhinebeck-new-york-302967011.html"
+    },
     "https://www.prnewswire.com/news-releases/scottsdale-beyond-the-listing-tv-series-highlights-real-estate-lifestyle-and-community-on-real-shows-network-302966978.html": {
       "acquired": "2026-12-14T21:02:32.658356+00:00",
       "acquisition_seconds": 512.658356,
@@ -5090,6 +5298,22 @@
       "status": "SCARTARE",
       "title": "Skyward Construction Group Signs Joint Venture for The Enclave Villas in Dallas",
       "url": "https://www.prnewswire.com/news-releases/skyward-construction-group-signs-joint-venture-for-the-enclave-villas-in-dallas-302967350.html"
+    },
+    "https://www.prnewswire.com/news-releases/smirk-health-raises-12-million-to-bring-affordable-mobile-health-benefits-to-americas-workforce-302967522.html": {
+      "acquired": "2026-12-15T15:02:22.386422+00:00",
+      "acquisition_seconds": 142.386422,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Smirk Health Raises $12 Million to Bring Affordable Mobile Health Benefits to America's Workforce",
+      "url": "https://www.prnewswire.com/news-releases/smirk-health-raises-12-million-to-bring-affordable-mobile-health-benefits-to-americas-workforce-302967522.html"
     },
     "https://www.prnewswire.com/news-releases/sokin-passes-120-million-in-annualized-net-revenue-doubling-in-a-year-while-staying-profitable-302966134.html": {
       "acquired": "2026-12-14T12:02:31.141594+00:00",
