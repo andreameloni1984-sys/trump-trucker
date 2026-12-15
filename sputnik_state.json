@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T16:21:09.933023+00:00",
+  "updated_at": "2026-12-15T16:22:19.068116+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T16:21:09.913721+00:00",
+      "at": "2026-12-15T16:22:19.052927+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T16:21:09.913721+00:00",
+      "at": "2026-12-15T16:22:19.052927+00:00",
       "market": true
     }
   },
@@ -22515,7 +22515,6 @@
   },
   "insiders": {
     "seen": [
-      "0001907980-26-000002",
       "0001786895-26-000002",
       "0001830300-26-000003",
       "0001321553-26-000002",
@@ -24514,7 +24513,8 @@
       "0001663577-26-000408",
       "0001976408-26-001052",
       "0000043920-26-000171",
-      "0001104659-26-137211"
+      "0001104659-26-137211",
+      "0002026965-26-000004"
     ],
     "queue": [],
     "buys": {
@@ -30970,6 +30970,19 @@
           "price": 26.285,
           "value": 91997.5,
           "acc": "0000007789-26-000273"
+        }
+      ],
+      "NKSH": [
+        {
+          "ticker": "NKSH",
+          "issuer": "NATIONAL BANKSHARES INC",
+          "owner": "Sweet Alan Jeffrey",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 200.0,
+          "price": 32.9,
+          "value": 6580.0,
+          "acc": "0002026965-26-000004"
         }
       ]
     },
