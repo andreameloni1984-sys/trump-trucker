@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T23:45:12.816179+00:00",
+  "updated_at": "2026-12-15T23:47:18.445273+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20662,11 +20662,11 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T23:45:12.802388+00:00",
+      "at": "2026-12-15T23:47:18.435947+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T23:45:12.802388+00:00",
+      "at": "2026-12-15T23:47:18.435947+00:00",
       "market": false
     }
   },
@@ -22601,16 +22601,6 @@
   },
   "insiders": {
     "seen": [
-      "0001493152-26-056286",
-      "0001213900-26-128627",
-      "0001178913-26-005657",
-      "0001193125-26-493731",
-      "0001213900-26-128617",
-      "0001213900-26-128639",
-      "0001213900-26-128638",
-      "0001628280-26-078506",
-      "0001193125-26-493804",
-      "0001193125-26-493800",
       "0001193125-26-493814",
       "0001104659-26-136384",
       "0001213900-26-128640",
@@ -24600,7 +24590,17 @@
       "0001104659-26-137447",
       "0001437749-26-039949",
       "0001437749-26-039948",
-      "0001437749-26-039947"
+      "0001437749-26-039947",
+      "0001436425-26-000084",
+      "0001104659-26-137453",
+      "0002048467-26-000009",
+      "0001140361-26-048197",
+      "0001581760-26-000215",
+      "0000105132-26-000144",
+      "0001769628-26-000498",
+      "0001436425-26-000082",
+      "0001827722-26-000007",
+      "0000905148-26-005351"
     ],
     "queue": [],
     "buys": {
@@ -32001,6 +32001,87 @@
           "price": 10.06,
           "value": 99111.12000000001,
           "acc": "0001628280-26-079386"
+        }
+      ],
+      "HBCP": [
+        {
+          "ticker": "HBCP",
+          "issuer": "HOME BANCORP, INC.",
+          "owner": "RADER CHRIS P",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 500.0,
+          "price": 54.06,
+          "value": 27030.0,
+          "acc": "0001436425-26-000082"
+        },
+        {
+          "ticker": "HBCP",
+          "issuer": "HOME BANCORP, INC.",
+          "owner": "GUIDRY DARREN E.",
+          "title": "President",
+          "date": "2026-12-15",
+          "shares": 500.0,
+          "price": 54.0258,
+          "value": 27012.899999999998,
+          "acc": "0001436425-26-000084"
+        }
+      ],
+      "PRPO": [
+        {
+          "ticker": "PRPO",
+          "issuer": "Precipio, Inc.",
+          "owner": "Cohen David Seth",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 120.0,
+          "price": 22.5,
+          "value": 2700.0,
+          "acc": "0001104659-26-137453"
+        },
+        {
+          "ticker": "PRPO",
+          "issuer": "Precipio, Inc.",
+          "owner": "Cohen David Seth",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2500.0,
+          "price": 21.54,
+          "value": 53850.0,
+          "acc": "0001104659-26-137453"
+        },
+        {
+          "ticker": "PRPO",
+          "issuer": "Precipio, Inc.",
+          "owner": "Cohen David Seth",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2500.0,
+          "price": 21.24,
+          "value": 53099.99999999999,
+          "acc": "0001104659-26-137453"
+        },
+        {
+          "ticker": "PRPO",
+          "issuer": "Precipio, Inc.",
+          "owner": "Cohen David Seth",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 466.0,
+          "price": 24.0,
+          "value": 11184.0,
+          "acc": "0001104659-26-137453"
+        },
+        {
+          "ticker": "PRPO",
+          "issuer": "Precipio, Inc.",
+          "owner": "Cohen David Seth",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 2500.0,
+          "price": 23.51,
+          "value": 58775.00000000001,
+          "acc": "0001104659-26-137453"
         }
       ]
     },
