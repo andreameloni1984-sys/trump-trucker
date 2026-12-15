@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T15:45:09.593407+00:00",
+  "updated_at": "2026-12-15T15:47:17.429156+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T15:45:09.577665+00:00",
+      "at": "2026-12-15T15:47:17.408700+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T15:45:09.577665+00:00",
+      "at": "2026-12-15T15:47:17.408700+00:00",
       "market": true
     }
   },
@@ -22500,11 +22500,6 @@
   },
   "insiders": {
     "seen": [
-      "0001697904-26-000009",
-      "0002007349-26-000002",
-      "0001178913-26-005638",
-      "0001628280-26-078298",
-      "0000080424-26-000286",
       "0000080424-26-000285",
       "0001193125-26-492736",
       "0000080424-26-000289",
@@ -24499,7 +24494,12 @@
       "0001225208-26-009666",
       "0001628280-26-079097",
       "0001225208-26-009665",
-      "0001225208-26-009664"
+      "0001225208-26-009664",
+      "0001663577-26-000406",
+      "0001663577-26-000404",
+      "0000007789-26-000273",
+      "0000819793-26-000060",
+      "0001445546-26-009456"
     ],
     "queue": [],
     "buys": {
@@ -30898,6 +30898,19 @@
           "price": 14.68,
           "value": 14680.0,
           "acc": "0001628280-26-079098"
+        }
+      ],
+      "ASB": [
+        {
+          "ticker": "ASB",
+          "issuer": "ASSOCIATED BANC-CORP",
+          "owner": "Jones-Tyson Rodney",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 3500.0,
+          "price": 26.285,
+          "value": 91997.5,
+          "acc": "0000007789-26-000273"
         }
       ]
     },
