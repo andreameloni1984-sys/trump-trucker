@@ -16,40 +16,6 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
     },
-    "https://truthsocial.com/@realDonaldTrump/117776335454813809": {
-      "acquired": "2026-12-13T01:17:23.867453+00:00",
-      "acquisition_seconds": 385.277211,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-13T01:10:59.259000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really what people want? Jesse Jackson was a friend of mine, he didn’t like Obama, and Obama didn’t like him. Now Obama wants to take off the name, “Andrew J",
-      "url": "https://truthsocial.com/@realDonaldTrump/117776335454813809"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117776350976512937": {
-      "acquired": "2026-12-13T01:17:23.867453+00:00",
-      "acquisition_seconds": 148.502273,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-13T01:14:56.101000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117776350976512937"
-    },
     "https://truthsocial.com/@realDonaldTrump/117776407512352810": {
       "acquired": "2026-12-13T02:17:23.820293+00:00",
       "acquisition_seconds": 2885.820293,
@@ -1286,6 +1252,22 @@
       "status": "SCARTARE",
       "title": "BGL Announces the Acquisition of Middleby Outdoor by Turnspire Capital Partners",
       "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-acquisition-of-middleby-outdoor-by-turnspire-capital-partners-302966703.html"
+    },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-109-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302967120.html": {
+      "acquired": "2026-12-15T01:17:23.223568+00:00",
+      "acquisition_seconds": 503.223568,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T01:09:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,109 millions de jetons et que ses avoirs totaux en cryptomonnaies et en liquidités et titres négociables s'élèvent à 9,5 milliards de dollars",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-109-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-et-en-liquidites-et-titres-negociables-selevent-a-9-5-milliards-de-dollars-302967120.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-109-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-5-billion-302966282.html": {
       "acquired": "2026-12-14T13:32:23.088555+00:00",
