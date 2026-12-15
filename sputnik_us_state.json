@@ -1379,22 +1379,6 @@
       "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
       "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123"
     },
-    "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9": {
-      "acquired": "2026-12-13T17:32:24.657109+00:00",
-      "acquisition_seconds": 144.657109,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-13T17:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
-      "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9"
-    },
     "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6": {
       "acquired": "2026-12-14T10:20:49.347625+00:00",
       "acquisition_seconds": 349.347625,
@@ -5970,6 +5954,22 @@
       "status": "SCARTARE",
       "title": "TOUCHMARK BANCSHARES, INC. ANNOUNCES NAME CHANGE OF TOUCHMARK NATIONAL BANK AND DECLARES ANNUAL CASH DIVIDEND OF $0.65 PER SHARE",
       "url": "https://www.prnewswire.com/news-releases/touchmark-bancshares-inc-announces-name-change-of-touchmark-national-bank-and-declares-annual-cash-dividend-of-0-65-per-share-302967237.html"
+    },
+    "https://www.prnewswire.com/news-releases/travel-guard-names-the-worlds-unluckiest-traveler-contest-winner-for-2026-302968172.html": {
+      "acquired": "2026-12-15T17:32:27.609383+00:00",
+      "acquisition_seconds": 87.609383,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T17:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Travel Guard Names the World's Unluckiest Traveler® Contest Winner for 2026",
+      "url": "https://www.prnewswire.com/news-releases/travel-guard-names-the-worlds-unluckiest-traveler-contest-winner-for-2026-302968172.html"
     },
     "https://www.prnewswire.com/news-releases/troops-inc-nasdaq-troo-signs-definitive-us1-billion-environmental-commodities-supply-and-market-making-agreement-with-aither-group-ag-302967502.html": {
       "acquired": "2026-12-15T13:32:32.506576+00:00",
