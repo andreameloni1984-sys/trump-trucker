@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T00:30:09.589029+00:00",
+  "updated_at": "2026-12-15T00:32:14.949457+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T00:30:09.570237+00:00",
+      "at": "2026-12-15T00:32:14.933483+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T00:30:09.570237+00:00",
+      "at": "2026-12-15T00:32:14.933483+00:00",
       "market": true
     }
   },
@@ -22483,10 +22483,6 @@
   },
   "insiders": {
     "seen": [
-      "0001093557-26-000217",
-      "0001193125-26-492235",
-      "0001024478-26-000080",
-      "0001104659-26-135997",
       "0000882184-26-000192",
       "0001628280-26-078234",
       "0001024478-26-000079",
@@ -24482,7 +24478,11 @@
       "0001202557-26-000011",
       "0001628280-26-079044",
       "0001012975-26-001176",
-      "0001012975-26-001175"
+      "0001012975-26-001175",
+      "0001193125-26-496427",
+      "0001193125-26-496425",
+      "0001202557-26-000012",
+      "0001104659-26-137054"
     ],
     "queue": [],
     "buys": {
@@ -30614,6 +30614,30 @@
           "price": 6.055,
           "value": 9839.375,
           "acc": "0001628280-26-078965"
+        }
+      ],
+      "JBI": [
+        {
+          "ticker": "JBI",
+          "issuer": "Janus International Group, Inc.",
+          "owner": "HANNA JOSEPH F",
+          "title": "consigliere",
+          "date": "2026-09-16",
+          "shares": 1056.0,
+          "price": 4.4487,
+          "value": 4697.8272,
+          "acc": "0001104659-26-137054"
+        },
+        {
+          "ticker": "JBI",
+          "issuer": "Janus International Group, Inc.",
+          "owner": "HANNA JOSEPH F",
+          "title": "consigliere",
+          "date": "2026-10-21",
+          "shares": 1197.0,
+          "price": 4.2999,
+          "value": 5146.9803,
+          "acc": "0001104659-26-137054"
         }
       ]
     },
