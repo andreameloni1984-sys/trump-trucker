@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T17:31:22.550483+00:00",
+  "updated_at": "2026-12-15T17:32:19.189201+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T17:31:22.530154+00:00",
+      "at": "2026-12-15T17:32:18.632682+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T17:31:22.530154+00:00",
+      "at": "2026-12-15T17:32:18.632682+00:00",
       "market": true
     }
   },
@@ -21347,6 +21347,21 @@
         "shares": 2.8929992897369554,
         "checks": {},
         "bench_price": 696.16
+      },
+      "CLUSTER|COFS|2026-12-15": {
+        "key": "CLUSTER|COFS|2026-12-15",
+        "who": "2 dirigenti di Choiceone Financial Services Inc",
+        "ticker": "COFS",
+        "name": "Choiceone Financial Services Inc",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 161 mila $, consigliere 32 mila $",
+        "opened_at": "2026-12-15T17:32:16.954182+00:00",
+        "price": 31.51,
+        "eurusd": 1.0768,
+        "eur": 100.0,
+        "shares": 3.408793047637859,
+        "checks": {},
+        "bench_price": 692.9
       }
     },
     "closed": [],
@@ -22530,10 +22545,6 @@
   },
   "insiders": {
     "seen": [
-      "0001733318-26-000002",
-      "0001944234-26-000002",
-      "0001191010-26-000013",
-      "0000764065-26-000125",
       "0000764065-26-000123",
       "0000764065-26-000121",
       "0001628280-26-078318",
@@ -24529,7 +24540,11 @@
       "0001628280-26-079118",
       "0001628280-26-079137",
       "0001185533-26-000015",
-      "0001628280-26-079132"
+      "0001628280-26-079132",
+      "0000717423-26-000093",
+      "0001493152-26-056804",
+      "0001140361-26-048128",
+      "0001653242-26-000189"
     ],
     "queue": [],
     "buys": {
@@ -26145,6 +26160,50 @@
           "price": 4.49,
           "value": 62860.0,
           "acc": "0001493152-26-055922"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-08",
+          "shares": 8000.0,
+          "price": 4.3,
+          "value": 34400.0,
+          "acc": "0001493152-26-056804"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-09",
+          "shares": 7367.0,
+          "price": 4.85,
+          "value": 35729.95,
+          "acc": "0001493152-26-056804"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-11",
+          "shares": 7000.0,
+          "price": 4.73,
+          "value": 33110.0,
+          "acc": "0001493152-26-056804"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-14",
+          "shares": 11178.0,
+          "price": 4.55,
+          "value": 50859.9,
+          "acc": "0001493152-26-056804"
         }
       ],
       "BHVN": [
@@ -28248,6 +28307,17 @@
           "price": 52.1,
           "value": 156300.0,
           "acc": "0001653242-26-000188"
+        },
+        {
+          "ticker": "NTB",
+          "issuer": "Bank of N.T. Butterfield & Son Ltd",
+          "owner": "Lynch Mark T",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2000.0,
+          "price": 51.0,
+          "value": 102000.0,
+          "acc": "0001653242-26-000189"
         }
       ],
       "LEE": [
@@ -30924,6 +30994,28 @@
           "price": 32.2,
           "value": 32200.000000000004,
           "acc": "0001140361-26-048100"
+        },
+        {
+          "ticker": "COFS",
+          "issuer": "CHOICEONE FINANCIAL SERVICES INC",
+          "owner": "Burrough Eric E",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 2315.0,
+          "price": 32.12,
+          "value": 74357.79999999999,
+          "acc": "0001140361-26-048128"
+        },
+        {
+          "ticker": "COFS",
+          "issuer": "CHOICEONE FINANCIAL SERVICES INC",
+          "owner": "Burrough Eric E",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2685.0,
+          "price": 32.14,
+          "value": 86295.90000000001,
+          "acc": "0001140361-26-048128"
         }
       ],
       "CLFD": [
@@ -31091,10 +31183,11 @@
       "CECO": "2026-12-14",
       "BLBD": "2026-12-15",
       "EQBK": "2026-12-15",
-      "LMND": "2026-12-15"
+      "LMND": "2026-12-15",
+      "COFS": "2026-12-15"
     },
     "msg_day": {
-      "2026-12-15": 3
+      "2026-12-15": 4
     }
   }
 }
