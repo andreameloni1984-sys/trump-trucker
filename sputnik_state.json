@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T19:15:09.297146+00:00",
+  "updated_at": "2026-12-15T19:16:40.600407+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20649,11 +20649,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T19:15:09.283850+00:00",
+      "at": "2026-12-15T19:16:40.588867+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T19:15:09.283850+00:00",
+      "at": "2026-12-15T19:16:40.588867+00:00",
       "market": false
     }
   },
@@ -20872,7 +20872,9 @@
         "eurusd": 1.0866,
         "eur": 100.0,
         "shares": 1.5400486129386393,
-        "checks": {},
+        "checks": {
+          "1 settimana": -5.99
+        },
         "bench_price": 724.24
       },
       "CLUSTER|CTRN|2026-12-08": {
@@ -22552,8 +22554,6 @@
   },
   "insiders": {
     "seen": [
-      "0001437749-26-039325",
-      "0000832480-26-000032",
       "0001493152-26-056146",
       "0001493152-26-056144",
       "0001493152-26-056142",
@@ -24551,7 +24551,9 @@
       "0001493152-26-056820",
       "0001193125-26-497227",
       "0001193125-26-497214",
-      "0001772874-26-000006"
+      "0001772874-26-000006",
+      "0001292826-26-000011",
+      "0001009759-26-000014"
     ],
     "queue": [],
     "buys": {
