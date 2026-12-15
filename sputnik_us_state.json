@@ -1600,6 +1600,22 @@
       "title": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips — testing the AI boom",
       "url": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813"
     },
+    "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437": {
+      "acquired": "2026-12-15T22:32:37.966140+00:00",
+      "acquisition_seconds": 757.96614,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-15T22:20:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437"
+    },
     "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981": {
       "acquired": "2026-12-14T21:32:36.289227+00:00",
       "acquisition_seconds": 156.289227,
@@ -4303,6 +4319,22 @@
       "status": "SCARTARE",
       "title": "Healthcare Costs Are Hitting Workers. Employers Are Looking in the \"Wrong Place\"",
       "url": "https://www.prnewswire.com/news-releases/healthcare-costs-are-hitting-workers-employers-are-looking-in-the-wrong-place-302967990.html"
+    },
+    "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html": {
+      "acquired": "2026-12-15T22:32:37.985679+00:00",
+      "acquisition_seconds": 397.985679,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T22:26:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
+      "url": "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html"
     },
     "https://www.prnewswire.com/news-releases/hilco-real-estate--onyx-asset-advisors-offer-74-occupied-retail-center-in-yorba-linda-california-302967470.html": {
       "acquired": "2026-12-15T15:47:27.262381+00:00",
