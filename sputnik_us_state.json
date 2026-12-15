@@ -16,23 +16,6 @@
       "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
       "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
     },
-    "https://truthsocial.com/@realDonaldTrump/117780710360663376": {
-      "acquired": "2026-12-13T19:47:21.886270+00:00",
-      "acquisition_seconds": 227.704078,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-13T19:43:35.024000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117780710360663376"
-    },
     "https://truthsocial.com/@realDonaldTrump/117781302313107589": {
       "acquired": "2026-12-13T22:17:24.890053+00:00",
       "acquisition_seconds": 197.913079,
@@ -3922,6 +3905,38 @@
       "title": "Goodwill Industries of Eastern North Carolina, Inc. (GIENC®) Funds Construction of a Rental Home for Adults with Disabilities",
       "url": "https://www.prnewswire.com/news-releases/goodwill-industries-of-eastern-north-carolina-inc-gienc-funds-construction-of-a-rental-home-for-adults-with-disabilities-302967866.html"
     },
+    "https://www.prnewswire.com/news-releases/greenoak-survey-insurers-turn-to-private-markets-in-search-of-income-302968304.html": {
+      "acquired": "2026-12-15T19:47:29.588522+00:00",
+      "acquisition_seconds": 209.588522,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T19:44:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "GreenOak survey: Insurers turn to private markets in search of income",
+      "url": "https://www.prnewswire.com/news-releases/greenoak-survey-insurers-turn-to-private-markets-in-search-of-income-302968304.html"
+    },
+    "https://www.prnewswire.com/news-releases/greenoak-survey-insurers-turn-to-private-markets-in-search-of-income-817511315.html": {
+      "acquired": "2026-12-15T19:47:29.588522+00:00",
+      "acquisition_seconds": 209.588522,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T19:44:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "GreenOak survey: Insurers turn to private markets in search of income",
+      "url": "https://www.prnewswire.com/news-releases/greenoak-survey-insurers-turn-to-private-markets-in-search-of-income-817511315.html"
+    },
     "https://www.prnewswire.com/news-releases/greenpointe-celebrates-groundbreaking-at-treasure-cay-302967039.html": {
       "acquired": "2026-12-14T22:32:35.443160+00:00",
       "acquisition_seconds": 695.44316,
@@ -6673,6 +6688,22 @@
       "status": "SCARTARE",
       "title": "Presidential Message on the 390th Birthday of the National Guard",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard"
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration": {
+      "acquired": "2026-12-15T19:47:29.554889+00:00",
+      "acquisition_seconds": 799.554889,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-15T19:34:10+00:00",
+      "source": "Casa Bianca – azioni",
+      "status": "SCARTARE",
+      "title": "Doral Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/the-trump-route-for-international-peace-and-prosperity-accords-declaration": {
       "acquired": "2026-12-15T16:17:35.854076+00:00",
