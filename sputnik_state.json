@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T16:30:17.391929+00:00",
+  "updated_at": "2026-12-15T16:32:17.459023+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T16:30:17.379634+00:00",
+      "at": "2026-12-15T16:32:17.043714+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T16:30:17.379634+00:00",
+      "at": "2026-12-15T16:32:17.043714+00:00",
       "market": true
     }
   },
@@ -21332,6 +21332,21 @@
         "shares": 2.5477777566851203,
         "checks": {},
         "bench_price": 693.915
+      },
+      "CEO|LMND|2026-12-15": {
+        "key": "CEO|LMND|2026-12-15",
+        "who": "presidente di Lemonade, Inc.",
+        "ticker": "LMND",
+        "name": "Lemonade, Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: President 1,0 mln $",
+        "opened_at": "2026-12-15T16:32:15.405614+00:00",
+        "price": 37.09,
+        "eurusd": 1.0757,
+        "eur": 100.0,
+        "shares": 2.8929992897369554,
+        "checks": {},
+        "bench_price": 696.16
       }
     },
     "closed": [],
@@ -22515,9 +22530,6 @@
   },
   "insiders": {
     "seen": [
-      "0001786895-26-000002",
-      "0001830300-26-000003",
-      "0001321553-26-000002",
       "0001596026-26-000002",
       "0002125804-26-000003",
       "0001673834-26-000002",
@@ -24514,7 +24526,10 @@
       "0001976408-26-001052",
       "0000043920-26-000171",
       "0001104659-26-137211",
-      "0002026965-26-000004"
+      "0002026965-26-000004",
+      "0001437749-26-039819",
+      "0001437749-26-039817",
+      "0001803365-26-000011"
     ],
     "queue": [],
     "buys": {
@@ -30984,6 +30999,19 @@
           "value": 6580.0,
           "acc": "0002026965-26-000004"
         }
+      ],
+      "LMND": [
+        {
+          "ticker": "LMND",
+          "issuer": "Lemonade, Inc.",
+          "owner": "Wininger Shai",
+          "title": "President",
+          "date": "2026-12-14",
+          "shares": 28000.0,
+          "price": 36.08,
+          "value": 1010240.0,
+          "acc": "0001803365-26-000011"
+        }
       ]
     },
     "signals": {
@@ -31025,10 +31053,11 @@
       "LOGC": "2026-12-14",
       "CECO": "2026-12-14",
       "BLBD": "2026-12-15",
-      "EQBK": "2026-12-15"
+      "EQBK": "2026-12-15",
+      "LMND": "2026-12-15"
     },
     "msg_day": {
-      "2026-12-15": 2
+      "2026-12-15": 3
     }
   }
 }
