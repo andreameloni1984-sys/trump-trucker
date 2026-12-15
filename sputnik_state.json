@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T20:09:09.634055+00:00",
+  "updated_at": "2026-12-15T20:12:09.435811+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20650,15 +20650,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T20:09:09.615771+00:00",
+      "at": "2026-12-15T20:12:09.423293+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T20:09:09.615771+00:00",
+      "at": "2026-12-15T20:12:09.423293+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T20:09:09.615771+00:00",
+      "at": "2026-12-15T20:12:09.423293+00:00",
       "market": false
     }
   },
