@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T12:45:14.625248+00:00",
+  "updated_at": "2026-12-15T12:47:20.663336+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T12:45:14.612696+00:00",
+      "at": "2026-12-15T12:47:20.652771+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T12:45:14.612696+00:00",
+      "at": "2026-12-15T12:47:20.652771+00:00",
       "market": true
     }
   },
@@ -22485,9 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001573298-26-000032",
-      "0001527660-26-000004",
-      "0002043764-26-000009",
       "0001951912-26-000011",
       "0001628280-26-078252",
       "0001213900-26-128108",
@@ -24484,7 +24481,10 @@
       "0001628280-26-079074",
       "0002090366-26-000004",
       "0001628280-26-079072",
-      "0001628280-26-079070"
+      "0001628280-26-079070",
+      "0000912282-26-001669",
+      "0000912282-26-001667",
+      "0002020289-26-000011"
     ],
     "queue": [],
     "buys": {
@@ -29168,6 +29168,17 @@
           "price": 43.8,
           "value": 39420.0,
           "acc": "0001934692-26-000010"
+        },
+        {
+          "ticker": "MTDR",
+          "issuer": "Matador Resources Co",
+          "owner": "Stetson Glenn W",
+          "title": "EVP and COO",
+          "date": "2026-12-11",
+          "shares": 750.0,
+          "price": 43.22,
+          "value": 32415.0,
+          "acc": "0002020289-26-000011"
         }
       ],
       "IESC": [
