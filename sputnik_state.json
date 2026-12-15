@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T15:15:09.958147+00:00",
+  "updated_at": "2026-12-15T15:17:27.247766+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T15:15:09.941506+00:00",
+      "at": "2026-12-15T15:17:26.649607+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T15:15:09.941506+00:00",
+      "at": "2026-12-15T15:17:26.649607+00:00",
       "market": true
     }
   },
@@ -21302,6 +21302,21 @@
         "shares": 2.0534792793413486,
         "checks": {},
         "bench_price": 697.43
+      },
+      "CLUSTER|BLBD|2026-12-15": {
+        "key": "CLUSTER|BLBD|2026-12-15",
+        "who": "3 dirigenti di Blue Bird Corp",
+        "ticker": "BLBD",
+        "name": "Blue Bird Corp",
+        "source": "CLUSTER",
+        "reason": "3 dirigenti con soldi propri: consigliere 95 mila $, consigliere 21 mila $, President & CEO 20 mila $",
+        "opened_at": "2026-12-15T15:17:24.953459+00:00",
+        "price": 38.96,
+        "eurusd": 1.0752,
+        "eur": 100.0,
+        "shares": 2.7528611019370777,
+        "checks": {},
+        "bench_price": 695.12
       }
     },
     "closed": [],
@@ -22485,10 +22500,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-492627",
-      "0001437749-26-039298",
-      "0001540655-26-000043",
-      "0001976408-26-001044",
       "0001213900-26-128153",
       "0001753926-26-002370",
       "0001493152-26-056106",
@@ -24484,7 +24495,11 @@
       "0001437749-26-039784",
       "0001628280-26-079093",
       "0001104659-26-137196",
-      "0001737362-26-000010"
+      "0001737362-26-000010",
+      "0000796505-26-000032",
+      "0001626076-26-000007",
+      "0001437749-26-039800",
+      "0002055903-26-000004"
     ],
     "queue": [],
     "buys": {
@@ -28738,6 +28753,28 @@
           "price": 42.64,
           "value": 21362.64,
           "acc": "0002047774-26-000009"
+        },
+        {
+          "ticker": "BLBD",
+          "issuer": "Blue Bird Corp",
+          "owner": "Wyskiel John",
+          "title": "President & CEO",
+          "date": "2026-12-11",
+          "shares": 500.0,
+          "price": 39.5,
+          "value": 19750.0,
+          "acc": "0002055903-26-000004"
+        },
+        {
+          "ticker": "BLBD",
+          "issuer": "Blue Bird Corp",
+          "owner": "Penn Kevin S.",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2500.0,
+          "price": 38.11,
+          "value": 95275.0,
+          "acc": "0001626076-26-000007"
         }
       ],
       "BULL": [
@@ -30803,6 +30840,19 @@
           "value": 32200.000000000004,
           "acc": "0001140361-26-048100"
         }
+      ],
+      "CLFD": [
+        {
+          "ticker": "CLFD",
+          "issuer": "Clearfield, Inc.",
+          "owner": "Jones Walter Louis JR",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 1900.0,
+          "price": 26.18,
+          "value": 49742.0,
+          "acc": "0000796505-26-000032"
+        }
       ]
     },
     "signals": {
@@ -30842,10 +30892,11 @@
       "GRNT": "2026-12-14",
       "MPB": "2026-12-14",
       "LOGC": "2026-12-14",
-      "CECO": "2026-12-14"
+      "CECO": "2026-12-14",
+      "BLBD": "2026-12-15"
     },
     "msg_day": {
-      "2026-12-14": 4
+      "2026-12-15": 1
     }
   }
 }
