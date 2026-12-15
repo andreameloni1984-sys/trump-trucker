@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T16:45:28.295640+00:00",
+  "updated_at": "2026-12-15T16:47:16.107833+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T16:45:28.284689+00:00",
+      "at": "2026-12-15T16:47:16.092269+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T16:45:28.284689+00:00",
+      "at": "2026-12-15T16:47:16.092269+00:00",
       "market": true
     }
   },
@@ -22530,8 +22530,6 @@
   },
   "insiders": {
     "seen": [
-      "0001596026-26-000002",
-      "0002125804-26-000003",
       "0001673834-26-000002",
       "0001785851-26-000002",
       "0001826563-26-000002",
@@ -24529,7 +24527,9 @@
       "0002026965-26-000004",
       "0001437749-26-039819",
       "0001437749-26-039817",
-      "0001803365-26-000011"
+      "0001803365-26-000011",
+      "0001732485-26-000004",
+      "0002141866-26-000012"
     ],
     "queue": [],
     "buys": {
@@ -26701,6 +26701,17 @@
           "price": 26.5,
           "value": 30395.5,
           "acc": "0002141866-26-000010"
+        },
+        {
+          "ticker": "TISI",
+          "issuer": "TEAM INC",
+          "owner": "Roeder Clinton William",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-11",
+          "shares": 3578.0,
+          "price": 26.75,
+          "value": 95711.5,
+          "acc": "0002141866-26-000012"
         }
       ],
       "CBKM": [
@@ -31011,6 +31022,19 @@
           "price": 36.08,
           "value": 1010240.0,
           "acc": "0001803365-26-000011"
+        }
+      ],
+      "CHMG": [
+        {
+          "ticker": "CHMG",
+          "issuer": "CHEMUNG FINANCIAL CORP",
+          "owner": "STREETER JEFFREY B",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 5948.0,
+          "price": 71.1386,
+          "value": 423132.3928,
+          "acc": "0001732485-26-000004"
         }
       ]
     },
