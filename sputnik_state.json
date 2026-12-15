@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T23:18:10.312069+00:00",
+  "updated_at": "2026-12-15T23:18:27.485362+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20662,11 +20662,11 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T23:18:10.297068+00:00",
+      "at": "2026-12-15T23:18:27.468602+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T23:18:10.297068+00:00",
+      "at": "2026-12-15T23:18:27.468602+00:00",
       "market": false
     }
   },
@@ -22584,9 +22584,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-493649",
-      "0001193125-26-493646",
-      "0001213900-26-128584",
       "0001193125-26-493674",
       "0001193125-26-493671",
       "0001104659-26-136349",
@@ -24583,7 +24580,10 @@
       "0001628280-26-079386",
       "0001193125-26-497857",
       "0000789019-26-000291",
-      "0001104659-26-137440"
+      "0001104659-26-137440",
+      "0000921895-26-003341",
+      "0001437749-26-039946",
+      "0001437749-26-039945"
     ],
     "queue": [],
     "buys": {
