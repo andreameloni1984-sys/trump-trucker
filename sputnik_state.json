@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T19:45:15.744960+00:00",
+  "updated_at": "2026-12-15T19:47:15.645206+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20650,15 +20650,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T19:45:15.731813+00:00",
+      "at": "2026-12-15T19:47:15.634881+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T19:45:15.731813+00:00",
+      "at": "2026-12-15T19:47:15.634881+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-15T19:45:15.731813+00:00",
+      "at": "2026-12-15T19:47:15.634881+00:00",
       "market": false
     }
   },
@@ -22559,10 +22559,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-136190",
-      "0001780074-26-000002",
-      "0001037976-26-000203",
-      "0002141901-26-000009",
       "0001034957-26-000087",
       "0001628280-26-078344",
       "0002117905-26-000062",
@@ -24558,7 +24554,11 @@
       "0001464633-26-000005",
       "0001193125-26-497294",
       "0002082289-26-000017",
-      "0002082296-26-000013"
+      "0002082296-26-000013",
+      "0000014707-26-000183",
+      "0001193125-26-497320",
+      "0001464630-26-000003",
+      "0001192952-26-000012"
     ],
     "queue": [],
     "buys": {
@@ -24827,6 +24827,17 @@
           "price": 20.26,
           "value": 10130.0,
           "acc": "0001464633-26-000005"
+        },
+        {
+          "ticker": "EMYB",
+          "issuer": "Embassy Bancorp, Inc.",
+          "owner": "Yurconic John T",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 500.0,
+          "price": 20.26,
+          "value": 10130.0,
+          "acc": "0001464630-26-000003"
         }
       ],
       "OBK": [
