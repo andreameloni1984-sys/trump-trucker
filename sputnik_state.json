@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T02:24:08.716697+00:00",
+  "updated_at": "2026-12-15T02:25:59.252202+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T02:24:08.698921+00:00",
+      "at": "2026-12-15T02:25:59.240036+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T02:24:08.698921+00:00",
+      "at": "2026-12-15T02:25:59.240036+00:00",
       "market": true
     }
   },
@@ -22485,7 +22485,6 @@
   },
   "insiders": {
     "seen": [
-      "0001610717-26-000496",
       "0001213900-26-128106",
       "0001022079-26-000133",
       "0001022079-26-000132",
@@ -24484,7 +24483,8 @@
       "0001193125-26-496508",
       "0001193125-26-496528",
       "0000898243-26-000038",
-      "0001739974-26-000009"
+      "0001739974-26-000009",
+      "0001628280-26-079062"
     ],
     "queue": [],
     "buys": {
@@ -30732,6 +30732,30 @@
           "price": 86.7162,
           "value": 1481286.1284,
           "acc": "0001193125-26-496528"
+        }
+      ],
+      "SYM": [
+        {
+          "ticker": "SYM",
+          "issuer": "Symbotic Inc.",
+          "owner": "PAGLIUCA STEPHEN G",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 68252.0,
+          "price": 31.7579,
+          "value": 2167540.1908,
+          "acc": "0001628280-26-079062"
+        },
+        {
+          "ticker": "SYM",
+          "issuer": "Symbotic Inc.",
+          "owner": "PAGLIUCA STEPHEN G",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 31748.0,
+          "price": 32.4087,
+          "value": 1028911.4076000002,
+          "acc": "0001628280-26-079062"
         }
       ]
     },
