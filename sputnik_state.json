@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T18:45:08.910117+00:00",
+  "updated_at": "2026-12-15T18:47:20.312529+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20649,11 +20649,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T18:45:08.894952+00:00",
+      "at": "2026-12-15T18:47:20.296770+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T18:45:08.894952+00:00",
+      "at": "2026-12-15T18:47:20.296770+00:00",
       "market": false
     }
   },
@@ -22552,11 +22552,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-136133",
-      "0002089261-26-000009",
-      "0001249072-26-000004",
-      "0001628280-26-078321",
-      "0001045463-26-000028",
       "0000027996-26-000143",
       "0000832480-26-000031",
       "0001493152-26-056137",
@@ -24551,7 +24546,12 @@
       "0000912093-26-000124",
       "0001406572-26-000006",
       "0001667682-26-000002",
-      "0001464631-26-000014"
+      "0001464631-26-000014",
+      "0000943452-26-000024",
+      "0002045927-26-000002",
+      "0001654954-26-010558",
+      "0001493152-26-056821",
+      "0001493152-26-056820"
     ],
     "queue": [],
     "buys": {
@@ -24798,6 +24798,17 @@
           "price": 20.26,
           "value": 33226.4,
           "acc": "0001464631-26-000014"
+        },
+        {
+          "ticker": "EMYB",
+          "issuer": "Embassy Bancorp, Inc.",
+          "owner": "Stefanov Brandi",
+          "title": "EVP, Branch Administration",
+          "date": "2026-12-11",
+          "shares": 50.0,
+          "price": 20.26,
+          "value": 1013.0000000000001,
+          "acc": "0002045927-26-000002"
         }
       ],
       "OBK": [
@@ -31158,6 +31169,19 @@
           "price": 3.68,
           "value": 18440.48,
           "acc": "0001294280-26-000008"
+        }
+      ],
+      "SMID": [
+        {
+          "ticker": "SMID",
+          "issuer": "SMITH MIDLAND CORP",
+          "owner": "Bruner James Russell",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 1100.0,
+          "price": 22.52,
+          "value": 24772.0,
+          "acc": "0001654954-26-010558"
         }
       ]
     },
