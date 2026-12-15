@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T06:00:10.159030+00:00",
+  "updated_at": "2026-12-15T06:02:19.367415+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20349,7 +20349,7 @@
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
   "analyst_outbox": [],
-  "analyst_brief_date": "2026-12-14",
+  "analyst_brief_date": "2026-12-15",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
       "instrument": "NASDAQ100",
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T06:00:10.143055+00:00",
+      "at": "2026-12-15T06:02:18.795929+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T06:00:10.143055+00:00",
+      "at": "2026-12-15T06:02:18.795929+00:00",
       "market": true
     }
   },
