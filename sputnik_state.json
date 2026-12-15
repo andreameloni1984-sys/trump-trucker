@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T19:30:21.041900+00:00",
+  "updated_at": "2026-12-15T19:32:16.927592+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20649,11 +20649,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T19:30:21.027756+00:00",
+      "at": "2026-12-15T19:32:16.910592+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-15T19:30:21.027756+00:00",
+      "at": "2026-12-15T19:32:16.910592+00:00",
       "market": false
     }
   },
@@ -22554,10 +22554,6 @@
   },
   "insiders": {
     "seen": [
-      "0001493152-26-056146",
-      "0001493152-26-056144",
-      "0001493152-26-056142",
-      "0001493152-26-056140",
       "0001104659-26-136190",
       "0001780074-26-000002",
       "0001037976-26-000203",
@@ -24553,7 +24549,11 @@
       "0001193125-26-497214",
       "0001772874-26-000006",
       "0001292826-26-000011",
-      "0001009759-26-000014"
+      "0001009759-26-000014",
+      "0001464633-26-000005",
+      "0001193125-26-497294",
+      "0002082289-26-000017",
+      "0002082296-26-000013"
     ],
     "queue": [],
     "buys": {
@@ -24811,6 +24811,17 @@
           "price": 20.26,
           "value": 1013.0000000000001,
           "acc": "0002045927-26-000002"
+        },
+        {
+          "ticker": "EMYB",
+          "issuer": "Embassy Bancorp, Inc.",
+          "owner": "Lesavoy Bernard M",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 500.0,
+          "price": 20.26,
+          "value": 10130.0,
+          "acc": "0001464633-26-000005"
         }
       ],
       "OBK": [
@@ -31184,6 +31195,19 @@
           "price": 22.52,
           "value": 24772.0,
           "acc": "0001654954-26-010558"
+        }
+      ],
+      "MGEE": [
+        {
+          "ticker": "MGEE",
+          "issuer": "MGE ENERGY INC",
+          "owner": "Berbee James G",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 269.6473,
+          "price": 78.81,
+          "value": 21250.903713,
+          "acc": "0001193125-26-497294"
         }
       ]
     },
