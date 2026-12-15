@@ -1331,8 +1331,8 @@
       "url": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603"
     },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
-      "acquired": "2026-12-14T02:02:22.169436+00:00",
-      "acquisition_seconds": 28042.169436,
+      "acquired": "2026-12-15T18:17:24.888665+00:00",
+      "acquisition_seconds": 2844.888665,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1340,7 +1340,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-13T18:15:00+00:00",
+      "published": "2026-12-15T17:30:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -3842,6 +3842,22 @@
       "title": "GreenPointe celebrates groundbreaking at Treasure Cay",
       "url": "https://www.prnewswire.com/news-releases/greenpointe-celebrates-groundbreaking-at-treasure-cay-302967039.html"
     },
+    "https://www.prnewswire.com/news-releases/group-1-automotive-appoints-mike-pandher-as-vice-president-ai-and-enterprise-technology-302968208.html": {
+      "acquired": "2026-12-15T18:17:24.981267+00:00",
+      "acquisition_seconds": 384.981267,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T18:11:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Group 1 Automotive Appoints Mike Pandher as Vice President, AI and Enterprise Technology",
+      "url": "https://www.prnewswire.com/news-releases/group-1-automotive-appoints-mike-pandher-as-vice-president-ai-and-enterprise-technology-302968208.html"
+    },
     "https://www.prnewswire.com/news-releases/growth-catalyst-group-builds-supply-chain-conveyor-belt-to-turn-us---india-trade-agreement-into-commerce-302968138.html": {
       "acquired": "2026-12-15T17:17:30.999327+00:00",
       "acquisition_seconds": 870.999327,
@@ -4081,6 +4097,22 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Insurance Expert Dennis Chaumont of Edmond, Oklahoma Explains Small Business Insurance and Workers' Compensation",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-dennis-chaumont-of-edmond-oklahoma-explains-small-business-insurance-and-workers-compensation-302967488.html"
+    },
+    "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-brian-bendily-details-strategies-for-selling-a-home-in-a-slow-market-302968198.html": {
+      "acquired": "2026-12-15T18:17:24.981267+00:00",
+      "acquisition_seconds": 984.981267,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T18:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "In HelloNation, Real Estate Expert Brian Bendily Details Strategies for Selling a Home in a Slow Market",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-expert-brian-bendily-details-strategies-for-selling-a-home-in-a-slow-market-302968198.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-tax-planning--bookkeeping-experts-jake-flader--jonathan-williams-explain-how-clean-books-strengthen-tax-planning-302960140.html": {
       "acquired": "2026-12-14T14:02:34.063634+00:00",
@@ -5281,6 +5313,22 @@
       "status": "SCARTARE",
       "title": "Procare Solutions Launches AI Payments Agents for Smarter, Simpler Reconciliation and Billing",
       "url": "https://www.prnewswire.com/news-releases/procare-solutions-launches-ai-payments-agents-for-smarter-simpler-reconciliation-and-billing-302967649.html"
+    },
+    "https://www.prnewswire.com/news-releases/professional-collaboration-institute-announces-national-tour-to-address-collaboration-in-the-ai-era-302968199.html": {
+      "acquired": "2026-12-15T18:17:24.981267+00:00",
+      "acquisition_seconds": 864.981267,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-15T18:03:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Professional Collaboration Institute Announces National Tour to Address Collaboration in the AI Era",
+      "url": "https://www.prnewswire.com/news-releases/professional-collaboration-institute-announces-national-tour-to-address-collaboration-in-the-ai-era-302968199.html"
     },
     "https://www.prnewswire.com/news-releases/pt-asset-managements-mohammed-murad-named-to-smiths-2026-all-star-third-team-for-buyside-director-of-research-302964892.html": {
       "acquired": "2026-12-15T15:32:38.579009+00:00",
