@@ -1065,7 +1065,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-15T00:00:11.454311+00:00",
+  "updated_at": "2026-12-15T00:02:25.291564+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20642,11 +20642,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/": {
-      "at": "2026-12-15T00:00:11.439981+00:00",
+      "at": "2026-12-15T00:02:23.778694+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/": {
-      "at": "2026-12-15T00:00:11.439981+00:00",
+      "at": "2026-12-15T00:02:23.778694+00:00",
       "market": true
     }
   },
@@ -20733,7 +20733,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-14"
+    "checked": "2026-12-15"
   },
   "radar": {
     "open": {
@@ -20814,7 +20814,9 @@
         "eurusd": 1.0878,
         "eur": 100.0,
         "shares": 0.26732113443453404,
-        "checks": {},
+        "checks": {
+          "1 settimana": 3.11
+        },
         "bench_price": 721.14
       },
       "CEO|GLXY|2026-12-08": {
@@ -22479,13 +22481,6 @@
   },
   "insiders": {
     "seen": [
-      "0000080420-26-000157",
-      "0001024478-26-000082",
-      "0001517413-26-000398",
-      "0000080420-26-000155",
-      "0001104659-26-135998",
-      "0000004977-26-000111",
-      "0000080420-26-000153",
       "0000080420-26-000151",
       "0000080420-26-000149",
       "0001193125-26-492245",
@@ -24478,7 +24473,14 @@
       "0001193125-26-496345",
       "0001072613-26-000965",
       "0001437749-26-039755",
-      "0001193125-26-496339"
+      "0001193125-26-496339",
+      "0001012975-26-001174",
+      "0001193125-26-496393",
+      "0001283699-26-000140",
+      "0001786966-26-000004",
+      "0001493152-26-056739",
+      "0001493152-26-056737",
+      "0001193125-26-496377"
     ],
     "queue": [],
     "buys": {
