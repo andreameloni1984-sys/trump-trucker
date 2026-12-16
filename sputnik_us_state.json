@@ -2578,6 +2578,22 @@
       "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
       "url": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160"
     },
+    "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707": {
+      "acquired": "2026-12-16T22:02:44.966287+00:00",
+      "acquisition_seconds": 524.966287,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-16T21:54:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707"
+    },
     "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff": {
       "acquired": "2026-12-15T20:47:31.926651+00:00",
       "acquisition_seconds": 631.926651,
@@ -2866,22 +2882,6 @@
       "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
       "url": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5"
     },
-    "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52": {
-      "acquired": "2026-12-14T22:02:39.342735+00:00",
-      "acquisition_seconds": 639.342735,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T21:52:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-      "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52"
-    },
     "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9": {
       "acquired": "2026-12-15T12:47:30.591085+00:00",
       "acquisition_seconds": 990.591085,
@@ -3137,22 +3137,6 @@
       "status": "SCARTARE",
       "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
       "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8"
-    },
-    "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f": {
-      "acquired": "2026-12-14T22:02:39.342735+00:00",
-      "acquisition_seconds": 219.342735,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T21:59:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Why this stock-market correction still hasn’t hit bottom",
-      "url": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f"
     },
     "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24": {
       "acquired": "2026-12-16T16:32:27.382716+00:00",
@@ -6369,6 +6353,22 @@
       "status": "SCARTARE",
       "title": "Junction Appoints Luke Walker as Chief Financial Officer",
       "url": "https://www.prnewswire.com/news-releases/junction-appoints-luke-walker-as-chief-financial-officer-302969869.html"
+    },
+    "https://www.prnewswire.com/news-releases/keesler-federals-susan-song-named-the-financial-brands-2026-growth-marketing-executive-of-the-year-cmo-category-302969885.html": {
+      "acquired": "2026-12-16T22:02:45.016563+00:00",
+      "acquisition_seconds": 525.016563,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Keesler Federal's Susan Song Named The Financial Brand's 2026 Growth Marketing Executive of the Year, CMO Category",
+      "url": "https://www.prnewswire.com/news-releases/keesler-federals-susan-song-named-the-financial-brands-2026-growth-marketing-executive-of-the-year-cmo-category-302969885.html"
     },
     "https://www.prnewswire.com/news-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026-302968427.html": {
       "acquired": "2026-12-16T14:16:42.389791+00:00",
