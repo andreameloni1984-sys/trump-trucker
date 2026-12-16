@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T20:30:27.141404+00:00",
+  "updated_at": "2026-12-16T20:32:26.019182+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20688,7 +20688,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T20:30:27.129484+00:00",
+      "at": "2026-12-16T20:32:26.006438+00:00",
       "market": false
     }
   },
@@ -22644,10 +22644,6 @@
   },
   "insiders": {
     "seen": [
-      "0001570382-26-000017",
-      "0000008818-26-000182",
-      "0001983522-26-000009",
-      "0001464471-26-000016",
       "0001850975-26-000008",
       "0001766686-26-000014",
       "0001880268-26-000004",
@@ -24643,7 +24639,11 @@
       "0001104659-26-137821",
       "0001437749-26-040019",
       "0001493152-26-057020",
-      "0001628280-26-079636"
+      "0001628280-26-079636",
+      "0001225208-26-009692",
+      "0001225208-26-009691",
+      "0001193125-26-499270",
+      "0002090144-26-000002"
     ],
     "queue": [],
     "buys": {
@@ -25298,6 +25298,17 @@
           "price": 14.19,
           "value": 13338.6,
           "acc": "0001193125-26-496949"
+        },
+        {
+          "ticker": "WSBK",
+          "issuer": "Winchester Bancorp, Inc./MD/",
+          "owner": "Snow John Ingalls III",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 917.793,
+          "price": 14.16,
+          "value": 12995.94888,
+          "acc": "0001193125-26-499270"
         }
       ],
       "HSIC": [
@@ -31712,6 +31723,17 @@
           "price": 3.68,
           "value": 18440.48,
           "acc": "0001294280-26-000008"
+        },
+        {
+          "ticker": "CULP",
+          "issuer": "CULP INC",
+          "owner": "Heatherton Lynn D",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2000.0,
+          "price": 3.62,
+          "value": 7240.0,
+          "acc": "0002090144-26-000002"
         }
       ],
       "SMID": [
@@ -32543,6 +32565,30 @@
           "price": 42.4007,
           "value": 1199.9991709800001,
           "acc": "0002081604-26-000016"
+        }
+      ],
+      "NMZ": [
+        {
+          "ticker": "NMZ",
+          "issuer": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
+          "owner": "Doshi Parth",
+          "title": "Vice President",
+          "date": "2026-12-14",
+          "shares": 1500.0,
+          "price": 8.38,
+          "value": 12570.000000000002,
+          "acc": "0001225208-26-009691"
+        },
+        {
+          "ticker": "NMZ",
+          "issuer": "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
+          "owner": "LAMB DAVID J",
+          "title": "Chief Administrative Officer",
+          "date": "2026-12-14",
+          "shares": 5000.0,
+          "price": 8.38,
+          "value": 41900.00000000001,
+          "acc": "0001225208-26-009692"
         }
       ]
     },
