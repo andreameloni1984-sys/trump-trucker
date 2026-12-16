@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T15:00:24.100982+00:00",
+  "updated_at": "2026-12-16T15:02:19.273088+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20679,15 +20679,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T15:00:24.082798+00:00",
+      "at": "2026-12-16T15:02:19.260533+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T15:00:24.082798+00:00",
+      "at": "2026-12-16T15:02:19.260533+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T15:00:24.082798+00:00",
+      "at": "2026-12-16T15:02:19.260533+00:00",
       "market": false
     }
   },
@@ -22626,8 +22626,6 @@
   },
   "insiders": {
     "seen": [
-      "0001944119-26-000039",
-      "0001225208-26-009590",
       "0001628280-26-078625",
       "0000793074-26-000188",
       "0001079973-26-001611",
@@ -24625,7 +24623,9 @@
       "0001628280-26-079486",
       "0001683168-26-009560",
       "0001094891-26-000344",
-      "0000764065-26-000127"
+      "0000764065-26-000127",
+      "0001232523-26-000004",
+      "0002127484-26-000028"
     ],
     "queue": [],
     "buys": {
@@ -32394,6 +32394,30 @@
           "price": 8.764,
           "value": 3943799.9999999995,
           "acc": "0001619762-26-000087"
+        }
+      ],
+      "EDRY": [
+        {
+          "ticker": "EDRY",
+          "issuer": "EuroDry Ltd.",
+          "owner": "Pittas Aristeidis P",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 450.0,
+          "price": 35.12,
+          "value": 15803.999999999998,
+          "acc": "0002127484-26-000028"
+        },
+        {
+          "ticker": "EDRY",
+          "issuer": "EuroDry Ltd.",
+          "owner": "Pittas Aristeidis P",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 450.0,
+          "price": 35.12,
+          "value": 15803.999999999998,
+          "acc": "0002127484-26-000028"
         }
       ]
     },
