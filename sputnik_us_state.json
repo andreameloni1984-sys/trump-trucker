@@ -2448,6 +2448,22 @@
       "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
       "url": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488"
     },
+    "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3": {
+      "acquired": "2026-12-16T12:17:30.568732+00:00",
+      "acquisition_seconds": 750.568732,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "industrial-tech",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-16T12:05:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+      "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3"
+    },
     "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160": {
       "acquired": "2026-12-15T10:20:35.358705+00:00",
       "acquisition_seconds": 275.358705,
@@ -2736,22 +2752,6 @@
       "title": "Stocks are in correction. A recession signal is close.",
       "url": "https://www.marketwatch.com/story/stocks-are-in-correction-a-recession-signal-is-close-138362f9"
     },
-    "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88": {
-      "acquired": "2026-12-14T12:17:40.633575+00:00",
-      "acquisition_seconds": 160.633575,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T12:15:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
-      "url": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88"
-    },
     "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5": {
       "acquired": "2026-12-14T19:17:01.603339+00:00",
       "acquisition_seconds": 121.603339,
@@ -2784,9 +2784,9 @@
       "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
       "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084"
     },
-    "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5": {
-      "acquired": "2026-12-14T12:17:40.633575+00:00",
-      "acquisition_seconds": 640.633575,
+    "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c": {
+      "acquired": "2026-12-16T12:17:30.568732+00:00",
+      "acquisition_seconds": 450.568732,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2794,11 +2794,11 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-14T12:07:00+00:00",
+      "published": "2026-12-16T12:10:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
-      "url": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5"
+      "title": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
+      "url": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c"
     },
     "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe": {
       "acquired": "2026-12-14T13:17:28.240542+00:00",
@@ -8591,6 +8591,22 @@
       "status": "SCARTARE",
       "title": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law": {
+      "acquired": "2026-12-16T12:17:30.496926+00:00",
+      "acquisition_seconds": 327.496926,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-16T12:12:03+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel": {
       "acquired": "2026-12-15T20:17:41.066211+00:00",
