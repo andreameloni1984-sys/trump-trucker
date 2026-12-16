@@ -65,22 +65,6 @@
       "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
       "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
     },
-    "https://www.globenewswire.com/news-release/2026/12/14/3421100/0/en/two-new-reports-focus-on-audited-financial-statements-past-audit-recommendations.html": {
-      "acquired": "2026-12-14T19:02:32.650308+00:00",
-      "acquisition_seconds": 2072.650308,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T18:28:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Two new reports focus on audited financial statements, past audit recommendations",
-      "url": "https://www.globenewswire.com/news-release/2026/12/14/3421100/0/en/two-new-reports-focus-on-audited-financial-statements-past-audit-recommendations.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/14/3421124/8094/en/dime-continues-support-of-ariva-in-the-bronx-for-seniors.html": {
       "acquired": "2026-12-14T19:17:47.894203+00:00",
       "acquisition_seconds": 767.894203,
@@ -2529,6 +2513,22 @@
       "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
       "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3"
     },
+    "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf": {
+      "acquired": "2026-12-16T18:32:33.913863+00:00",
+      "acquisition_seconds": 153.913863,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-16T18:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+      "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf"
+    },
     "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160": {
       "acquired": "2026-12-15T10:20:35.358705+00:00",
       "acquisition_seconds": 275.358705,
@@ -4432,22 +4432,6 @@
       "status": "SCARTARE",
       "title": "CIVISTA BANCSHARES, INC. ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE DATE",
       "url": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-announces-fourth-quarter-2026-earnings-release-date-302968360.html"
-    },
-    "https://www.prnewswire.com/news-releases/civitas-repays-in-full-550-million-senior-loan-on-200-liberty-street-302964751.html": {
-      "acquired": "2026-12-14T18:47:28.158921+00:00",
-      "acquisition_seconds": 928.158921,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T18:32:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "/C O R R E C T I O N - CIVITAS CAPITAL GROUP/",
-      "url": "https://www.prnewswire.com/news-releases/civitas-repays-in-full-550-million-senior-loan-on-200-liberty-street-302964751.html"
     },
     "https://www.prnewswire.com/news-releases/clearco-survey-finds-most-holiday-shoppers-walked-away-from-a-black-friday-deal-that-wasnt-deep-enough-302967195.html": {
       "acquired": "2026-12-15T14:02:32.074078+00:00",
@@ -7745,6 +7729,22 @@
       "title": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
       "url": "https://www.prnewswire.com/news-releases/realty-income-announces-holding-company-reorganization-into-upreit-structure-302968358.html"
     },
+    "https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html": {
+      "acquired": "2026-12-16T18:32:33.949168+00:00",
+      "acquisition_seconds": 453.949168,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T18:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built",
+      "url": "https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html"
+    },
     "https://www.prnewswire.com/news-releases/renting-has-a-bank-account-problem-occupi-and-rent-butter-announce-solution-302966147.html": {
       "acquired": "2026-12-15T11:02:36.013371+00:00",
       "acquisition_seconds": 156.013371,
@@ -8081,6 +8081,22 @@
       "title": "SEIA Wins ThinkAdvisor Luminaries Award for Service Innovation in Advanced Financial Planning",
       "url": "https://www.prnewswire.com/news-releases/seia-wins-thinkadvisor-luminaries-award-for-service-innovation-in-advanced-financial-planning-302968440.html"
     },
+    "https://www.prnewswire.com/news-releases/servicelink-names-jim-gladden-and-dave-howard-division-presidents-of-origination-title-and-valuation-divisions-302969602.html": {
+      "acquired": "2026-12-16T18:32:33.949168+00:00",
+      "acquisition_seconds": 93.949168,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T18:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ServiceLink Names Jim Gladden and Dave Howard Division Presidents of Origination Title and Valuation Divisions",
+      "url": "https://www.prnewswire.com/news-releases/servicelink-names-jim-gladden-and-dave-howard-division-presidents-of-origination-title-and-valuation-divisions-302969602.html"
+    },
     "https://www.prnewswire.com/news-releases/setara-financial-and-voltry-begin-evaluating-gpu-condition-data-for-an-independent-benchmark-302967305.html": {
       "acquired": "2026-12-15T13:02:28.792700+00:00",
       "acquisition_seconds": 148.7927,
@@ -8384,22 +8400,6 @@
       "status": "SCARTARE",
       "title": "TaxDome's Third Annual Report Reveals Accountants Used AI in TaxDome Nearly 3x More in 2026",
       "url": "https://www.prnewswire.com/news-releases/taxdomes-third-annual-report-reveals-accountants-used-ai-in-taxdome-nearly-3x-more-in-2026-302968362.html"
-    },
-    "https://www.prnewswire.com/news-releases/teachers-federal-credit-union-opens-estero-branch-expanding-its-presence-in-southwest-florida-302966870.html": {
-      "acquired": "2026-12-14T18:32:31.565070+00:00",
-      "acquisition_seconds": 691.56507,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T18:21:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Teachers Federal Credit Union Opens Estero Branch, Expanding its Presence in Southwest Florida",
-      "url": "https://www.prnewswire.com/news-releases/teachers-federal-credit-union-opens-estero-branch-expanding-its-presence-in-southwest-florida-302966870.html"
     },
     "https://www.prnewswire.com/news-releases/tecsys-to-be-acquired-by-haveli-investments-for-c60-00-per-share-in-cash-302967750.html": {
       "acquired": "2026-12-15T12:02:28.823177+00:00",
