@@ -2754,22 +2754,6 @@
       "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
       "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7"
     },
-    "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981": {
-      "acquired": "2026-12-14T21:32:36.289227+00:00",
-      "acquisition_seconds": 156.289227,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T21:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-      "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981"
-    },
     "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71": {
       "acquired": "2026-12-15T12:17:29.540411+00:00",
       "acquisition_seconds": 929.540411,
@@ -5442,6 +5426,22 @@
       "title": "Fulton Financial Corporation Announces Increased Common Stock Dividend, Preferred Stock Dividend and $200 Million Repurchase Program",
       "url": "https://www.prnewswire.com/news-releases/fulton-financial-corporation-announces-increased-common-stock-dividend-preferred-stock-dividend-and-200-million-repurchase-program-302968372.html"
     },
+    "https://www.prnewswire.com/news-releases/fulton-financial-corporation-appoints-executives-to-chief-operating-officer-chief-risk-officer-roles-302969821.html": {
+      "acquired": "2026-12-16T21:32:53.495649+00:00",
+      "acquisition_seconds": 173.495649,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FULTON FINANCIAL CORPORATION APPOINTS EXECUTIVES TO CHIEF OPERATING OFFICER, CHIEF RISK OFFICER ROLES",
+      "url": "https://www.prnewswire.com/news-releases/fulton-financial-corporation-appoints-executives-to-chief-operating-officer-chief-risk-officer-roles-302969821.html"
+    },
     "https://www.prnewswire.com/news-releases/functional-unemployment-remained-stable-in-november-says-ludwig-institute-302969431.html": {
       "acquired": "2026-12-16T15:14:24.726701+00:00",
       "acquisition_seconds": 144.726701,
@@ -5569,6 +5569,22 @@
       "status": "SCARTARE",
       "title": "Global Industry Recognition Highlights J.S. Held's Multidisciplinary Expertise in Complex Claims and Disputes",
       "url": "https://www.prnewswire.com/news-releases/global-industry-recognition-highlights-js-helds-multidisciplinary-expertise-in-complex-claims-and-disputes-302967961.html"
+    },
+    "https://www.prnewswire.com/news-releases/globe-life-inc-announces-ceo-transition-and-retirement-of-frank-m-svoboda-302969867.html": {
+      "acquired": "2026-12-16T21:32:53.495649+00:00",
+      "acquisition_seconds": 173.495649,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Globe Life Inc. Announces CEO Transition and Retirement of Frank M. Svoboda",
+      "url": "https://www.prnewswire.com/news-releases/globe-life-inc-announces-ceo-transition-and-retirement-of-frank-m-svoboda-302969867.html"
     },
     "https://www.prnewswire.com/news-releases/goodwill-industries-of-eastern-north-carolina-inc-gienc-funds-construction-of-a-rental-home-for-adults-with-disabilities-302967866.html": {
       "acquired": "2026-12-15T14:02:32.074078+00:00",
@@ -6338,6 +6354,22 @@
       "title": "JotPsych Launches JotAssure: Insurance Claims Paid the Same Week, With Denials on JotPsych",
       "url": "https://www.prnewswire.com/news-releases/jotpsych-launches-jotassure-insurance-claims-paid-the-same-week-with-denials-on-jotpsych-302968001.html"
     },
+    "https://www.prnewswire.com/news-releases/junction-appoints-luke-walker-as-chief-financial-officer-302969869.html": {
+      "acquired": "2026-12-16T21:32:53.495649+00:00",
+      "acquisition_seconds": 473.495649,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Junction Appoints Luke Walker as Chief Financial Officer",
+      "url": "https://www.prnewswire.com/news-releases/junction-appoints-luke-walker-as-chief-financial-officer-302969869.html"
+    },
     "https://www.prnewswire.com/news-releases/keybank-recognized-as-one-of-the-countrys-leading-sba-lenders-for-fy-2026-302968427.html": {
       "acquired": "2026-12-16T14:16:42.389791+00:00",
       "acquisition_seconds": 882.389791,
@@ -6449,6 +6481,22 @@
       "status": "SCARTARE",
       "title": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
       "url": "https://www.prnewswire.com/news-releases/la-plus-grande-edition-jamais-organisee-de-la-semaine-financiere-dabou-dabi-adfw-accueille-plus-de-43-000-participants-et-des-dirigeants-financiers-gerant-plus-de-72-000-milliards-de-dollars-americains-dactifs-302968486.html"
+    },
+    "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html": {
+      "acquired": "2026-12-16T21:32:53.495649+00:00",
+      "acquisition_seconds": 173.495649,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Lennar Reports Fourth Quarter and Fiscal 2026 Results",
+      "url": "https://www.prnewswire.com/news-releases/lennar-reports-fourth-quarter-and-fiscal-2026-results-302969831.html"
     },
     "https://www.prnewswire.com/news-releases/limestone-networks-and-overwatch-capital-announce-strategic-joint-venture-to-develop-integrated-ai-infrastructure-in-plano-texas-302967505.html": {
       "acquired": "2026-12-15T15:02:22.386422+00:00",
@@ -6737,6 +6785,22 @@
       "status": "SCARTARE",
       "title": "May River Capital se asocia con Miller Edge",
       "url": "https://www.prnewswire.com/news-releases/may-river-capital-se-asocia-con-miller-edge-302967788.html"
+    },
+    "https://www.prnewswire.com/news-releases/mcrae-industries-inc-reports-earnings-for-the-first-quarter-of-fiscal-2027-302969724.html": {
+      "acquired": "2026-12-16T21:32:53.495649+00:00",
+      "acquisition_seconds": 233.495649,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:29:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027",
+      "url": "https://www.prnewswire.com/news-releases/mcrae-industries-inc-reports-earnings-for-the-first-quarter-of-fiscal-2027-302969724.html"
     },
     "https://www.prnewswire.com/news-releases/meet-ask-redfin-a-search-companion-that-finds-homes-for-you-302967339.html": {
       "acquired": "2026-12-15T13:02:28.792700+00:00",
@@ -7649,6 +7713,22 @@
       "status": "SCARTARE",
       "title": "Rabobank und Cognizant gehen eine strategische Partnerschaft ein, um die Beantragung und Verwaltung von Hypotheken schneller und einfacher zu gestalten",
       "url": "https://www.prnewswire.com/news-releases/rabobank-und-cognizant-gehen-eine-strategische-partnerschaft-ein-um-die-beantragung-und-verwaltung-von-hypotheken-schneller-und-einfacher-zu-gestalten-302968312.html"
+    },
+    "https://www.prnewswire.com/news-releases/ralph-a-larossa-appointed-to-truist-board-of-directors-302969861.html": {
+      "acquired": "2026-12-16T21:32:53.495649+00:00",
+      "acquisition_seconds": 173.495649,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T21:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Ralph A. LaRossa appointed to Truist Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/ralph-a-larossa-appointed-to-truist-board-of-directors-302969861.html"
     },
     "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html": {
       "acquired": "2026-12-16T14:02:29.078600+00:00",
@@ -8961,22 +9041,6 @@
       "status": "SCARTARE",
       "title": "Wipfli advances AI innovation for construction with Job Insights Agent for Sage Intacct",
       "url": "https://www.prnewswire.com/news-releases/wipfli-advances-ai-innovation-for-construction-with-job-insights-agent-for-sage-intacct-302966983.html"
-    },
-    "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html": {
-      "acquired": "2026-12-14T21:32:36.305693+00:00",
-      "acquisition_seconds": 216.305693,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T21:29:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Yatra to Sell Controlling Stake to ixigo",
-      "url": "https://www.prnewswire.com/news-releases/yatra-to-sell-controlling-stake-to-ixigo-302967010.html"
     },
     "https://www.prnewswire.com/news-releases/yonder-adds-three-trawick-international-plans-expanding-options-for-every-kind-of-trip-302967331.html": {
       "acquired": "2026-12-15T11:17:28.655492+00:00",
