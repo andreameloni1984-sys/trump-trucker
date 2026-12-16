@@ -2224,22 +2224,6 @@
       "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
       "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928"
     },
-    "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e": {
-      "acquired": "2026-12-14T11:32:27.673003+00:00",
-      "acquisition_seconds": 627.673003,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T11:22:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-      "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e"
-    },
     "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0": {
       "acquired": "2026-12-14T21:47:37.528213+00:00",
       "acquisition_seconds": 517.528213,
@@ -4767,6 +4751,22 @@
       "status": "SCARTARE",
       "title": "EQT broadens access to some of Europe's most innovative tech companies for individual investors, with new vehicle investing alongside Scaleup Europe Fund",
       "url": "https://www.prnewswire.com/news-releases/eqt-broadens-access-to-some-of-europes-most-innovative-tech-companies-for-individual-investors-with-new-vehicle-investing-alongside-scaleup-europe-fund-302968933.html"
+    },
+    "https://www.prnewswire.com/news-releases/erebor-bank-and-taiwanicdf-sign-strategic-partnership-to-finance-and-build-ai-energy-and-security-infrastructure-302968673.html": {
+      "acquired": "2026-12-16T11:32:29.941375+00:00",
+      "acquisition_seconds": 149.941375,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T11:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Erebor Bank and TaiwanICDF Sign Strategic Partnership to Finance and Build AI, Energy, and Security Infrastructure",
+      "url": "https://www.prnewswire.com/news-releases/erebor-bank-and-taiwanicdf-sign-strategic-partnership-to-finance-and-build-ai-energy-and-security-infrastructure-302968673.html"
     },
     "https://www.prnewswire.com/news-releases/erin-donnelly-joins-guardian-as-head-of-annuities-focused-on-helping-more-americans-turn-savings-into-lasting-retirement-income-302964871.html": {
       "acquired": "2026-12-14T14:02:34.063634+00:00",
