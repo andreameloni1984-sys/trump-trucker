@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T17:45:28.537572+00:00",
+  "updated_at": "2026-12-16T17:47:20.130788+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20680,15 +20680,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T17:45:28.524415+00:00",
+      "at": "2026-12-16T17:47:18.657128+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T17:45:28.524415+00:00",
+      "at": "2026-12-16T17:47:18.657128+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T17:45:28.524415+00:00",
+      "at": "2026-12-16T17:47:18.657128+00:00",
       "market": false
     }
   },
@@ -21444,6 +21444,21 @@
         "shares": 6.763293067134378,
         "checks": {},
         "bench_price": 688.57
+      },
+      "CEO|RBCAA|2026-12-16": {
+        "key": "CEO|RBCAA|2026-12-16",
+        "who": "CEO di Republic Bancorp Inc /Ky/",
+        "ticker": "RBCAA",
+        "name": "Republic Bancorp Inc /Ky/",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: EXECUTIVE CHAIR & CEO 46,3 mln $",
+        "opened_at": "2026-12-16T17:47:17.358129+00:00",
+        "price": 76.805,
+        "eurusd": 1.0673,
+        "eur": 100.0,
+        "shares": 1.3861524843231765,
+        "checks": {},
+        "bench_price": 694.35
       }
     },
     "closed": [],
@@ -22627,9 +22642,6 @@
   },
   "insiders": {
     "seen": [
-      "0000950103-26-019163",
-      "0002080961-26-000014",
-      "0001628280-26-078614",
       "0001193125-26-494443",
       "0001628280-26-078613",
       "0001160512-26-000012",
@@ -24626,7 +24638,10 @@
       "0001628280-26-079518",
       "0001628280-26-079516",
       "0000894671-26-000080",
-      "0001437749-26-039984"
+      "0001437749-26-039984",
+      "0001078587-26-000002",
+      "0001529312-26-000009",
+      "0000027996-26-000145"
     ],
     "queue": [],
     "buys": {
@@ -32446,6 +32461,19 @@
           "value": 19841.605,
           "acc": "0001438327-26-000005"
         }
+      ],
+      "RBCAA": [
+        {
+          "ticker": "RBCAA",
+          "issuer": "REPUBLIC BANCORP INC /KY/",
+          "owner": "TRAGER STEVE",
+          "title": "EXECUTIVE CHAIR & CEO",
+          "date": "2026-12-14",
+          "shares": 595851.774,
+          "price": 77.78,
+          "value": 46345350.98172,
+          "acc": "0001078587-26-000002"
+        }
       ]
     },
     "signals": {
@@ -32491,10 +32519,11 @@
       "LMND": "2026-12-15",
       "COFS": "2026-12-15",
       "CAPL": "2026-12-15",
-      "TRIN": "2026-12-15"
+      "TRIN": "2026-12-15",
+      "RBCAA": "2026-12-16"
     },
     "msg_day": {
-      "2026-12-15": 6
+      "2026-12-16": 1
     }
   }
 }
