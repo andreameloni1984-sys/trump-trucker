@@ -1079,15 +1079,45 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T15:30:23.230327+00:00",
+  "updated_at": "2026-12-16T15:32:19.837474+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "32ca5c751efc99543d7efa87",
+    "TRUTH_ARCHIVE": "46e134c403ed3da172c9c6cf",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "46e134c403ed3da172c9c6cf": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 16, 2026, 10:17 AM Original Post Supreme Court agrees to hear appeal in E. Jean Carroll defamation case: https:// justthenews.com/government/cou rts-law/supreme-court-agrees-hear-trump-appeal-e-jean-carroll-defamation-case justthenews.com Supreme Court agrees to hear appeal in E. Jean Carroll defamation case The Department of Justice has sought to use a law protecting government employees from suits related to their employment. Donald J. Trump @realDonaldTrump · December 14, 2026, 6:11 AM Original Post Donald J. Trump @realDonaldTrump · December 13, 2026, 5:14 PM Original Post Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: https://www. nysun.com/article/breaking-new s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever Donald J. Trump @realDonaldTrump · December 13, 2026, 2:43 PM Original Post Standing on the new Heliport at the",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-16T15:32:19.337281+00:00",
+      "event_id": "46e134c403ed3da172c9c6cf",
+      "action_reaction": {
+        "event_id": "46e134c403ed3da172c9c6cf",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "f001506fcf0f972872706308": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8419,35 +8449,6 @@
       "event_id": "ce679ecd83664e21e503141d",
       "action_reaction": {
         "event_id": "ce679ecd83664e21e503141d",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "6821205a441452990a80a40c": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "POLITICAL_CAMPAIGN"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 6, 2026, 1:51 PM Original Post I am pleased to announce that Mr. Stephen Miller, the current Deputy Chief of Staff of the Trump Administration, and one of my most trusted advisors, will become the Chief of Staff starting Monday, November 9, 2026. Susie Wiles, who has done an outstanding job, will be moving over to the Trump Political Operation. I want to thank her for her service as Chief of Staff — She has done a great job! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 6, 2026, 1:09 PM Original Post Israel and, in fact, the entire Middle East, WOULD NOT EXIST TODAY if I did not stop Iran from having a Nuclear Weapon. Nobody wants to say that, but everybody knows it’s true! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 6, 2026, 1:05 PM Original Post MAGA Warrior Joe Gruters, who has been with us from the very beginning, is running to continue as Chairman of the Rep",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-06T23:20:41.409462+00:00",
-      "event_id": "6821205a441452990a80a40c",
-      "action_reaction": {
-        "event_id": "6821205a441452990a80a40c",
         "event_type": "TRADE_ESCALATION",
         "historical_matches": [
           "china_tariff_escalation_2025_10"
@@ -20679,15 +20680,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T15:30:23.212065+00:00",
+      "at": "2026-12-16T15:32:19.825054+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T15:30:23.212065+00:00",
+      "at": "2026-12-16T15:32:19.825054+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T15:30:23.212065+00:00",
+      "at": "2026-12-16T15:32:19.825054+00:00",
       "market": false
     }
   },
@@ -22626,8 +22627,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-078625",
-      "0000793074-26-000188",
       "0001079973-26-001611",
       "0001729952-26-000002",
       "0001628280-26-078624",
@@ -24625,7 +24624,9 @@
       "0001094891-26-000344",
       "0000764065-26-000127",
       "0001232523-26-000004",
-      "0002127484-26-000028"
+      "0002127484-26-000028",
+      "0001542694-26-000002",
+      "0000905148-26-005352"
     ],
     "queue": [],
     "buys": {
