@@ -33,6 +33,23 @@
       "title": "Supreme Court agrees to hear appeal in E. Jean Carroll defamation case: https:// justthenews.com/government/cou rts-law/supreme-court-agrees-hear-trump-appeal-e-jean-carroll-defamation-case",
       "url": "https://truthsocial.com/@realDonaldTrump/117796649254002449"
     },
+    "https://truthsocial.com/@realDonaldTrump/117797460129314772": {
+      "acquired": "2026-12-16T18:47:24.804517+00:00",
+      "acquisition_seconds": 250.398255,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-16T18:43:16.210000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117797459354516285",
+      "url": "https://truthsocial.com/@realDonaldTrump/117797460129314772"
+    },
     "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition": {
       "acquired": "2026-12-15T19:02:29.730003+00:00",
       "acquisition_seconds": 15002.730003,
@@ -3120,22 +3137,6 @@
       "status": "SCARTARE",
       "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
       "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8"
-    },
-    "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2": {
-      "acquired": "2026-12-14T18:47:28.155932+00:00",
-      "acquisition_seconds": 148.155932,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T18:45:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
-      "url": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2"
     },
     "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288": {
       "acquired": "2026-12-15T00:17:29.519786+00:00",
@@ -8592,6 +8593,22 @@
       "status": "SCARTARE",
       "title": "TOUCHMARK BANCSHARES, INC. ANNOUNCES NAME CHANGE OF TOUCHMARK NATIONAL BANK AND DECLARES ANNUAL CASH DIVIDEND OF $0.65 PER SHARE",
       "url": "https://www.prnewswire.com/news-releases/touchmark-bancshares-inc-announces-name-change-of-touchmark-national-bank-and-declares-annual-cash-dividend-of-0-65-per-share-302967237.html"
+    },
+    "https://www.prnewswire.com/news-releases/trading-volumes-climb-at-retail-platforms-as-us-exchanges-move-toward-23-hour-days-302969705.html": {
+      "acquired": "2026-12-16T18:47:24.768941+00:00",
+      "acquisition_seconds": 144.768941,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T18:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trading Volumes Climb at Retail Platforms as U.S. Exchanges Move Toward 23-Hour Days",
+      "url": "https://www.prnewswire.com/news-releases/trading-volumes-climb-at-retail-platforms-as-us-exchanges-move-toward-23-hour-days-302969705.html"
     },
     "https://www.prnewswire.com/news-releases/travel-guard-names-the-worlds-unluckiest-traveler-contest-winner-for-2026-302968172.html": {
       "acquired": "2026-12-15T17:32:27.609383+00:00",
