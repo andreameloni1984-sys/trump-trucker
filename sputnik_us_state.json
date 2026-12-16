@@ -2208,22 +2208,6 @@
       "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
       "url": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9"
     },
-    "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4": {
-      "acquired": "2026-12-14T10:17:23.652274+00:00",
-      "acquisition_seconds": 803.652274,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T10:04:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
-      "url": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4"
-    },
     "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf": {
       "acquired": "2026-12-15T09:02:24.616440+00:00",
       "acquisition_seconds": 684.61644,
@@ -2481,8 +2465,8 @@
       "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123"
     },
     "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6": {
-      "acquired": "2026-12-14T10:20:49.347625+00:00",
-      "acquisition_seconds": 349.347625,
+      "acquired": "2026-12-16T10:16:16.151212+00:00",
+      "acquisition_seconds": 36076.151212,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2490,7 +2474,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-14T10:15:00+00:00",
+      "published": "2026-12-16T00:15:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
@@ -2847,6 +2831,22 @@
       "status": "SCARTARE",
       "title": "Subprime déjà vu? BofA sees 2008-style risks building amid the AI boom.",
       "url": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5"
+    },
+    "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084": {
+      "acquired": "2026-12-16T10:16:16.151212+00:00",
+      "acquisition_seconds": 316.151212,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-16T10:11:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+      "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084"
     },
     "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5": {
       "acquired": "2026-12-14T12:17:40.633575+00:00",
@@ -6895,22 +6895,6 @@
       "status": "SCARTARE",
       "title": "Northwestern Mutual Extends Support to Childhood Cancer Survivors and Siblings With $500,000 in College Scholarships and Book Donation to Children's Hospitals",
       "url": "https://www.prnewswire.com/news-releases/northwestern-mutual-extends-support-to-childhood-cancer-survivors-and-siblings-with-500-000-in-college-scholarships-and-book-donation-to-childrens-hospitals-302964923.html"
-    },
-    "https://www.prnewswire.com/news-releases/numbersgame-adds-google-workspace-and-microsoft-365-email-a-client-portal-and-task-management-for-accounting-firms-302966505.html": {
-      "acquired": "2026-12-14T10:17:23.657580+00:00",
-      "acquisition_seconds": 203.65758,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T10:14:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NumbersGame adds Google Workspace and Microsoft 365 email, a client portal and task management for accounting firms",
-      "url": "https://www.prnewswire.com/news-releases/numbersgame-adds-google-workspace-and-microsoft-365-email-a-client-portal-and-task-management-for-accounting-firms-302966505.html"
     },
     "https://www.prnewswire.com/news-releases/nyra-medical-closes-77-million-series-b-financing-to-advance-novel-mitral-valve-repair-technology-302967060.html": {
       "acquired": "2026-12-15T12:02:28.823177+00:00",
