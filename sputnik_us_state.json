@@ -130,6 +130,22 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117797459354516285",
       "url": "https://truthsocial.com/@realDonaldTrump/117797460129314772"
     },
+    "https://truthsocial.com/@realDonaldTrump/117798242471807596": {
+      "acquired": "2026-12-16T22:47:34.499097+00:00",
+      "acquisition_seconds": 2721.499097,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-16T22:02:13+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 16, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117798242471807596"
+    },
     "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition": {
       "acquired": "2026-12-15T19:02:29.730003+00:00",
       "acquisition_seconds": 15002.730003,
@@ -4241,22 +4257,6 @@
       "status": "SCARTARE",
       "title": "Capital Group Selected by New York State Deferred Compensation Plan for $8.1 Billion Active Target Date Mandate",
       "url": "https://www.prnewswire.com/news-releases/capital-group-selected-by-new-york-state-deferred-compensation-plan-for-8-1-billion-active-target-date-mandate-302969137.html"
-    },
-    "https://www.prnewswire.com/news-releases/car-insurance-factors-explained-by-insurance-expert-jamie-smith-in-hellonation-feature-302828155.html": {
-      "acquired": "2026-12-14T22:47:37.634556+00:00",
-      "acquisition_seconds": 397.634556,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T22:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Car Insurance Factors Explained by Insurance Expert Jamie Smith in HelloNation Feature",
-      "url": "https://www.prnewswire.com/news-releases/car-insurance-factors-explained-by-insurance-expert-jamie-smith-in-hellonation-feature-302828155.html"
     },
     "https://www.prnewswire.com/news-releases/centercheck-raises-2-million-after-signing-150-customers-without-outside-funding-302967958.html": {
       "acquired": "2026-12-15T14:32:30.466337+00:00",
