@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T17:30:09.345822+00:00",
+  "updated_at": "2026-12-16T17:32:18.053133+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20680,15 +20680,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T17:30:09.333922+00:00",
+      "at": "2026-12-16T17:32:18.035283+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T17:30:09.333922+00:00",
+      "at": "2026-12-16T17:32:18.035283+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T17:30:09.333922+00:00",
+      "at": "2026-12-16T17:32:18.035283+00:00",
       "market": false
     }
   },
@@ -22627,8 +22627,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-078616",
-      "0002110376-26-000004",
       "0000950103-26-019163",
       "0002080961-26-000014",
       "0001628280-26-078614",
@@ -24626,7 +24624,9 @@
       "0001437479-26-000045",
       "0001628280-26-079520",
       "0001628280-26-079518",
-      "0001628280-26-079516"
+      "0001628280-26-079516",
+      "0000894671-26-000080",
+      "0001437749-26-039984"
     ],
     "queue": [],
     "buys": {
