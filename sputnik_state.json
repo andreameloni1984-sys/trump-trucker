@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T14:30:10.303397+00:00",
+  "updated_at": "2026-12-16T14:32:17.609602+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20679,15 +20679,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T14:30:10.286834+00:00",
+      "at": "2026-12-16T14:32:17.591003+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T14:30:10.286834+00:00",
+      "at": "2026-12-16T14:32:17.591003+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T14:30:10.286834+00:00",
+      "at": "2026-12-16T14:32:17.591003+00:00",
       "market": false
     }
   },
@@ -22626,12 +22626,6 @@
   },
   "insiders": {
     "seen": [
-      "0000793074-26-000190",
-      "0001712741-26-000013",
-      "0001225208-26-009592",
-      "0001225208-26-009591",
-      "0000793074-26-000189",
-      "0001628280-26-078626",
       "0001944119-26-000039",
       "0001225208-26-009590",
       "0001628280-26-078625",
@@ -24625,7 +24619,13 @@
       "0001193125-26-498592",
       "0001193125-26-498589",
       "0002117905-26-000065",
-      "0001193125-26-498649"
+      "0001193125-26-498649",
+      "0001104659-26-137670",
+      "0001628280-26-079488",
+      "0001628280-26-079486",
+      "0001683168-26-009560",
+      "0001094891-26-000344",
+      "0000764065-26-000127"
     ],
     "queue": [],
     "buys": {
@@ -29946,6 +29946,17 @@
           "price": 11.19,
           "value": 99591.0,
           "acc": "0000764065-26-000125"
+        },
+        {
+          "ticker": "CLF",
+          "issuer": "CLEVELAND-CLIFFS INC.",
+          "owner": "Goncalves Celso L Jr",
+          "title": "President and CFO",
+          "date": "2026-12-15",
+          "shares": 50000.0,
+          "price": 10.2175,
+          "value": 510874.99999999994,
+          "acc": "0000764065-26-000127"
         }
       ],
       "DLX": [
