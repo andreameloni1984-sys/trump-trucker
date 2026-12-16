@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T22:13:27.775215+00:00",
+  "updated_at": "2026-12-16T22:15:11.309487+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20683,11 +20683,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T22:13:27.761220+00:00",
+      "at": "2026-12-16T22:15:11.287388+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-16T22:13:27.761220+00:00",
+      "at": "2026-12-16T22:15:11.287388+00:00",
       "market": false
     }
   },
