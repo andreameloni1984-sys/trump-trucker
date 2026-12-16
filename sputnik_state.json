@@ -1079,15 +1079,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T22:12:31.103322+00:00",
+  "updated_at": "2026-12-16T22:13:27.775215+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "bd80b507eaa294d26177c608",
+    "TRUTH_ARCHIVE": "dc2406749e24533e6a406554",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "dc2406749e24533e6a406554": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 16, 2026, 5:02 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:05 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:05 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:04 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:04 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 10:17 AM Original Post Supreme Court agrees to hear appeal in E. Jean Carroll defamation case: https:// justthenews.com/government/cou rts-law/supreme-court-agrees-hear-trump-appeal-e-jean-carroll-defamation-case justthenews.com Supreme Court agrees to hear appeal in E. Jean Carroll defamation case The Dep",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-16T22:13:26.518209+00:00",
+      "event_id": "dc2406749e24533e6a406554",
+      "action_reaction": {
+        "event_id": "dc2406749e24533e6a406554",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "df5ea8e929723ab056a71154": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8430,28 +8452,6 @@
       "action_reaction": {
         "event_id": "70079fc92de56f04887479dd",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "ecd1dce1bc8c996f35efe329": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 7, 2026, 2:55 PM Original Post Daniel Sullivan is leading substantially in the Alaska Senatorial Race. When you add Daniel (3,600, 1.68%) into Dan, and Gerald Heikes (4,846, 2.27%), Senator Dan Sullivan is up by thousands of Votes. Remember, Heikes was also fraudulently put into the Race. I don’t know what takes so long to announce his win. This should be immediate! Anyone voting for Daniel J. Sullivan, Jr., a man who tried to change his middle initial, but was unable to get it done in time, and who was otherwise nonpolitical – Never even voted – is a vote for Senator Dan Sullivan. The Alaska Race is OVER. Dan Sullivan WON, BY A LOT! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 7, 2026, 2:50 PM Original Post Donald J. Trump @realDonaldTrump · November 7, 2026, 2:50 PM Original Post Donald J. Trump @realDonaldTrump · November 7, 2026, 2:50 PM Original Post Donald J. Trump @realDonaldTrump",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T20:07:18.735401+00:00",
-      "event_id": "ecd1dce1bc8c996f35efe329",
-      "action_reaction": {
-        "event_id": "ecd1dce1bc8c996f35efe329",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20683,11 +20683,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T22:12:31.090557+00:00",
+      "at": "2026-12-16T22:13:27.761220+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-16T22:12:31.090557+00:00",
+      "at": "2026-12-16T22:13:27.761220+00:00",
       "market": false
     }
   },
@@ -22690,28 +22690,6 @@
   },
   "insiders": {
     "seen": [
-      "0001225208-26-009637",
-      "0001638643-26-000044",
-      "0001700118-26-000013",
-      "0001656326-26-000010",
-      "0001193125-26-494804",
-      "0000912282-26-001643",
-      "0001025976-26-000002",
-      "0001225208-26-009642",
-      "0000912282-26-001641",
-      "0000912282-26-001640",
-      "0001225208-26-009641",
-      "0001510281-26-000533",
-      "0000912282-26-001637",
-      "0001193125-26-494812",
-      "0001510281-26-000535",
-      "0001510281-26-000534",
-      "0001213900-26-129049",
-      "0001739515-26-000013",
-      "0001310204-26-000037",
-      "0001123292-26-001656",
-      "0000950142-26-003256",
-      "0001864158-26-000008",
       "0001778564-26-000229",
       "0001778610-26-000028",
       "0001193125-26-494848",
@@ -24689,169 +24667,31 @@
       "0001193125-26-499488",
       "0001193125-26-499487",
       "0001193125-26-499484",
-      "0001628280-26-079783"
+      "0001628280-26-079783",
+      "0001999703-26-000006",
+      "0002051034-26-000012",
+      "0000314489-26-000088",
+      "0001193125-26-499566",
+      "0001772874-26-000010",
+      "0001850351-26-000005",
+      "0001193125-26-499558",
+      "0002133005-26-000010",
+      "0000912282-26-001682",
+      "0001620564-26-000014",
+      "0001628280-26-079805",
+      "0001792549-26-000041",
+      "0001628280-26-079804",
+      "0001838139-26-000042",
+      "0001556144-26-000008",
+      "0001696841-26-000022",
+      "0001049521-26-000107",
+      "0001772144-26-000012",
+      "0001225208-26-009708",
+      "0002050857-26-000022",
+      "0001193125-26-499527",
+      "0001979674-26-000007"
     ],
     "queue": [
-      [
-        "1590750",
-        "0001193125-26-499438"
-      ],
-      [
-        "2023016",
-        "0001213900-26-130148"
-      ],
-      [
-        "1590750",
-        "0001193125-26-499439"
-      ],
-      [
-        "63330",
-        "0001094581-26-000021"
-      ],
-      [
-        "100591",
-        "0001463638-26-000011"
-      ],
-      [
-        "813623",
-        "0001398344-26-021873"
-      ],
-      [
-        "102109",
-        "0001214659-26-015519"
-      ],
-      [
-        "1500412",
-        "0001482249-26-000008"
-      ],
-      [
-        "2009684",
-        "0001848554-26-000015"
-      ],
-      [
-        "2009684",
-        "0001753207-26-000010"
-      ],
-      [
-        "2009684",
-        "0001816348-26-000009"
-      ],
-      [
-        "1567892",
-        "0001493152-26-057040"
-      ],
-      [
-        "1839341",
-        "0000905148-26-005363"
-      ],
-      [
-        "1738021",
-        "0001171843-26-008112"
-      ],
-      [
-        "868671",
-        "0001839672-26-000004"
-      ],
-      [
-        "1607962",
-        "0001178913-26-005746"
-      ],
-      [
-        "1011509",
-        "0001104659-26-137899"
-      ],
-      [
-        "91419",
-        "0001105078-26-000002"
-      ],
-      [
-        "1011509",
-        "0001104659-26-137900"
-      ],
-      [
-        "1738021",
-        "0001171843-26-008113"
-      ],
-      [
-        "1011509",
-        "0001104659-26-137901"
-      ],
-      [
-        "1674632",
-        "0002048588-26-000024"
-      ],
-      [
-        "1374310",
-        "0001732952-26-000005"
-      ],
-      [
-        "1738021",
-        "0001171843-26-008114"
-      ],
-      [
-        "16058",
-        "0001628280-26-079768"
-      ],
-      [
-        "1011509",
-        "0001104659-26-137902"
-      ],
-      [
-        "1738021",
-        "0001171843-26-008115"
-      ],
-      [
-        "1327688",
-        "0001193125-26-499448"
-      ],
-      [
-        "1011509",
-        "0001104659-26-137904"
-      ],
-      [
-        "1738021",
-        "0001171843-26-008116"
-      ],
-      [
-        "1738021",
-        "0001171843-26-008117"
-      ],
-      [
-        "1011509",
-        "0001104659-26-137905"
-      ],
-      [
-        "1824893",
-        "0001193125-26-499450"
-      ],
-      [
-        "711669",
-        "0002051327-26-000028"
-      ],
-      [
-        "107687",
-        "0001736249-26-000010"
-      ],
-      [
-        "1561550",
-        "0001561550-26-000363"
-      ],
-      [
-        "1561550",
-        "0001561550-26-000364"
-      ],
-      [
-        "1831631",
-        "0001831631-26-000118"
-      ],
-      [
-        "1824893",
-        "0001193125-26-499456"
-      ],
-      [
-        "903651",
-        "0001104659-26-137908"
-      ],
       [
         "1692787",
         "0001692787-26-000155"
@@ -25079,6 +24919,94 @@
       [
         "1707753",
         "0001123292-26-001692"
+      ],
+      [
+        "315189",
+        "0001979674-26-000007"
+      ],
+      [
+        "1886428",
+        "0001193125-26-499527"
+      ],
+      [
+        "2007855",
+        "0002050857-26-000022"
+      ],
+      [
+        "720005",
+        "0001225208-26-009708"
+      ],
+      [
+        "315189",
+        "0001772144-26-000012"
+      ],
+      [
+        "1049521",
+        "0001049521-26-000107"
+      ],
+      [
+        "1045810",
+        "0001696841-26-000022"
+      ],
+      [
+        "315189",
+        "0001556144-26-000008"
+      ],
+      [
+        "1802768",
+        "0001838139-26-000042"
+      ],
+      [
+        "1840572",
+        "0001628280-26-079804"
+      ],
+      [
+        "90168",
+        "0001792549-26-000041"
+      ],
+      [
+        "1840572",
+        "0001628280-26-079805"
+      ],
+      [
+        "1800",
+        "0001620564-26-000014"
+      ],
+      [
+        "948320",
+        "0000912282-26-001682"
+      ],
+      [
+        "315189",
+        "0002133005-26-000010"
+      ],
+      [
+        "766704",
+        "0001193125-26-499558"
+      ],
+      [
+        "1850351",
+        "0001850351-26-000005"
+      ],
+      [
+        "315189",
+        "0001772874-26-000010"
+      ],
+      [
+        "102752",
+        "0001193125-26-499566"
+      ],
+      [
+        "314489",
+        "0000314489-26-000088"
+      ],
+      [
+        "1657573",
+        "0002051034-26-000012"
+      ],
+      [
+        "315189",
+        "0001999703-26-000006"
       ]
     ],
     "buys": {
@@ -26555,6 +26483,28 @@
           "price": 3.6605,
           "value": 3294.45,
           "acc": "0001214659-26-015424"
+        },
+        {
+          "ticker": "DCM",
+          "issuer": "DeFi Capital Markets, Inc.",
+          "owner": "AULT MILTON C III",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 4114.0,
+          "price": 3.8745,
+          "value": 15939.693,
+          "acc": "0001214659-26-015519"
+        },
+        {
+          "ticker": "DCM",
+          "issuer": "DeFi Capital Markets, Inc.",
+          "owner": "AULT MILTON C III",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 6500.0,
+          "price": 3.8419,
+          "value": 24972.35,
+          "acc": "0001214659-26-015519"
         }
       ],
       "MLP": [
@@ -26645,6 +26595,28 @@
           "price": 14.32,
           "value": 28640.0,
           "acc": "0001094581-26-000019"
+        },
+        {
+          "ticker": "MLP",
+          "issuer": "MAUI LAND & PINEAPPLE CO INC",
+          "owner": "CASE STEPHEN M",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 2000.0,
+          "price": 14.83,
+          "value": 29660.0,
+          "acc": "0001094581-26-000021"
+        },
+        {
+          "ticker": "MLP",
+          "issuer": "MAUI LAND & PINEAPPLE CO INC",
+          "owner": "CASE STEPHEN M",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 2000.0,
+          "price": 14.65,
+          "value": 29300.0,
+          "acc": "0001094581-26-000021"
         }
       ],
       "XRN": [
@@ -28404,6 +28376,28 @@
           "price": 5.65,
           "value": 56500.0,
           "acc": "0001398344-26-021599"
+        },
+        {
+          "ticker": "SWZ",
+          "issuer": "Total Return Securities Fund",
+          "owner": "SELL MORITZ A",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 1000.0,
+          "price": 5.6,
+          "value": 5600.0,
+          "acc": "0001398344-26-021873"
+        },
+        {
+          "ticker": "SWZ",
+          "issuer": "Total Return Securities Fund",
+          "owner": "SELL MORITZ A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 400.0,
+          "price": 5.54,
+          "value": 2216.0,
+          "acc": "0001398344-26-021873"
         }
       ],
       "DDS": [
@@ -28700,6 +28694,17 @@
           "price": 16.7,
           "value": 1219.1,
           "acc": "0001687883-26-000006"
+        },
+        {
+          "ticker": "CBAN",
+          "issuer": "COLONY BANKCORP INC",
+          "owner": "Canup Edward G",
+          "title": "CHIEF BANKING OFFICER",
+          "date": "2026-12-16",
+          "shares": 500.0,
+          "price": 16.65,
+          "value": 8325.0,
+          "acc": "0002051327-26-000028"
         }
       ],
       "MCY": [
@@ -33359,6 +33364,19 @@
           "price": 24.17,
           "value": 60425.00000000001,
           "acc": "0000075288-26-000110"
+        }
+      ],
+      "GBCI": [
+        {
+          "ticker": "GBCI",
+          "issuer": "GLACIER BANCORP, INC.",
+          "owner": "Heck Kristen Lee",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 515.0,
+          "price": 38.39,
+          "value": 19770.85,
+          "acc": "0001839672-26-000004"
         }
       ]
     },
