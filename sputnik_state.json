@@ -1079,15 +1079,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T23:45:27.890334+00:00",
+  "updated_at": "2026-12-16T23:47:21.349787+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "dc2406749e24533e6a406554",
+    "TRUTH_ARCHIVE": "ce081b2407947946ce2884ae",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "ce081b2407947946ce2884ae": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 16, 2026, 6:46 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 6:36 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 6:34 PM Original Post Previously posted October 18, 2025 Donald J. Trump @realDonaldTrump · December 16, 2026, 6:34 PM Original Post Previously posted October 18, 2025 Donald J. Trump @realDonaldTrump · December 16, 2026, 5:02 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:05 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:05 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:04 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:04 PM O",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-16T23:47:20.441667+00:00",
+      "event_id": "ce081b2407947946ce2884ae",
+      "action_reaction": {
+        "event_id": "ce081b2407947946ce2884ae",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "dc2406749e24533e6a406554": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8427,30 +8448,6 @@
       "event_id": "b5bcbe95005519e7f53462af",
       "action_reaction": {
         "event_id": "b5bcbe95005519e7f53462af",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "70079fc92de56f04887479dd": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43507",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117576401180733840",
-      "title": "The Democrats are going around threatening a lot of people, including the Attorney General of the United States, and others, with Impeachment and many other forms of punishment, even though they admit they have no reason to do so, and there have been no impeachable acts committed, or even thought of",
-      "published": "Sat, 07 Nov 2026 17:45:04 +0000",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "The Democrats are going around threatening a lot of people, including the Attorney General of the United States, and others, with Impeachment and many other forms of punishment, even though they admit they have no reason to do so, and there have been no impeachable acts committed, or even thought of The Democrats are going around threatening a lot of people, including the Attorney General of the United States, and others, with Impeachment and many other forms of punishment, even though they admit they have no reason to do so, and there have been no impeachable acts committed, or even thought of, by the victims of this illegal process. This is extortion at the highest level, and they should be held accountable for this. Also, they’re threatening our Donors, some of the most respected people anywhere in the World, with imprisonment, and many other levels of punishment, just because they happen to be Republicans, or Republican supporters. This is Weaponization and Lawfare at another level. The Senator from Michigan, Elissa Slotkin, is saying that she is going to go after all young people that believe in Republican Values, and that give even the slightest inclination to be a Republican. The imprisonment should be against these EXTORTIONISTS, and Republicans should get smart, fast! Threatening letters have been sent to many people, all innocent, from Democrat Political Leaders. By copy of this statement, I am ordering the Department of Justice to look into this criminal act, immed",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T20:07:18.940997+00:00",
-      "event_id": "70079fc92de56f04887479dd",
-      "action_reaction": {
-        "event_id": "70079fc92de56f04887479dd",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20683,11 +20680,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T23:45:27.877323+00:00",
+      "at": "2026-12-16T23:47:21.332989+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-16T23:45:27.877323+00:00",
+      "at": "2026-12-16T23:47:21.332989+00:00",
       "market": false
     }
   },
@@ -22739,25 +22736,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-078837",
-      "0001628280-26-078836",
-      "0001628280-26-078835",
-      "0001628280-26-078834",
-      "0001628280-26-078832",
-      "0001628280-26-078830",
-      "0001628280-26-078829",
-      "0001628280-26-078828",
-      "0001193125-26-495643",
-      "0001628280-26-078827",
-      "0001628280-26-078825",
-      "0001628280-26-078823",
-      "0001628280-26-078822",
-      "0001628280-26-078821",
-      "0001628280-26-078820",
-      "0001628280-26-078819",
-      "0001628280-26-078818",
-      "0001437749-26-039662",
-      "0001242686-26-000006",
       "0000895345-26-000521",
       "0000040417-26-000061",
       "0001193125-26-495695",
@@ -24738,7 +24716,26 @@
       "0000907654-26-000129",
       "0001820892-26-000007",
       "0001104659-26-137958",
-      "0002048377-26-000005"
+      "0002048377-26-000005",
+      "0001628280-26-079868",
+      "0001743632-26-000007",
+      "0001628280-26-079866",
+      "0002127969-26-000006",
+      "0002162273-26-000006",
+      "0001670779-26-000006",
+      "0001628280-26-079864",
+      "0001822289-26-000016",
+      "0002165723-26-000003",
+      "0001628280-26-079862",
+      "0001628280-26-079860",
+      "0001079973-26-001628",
+      "0001890027-26-000007",
+      "0000907654-26-000132",
+      "0001249802-26-000014",
+      "0001681778-26-000005",
+      "0001741344-26-000030",
+      "0001741273-26-000027",
+      "0001794887-26-000007"
     ],
     "queue": [],
     "buys": {
