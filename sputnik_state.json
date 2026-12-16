@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T18:02:50.507101+00:00",
+  "updated_at": "2026-12-16T18:03:13.018513+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20684,11 +20684,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T18:02:50.494759+00:00",
+      "at": "2026-12-16T18:03:13.004462+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T18:02:50.494759+00:00",
+      "at": "2026-12-16T18:03:13.004462+00:00",
       "market": false
     }
   },
