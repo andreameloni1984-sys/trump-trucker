@@ -48,22 +48,6 @@
       "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
       "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
     },
-    "https://www.globenewswire.com/news-release/2026/12/14/3420638/0/en/defi-development-corp-extends-sol-accumulation-streak-to-14-weeks-as-chad-completes-its-50th-consecutive-business-day-dividend-payment.html": {
-      "acquired": "2026-12-14T14:02:34.437689+00:00",
-      "acquisition_seconds": 3754.437689,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "DeFi Development Corp. Extends SOL Accumulation Streak to 14 Weeks as CHAD Completes Its 50th Consecutive Business-Day Dividend Payment",
-      "url": "https://www.globenewswire.com/news-release/2026/12/14/3420638/0/en/defi-development-corp-extends-sol-accumulation-streak-to-14-weeks-as-chad-completes-its-50th-consecutive-business-day-dividend-payment.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/14/3420687/0/en/reliance-global-group-announces-fda-breakthrough-therapy-designation-for-innervate-radiopharmaceuticals-pediatric-cancer-imaging-drug.html": {
       "acquired": "2026-12-14T14:02:34.437689+00:00",
       "acquisition_seconds": 1954.437689,
@@ -2848,6 +2832,22 @@
       "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
       "url": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012"
     },
+    "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056": {
+      "acquired": "2026-12-16T13:02:43.111998+00:00",
+      "acquisition_seconds": 163.111998,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
+      "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056"
+    },
     "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e": {
       "acquired": "2026-12-14T13:47:27.659555+00:00",
       "acquisition_seconds": 327.659555,
@@ -3168,22 +3168,6 @@
       "title": "A New Way to Pay: Tokyo's Matsuya Ginza Trials Stablecoin Payments for International Visitors",
       "url": "https://www.prnewswire.com/news-releases/a-new-way-to-pay-tokyos-matsuya-ginza-trials-stablecoin-payments-for-international-visitors-302967758.html"
     },
-    "https://www.prnewswire.com/news-releases/account-takeover-and-payment-scams-now-lead-financial-fraud-even-as-ai-has-become-standard-in-prevention-new-alloy-report-finds-302966186.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Account takeover and payment scams now lead financial fraud, even as AI has become standard in prevention, new Alloy report finds",
-      "url": "https://www.prnewswire.com/news-releases/account-takeover-and-payment-scams-now-lead-financial-fraud-even-as-ai-has-become-standard-in-prevention-new-alloy-report-finds-302966186.html"
-    },
     "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html": {
       "acquired": "2026-12-14T17:02:34.520505+00:00",
       "acquisition_seconds": 154.520505,
@@ -3199,6 +3183,22 @@
       "status": "SCARTARE",
       "title": "Aceable Begins Next Chapter in Growth Story Following Acquisition by Mill Point Capital",
       "url": "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html"
+    },
+    "https://www.prnewswire.com/news-releases/achieve-pro-launches-home-equity-tpo-channel-with-lower-as-first-correspondent-lender-partner-302968688.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Achieve Pro launches home equity TPO channel with Lower as first correspondent lender partner",
+      "url": "https://www.prnewswire.com/news-releases/achieve-pro-launches-home-equity-tpo-channel-with-lower-as-first-correspondent-lender-partner-302968688.html"
     },
     "https://www.prnewswire.com/news-releases/adp-national-employment-report-preliminary-estimate-for-november-28-2026-302967104.html": {
       "acquired": "2026-12-15T13:17:28.162755+00:00",
@@ -4096,22 +4096,6 @@
       "title": "Canyon Partners Real Estate Provides $90.3M Senior Loan to Refinance Miami Office Campus",
       "url": "https://www.prnewswire.com/news-releases/canyon-partners-real-estate-provides-90-3m-senior-loan-to-refinance-miami-office-campus-302967196.html"
     },
-    "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Capital Group Launches New Initiatives to Expand Retirement Access for Small Businesses",
-      "url": "https://www.prnewswire.com/news-releases/capital-group-launches-new-initiatives-to-expand-retirement-access-for-small-businesses-302966312.html"
-    },
     "https://www.prnewswire.com/news-releases/car-insurance-factors-explained-by-insurance-expert-jamie-smith-in-hellonation-feature-302828155.html": {
       "acquired": "2026-12-14T22:47:37.634556+00:00",
       "acquisition_seconds": 397.634556,
@@ -4512,6 +4496,22 @@
       "title": "Creatio Releases AI Accelerator as Part of Its Platform to Take Ideas to Go-Live in Record Time",
       "url": "https://www.prnewswire.com/news-releases/creatio-releases-ai-accelerator-as-part-of-its-platform-to-take-ideas-to-go-live-in-record-time-302967337.html"
     },
+    "https://www.prnewswire.com/news-releases/cresset-expands-family-office-services-capabilities-through-strategic-combination-with-kovarik--kim-302968162.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cresset Expands Family Office Services Capabilities Through Strategic Combination with Kovarik & Kim",
+      "url": "https://www.prnewswire.com/news-releases/cresset-expands-family-office-services-capabilities-through-strategic-combination-with-kovarik--kim-302968162.html"
+    },
     "https://www.prnewswire.com/news-releases/culpepper-cpa-expands-into-the-tri-cities-with-a-kingsport-office-302968044.html": {
       "acquired": "2026-12-15T15:32:38.579009+00:00",
       "acquisition_seconds": 278.579009,
@@ -4608,22 +4608,6 @@
       "title": "DCP and OpenAssets Partner to Take Japan's Tokenized Bank Deposits Cross-Border",
       "url": "https://www.prnewswire.com/news-releases/dcp-and-openassets-partner-to-take-japans-tokenized-bank-deposits-cross-border-302967318.html"
     },
-    "https://www.prnewswire.com/news-releases/deck-the-halls-with-deals-rental-concessions-hit-a-20-month-high-302966089.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Deck the halls with deals: Rental concessions hit a 20-month high",
-      "url": "https://www.prnewswire.com/news-releases/deck-the-halls-with-deals-rental-concessions-hit-a-20-month-high-302966089.html"
-    },
     "https://www.prnewswire.com/news-releases/defi-technologies-subsidiary-valour-launches-valour-dvio-amc-a-capital-flow-weighted-index-tracking-approach-to-digital-asset-exposure-for-institutional-investors-302969159.html": {
       "acquired": "2026-12-16T12:32:32.344662+00:00",
       "acquisition_seconds": 152.344662,
@@ -4639,6 +4623,22 @@
       "status": "SCARTARE",
       "title": "DeFi Technologies Subsidiary Valour Launches Valour DVIO AMC, a Capital-Flow Weighted Index Tracking Approach to Digital Asset Exposure for Institutional Investors",
       "url": "https://www.prnewswire.com/news-releases/defi-technologies-subsidiary-valour-launches-valour-dvio-amc-a-capital-flow-weighted-index-tracking-approach-to-digital-asset-exposure-for-institutional-investors-302969159.html"
+    },
+    "https://www.prnewswire.com/news-releases/deloitte-announces-strategic-relationship-with-amd-to-accelerate-enterprise-ai-with-core-optimized-infrastructure-for-the-hybrid-era-302968761.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Deloitte Announces Strategic Relationship with AMD to Accelerate Enterprise AI with Core-Optimized Infrastructure for the Hybrid Era",
+      "url": "https://www.prnewswire.com/news-releases/deloitte-announces-strategic-relationship-with-amd-to-accelerate-enterprise-ai-with-core-optimized-infrastructure-for-the-hybrid-era-302968761.html"
     },
     "https://www.prnewswire.com/news-releases/designrush-features-coingeek-on-the-risks-of-third-party-stock-tokenization-302967456.html": {
       "acquired": "2026-12-16T01:17:00.963486+00:00",
@@ -4879,6 +4879,22 @@
       "status": "SCARTARE",
       "title": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
       "url": "https://www.prnewswire.com/news-releases/evon-medics-reports-improved-dementia-severity-scores-with-home-based-coat-treatment-302968584.html"
+    },
+    "https://www.prnewswire.com/news-releases/experity-is-rewriting-the-economics-of-revenue-cycle-management-for-on-demand-care-302968446.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Experity Is Rewriting the Economics of Revenue Cycle Management for On-Demand Care",
+      "url": "https://www.prnewswire.com/news-releases/experity-is-rewriting-the-economics-of-revenue-cycle-management-for-on-demand-care-302968446.html"
     },
     "https://www.prnewswire.com/news-releases/fannie-mae-announces-sale-of-reperforming-loans-302966887.html": {
       "acquired": "2026-12-14T19:02:32.244629+00:00",
@@ -5248,6 +5264,22 @@
       "title": "G-3 Chickadee Rebrands as NEXOMER Engineered Materials",
       "url": "https://www.prnewswire.com/news-releases/g-3-chickadee-rebrands-as-nexomer-engineered-materials-302966621.html"
     },
+    "https://www.prnewswire.com/news-releases/gen-z-is-the-least-picky-holiday-houseguest-40-would-sleep-on-the-floor-versus-17-of-boomers-302968795.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Gen Z Is the Least Picky Holiday Houseguest: 40% Would Sleep on the Floor, Versus 17% of Boomers",
+      "url": "https://www.prnewswire.com/news-releases/gen-z-is-the-least-picky-holiday-houseguest-40-would-sleep-on-the-floor-versus-17-of-boomers-302968795.html"
+    },
     "https://www.prnewswire.com/news-releases/genesis-automation-healthcare-acquires-jump-technologies-to-track-every-hospital-supply-from-the-loading-dock-to-the-patient-302966784.html": {
       "acquired": "2026-12-15T13:17:28.162755+00:00",
       "acquisition_seconds": 448.162755,
@@ -5455,6 +5487,22 @@
       "status": "SCARTARE",
       "title": "Growth Catalyst Group Builds Supply Chain \"Conveyor Belt\" to Turn U.S. - India Trade Agreement Into Commerce",
       "url": "https://www.prnewswire.com/news-releases/growth-catalyst-group-builds-supply-chain-conveyor-belt-to-turn-us---india-trade-agreement-into-commerce-302968138.html"
+    },
+    "https://www.prnewswire.com/news-releases/grupo-vinte-showcases-mexicos-housing-market-potential-in-global-markets-302968331.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Grupo Vinte Showcases Mexico's Housing Market Potential in Global Markets",
+      "url": "https://www.prnewswire.com/news-releases/grupo-vinte-showcases-mexicos-housing-market-potential-in-global-markets-302968331.html"
     },
     "https://www.prnewswire.com/news-releases/guidewire-completes-acquisition-of-hyperexponential-302968948.html": {
       "acquired": "2026-12-16T07:16:01.515372+00:00",
@@ -5920,22 +5968,6 @@
       "title": "Invesco Mortgage Capital Inc. December 2026 Dividend Announcement and November Financial Update",
       "url": "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-december-2026-dividend-announcement-and-november-financial-update-302966950.html"
     },
-    "https://www.prnewswire.com/news-releases/iqst--iqstel-highlights-2027-growth-catalysts-at-emerging-growth-conference-microdrama-launch-non-dilutive-ultranet-acquisition-and-15-million-ebitda-run-rate-target-302966141.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "IQST - IQSTEL Highlights 2027 Growth Catalysts at Emerging Growth Conference: Microdrama Launch, Non-Dilutive Ultranet Acquisition and $15 Million EBITDA Run Rate Target",
-      "url": "https://www.prnewswire.com/news-releases/iqst--iqstel-highlights-2027-growth-catalysts-at-emerging-growth-conference-microdrama-launch-non-dilutive-ultranet-acquisition-and-15-million-ebitda-run-rate-target-302966141.html"
-    },
     "https://www.prnewswire.com/news-releases/irvine-community-land-trust-and-usa-properties-fund-secure-major-financing-awards-for-new-affordable-housing-development-in-irvine-302968285.html": {
       "acquired": "2026-12-15T19:32:31.982689+00:00",
       "acquisition_seconds": 331.982689,
@@ -6047,86 +6079,6 @@
       "status": "SCARTARE",
       "title": "JotPsych Launches JotAssure: Insurance Claims Paid the Same Week, With Denials on JotPsych",
       "url": "https://www.prnewswire.com/news-releases/jotpsych-launches-jotassure-insurance-claims-paid-the-same-week-with-denials-on-jotpsych-302968001.html"
-    },
-    "https://www.prnewswire.com/news-releases/jt-crop-annonce-lacquisition-dascenza-aupres-du-groupe-rovensa-302966554.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "JT Crop annonce l'acquisition d'Ascenza auprès du groupe Rovensa",
-      "url": "https://www.prnewswire.com/news-releases/jt-crop-annonce-lacquisition-dascenza-aupres-du-groupe-rovensa-302966554.html"
-    },
-    "https://www.prnewswire.com/news-releases/jt-crop-announces-acquisition-of-ascenza-from-rovensa-group-302966544.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "JT Crop announces acquisition of Ascenza from Rovensa Group",
-      "url": "https://www.prnewswire.com/news-releases/jt-crop-announces-acquisition-of-ascenza-from-rovensa-group-302966544.html"
-    },
-    "https://www.prnewswire.com/news-releases/jt-crop-announces-acquisition-of-ascenza-from-rovensa-group-302966549.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "JT Crop announces acquisition of Ascenza from Rovensa Group",
-      "url": "https://www.prnewswire.com/news-releases/jt-crop-announces-acquisition-of-ascenza-from-rovensa-group-302966549.html"
-    },
-    "https://www.prnewswire.com/news-releases/jt-crop-anuncia-la-adquisicion-de-ascenza-al-grupo-rovensa-302966571.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "JT Crop anuncia la adquisición de Ascenzaal Grupo Rovensa",
-      "url": "https://www.prnewswire.com/news-releases/jt-crop-anuncia-la-adquisicion-de-ascenza-al-grupo-rovensa-302966571.html"
-    },
-    "https://www.prnewswire.com/news-releases/jt-crop-gibt-die-ubernahme-von-ascenza-von-der-rovensa-group-bekannt-302966546.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "JT Crop gibt die Übernahme von Ascenza von der Rovensa Group bekannt",
-      "url": "https://www.prnewswire.com/news-releases/jt-crop-gibt-die-ubernahme-von-ascenza-von-der-rovensa-group-bekannt-302966546.html"
     },
     "https://www.prnewswire.com/news-releases/kroll-launches-national-security-advisory-solutions-as-organizations-navigate-a-new-era-of-business-risk-302968148.html": {
       "acquired": "2026-12-16T09:02:24.364520+00:00",
@@ -6351,6 +6303,22 @@
       "status": "SCARTARE",
       "title": "Martin LLP Adds Steve Kruse as Partner in Banking & Debt Finance Practice",
       "url": "https://www.prnewswire.com/news-releases/martin-llp-adds-steve-kruse-as-partner-in-banking--debt-finance-practice-302967501.html"
+    },
+    "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-two-model-homes-at-amara-bay-townes-in-st-petersburg-florida-302964686.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 463.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T12:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mattamy Homes Celebrates Grand Opening of Two Model Homes at Amara Bay Townes in St. Petersburg, Florida",
+      "url": "https://www.prnewswire.com/news-releases/mattamy-homes-celebrates-grand-opening-of-two-model-homes-at-amara-bay-townes-in-st-petersburg-florida-302964686.html"
     },
     "https://www.prnewswire.com/news-releases/may-river-capital-geht-mit-miller-edge-eine-partnerschaft-als-erste-investition-im-rahmen-einer-neuen-plattform-fur-sicherheitssensorik-ein-302968108.html": {
       "acquired": "2026-12-15T16:32:30.876611+00:00",
@@ -6784,22 +6752,6 @@
       "title": "New Bybit Research Uncovers the Hidden Risks Behind Everyday Wallet Approvals",
       "url": "https://www.prnewswire.com/news-releases/new-bybit-research-uncovers-the-hidden-risks-behind-everyday-wallet-approvals-302969185.html"
     },
-    "https://www.prnewswire.com/news-releases/new-international-study-finds-no-clear-evidence-wealth-taxes-reduce-wealth-inequality-302966167.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "New International Study Finds No Clear Evidence Wealth Taxes Reduce Wealth Inequality",
-      "url": "https://www.prnewswire.com/news-releases/new-international-study-finds-no-clear-evidence-wealth-taxes-reduce-wealth-inequality-302966167.html"
-    },
     "https://www.prnewswire.com/news-releases/new-soa-research-reveals-generational-differences-in-financial-priorities-challenges-and-planning-302966775.html": {
       "acquired": "2026-12-15T14:02:32.074078+00:00",
       "acquisition_seconds": 152.074078,
@@ -6864,9 +6816,9 @@
       "title": "Nomadar Fully Repays Yorkville Advisors Convertible Notes Amid Global Expansion",
       "url": "https://www.prnewswire.com/news-releases/nomadar-fully-repays-yorkville-advisors-convertible-notes-amid-global-expansion-302966140.html"
     },
-    "https://www.prnewswire.com/news-releases/northwestern-mutual-extends-support-to-childhood-cancer-survivors-and-siblings-with-500-000-in-college-scholarships-and-book-donation-to-childrens-hospitals-302964923.html": {
-      "acquired": "2026-12-14T13:02:23.274899+00:00",
-      "acquisition_seconds": 143.274899,
+    "https://www.prnewswire.com/news-releases/nusummit-recognized-as-a-major-contender-and-star-performer-in-everest-groups-capital-markets-it-services-peak-matrix-assessment-2026-302968055.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -6874,11 +6826,11 @@
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-12-14T13:00:00+00:00",
+      "published": "2026-12-16T13:00:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "Northwestern Mutual Extends Support to Childhood Cancer Survivors and Siblings With $500,000 in College Scholarships and Book Donation to Children's Hospitals",
-      "url": "https://www.prnewswire.com/news-releases/northwestern-mutual-extends-support-to-childhood-cancer-survivors-and-siblings-with-500-000-in-college-scholarships-and-book-donation-to-childrens-hospitals-302964923.html"
+      "title": "NuSummit Recognized as a 'Major Contender' and 'Star Performer' in Everest Group's Capital Markets IT Services PEAK Matrix® Assessment 2026",
+      "url": "https://www.prnewswire.com/news-releases/nusummit-recognized-as-a-major-contender-and-star-performer-in-everest-groups-capital-markets-it-services-peak-matrix-assessment-2026-302968055.html"
     },
     "https://www.prnewswire.com/news-releases/nyra-medical-closes-77-million-series-b-financing-to-advance-novel-mitral-valve-repair-technology-302967060.html": {
       "acquired": "2026-12-15T12:02:28.823177+00:00",
@@ -6927,6 +6879,22 @@
       "status": "SCARTARE",
       "title": "OneVest Launches Financial Planning -- Built In, Not Bolted On, and Included at No Extra Cost",
       "url": "https://www.prnewswire.com/news-releases/onevest-launches-financial-planning--built-in-not-bolted-on-and-included-at-no-extra-cost-302966898.html"
+    },
+    "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Oracle Advances Financial Transparency and Efficiency for City of Bettendorf",
+      "url": "https://www.prnewswire.com/news-releases/oracle-advances-financial-transparency-and-efficiency-for-city-of-bettendorf-302968650.html"
     },
     "https://www.prnewswire.com/news-releases/osceola-capital-backed-fortify-restoration-acquires-north-star-contractors-302967188.html": {
       "acquired": "2026-12-15T13:17:28.162755+00:00",
@@ -7151,6 +7119,22 @@
       "status": "SCARTARE",
       "title": "Pinnacle Mergers & Acquisitions Facilitates Sale of Oregon's Largest Volume Buick/GMC and Kia Dealerships",
       "url": "https://www.prnewswire.com/news-releases/pinnacle-mergers--acquisitions-facilitates-sale-of-oregons-largest-volume-buickgmc-and-kia-dealerships-302966961.html"
+    },
+    "https://www.prnewswire.com/news-releases/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm-302968351.html": {
+      "acquired": "2026-12-16T13:02:43.137053+00:00",
+      "acquisition_seconds": 163.137053,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PKF O'Connor Davies and PKF Littlejohn to Combine, Creating a Transatlantic Accounting and Advisory Firm",
+      "url": "https://www.prnewswire.com/news-releases/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm-302968351.html"
     },
     "https://www.prnewswire.com/news-releases/plug-and-play-and-tech2b-partner-to-drive-the-ai-center-of-excellence-for-physical-and-industrial-ai-in-upper-austria-302966197.html": {
       "acquired": "2026-12-16T08:32:31.497397+00:00",
