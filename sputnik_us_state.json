@@ -2946,22 +2946,6 @@
       "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
       "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55"
     },
-    "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36": {
-      "acquired": "2026-12-14T19:47:31.166311+00:00",
-      "acquisition_seconds": 631.166311,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "industrial-tech",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T19:37:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
-      "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36"
-    },
     "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5": {
       "acquired": "2026-12-16T17:47:33.461691+00:00",
       "acquisition_seconds": 753.461691,
@@ -6177,6 +6161,22 @@
       "status": "SCARTARE",
       "title": "Insurance Agent Brigit Smallridge Shows How Hurricane Deductibles Rise with Dwelling Coverage",
       "url": "https://www.prnewswire.com/news-releases/insurance-agent-brigit-smallridge-shows-how-hurricane-deductibles-rise-with-dwelling-coverage-302967500.html"
+    },
+    "https://www.prnewswire.com/news-releases/insurance-agent-laura-pray-clarifies-how-homeowners-insurance-handles-hail-damage-to-roofs-302969770.html": {
+      "acquired": "2026-12-16T19:47:34.558302+00:00",
+      "acquisition_seconds": 274.558302,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T19:43:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Insurance Agent Laura Pray Clarifies How Homeowners Insurance Handles Hail Damage to Roofs",
+      "url": "https://www.prnewswire.com/news-releases/insurance-agent-laura-pray-clarifies-how-homeowners-insurance-handles-hail-damage-to-roofs-302969770.html"
     },
     "https://www.prnewswire.com/news-releases/insurance-expert-cliff-gaubert-helps-families-assess-life-insurance-coverage-at-every-life-stage-302969442.html": {
       "acquired": "2026-12-16T15:32:30.352387+00:00",
