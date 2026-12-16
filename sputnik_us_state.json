@@ -2593,22 +2593,6 @@
       "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
       "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04"
     },
-    "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1": {
-      "acquired": "2026-12-14T17:47:36.303036+00:00",
-      "acquisition_seconds": 996.303036,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T17:31:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1"
-    },
     "https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68": {
       "acquired": "2026-12-15T20:32:34.998365+00:00",
       "acquisition_seconds": 574.998365,
@@ -3937,22 +3921,6 @@
       "title": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass der ETH-Bestand 6,109 Millionen Token erreicht hat und sich der Gesamtbestand an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren auf 9,5 Milliarden US-Dollar beläuft",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-6-109-millionen-token-erreicht-hat-und-sich-der-gesamtbestand-an-kryptowahrungen-sowie-an-barmitteln-und-marktfahigen-wertpapieren-auf-9-5-milliarden-us-doll-302967125.html"
     },
-    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-109-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-9-5-miljard-dollar-bedraagt-302966826.html": {
-      "acquired": "2026-12-14T17:32:35.655983+00:00",
-      "acquisition_seconds": 455.655983,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T17:25:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,109 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 9,5 miljard dollar bedraagt",
-      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-109-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-9-5-miljard-dollar-bedraagt-302966826.html"
-    },
     "https://www.prnewswire.com/news-releases/bluerock-homes-trust-bhm-announces-fourth-quarter-dividends-on-common-stock-302968086.html": {
       "acquired": "2026-12-15T20:17:41.088145+00:00",
       "acquisition_seconds": 761.088145,
@@ -4880,6 +4848,22 @@
       "status": "SCARTARE",
       "title": "Diebold Nixdorf Brings Intelligent Retail Insights to Life at NRF 2027",
       "url": "https://www.prnewswire.com/news-releases/diebold-nixdorf-brings-intelligent-retail-insights-to-life-at-nrf-2027-302969213.html"
+    },
+    "https://www.prnewswire.com/news-releases/direxion-expands-its-defined-income-boost-suite-to-nine-etfs-302968905.html": {
+      "acquired": "2026-12-16T17:32:27.331325+00:00",
+      "acquisition_seconds": 807.331325,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T17:19:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Direxion Expands Its Defined Income Boost Suite to Nine ETFs",
+      "url": "https://www.prnewswire.com/news-releases/direxion-expands-its-defined-income-boost-suite-to-nine-etfs-302968905.html"
     },
     "https://www.prnewswire.com/news-releases/direxion-launches-mtlx-offering-2x-daily-exposure-to-rare-earth--strategic-metals-302968628.html": {
       "acquired": "2026-12-16T14:02:29.078600+00:00",
