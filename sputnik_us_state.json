@@ -2722,22 +2722,6 @@
       "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
       "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067"
     },
-    "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304": {
-      "acquired": "2026-12-14T20:02:31.349355+00:00",
-      "acquisition_seconds": 151.349355,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T20:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304"
-    },
     "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04": {
       "acquired": "2026-12-16T11:15:58.613877+00:00",
       "acquisition_seconds": 31558.613877,
@@ -6417,6 +6401,22 @@
       "status": "SCARTARE",
       "title": "Kroll Launches National Security Advisory Solutions as Organizations Navigate a New Era of Business Risk",
       "url": "https://www.prnewswire.com/news-releases/kroll-launches-national-security-advisory-solutions-as-organizations-navigate-a-new-era-of-business-risk-302968179.html"
+    },
+    "https://www.prnewswire.com/news-releases/la-fintech-filipina-gcash-y-la-blockchain-sui-se-asocian-302969782.html": {
+      "acquired": "2026-12-16T20:02:43.187221+00:00",
+      "acquisition_seconds": 523.187221,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T19:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "La fintech filipina GCash y la blockchain Sui se asocian",
+      "url": "https://www.prnewswire.com/news-releases/la-fintech-filipina-gcash-y-la-blockchain-sui-se-asocian-302969782.html"
     },
     "https://www.prnewswire.com/news-releases/la-mayor-edicion-hasta-la-fecha-de-la-adfw-recibe-en-abu-dabi-a-mas-de-43-000-asistentes-302967723.html": {
       "acquired": "2026-12-15T11:19:18.222175+00:00",
