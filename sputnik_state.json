@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T12:15:09.013616+00:00",
+  "updated_at": "2026-12-16T12:17:20.218619+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20679,15 +20679,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T12:15:08.997464+00:00",
+      "at": "2026-12-16T12:17:20.209567+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T12:15:08.997464+00:00",
+      "at": "2026-12-16T12:17:20.209567+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T12:15:08.997464+00:00",
+      "at": "2026-12-16T12:17:20.209567+00:00",
       "market": false
     }
   },
@@ -22624,10 +22624,6 @@
   },
   "insiders": {
     "seen": [
-      "0001493152-26-056383",
-      "0001213900-26-128909",
-      "0001840706-26-000384",
-      "0001840706-26-000383",
       "0001840706-26-000382",
       "0001628280-26-078605",
       "0001683168-26-009444",
@@ -24623,7 +24619,11 @@
       "0001178913-26-005737",
       "0001049521-26-000106",
       "0000739421-26-000096",
-      "0000739421-26-000095"
+      "0000739421-26-000095",
+      "0001619762-26-000087",
+      "0001628280-26-079454",
+      "0000739421-26-000098",
+      "0000739421-26-000097"
     ],
     "queue": [],
     "buys": {
@@ -32324,6 +32324,19 @@
           "price": 5.295,
           "value": 1059000.0,
           "acc": "0001104659-26-137466"
+        }
+      ],
+      "BRSL": [
+        {
+          "ticker": "BRSL",
+          "issuer": "Brightstar Lottery PLC",
+          "owner": "Drago Enrico",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 450000.0,
+          "price": 8.764,
+          "value": 3943799.9999999995,
+          "acc": "0001619762-26-000087"
         }
       ]
     },
