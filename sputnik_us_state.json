@@ -97,6 +97,22 @@
       "title": "Image post from December 16, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117797313372128770"
     },
+    "https://truthsocial.com/@realDonaldTrump/117797459354516285": {
+      "acquired": "2026-12-16T19:32:27.861185+00:00",
+      "acquisition_seconds": 2963.861185,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-16T18:43:04+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 16, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117797459354516285"
+    },
     "https://truthsocial.com/@realDonaldTrump/117797460129314772": {
       "acquired": "2026-12-16T18:47:24.804517+00:00",
       "acquisition_seconds": 250.398255,
@@ -2403,8 +2419,8 @@
       "url": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a"
     },
     "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903": {
-      "acquired": "2026-12-14T19:32:23.479054+00:00",
-      "acquisition_seconds": 803.479054,
+      "acquired": "2026-12-16T19:32:27.865486+00:00",
+      "acquisition_seconds": 1707.865486,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2412,10 +2428,10 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-14T19:19:00+00:00",
+      "published": "2026-12-16T19:04:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "Feeling checked out at work? Here’s how to get your spark back.",
+      "title": "Here’s how to get your spark back at work",
       "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903"
     },
     "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b": {
@@ -5553,22 +5569,6 @@
       "status": "SCARTARE",
       "title": "GIDX and Visa Announce Collaboration to Bring Visa Payment and Risk Capabilities to Emerging Telehealth Markets",
       "url": "https://www.prnewswire.com/news-releases/gidx-and-visa-announce-collaboration-to-bring-visa-payment-and-risk-capabilities-to-emerging-telehealth-markets-302967341.html"
-    },
-    "https://www.prnewswire.com/news-releases/giving-back-a-holiday-tradition-at-spectrum-investment-advisors-302966920.html": {
-      "acquired": "2026-12-14T19:32:23.518856+00:00",
-      "acquisition_seconds": 623.518856,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T19:22:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Giving Back: A Holiday Tradition at Spectrum Investment Advisors",
-      "url": "https://www.prnewswire.com/news-releases/giving-back-a-holiday-tradition-at-spectrum-investment-advisors-302966920.html"
     },
     "https://www.prnewswire.com/news-releases/global-fintech-group-capitalcom-receives-investment-dealer-registration-and-ciro-membership-in-canada-302968149.html": {
       "acquired": "2026-12-15T17:17:30.999327+00:00",
