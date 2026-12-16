@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T16:30:31.917252+00:00",
+  "updated_at": "2026-12-16T16:32:18.943121+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20680,15 +20680,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T16:30:31.904322+00:00",
+      "at": "2026-12-16T16:32:18.929690+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T16:30:31.904322+00:00",
+      "at": "2026-12-16T16:32:18.929690+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T16:30:31.904322+00:00",
+      "at": "2026-12-16T16:32:18.929690+00:00",
       "market": false
     }
   },
@@ -22627,10 +22627,6 @@
   },
   "insiders": {
     "seen": [
-      "0001802993-26-000007",
-      "0001193125-26-494451",
-      "0000950103-26-019166",
-      "0002096665-26-000012",
       "0000793074-26-000186",
       "0001628280-26-078620",
       "0001803997-26-000016",
@@ -24626,7 +24622,11 @@
       "0000079879-26-000365",
       "0000079879-26-000364",
       "0000903063-26-000005",
-      "0000025475-26-000098"
+      "0000025475-26-000098",
+      "0001344078-26-000006",
+      "0000025475-26-000100",
+      "0001438327-26-000005",
+      "0001199835-26-000439"
     ],
     "queue": [],
     "buys": {
@@ -32432,6 +32432,19 @@
           "price": 25.91,
           "value": 51820.0,
           "acc": "0001193125-26-498888"
+        }
+      ],
+      "NUTX": [
+        {
+          "ticker": "NUTX",
+          "issuer": "Nutex Health Inc.",
+          "owner": "Hosseinion Warren",
+          "title": "President",
+          "date": "2026-12-15",
+          "shares": 133.0,
+          "price": 149.185,
+          "value": 19841.605,
+          "acc": "0001438327-26-000005"
         }
       ]
     },
