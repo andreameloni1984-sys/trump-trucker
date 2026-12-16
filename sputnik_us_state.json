@@ -2352,22 +2352,6 @@
       "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
       "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6"
     },
-    "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488": {
-      "acquired": "2026-12-14T15:02:30.333460+00:00",
-      "acquisition_seconds": 450.33346,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T14:55:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
-      "url": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488"
-    },
     "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3": {
       "acquired": "2026-12-16T12:17:30.568732+00:00",
       "acquisition_seconds": 750.568732,
@@ -2816,22 +2800,6 @@
       "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
       "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056"
     },
-    "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d": {
-      "acquired": "2026-12-14T15:02:30.333460+00:00",
-      "acquisition_seconds": 150.33346,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-14T15:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
-      "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d"
-    },
     "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8": {
       "acquired": "2026-12-15T18:02:30.455631+00:00",
       "acquisition_seconds": 630.455631,
@@ -2847,6 +2815,22 @@
       "status": "SCARTARE",
       "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
       "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8"
+    },
+    "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d": {
+      "acquired": "2026-12-16T15:02:28.229110+00:00",
+      "acquisition_seconds": 208.22911,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-16T14:59:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+      "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d"
     },
     "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b": {
       "acquired": "2026-12-14T23:17:31.806036+00:00",
@@ -3488,6 +3472,22 @@
       "title": "Aster Launches Smart Money, Bringing Advanced Trading Intelligence to Cross-Platform Markets",
       "url": "https://www.prnewswire.com/news-releases/aster-launches-smart-money-bringing-advanced-trading-intelligence-to-cross-platform-markets-302969036.html"
     },
+    "https://www.prnewswire.com/news-releases/audit-technology-leader-oath-verified-and-six-other-companies-form-coalition-to-build-trust-in-ai-for-finance-302968217.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
+      "url": "https://www.prnewswire.com/news-releases/audit-technology-leader-oath-verified-and-six-other-companies-form-coalition-to-build-trust-in-ai-for-finance-302968217.html"
+    },
     "https://www.prnewswire.com/news-releases/azz-inc-to-review-third-quarter-fiscal-year-2027-financial-results-on-thursday-january-7-2027-302967336.html": {
       "acquired": "2026-12-15T11:32:22.459279+00:00",
       "acquisition_seconds": 142.459279,
@@ -4080,22 +4080,6 @@
       "title": "Century Support Services Names Mark Lorimer Chief Executive Officer",
       "url": "https://www.prnewswire.com/news-releases/century-support-services-names-mark-lorimer-chief-executive-officer-302968738.html"
     },
-    "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html": {
-      "acquired": "2026-12-14T15:02:30.341750+00:00",
-      "acquisition_seconds": 150.34175,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T15:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CFRA to Acquire Ned Davis Research",
-      "url": "https://www.prnewswire.com/news-releases/cfra-to-acquire-ned-davis-research-302966643.html"
-    },
     "https://www.prnewswire.com/news-releases/chainlink-brings-nyses-real-time-data-onchain-for-30-trillion-in-us-stocks-and-etfs-302967174.html": {
       "acquired": "2026-12-15T13:32:32.506576+00:00",
       "acquisition_seconds": 152.506576,
@@ -4384,6 +4368,22 @@
       "title": "Companies Rethinking Work, Talent and Operating Model Fully Report Stronger AI Results, Yet Only 9% Have Done So - Bain & Co Survey",
       "url": "https://www.prnewswire.com/news-releases/companies-rethinking-work-talent-and-operating-model-fully-report-stronger-ai-results-yet-only-9-have-done-so---bain--co-survey-302967668.html"
     },
+    "https://www.prnewswire.com/news-releases/conduit-security-secures-minority-growth-investment-from-growth-street-partners-302966051.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Conduit Security Secures Minority Growth Investment from Growth Street Partners",
+      "url": "https://www.prnewswire.com/news-releases/conduit-security-secures-minority-growth-investment-from-growth-street-partners-302966051.html"
+    },
     "https://www.prnewswire.com/news-releases/constructconnect-announces-aec-cares-2027-project-benefitting-catholic-charities-of-philadelphia-302968272.html": {
       "acquired": "2026-12-16T13:16:02.963795+00:00",
       "acquisition_seconds": 782.963795,
@@ -4623,6 +4623,22 @@
       "status": "SCARTARE",
       "title": "Die bisher größte ADFW begrüßt über 43.000 Besucher sowie Finanzfachleute, die Vermögenswerte in Höhe von mehr als 72 Billionen US-Dollar verwalten, in Abu Dhabi",
       "url": "https://www.prnewswire.com/news-releases/die-bisher-groWte-adfw-begruWt-uber-43-000-besucher-sowie-finanzfachleute-die-vermogenswerte-in-hohe-von-mehr-als-72-billionen-us-dollar-verwalten-in-abu-dhabi-302966993.html"
+    },
+    "https://www.prnewswire.com/news-releases/die-welt-erwartet-accor-prasentiert-einige-seiner-bemerkenswertesten-hoteleroffnungen-fur-2027-302969139.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Die Welt erwartet: Accor präsentiert einige seiner bemerkenswertesten Hoteleröffnungen für 2027",
+      "url": "https://www.prnewswire.com/news-releases/die-welt-erwartet-accor-prasentiert-einige-seiner-bemerkenswertesten-hoteleroffnungen-fur-2027-302969139.html"
     },
     "https://www.prnewswire.com/news-releases/diebold-nixdorf-brings-intelligent-retail-insights-to-life-at-nrf-2027-302969213.html": {
       "acquired": "2026-12-16T13:16:02.963795+00:00",
@@ -5472,6 +5488,22 @@
       "title": "Grupo Vinte Showcases Mexico's Housing Market Potential in Global Markets",
       "url": "https://www.prnewswire.com/news-releases/grupo-vinte-showcases-mexicos-housing-market-potential-in-global-markets-302968331.html"
     },
+    "https://www.prnewswire.com/news-releases/guardians-individual-life-contact-center-receives-jd-power-certification-for-outstanding-customer-service-for-ninth-year-302969403.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Guardian's Individual Life Contact Center receives JD Power Certification for outstanding customer service for ninth year",
+      "url": "https://www.prnewswire.com/news-releases/guardians-individual-life-contact-center-receives-jd-power-certification-for-outstanding-customer-service-for-ninth-year-302969403.html"
+    },
     "https://www.prnewswire.com/news-releases/guidewire-completes-acquisition-of-hyperexponential-302968948.html": {
       "acquired": "2026-12-16T07:16:01.515372+00:00",
       "acquisition_seconds": 721.515372,
@@ -6031,6 +6063,22 @@
       "status": "SCARTARE",
       "title": "JELD-WEN Receives NYSE Notice Regarding Continued Listing Standard",
       "url": "https://www.prnewswire.com/news-releases/jeld-wen-receives-nyse-notice-regarding-continued-listing-standard-302967905.html"
+    },
+    "https://www.prnewswire.com/news-releases/jennifer-mclachlan-returns-to-gilsbar-as-large-firm-account-executive-302968843.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Jennifer McLachlan returns to Gilsbar as Large Firm Account Executive",
+      "url": "https://www.prnewswire.com/news-releases/jennifer-mclachlan-returns-to-gilsbar-as-large-firm-account-executive-302968843.html"
     },
     "https://www.prnewswire.com/news-releases/jonathan-cortez-joins-cambridge-as-vice-president-cybersecurity-302967310.html": {
       "acquired": "2026-12-15T11:02:36.013371+00:00",
@@ -7456,6 +7504,22 @@
       "title": "RepRisk signs multimillion-dollar enterprise data integration deal with leading global bank",
       "url": "https://www.prnewswire.com/news-releases/reprisk-signs-multimillion-dollar-enterprise-data-integration-deal-with-leading-global-bank-302966909.html"
     },
+    "https://www.prnewswire.com/news-releases/republic-business-credit-welcomes-seven-team-members-as-it-closes-out-15th-anniversary-year-302968845.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Republic Business Credit Welcomes Seven Team Members as It Closes Out 15th Anniversary Year",
+      "url": "https://www.prnewswire.com/news-releases/republic-business-credit-welcomes-seven-team-members-as-it-closes-out-15th-anniversary-year-302968845.html"
+    },
     "https://www.prnewswire.com/news-releases/rho-launches-safes-to-help-startups-raise-capital-and-collect-investor-funds-in-one-place-302966793.html": {
       "acquired": "2026-12-14T16:47:26.231984+00:00",
       "acquisition_seconds": 626.231984,
@@ -7792,22 +7856,6 @@
       "title": "SETTLE FUNDING, LLC TO AUCTION THE PERSONAL PROPERTY OF FARMER'S DEFENSE INC. VIA PUBLIC SALE",
       "url": "https://www.prnewswire.com/news-releases/settle-funding-llc-to-auction-the-personal-property-of-farmers-defense-inc-via-public-sale-302968222.html"
     },
-    "https://www.prnewswire.com/news-releases/shareholder-alert-berger-montague-reminds-fervo-energy-company-nasdaq-frvo-investors-of-class-action-lawsuit-deadline-302966669.html": {
-      "acquired": "2026-12-14T15:02:30.341750+00:00",
-      "acquisition_seconds": 690.34175,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T14:51:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SHAREHOLDER ALERT: Berger Montague Reminds Fervo Energy Company (NASDAQ: FRVO) Investors of Class Action Lawsuit Deadline",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-berger-montague-reminds-fervo-energy-company-nasdaq-frvo-investors-of-class-action-lawsuit-deadline-302966669.html"
-    },
     "https://www.prnewswire.com/news-releases/sigma360-outperforms-three-leading-financial-crime-technology-providers-in-major-banks-adverse-media-screening-evaluation-302967848.html": {
       "acquired": "2026-12-15T14:17:32.935269+00:00",
       "acquisition_seconds": 932.935269,
@@ -7871,6 +7919,22 @@
       "status": "SCARTARE",
       "title": "Smirk Health Raises $12 Million to Bring Affordable Mobile Health Benefits to America's Workforce",
       "url": "https://www.prnewswire.com/news-releases/smirk-health-raises-12-million-to-bring-affordable-mobile-health-benefits-to-americas-workforce-302967522.html"
+    },
+    "https://www.prnewswire.com/news-releases/smith--vinson-law-firm-urges-austin-area-residents-to-make-safety-a-priority-during-holiday-celebrations-302968373.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Smith & Vinson Law Firm Urges Austin-Area Residents to Make Safety a Priority During Holiday Celebrations",
+      "url": "https://www.prnewswire.com/news-releases/smith--vinson-law-firm-urges-austin-area-residents-to-make-safety-a-priority-during-holiday-celebrations-302968373.html"
     },
     "https://www.prnewswire.com/news-releases/sovereign-wealth-fund-institute-announces-second-i20-summit-in-manchester-alongside-2027-g20-leaders-summit-302969184.html": {
       "acquired": "2026-12-16T11:15:58.703175+00:00",
@@ -8111,6 +8175,38 @@
       "status": "SCARTARE",
       "title": "The Tel-Aviv Stock Exchange (TASE) Entry into Agreements for the Acquisition of Shares in Bank Clearing Center Ltd.",
       "url": "https://www.prnewswire.com/news-releases/the-tel-aviv-stock-exchange-tase-entry-into-agreements-for-the-acquisition-of-shares-in-bank-clearing-center-ltd-302968151.html"
+    },
+    "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968324.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
+      "url": "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968324.html"
+    },
+    "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968347.html": {
+      "acquired": "2026-12-16T15:02:28.243237+00:00",
+      "acquisition_seconds": 148.243237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "The world awaits: Accor unveils some of its most notable 2027 hotel openings",
+      "url": "https://www.prnewswire.com/news-releases/the-world-awaits-accor-unveils-some-of-its-most-notable-2027-hotel-openings-302968347.html"
     },
     "https://www.prnewswire.com/news-releases/thor-industries-announces-regular-quarterly-dividend-302968184.html": {
       "acquired": "2026-12-15T21:32:41.649990+00:00",
@@ -8607,6 +8703,22 @@
       "status": "SCARTARE",
       "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
+    },
+    "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested": {
+      "acquired": "2026-12-16T15:02:28.281460+00:00",
+      "acquisition_seconds": 1924.28146,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-16T14:30:24+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes": {
       "acquired": "2026-12-14T18:17:29.630437+00:00",
