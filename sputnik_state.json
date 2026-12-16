@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T19:12:09.432166+00:00",
+  "updated_at": "2026-12-16T19:13:45.810506+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20684,11 +20684,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T19:12:09.421135+00:00",
+      "at": "2026-12-16T19:13:45.793932+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T19:12:09.421135+00:00",
+      "at": "2026-12-16T19:13:45.793932+00:00",
       "market": false
     }
   },
@@ -22644,11 +22644,6 @@
   },
   "insiders": {
     "seen": [
-      "0001311326-26-000004",
-      "0001493152-26-056388",
-      "0001196725-26-000002",
-      "0001818599-26-000010",
-      "0001493152-26-056387",
       "0001193125-26-494433",
       "0001078075-26-000163",
       "0001193125-26-494432",
@@ -24643,7 +24638,12 @@
       "0000350852-26-000080",
       "0000912282-26-001676",
       "0001078585-26-000002",
-      "0000894671-26-000082"
+      "0000894671-26-000082",
+      "0000724004-26-000101",
+      "0002081604-26-000016",
+      "0001791771-26-000008",
+      "0000025475-26-000112",
+      "0001746448-26-000012"
     ],
     "queue": [],
     "buys": {
@@ -32497,6 +32497,41 @@
           "price": 77.78,
           "value": 46345350.98172,
           "acc": "0001078587-26-000002"
+        }
+      ],
+      "GABC": [
+        {
+          "ticker": "GABC",
+          "issuer": "GERMAN AMERICAN BANCORP, INC.",
+          "owner": "Bawel Zachary W",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 28.3014,
+          "price": 42.4007,
+          "value": 1199.9991709800001,
+          "acc": "0001746448-26-000012"
+        },
+        {
+          "ticker": "GABC",
+          "issuer": "GERMAN AMERICAN BANCORP, INC.",
+          "owner": "Ryan Christina M",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 28.3014,
+          "price": 42.4007,
+          "value": 1199.9991709800001,
+          "acc": "0001791771-26-000008"
+        },
+        {
+          "ticker": "GABC",
+          "issuer": "GERMAN AMERICAN BANCORP, INC.",
+          "owner": "Seger Andrew M",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 28.3014,
+          "price": 42.4007,
+          "value": 1199.9991709800001,
+          "acc": "0002081604-26-000016"
         }
       ]
     },
