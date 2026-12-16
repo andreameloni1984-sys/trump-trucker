@@ -1079,15 +1079,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T18:45:14.669592+00:00",
+  "updated_at": "2026-12-16T18:47:15.360127+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "5df03499462905fb07903ae5",
+    "TRUTH_ARCHIVE": "bd80b507eaa294d26177c608",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "bd80b507eaa294d26177c608": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:43 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:05 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:05 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:04 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 1:04 PM Original Post Donald J. Trump @realDonaldTrump · December 16, 2026, 10:17 AM Original Post Supreme Court agrees to hear appeal in E. Jean Carroll defamation case: https:// justthenews.com/government/cou rts-law/supreme-court-agrees-hear-trump-appeal-e-jean-carroll-defamation-case justthenews.com Supreme Court agrees to hear appeal in E. Jean Carroll defamation case The Department of Justice has sought to use a law protecting government employees f",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-16T18:47:14.968542+00:00",
+      "event_id": "bd80b507eaa294d26177c608",
+      "action_reaction": {
+        "event_id": "bd80b507eaa294d26177c608",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "5df03499462905fb07903ae5": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8439,29 +8461,6 @@
           "OIL": "DOWN"
         },
         "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "55dc05ab6915f760a77f4714": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43499",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117572971236611756",
-      "title": "Quote post from November 7, 2026",
-      "published": "Sat, 07 Nov 2026 03:12:47 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 7, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117572970506667519 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T09:51:01.443735+00:00",
-      "event_id": "55dc05ab6915f760a77f4714",
-      "action_reaction": {
-        "event_id": "55dc05ab6915f760a77f4714",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
       }
     }
   },
@@ -20685,11 +20684,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T18:45:14.656860+00:00",
+      "at": "2026-12-16T18:47:15.342698+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T18:45:14.656860+00:00",
+      "at": "2026-12-16T18:47:15.342698+00:00",
       "market": false
     }
   },
@@ -22645,10 +22644,6 @@
   },
   "insiders": {
     "seen": [
-      "0000950103-26-019161",
-      "0001628280-26-078612",
-      "0002118402-26-000017",
-      "0001628280-26-078611",
       "0001702399-26-000012",
       "0001213900-26-128915",
       "0001628280-26-078610",
@@ -24644,7 +24639,11 @@
       "0001509975-26-000006",
       "0001893058-26-000002",
       "0000025475-26-000108",
-      "0000927653-26-000297"
+      "0000927653-26-000297",
+      "0000025475-26-000110",
+      "0001437749-26-040000",
+      "0001620942-26-000002",
+      "0001445546-26-009485"
     ],
     "queue": [],
     "buys": {
@@ -26880,6 +26879,17 @@
           "price": 17.87,
           "value": 17870.0,
           "acc": "0001437749-26-039656"
+        },
+        {
+          "ticker": "USCB",
+          "issuer": "USCB FINANCIAL HOLDINGS, INC.",
+          "owner": "Feinglass Howard",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 500.0,
+          "price": 17.08,
+          "value": 8540.0,
+          "acc": "0001437749-26-040000"
         }
       ],
       "TISI": [
@@ -31785,6 +31795,17 @@
           "price": 16.166,
           "value": 97400.15000000001,
           "acc": "0001794950-26-000002"
+        },
+        {
+          "ticker": "CAPL",
+          "issuer": "CrossAmerica Partners LP",
+          "owner": "Gannon Justin A.",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 1000.0,
+          "price": 15.28,
+          "value": 15280.0,
+          "acc": "0001620942-26-000002"
         }
       ],
       "DXR": [
