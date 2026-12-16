@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T12:45:20.081953+00:00",
+  "updated_at": "2026-12-16T12:47:30.993491+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20679,15 +20679,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T12:45:20.065437+00:00",
+      "at": "2026-12-16T12:47:30.980455+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T12:45:20.065437+00:00",
+      "at": "2026-12-16T12:47:30.980455+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T12:45:20.065437+00:00",
+      "at": "2026-12-16T12:47:30.980455+00:00",
       "market": false
     }
   },
@@ -22624,11 +22624,6 @@
   },
   "insiders": {
     "seen": [
-      "0001464629-26-000002",
-      "0001225208-26-009597",
-      "0001225208-26-009596",
-      "0001225208-26-009595",
-      "0001683168-26-009452",
       "0001544530-26-000007",
       "0001104659-26-136558",
       "0001213900-26-128931",
@@ -24623,7 +24618,12 @@
       "0000739421-26-000099",
       "0000739421-26-000101",
       "0001493152-26-056956",
-      "0000739421-26-000100"
+      "0000739421-26-000100",
+      "0000739421-26-000104",
+      "0000739421-26-000103",
+      "0000739421-26-000102",
+      "0001786877-26-000009",
+      "0001540655-26-000047"
     ],
     "queue": [],
     "buys": {
@@ -29769,6 +29769,39 @@
           "price": 42.77,
           "value": 8554.0,
           "acc": "0002074755-26-000010"
+        },
+        {
+          "ticker": "MTDR",
+          "issuer": "Matador Resources Co",
+          "owner": "Foran Joseph Wm",
+          "title": "Chairman and CEO",
+          "date": "2026-12-14",
+          "shares": 2500.0,
+          "price": 42.59,
+          "value": 106475.00000000001,
+          "acc": "0001540655-26-000047"
+        },
+        {
+          "ticker": "MTDR",
+          "issuer": "Matador Resources Co",
+          "owner": "Foran Joseph Wm",
+          "title": "Chairman and CEO",
+          "date": "2026-12-15",
+          "shares": 2000.0,
+          "price": 42.0,
+          "value": 84000.0,
+          "acc": "0001540655-26-000047"
+        },
+        {
+          "ticker": "MTDR",
+          "issuer": "Matador Resources Co",
+          "owner": "Ehrman Monika U",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 425.0,
+          "price": 42.93,
+          "value": 18245.25,
+          "acc": "0001786877-26-000009"
         }
       ],
       "IESC": [
