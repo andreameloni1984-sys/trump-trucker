@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T12:18:14.538716+00:00",
+  "updated_at": "2026-12-16T12:20:13.913843+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20679,15 +20679,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T12:18:14.525796+00:00",
+      "at": "2026-12-16T12:20:13.900680+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T12:18:14.525796+00:00",
+      "at": "2026-12-16T12:20:13.900680+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T12:18:14.525796+00:00",
+      "at": "2026-12-16T12:20:13.900680+00:00",
       "market": false
     }
   },
@@ -22624,8 +22624,6 @@
   },
   "insiders": {
     "seen": [
-      "0001840706-26-000382",
-      "0001628280-26-078605",
       "0001683168-26-009444",
       "0001193125-26-494404",
       "0001193125-26-494403",
@@ -24623,7 +24621,9 @@
       "0001619762-26-000087",
       "0001628280-26-079454",
       "0000739421-26-000098",
-      "0000739421-26-000097"
+      "0000739421-26-000097",
+      "0002033535-26-000008",
+      "0000739421-26-000099"
     ],
     "queue": [],
     "buys": {
@@ -31035,6 +31035,17 @@
           "price": 17.25,
           "value": 1466.25,
           "acc": "0002033535-26-000006"
+        },
+        {
+          "ticker": "CMDB",
+          "issuer": "Costamare Bulkers Holdings Ltd",
+          "owner": "Eleftheriou Katerina",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 50.0,
+          "price": 16.38,
+          "value": 819.0,
+          "acc": "0002033535-26-000008"
         }
       ],
       "CELC": [
