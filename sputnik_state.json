@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T02:27:08.495523+00:00",
+  "updated_at": "2026-12-16T02:29:39.345628+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20677,11 +20677,11 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T02:27:08.478257+00:00",
+      "at": "2026-12-16T02:29:39.333273+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T02:27:08.478257+00:00",
+      "at": "2026-12-16T02:29:39.333273+00:00",
       "market": false
     }
   },
