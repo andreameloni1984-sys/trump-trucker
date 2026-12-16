@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
-      "acquired": "2026-12-14T17:17:23.001846+00:00",
-      "acquisition_seconds": 986.001846,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-14T17:00:57+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
-    },
     "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once": {
       "acquired": "2026-12-16T15:14:24.944158+00:00",
       "acquisition_seconds": 4764.944158,
@@ -3313,22 +3297,6 @@
       "title": "Accurately estimating wildfire risk",
       "url": "https://www.prnewswire.com/news-releases/accurately-estimating-wildfire-risk-302968653.html"
     },
-    "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html": {
-      "acquired": "2026-12-14T17:02:34.520505+00:00",
-      "acquisition_seconds": 154.520505,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Aceable Begins Next Chapter in Growth Story Following Acquisition by Mill Point Capital",
-      "url": "https://www.prnewswire.com/news-releases/aceable-begins-next-chapter-in-growth-story-following-acquisition-by-mill-point-capital-302966720.html"
-    },
     "https://www.prnewswire.com/news-releases/achieve-pro-launches-home-equity-tpo-channel-with-lower-as-first-correspondent-lender-partner-302968688.html": {
       "acquired": "2026-12-16T13:02:43.137053+00:00",
       "acquisition_seconds": 163.137053,
@@ -3824,22 +3792,6 @@
       "status": "SCARTARE",
       "title": "Beal Bank USA Lends up to $75,000,000 to UNION Technologies",
       "url": "https://www.prnewswire.com/news-releases/beal-bank-usa-lends-up-to-75-000-000-to-union-technologies-302966992.html"
-    },
-    "https://www.prnewswire.com/news-releases/becus-people-helping-people-awards-build-on-a-historic-year-of-local-nonprofit-investment-302964950.html": {
-      "acquired": "2026-12-14T17:02:34.520505+00:00",
-      "acquisition_seconds": 154.520505,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BECU's People Helping People Awards Build on a Historic Year of Local Nonprofit Investment",
-      "url": "https://www.prnewswire.com/news-releases/becus-people-helping-people-awards-build-on-a-historic-year-of-local-nonprofit-investment-302964950.html"
     },
     "https://www.prnewswire.com/news-releases/benzinga-news-powers-pulse-target-ais-real-time-market-signals-302967071.html": {
       "acquired": "2026-12-15T12:02:28.823177+00:00",
@@ -4545,6 +4497,22 @@
       "title": "Cognizant lance un service de gestion de prêts hypothécaires basée sur l'IA pour les institutions financières européennes",
       "url": "https://www.prnewswire.com/news-releases/cognizant-lance-un-service-de-gestion-de-prets-hypothecaires-basee-sur-lia-pour-les-institutions-financieres-europeennes-302968507.html"
     },
+    "https://www.prnewswire.com/news-releases/cognizant-lanceert-ai-ondersteunde-mortgage-utility-voor-europese-financiele-instellingen-302969564.html": {
+      "acquired": "2026-12-16T17:02:27.550534+00:00",
+      "acquisition_seconds": 867.550534,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T16:48:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cognizant lanceert AI-ondersteunde Mortgage Utility voor Europese financiële instellingen",
+      "url": "https://www.prnewswire.com/news-releases/cognizant-lanceert-ai-ondersteunde-mortgage-utility-voor-europese-financiele-instellingen-302969564.html"
+    },
     "https://www.prnewswire.com/news-releases/cognizant-launches-ai-enabled-mortgage-utility-for-european-financial-institutions-302967719.html": {
       "acquired": "2026-12-15T11:17:28.655492+00:00",
       "acquisition_seconds": 208.655492,
@@ -5200,22 +5168,6 @@
       "status": "SCARTARE",
       "title": "Financial Finesse's Aimee Anywhere Wins Gold in the Brandon Hall Group 2026 Excellence in Technology Awards",
       "url": "https://www.prnewswire.com/news-releases/financial-finesses-aimee-anywhere-wins-gold-in-the-brandon-hall-group-2026-excellence-in-technology-awards-302969363.html"
-    },
-    "https://www.prnewswire.com/news-releases/finseca-surpasses-16-000-members-in-record-year-sets-sights-on-40-000-by-2030--302966803.html": {
-      "acquired": "2026-12-14T17:02:34.520505+00:00",
-      "acquisition_seconds": 514.520505,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T16:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Finseca Surpasses 16,000 Members in Record Year, Sets Sights on 40,000 by 2030",
-      "url": "https://www.prnewswire.com/news-releases/finseca-surpasses-16-000-members-in-record-year-sets-sights-on-40-000-by-2030--302966803.html"
     },
     "https://www.prnewswire.com/news-releases/fintech-week-sf-returns-april-49-2027-bringing-fintech-ai-and-digital-assets-together-across-san-francisco-302968721.html": {
       "acquired": "2026-12-16T13:47:25.733871+00:00",
@@ -6385,22 +6337,6 @@
       "title": "La plus grande édition jamais organisée de la Semaine financière d'Abou Dabi (ADFW) accueille plus de 43 000 participants et des dirigeants financiers gérant plus de 72 000 milliards de dollars américains d'actifs",
       "url": "https://www.prnewswire.com/news-releases/la-plus-grande-edition-jamais-organisee-de-la-semaine-financiere-dabou-dabi-adfw-accueille-plus-de-43-000-participants-et-des-dirigeants-financiers-gerant-plus-de-72-000-milliards-de-dollars-americains-dactifs-302968486.html"
     },
-    "https://www.prnewswire.com/news-releases/largest-ever-adfw-welcomes-over-43-000-attendees-and-financial-leaders-managing-more-than-usd-72-trillion-in-assets-to-abu-dhabi-302966800.html": {
-      "acquired": "2026-12-14T17:02:34.520505+00:00",
-      "acquisition_seconds": 754.520505,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-14T16:50:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Largest-Ever ADFW Welcomes Over 43,000 Attendees, and Financial Leaders Managing More Than USD 72 Trillion in Assets to Abu Dhabi",
-      "url": "https://www.prnewswire.com/news-releases/largest-ever-adfw-welcomes-over-43-000-attendees-and-financial-leaders-managing-more-than-usd-72-trillion-in-assets-to-abu-dhabi-302966800.html"
-    },
     "https://www.prnewswire.com/news-releases/limestone-networks-and-overwatch-capital-announce-strategic-joint-venture-to-develop-integrated-ai-infrastructure-in-plano-texas-302967505.html": {
       "acquired": "2026-12-15T15:02:22.386422+00:00",
       "acquisition_seconds": 142.386422,
@@ -7568,6 +7504,22 @@
       "status": "SCARTARE",
       "title": "Qurrent Introduces First Unified Platform for Managing Agentic Finance Workforces",
       "url": "https://www.prnewswire.com/news-releases/qurrent-introduces-first-unified-platform-for-managing-agentic-finance-workforces-302968781.html"
+    },
+    "https://www.prnewswire.com/news-releases/qurrent-introduces-the-system-of-responsibility-a-new-category-of-enterprise-technology-for-agentic-finance-workforces-302968781.html": {
+      "acquired": "2026-12-16T17:02:27.550534+00:00",
+      "acquisition_seconds": 5007.550534,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T15:39:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Qurrent Introduces the \"System of Responsibility,\" a New Category of Enterprise Technology for Agentic Finance Workforces",
+      "url": "https://www.prnewswire.com/news-releases/qurrent-introduces-the-system-of-responsibility-a-new-category-of-enterprise-technology-for-agentic-finance-workforces-302968781.html"
     },
     "https://www.prnewswire.com/news-releases/rabobank-and-cognizant-enter-into-a-strategic-partnership-to-make-applying-for-and-managing-mortgages-faster-and-easier-302967717.html": {
       "acquired": "2026-12-15T11:17:28.655492+00:00",
@@ -8784,6 +8736,22 @@
       "status": "SCARTARE",
       "title": "Waton Financial Limited Announces Release of MoTA 3.1, with Upgrades to the Investor Platform and Creator Center",
       "url": "https://www.prnewswire.com/news-releases/waton-financial-limited-announces-release-of-mota-3-1--with-upgrades-to-the-investor-platform-and-creator-center-302969084.html"
+    },
+    "https://www.prnewswire.com/news-releases/wealthbox-brings-client-intelligence-into-chatgpt-302969524.html": {
+      "acquired": "2026-12-16T17:02:27.550534+00:00",
+      "acquisition_seconds": 147.550534,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-16T17:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Wealthbox Brings Client Intelligence Into ChatGPT",
+      "url": "https://www.prnewswire.com/news-releases/wealthbox-brings-client-intelligence-into-chatgpt-302969524.html"
     },
     "https://www.prnewswire.com/news-releases/wearing-glasses-and-contact-lenses-for-a-lifetime-costs-around-13-988--more-than-three-and-a-half-times-what-brits-expect-302967949.html": {
       "acquired": "2026-12-15T14:21:26.731293+00:00",
