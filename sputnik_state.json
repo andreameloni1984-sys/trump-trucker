@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T18:00:10.808818+00:00",
+  "updated_at": "2026-12-16T18:02:50.507101+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20684,11 +20684,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T18:00:10.796402+00:00",
+      "at": "2026-12-16T18:02:50.494759+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T18:00:10.796402+00:00",
+      "at": "2026-12-16T18:02:50.494759+00:00",
       "market": false
     }
   },
@@ -20992,7 +20992,9 @@
         "eurusd": 1.0874,
         "eur": 100.0,
         "shares": 26.749302485430732,
-        "checks": {},
+        "checks": {
+          "1 settimana": -10.09
+        },
         "bench_price": 722.87
       },
       "CLUSTER|DEI|2026-12-09": {
@@ -22642,9 +22644,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-494443",
-      "0001628280-26-078613",
-      "0001160512-26-000012",
       "0000950103-26-019162",
       "0001482249-26-000006",
       "0001137789-26-000346",
@@ -24641,7 +24640,10 @@
       "0001437749-26-039984",
       "0001078587-26-000002",
       "0001529312-26-000009",
-      "0000027996-26-000145"
+      "0000027996-26-000145",
+      "0001193125-26-499113",
+      "0001193125-26-499108",
+      "0001193125-26-499105"
     ],
     "queue": [],
     "buys": {
