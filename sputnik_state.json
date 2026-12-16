@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T20:45:09.156988+00:00",
+  "updated_at": "2026-12-16T20:47:22.647660+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20683,11 +20683,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T20:45:09.138879+00:00",
+      "at": "2026-12-16T20:47:22.632101+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-16T20:45:09.138879+00:00",
+      "at": "2026-12-16T20:47:22.632101+00:00",
       "market": false
     }
   },
@@ -22643,8 +22643,6 @@
   },
   "insiders": {
     "seen": [
-      "0001850975-26-000008",
-      "0001766686-26-000014",
       "0001880268-26-000004",
       "0002007480-26-000009",
       "0002026030-26-000007",
@@ -24642,7 +24640,9 @@
       "0001225208-26-009692",
       "0001225208-26-009691",
       "0001193125-26-499270",
-      "0002090144-26-000002"
+      "0002090144-26-000002",
+      "0000752642-26-000143",
+      "0000752642-26-000142"
     ],
     "queue": [],
     "buys": {
@@ -32588,6 +32588,30 @@
           "price": 8.38,
           "value": 41900.00000000001,
           "acc": "0001225208-26-009692"
+        }
+      ],
+      "UMH": [
+        {
+          "ticker": "UMH",
+          "issuer": "UMH PROPERTIES, INC.",
+          "owner": "Miller Kevin S.",
+          "title": "EVP, CFO, Treasurer",
+          "date": "2026-12-15",
+          "shares": 72.73,
+          "price": 13.75,
+          "value": 1000.0375,
+          "acc": "0000752642-26-000142"
+        },
+        {
+          "ticker": "UMH",
+          "issuer": "UMH PROPERTIES, INC.",
+          "owner": "Mitchell William Edward",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 72.73,
+          "price": 13.75,
+          "value": 1000.0375,
+          "acc": "0000752642-26-000143"
         }
       ]
     },
