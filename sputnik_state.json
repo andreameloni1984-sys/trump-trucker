@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T20:15:09.316141+00:00",
+  "updated_at": "2026-12-16T20:16:11.875291+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20688,7 +20688,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T20:15:09.305015+00:00",
+      "at": "2026-12-16T20:16:11.864854+00:00",
       "market": false
     }
   },
@@ -22644,9 +22644,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-494423",
-      "0001193125-26-494422",
-      "0001193125-26-494421",
       "0001570382-26-000017",
       "0000008818-26-000182",
       "0001983522-26-000009",
@@ -24643,7 +24640,10 @@
       "0001213900-26-130080",
       "0001104659-26-137815",
       "0000074260-26-000114",
-      "0001104659-26-137821"
+      "0001104659-26-137821",
+      "0001437749-26-040019",
+      "0001493152-26-057020",
+      "0001628280-26-079636"
     ],
     "queue": [],
     "buys": {
@@ -26890,6 +26890,17 @@
           "price": 17.08,
           "value": 8540.0,
           "acc": "0001437749-26-040000"
+        },
+        {
+          "ticker": "USCB",
+          "issuer": "USCB FINANCIAL HOLDINGS, INC.",
+          "owner": "ALONSO MARIA C.",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 843.0,
+          "price": 16.56,
+          "value": 13960.079999999998,
+          "acc": "0001437749-26-040019"
         }
       ],
       "TISI": [
