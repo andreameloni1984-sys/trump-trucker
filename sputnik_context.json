@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+   "published": "2026-12-16T20:30:00+00:00",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+   "source": "Casa Bianca",
+   "domains": [
+    "TRADE_POLICY"
+   ],
+   "bias": []
+  },
+  {
    "title": "President Trump’s Blockbuster G20 Summit Delivers Historic Trade and Security Wins for America",
    "published": "2026-12-16T03:20:42+00:00",
    "url": "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
@@ -176,5 +186,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-16T19:36:10.751897+00:00"
+ "updated_at": "2026-12-16T20:45:09.142087+00:00"
 }
