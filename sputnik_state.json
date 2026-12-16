@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T16:27:10.271868+00:00",
+  "updated_at": "2026-12-16T16:29:45.870881+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20680,15 +20680,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T16:27:10.252915+00:00",
+      "at": "2026-12-16T16:29:45.851972+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T16:27:10.252915+00:00",
+      "at": "2026-12-16T16:29:45.851972+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T16:27:10.252915+00:00",
+      "at": "2026-12-16T16:29:45.851972+00:00",
       "market": false
     }
   },
