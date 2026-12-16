@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-16T11:15:09.395611+00:00",
+  "updated_at": "2026-12-16T11:15:48.381834+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20679,15 +20679,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2026/12/through-strong-leadership-president-trump-delivers-american-energy-dominance-and-unleashes-american-innovation/": {
-      "at": "2026-12-16T11:15:09.381724+00:00",
+      "at": "2026-12-16T11:15:48.371615+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/": {
-      "at": "2026-12-16T11:15:09.381724+00:00",
+      "at": "2026-12-16T11:15:48.371615+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-16T11:15:09.381724+00:00",
+      "at": "2026-12-16T11:15:48.371615+00:00",
       "market": false
     }
   },
@@ -22622,11 +22622,6 @@
   },
   "insiders": {
     "seen": [
-      "0002070979-26-000303",
-      "0001193125-26-494367",
-      "0001464631-26-000013",
-      "0001709048-26-000272",
-      "0001185185-26-005972",
       "0001729888-26-000001",
       "0001493152-26-056385",
       "0001493152-26-056384",
@@ -24621,7 +24616,12 @@
       "0001437749-26-039958",
       "0001193125-26-498120",
       "0001193125-26-498118",
-      "0001214659-26-015489"
+      "0001214659-26-015489",
+      "0001104659-26-137550",
+      "0001104659-26-137547",
+      "0002170321-26-000004",
+      "0001193125-26-498370",
+      "0001178913-26-005737"
     ],
     "queue": [],
     "buys": {
@@ -24715,6 +24715,28 @@
           "price": 3.25,
           "value": 20312.5,
           "acc": "0001104659-26-136711"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-14",
+          "shares": 6050.0,
+          "price": 3.25,
+          "value": 19662.5,
+          "acc": "0001104659-26-137550"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-15",
+          "shares": 6050.0,
+          "price": 3.3,
+          "value": 19965.0,
+          "acc": "0001104659-26-137550"
         }
       ],
       "FCCO": [
@@ -26312,6 +26334,28 @@
           "price": 5.2333,
           "value": 1569.99,
           "acc": "0001178913-26-005657"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-11",
+          "shares": 2200.0,
+          "price": 5.285,
+          "value": 11627.0,
+          "acc": "0001178913-26-005737"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 100.0,
+          "price": 5.3,
+          "value": 530.0,
+          "acc": "0001178913-26-005737"
         }
       ],
       "BBCI": [
