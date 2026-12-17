@@ -1,5 +1,21 @@
 {
   "invest_events": {
+    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
+      "acquired": "2026-12-17T17:13:10.406886+00:00",
+      "acquisition_seconds": 755.406886,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "NVDA",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-17T17:00:35+00:00",
+      "source": "NVIDIA Blog",
+      "status": "SCARTARE",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
+    },
     "https://investor.lilly.com/news-releases/news-release-details/european-commission-approves-lillys-foundayo-orforglipron-once": {
       "acquired": "2026-12-16T15:14:24.944158+00:00",
       "acquisition_seconds": 4764.944158,
@@ -5307,6 +5323,22 @@
       "title": "Das philippinische Fintech-Unternehmen GCash und die Sui-Blockchain schließen eine Partnerschaft für nahezu sofortige Überweisungen auf die Philippinen ohne Gasgebühren",
       "url": "https://www.prnewswire.com/news-releases/das-philippinische-fintech-unternehmen-gcash-und-die-sui-blockchain-schlieWen-eine-partnerschaft-fur-nahezu-sofortige-uberweisungen-auf-die-philippinen-ohne-gasgebuhren-302970446.html"
     },
+    "https://www.prnewswire.com/news-releases/dashing-through-the-snow-beware-of-decembers-riskiest-driving-days-302971040.html": {
+      "acquired": "2026-12-17T17:13:10.308318+00:00",
+      "acquisition_seconds": 670.308318,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T17:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Dashing Through the Snow? Beware of December's Riskiest Driving Days",
+      "url": "https://www.prnewswire.com/news-releases/dashing-through-the-snow-beware-of-decembers-riskiest-driving-days-302971040.html"
+    },
     "https://www.prnewswire.com/news-releases/data-driven-investing-2026-alpha-picks-by-seeking-alpha-recognized-for-its-systematic-approach-to-stock-selection-by-expert-consumers-302970461.html": {
       "acquired": "2026-12-17T10:02:26.208326+00:00",
       "acquisition_seconds": 146.208326,
@@ -5931,6 +5963,22 @@
       "title": "Florida Realtors® Signs Cooperation Agreement with France's SNPI",
       "url": "https://www.prnewswire.com/news-releases/florida-realtors-signs-cooperation-agreement-with-frances-snpi-302969506.html"
     },
+    "https://www.prnewswire.com/news-releases/flputnam-named-to-forbes--veritant-2026-top-ria-firms-list-302971041.html": {
+      "acquired": "2026-12-17T17:13:10.308318+00:00",
+      "acquisition_seconds": 610.308318,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T17:03:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "F.L.Putnam Named to Forbes | Veritant 2026 Top RIA Firms List",
+      "url": "https://www.prnewswire.com/news-releases/flputnam-named-to-forbes--veritant-2026-top-ria-firms-list-302971041.html"
+    },
     "https://www.prnewswire.com/news-releases/fortera-insurance-appoints-kyle-stephens-as-vice-president-302970023.html": {
       "acquired": "2026-12-17T15:15:30.613177+00:00",
       "acquisition_seconds": 930.613177,
@@ -6203,22 +6251,6 @@
       "title": "Growing Coalition Opposes CPUC Attempt to Rewrite Wildfire Accountability Standard, Shielding Utility Shareholders at Ratepayers' Expense, Says Consumer Watchdog",
       "url": "https://www.prnewswire.com/news-releases/growing-coalition-opposes-cpuc-attempt-to-rewrite-wildfire-accountability-standard-shielding-utility-shareholders-at-ratepayers-expense-says-consumer-watchdog-302968412.html"
     },
-    "https://www.prnewswire.com/news-releases/growth-catalyst-group-builds-supply-chain-conveyor-belt-to-turn-us---india-trade-agreement-into-commerce-302968138.html": {
-      "acquired": "2026-12-15T17:17:30.999327+00:00",
-      "acquisition_seconds": 870.999327,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T17:03:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Growth Catalyst Group Builds Supply Chain \"Conveyor Belt\" to Turn U.S. - India Trade Agreement Into Commerce",
-      "url": "https://www.prnewswire.com/news-releases/growth-catalyst-group-builds-supply-chain-conveyor-belt-to-turn-us---india-trade-agreement-into-commerce-302968138.html"
-    },
     "https://www.prnewswire.com/news-releases/grupo-vinte-showcases-mexicos-housing-market-potential-in-global-markets-302968331.html": {
       "acquired": "2026-12-16T13:02:43.137053+00:00",
       "acquisition_seconds": 163.137053,
@@ -6314,22 +6346,6 @@
       "status": "SCARTARE",
       "title": "Hawk Ridge Sends Letter to Array Digital Infrastructure Board of Directors Calling for a Sale Process for the Company's Remaining Assets",
       "url": "https://www.prnewswire.com/news-releases/hawk-ridge-sends-letter-to-array-digital-infrastructure-board-of-directors-calling-for-a-sale-process-for-the-companys-remaining-assets-302970221.html"
-    },
-    "https://www.prnewswire.com/news-releases/healthcare-costs-are-hitting-workers-employers-are-looking-in-the-wrong-place-302967990.html": {
-      "acquired": "2026-12-15T17:17:30.999327+00:00",
-      "acquisition_seconds": 630.999327,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T17:07:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Healthcare Costs Are Hitting Workers. Employers Are Looking in the \"Wrong Place\"",
-      "url": "https://www.prnewswire.com/news-releases/healthcare-costs-are-hitting-workers-employers-are-looking-in-the-wrong-place-302967990.html"
     },
     "https://www.prnewswire.com/news-releases/hellonation-features-insurance-professional-matt-child-on-why-continuing-education-is-important-for-utah-agents-302964300.html": {
       "acquired": "2026-12-17T14:02:26.216061+00:00",
