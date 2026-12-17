@@ -476,22 +476,6 @@
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/15/3422214/0/en/sabi-is-building-consumer-bci-in-a-cap-leveraging-qualcomm-s-snapdragon-start.html": {
-      "acquired": "2026-12-15T22:47:37.778353+00:00",
-      "acquisition_seconds": 1717.778353,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T22:19:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Sabi is Building Consumer BCI in a Cap, Leveraging Qualcomm’s Snapdragon START",
-      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422214/0/en/sabi-is-building-consumer-bci-in-a-cap-leveraging-qualcomm-s-snapdragon-start.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/16/3422476/0/en/g3-goldfields-to-begin-drilling-in-early-q1-2027-on-the-high-grade-past-producing-peter-s-mine.html": {
       "acquired": "2026-12-16T12:47:46.582979+00:00",
       "acquisition_seconds": 2866.582979,
@@ -3292,6 +3276,22 @@
       "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
       "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1"
     },
+    "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a": {
+      "acquired": "2026-12-17T22:32:45.990829+00:00",
+      "acquisition_seconds": 345.990829,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-17T22:27:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a"
+    },
     "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113": {
       "acquired": "2026-12-16T15:32:30.250020+00:00",
       "acquisition_seconds": 270.25002,
@@ -3307,22 +3307,6 @@
       "status": "SCARTARE",
       "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
       "url": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113"
-    },
-    "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437": {
-      "acquired": "2026-12-15T22:32:37.966140+00:00",
-      "acquisition_seconds": 757.96614,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-15T22:20:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437"
     },
     "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6": {
       "acquired": "2026-12-17T15:32:27.294790+00:00",
@@ -6364,22 +6348,6 @@
       "title": "HelloNation Features Insurance Professional Matt Child on Why Continuing Education Is Important for Utah Agents",
       "url": "https://www.prnewswire.com/news-releases/hellonation-features-insurance-professional-matt-child-on-why-continuing-education-is-important-for-utah-agents-302964300.html"
     },
-    "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html": {
-      "acquired": "2026-12-15T22:32:37.985679+00:00",
-      "acquisition_seconds": 397.985679,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T22:26:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "H.G. Fenton Earns 3rd Consecutive Workplace Excellence Award, 10th Overall",
-      "url": "https://www.prnewswire.com/news-releases/hg-fenton-earns-3rd-consecutive-workplace-excellence-award-10th-overall-302968454.html"
-    },
     "https://www.prnewswire.com/news-releases/hig-capital-expands-its-capital-formation-team-with-the-addition-of-sarah-breiner-302969719.html": {
       "acquired": "2026-12-17T14:32:26.170203+00:00",
       "acquisition_seconds": 146.170203,
@@ -7275,6 +7243,38 @@
       "status": "SCARTARE",
       "title": "Jewelers Mutual® Study: 66% Fear Losing Inherited Jewelry, Yet 44% Don't Know What It's Worth",
       "url": "https://www.prnewswire.com/news-releases/jewelers-mutual-study-66-fear-losing-inherited-jewelry-yet-44-dont-know-what-its-worth-302971047.html"
+    },
+    "https://www.prnewswire.com/news-releases/jf-lehman--company-raises-4-billion-for-oversubscribed-fund-vii-302971280.html": {
+      "acquired": "2026-12-17T22:32:46.025278+00:00",
+      "acquisition_seconds": 1066.025278,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T22:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "J.F. Lehman & Company Raises $4 Billion for Oversubscribed Fund VII",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-raises-4-billion-for-oversubscribed-fund-vii-302971280.html"
+    },
+    "https://www.prnewswire.com/news-releases/jf-lehman--company-raises-4-billion-for-oversubscribed-fund-vii-302971289.html": {
+      "acquired": "2026-12-17T22:32:46.025278+00:00",
+      "acquisition_seconds": 226.025278,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T22:29:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "J.F. Lehman & Company Raises $4 Billion for Oversubscribed Fund VII",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-raises-4-billion-for-oversubscribed-fund-vii-302971289.html"
     },
     "https://www.prnewswire.com/news-releases/jll-income-property-trust-expands-allocation-to-attractive-real-estate-debt-investments-302969965.html": {
       "acquired": "2026-12-16T23:47:38.881159+00:00",
@@ -9580,6 +9580,22 @@
       "title": "Trading Volumes Climb at Retail Platforms as U.S. Exchanges Move Toward 23-Hour Days",
       "url": "https://www.prnewswire.com/news-releases/trading-volumes-climb-at-retail-platforms-as-us-exchanges-move-toward-23-hour-days-302969705.html"
     },
+    "https://www.prnewswire.com/news-releases/travis-manion-foundation-receives-5-million-grant-from-lilly-endowment-to-advance-nationwide-veteran-led-volunteer-network-302971283.html": {
+      "acquired": "2026-12-17T22:32:46.025278+00:00",
+      "acquisition_seconds": 946.025278,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T22:17:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Travis Manion Foundation Receives $5 Million Grant from Lilly Endowment to Advance Nationwide Veteran-Led Volunteer Network",
+      "url": "https://www.prnewswire.com/news-releases/travis-manion-foundation-receives-5-million-grant-from-lilly-endowment-to-advance-nationwide-veteran-led-volunteer-network-302971283.html"
+    },
     "https://www.prnewswire.com/news-releases/trez-capital-announces-successful-amendments-to-open-ended-debt-funds-302970932.html": {
       "acquired": "2026-12-17T17:02:30.577561+00:00",
       "acquisition_seconds": 150.577561,
@@ -9787,6 +9803,22 @@
       "status": "SCARTARE",
       "title": "Vintage Investment Partners Announces Three Partner Promotions, Strengthening Its Next Generation of Leadership",
       "url": "https://www.prnewswire.com/news-releases/vintage-investment-partners-announces-three-partner-promotions-strengthening-its-next-generation-of-leadership-302970692.html"
+    },
+    "https://www.prnewswire.com/news-releases/vision-house-shawood-showcases-a-new-measure-of-home-value-302971285.html": {
+      "acquired": "2026-12-17T22:32:46.025278+00:00",
+      "acquisition_seconds": 886.025278,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T22:18:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "VISION House SHAWOOD Showcases a New Measure of Home Value",
+      "url": "https://www.prnewswire.com/news-releases/vision-house-shawood-showcases-a-new-measure-of-home-value-302971285.html"
     },
     "https://www.prnewswire.com/news-releases/warburg-pincus-iconiq-and-justin-kalifowitz-announce-strategic-partnership-volume-i-302969638.html": {
       "acquired": "2026-12-17T14:32:26.170203+00:00",
