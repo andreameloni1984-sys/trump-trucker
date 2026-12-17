@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T11:15:09.846812+00:00",
+  "updated_at": "2026-12-17T11:17:26.962772+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20697,7 +20697,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T11:15:09.826382+00:00",
+      "at": "2026-12-17T11:17:26.951934+00:00",
       "market": false
     }
   },
@@ -21069,7 +21069,9 @@
         "eurusd": 1.0877,
         "eur": 100.0,
         "shares": 35.34148099457546,
-        "checks": {},
+        "checks": {
+          "1 settimana": 2.76
+        },
         "bench_price": 724.75
       },
       "CLUSTER|MTDR|2026-12-10": {
