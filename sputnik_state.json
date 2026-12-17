@@ -1077,9 +1077,23 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "076062db05afcedc3c380be1": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040069",
+      "form": "8-K",
+      "filed_at": "2026-12-17",
+      "primary_document": "djt20261215_8k.htm",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040069/djt20261215_8k.htm",
+      "event_id": "076062db05afcedc3c380be1",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T11:12:10.711761+00:00",
+  "updated_at": "2026-12-17T11:13:53.586541+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -19903,7 +19917,8 @@
     "052bb4efd2ee9e190ee56674": "2026-12-09T02:32:20.546086+00:00",
     "4fdf510767cea5ac390ed05d": "2026-12-12T02:32:14.520961+00:00",
     "1fdb01c17c40e0a5b5d6b816": "2026-12-14T22:17:13.417569+00:00",
-    "3e645a95085e0d1239e77c58": "2026-12-16T01:02:13.525130+00:00"
+    "3e645a95085e0d1239e77c58": "2026-12-16T01:02:13.525130+00:00",
+    "076062db05afcedc3c380be1": "2026-12-17T11:13:50.791100+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -20444,7 +20459,7 @@
   "analyst_counts": {
     "Trump": 33,
     "chiamate al mercato": 0,
-    "quote/comunicati": 9,
+    "quote/comunicati": 10,
     "operazioni miliardari": 5
   },
   "analyst_report_week": "2026-W50",
@@ -20682,7 +20697,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T11:12:10.698240+00:00",
+      "at": "2026-12-17T11:13:53.144857+00:00",
       "market": false
     }
   },
@@ -22749,9 +22764,6 @@
   },
   "insiders": {
     "seen": [
-      "0001565687-26-000185",
-      "0001137774-26-000244",
-      "0000732717-26-000430",
       "0001225208-26-009658",
       "0001626578-26-000006",
       "0001950061-26-000023",
@@ -24748,7 +24760,10 @@
       "0001870987-26-000035",
       "0000950157-26-001363",
       "0001193125-26-500203",
-      "0001628280-26-079901"
+      "0001628280-26-079901",
+      "0001458423-26-000014",
+      "0001213900-26-130243",
+      "0001193125-26-500213"
     ],
     "queue": [],
     "buys": {
@@ -33469,6 +33484,19 @@
           "price": 9.0,
           "value": 90000.0,
           "acc": "0001437749-26-040073"
+        }
+      ],
+      "USAR": [
+        {
+          "ticker": "USAR",
+          "issuer": "USA Rare Earth, Inc.",
+          "owner": "BLITZER MICHAEL",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 600000.0,
+          "price": 4.66,
+          "value": 2796000.0,
+          "acc": "0001458423-26-000014"
         }
       ]
     },
