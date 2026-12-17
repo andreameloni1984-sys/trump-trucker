@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T15:45:09.736951+00:00",
+  "updated_at": "2026-12-17T15:47:16.012507+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20695,11 +20695,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T15:45:09.720608+00:00",
+      "at": "2026-12-17T15:47:15.996247+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T15:45:09.720608+00:00",
+      "at": "2026-12-17T15:47:15.996247+00:00",
       "market": false
     }
   },
@@ -22800,9 +22800,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-496031",
-      "0001397187-26-000154",
-      "0002064953-26-000112",
       "0001123292-26-001681",
       "0001271058-26-000010",
       "0002064953-26-000111",
@@ -24799,7 +24796,10 @@
       "0001493152-26-057159",
       "0000063754-26-000363",
       "0002112450-26-000003",
-      "0001467437-26-000007"
+      "0001467437-26-000007",
+      "0001653242-26-000190",
+      "0002118983-26-000003",
+      "0001969331-26-000009"
     ],
     "queue": [],
     "buys": {
@@ -29112,6 +29112,17 @@
           "price": 51.0,
           "value": 102000.0,
           "acc": "0001653242-26-000189"
+        },
+        {
+          "ticker": "NTB",
+          "issuer": "Bank of N.T. Butterfield & Son Ltd",
+          "owner": "Lynch Mark T",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 1182.0,
+          "price": 50.375,
+          "value": 59543.25,
+          "acc": "0001653242-26-000190"
         }
       ],
       "LEE": [
@@ -31085,6 +31096,17 @@
           "price": 18.2,
           "value": 31285.8,
           "acc": "0002112450-26-000003"
+        },
+        {
+          "ticker": "CMCL",
+          "issuer": "Caledonia Mining Corp Plc",
+          "owner": "Gapare Victor",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 14494.0,
+          "price": 17.2484,
+          "value": 249998.3096,
+          "acc": "0002118983-26-000003"
         }
       ],
       "UEC": [
