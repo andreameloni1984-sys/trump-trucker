@@ -411,6 +411,38 @@
       "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
       "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older"
     },
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": {
+      "acquired": "2026-12-17T16:02:27.547517+00:00",
+      "acquisition_seconds": 147.547517,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fed",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fed",
+      "penalized": [],
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "Federal Reserve",
+      "status": "SCARTARE",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+    },
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": {
+      "acquired": "2026-12-17T16:02:27.547517+00:00",
+      "acquisition_seconds": 147.547517,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fed",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fed",
+      "penalized": [],
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "Federal Reserve",
+      "status": "SCARTARE",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+    },
     "https://www.globenewswire.com/news-release/2026/12/15/3422037/0/en/foxx-development-holdings-adjourns-annual-meeting-of-stockholders-to-december-16-2026.html": {
       "acquired": "2026-12-15T17:47:31.005616+00:00",
       "acquisition_seconds": 1051.005616,
@@ -2698,6 +2730,22 @@
       "status": "SCARTARE",
       "title": "A blood test that screens for several cancers could soon be covered by Medicare",
       "url": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44"
+    },
+    "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416": {
+      "acquired": "2026-12-17T16:02:27.615845+00:00",
+      "acquisition_seconds": 327.615845,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-17T15:57:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
+      "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416"
     },
     "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1": {
       "acquired": "2026-12-17T11:32:22.984755+00:00",
@@ -6235,6 +6283,22 @@
       "title": "H.I.G. Capital Expands its Capital Formation Team with the Addition of Sarah Breiner",
       "url": "https://www.prnewswire.com/news-releases/hig-capital-expands-its-capital-formation-team-with-the-addition-of-sarah-breiner-302969719.html"
     },
+    "https://www.prnewswire.com/news-releases/hilco-global-strengthens-asset-based-lending-origination-capabilities-with-appointment-of-victoria-levine-302970975.html": {
+      "acquired": "2026-12-17T16:02:27.608301+00:00",
+      "acquisition_seconds": 147.608301,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hilco Global Strengthens Asset-Based Lending Origination Capabilities with Appointment of Victoria Levine",
+      "url": "https://www.prnewswire.com/news-releases/hilco-global-strengthens-asset-based-lending-origination-capabilities-with-appointment-of-victoria-levine-302970975.html"
+    },
     "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html": {
       "acquired": "2026-12-17T13:02:34.902615+00:00",
       "acquisition_seconds": 154.902615,
@@ -7163,6 +7227,22 @@
       "title": "J.P. Morgan Asset Management Launches JPMorgan U.S. Analyst ETF (JUSE) on Nasdaq",
       "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html"
     },
+    "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html": {
+      "acquired": "2026-12-17T16:02:27.608301+00:00",
+      "acquisition_seconds": 507.608301,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "J.P. Morgan Private Bank Launches Latest AI Assistant",
+      "url": "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html"
+    },
     "https://www.prnewswire.com/news-releases/jpmorgan-chase-and-mercury-now-hold-74-of-startup-deposits-tracked-by-kruze-consulting-302970939.html": {
       "acquired": "2026-12-17T15:32:27.357879+00:00",
       "acquisition_seconds": 447.357879,
@@ -7819,6 +7899,22 @@
       "title": "Moody's Upgrades First Horizon to Baa2 from Baa3; Outlook Stable (long-term issuer rating)",
       "url": "https://www.prnewswire.com/news-releases/moodys-upgrades-first-horizon-to-baa2-from-baa3-outlook-stable-long-term-issuer-rating-302968588.html"
     },
+    "https://www.prnewswire.com/news-releases/more-native-californians-can-navigate-medi-cal-and-find-care-thanks-to-400-000-investment-from-health-net-302969855.html": {
+      "acquired": "2026-12-17T16:02:27.608301+00:00",
+      "acquisition_seconds": 147.608301,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "More Native Californians Can Navigate Medi-Cal and Find Care Thanks to $400,000 Investment from Health Net",
+      "url": "https://www.prnewswire.com/news-releases/more-native-californians-can-navigate-medi-cal-and-find-care-thanks-to-400-000-investment-from-health-net-302969855.html"
+    },
     "https://www.prnewswire.com/news-releases/multi-billion-dollar-class-action-filed-by-the-hodge-law-firm-over-state-farms-nationwide-wind--hail-claims-practices-302968500.html": {
       "acquired": "2026-12-16T12:32:32.344662+00:00",
       "acquisition_seconds": 512.344662,
@@ -7930,6 +8026,22 @@
       "status": "SCARTARE",
       "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
       "url": "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html"
+    },
+    "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-shows-stronger-home-price-performance-than-national-market-302970963.html": {
+      "acquired": "2026-12-17T16:02:27.608301+00:00",
+      "acquisition_seconds": 627.608301,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:52:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Northern Virginia Housing Market Shows Stronger Home Price Performance Than National Market",
+      "url": "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-shows-stronger-home-price-performance-than-national-market-302970963.html"
     },
     "https://www.prnewswire.com/news-releases/november-2026-monthly-release-302970762.html": {
       "acquired": "2026-12-17T13:02:34.902615+00:00",
@@ -9435,6 +9547,22 @@
       "title": "Triple-A receives full VARA licence for Broker-Dealer Services in Dubai",
       "url": "https://www.prnewswire.com/news-releases/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai-302968485.html"
     },
+    "https://www.prnewswire.com/news-releases/troops-inc-announces-strategic-alliance-with-blockbox-llc-to-integrate-wield-money-digital-wallet-access-for-eligible-efforce-platform-users-and-secures-equity-call-option-302970907.html": {
+      "acquired": "2026-12-17T16:02:27.608301+00:00",
+      "acquisition_seconds": 147.608301,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T16:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "TROOPS, Inc. Announces Strategic Alliance with Blockbox LLC to Integrate Wield Money Digital Wallet Access for Eligible EFFORCE Platform Users and Secures Equity Call Option",
+      "url": "https://www.prnewswire.com/news-releases/troops-inc-announces-strategic-alliance-with-blockbox-llc-to-integrate-wield-money-digital-wallet-access-for-eligible-efforce-platform-users-and-secures-equity-call-option-302970907.html"
+    },
     "https://www.prnewswire.com/news-releases/united-community-and-its-foundation-commit-1-million-to-muscs-new-comprehensive-cancer-hospital-302968103.html": {
       "acquired": "2026-12-15T16:22:28.260311+00:00",
       "acquisition_seconds": 88.260311,
@@ -9882,6 +10010,22 @@
       "status": "SCARTARE",
       "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights": {
+      "acquired": "2026-12-17T16:02:27.544924+00:00",
+      "acquisition_seconds": 22.544924,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-17T16:02:05+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day": {
       "acquired": "2026-12-15T20:17:41.066211+00:00",
