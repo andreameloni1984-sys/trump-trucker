@@ -3564,22 +3564,6 @@
       "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
       "url": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d"
     },
-    "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0": {
-      "acquired": "2026-12-15T23:02:57.050938+00:00",
-      "acquisition_seconds": 897.050938,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-15T22:48:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Warren Buffett’s will: Radical transparency or TMI?",
-      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0"
-    },
     "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef": {
       "acquired": "2026-12-16T10:47:25.161255+00:00",
       "acquisition_seconds": 1045.161255,
@@ -3963,22 +3947,6 @@
       "status": "SCARTARE",
       "title": "AlbaneseCormier Expands Texas Footprint with Acquisition of The Fountains at Farah, a 595,061 Square Foot Power-Lifestyle Center in El Paso",
       "url": "https://www.prnewswire.com/news-releases/albanesecormier-expands-texas-footprint-with-acquisition-of-the-fountains-at-farah-a-595-061-square-foot-power-lifestyle-center-in-el-paso-872767595.html"
-    },
-    "https://www.prnewswire.com/news-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-community-banks-and-credit-unions-302968318.html": {
-      "acquired": "2026-12-15T23:02:57.089810+00:00",
-      "acquisition_seconds": 177.08981,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T23:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Alkami Reorganizes Around Customer Outcomes to Bring Trusted Agentic AI to Community Banks and Credit Unions",
-      "url": "https://www.prnewswire.com/news-releases/alkami-reorganizes-around-customer-outcomes-to-bring-trusted-agentic-ai-to-community-banks-and-credit-unions-302968318.html"
     },
     "https://www.prnewswire.com/news-releases/all-wellvana-acos-earn-shared-savings-generating-290-million-in-gross-savings-for-medicare-in-2025-302968499.html": {
       "acquired": "2026-12-16T15:14:24.726701+00:00",
@@ -5083,6 +5051,22 @@
       "status": "SCARTARE",
       "title": "Continental Corporate Services Launches Refreshed Brand and Website",
       "url": "https://www.prnewswire.com/news-releases/continental-corporate-services-launches-refreshed-brand-and-website-302968733.html"
+    },
+    "https://www.prnewswire.com/news-releases/continued-innovation-and-automation-adoption-poised-to-drive-industrial-technology-investment-activity-302971300.html": {
+      "acquired": "2026-12-17T23:03:29.787805+00:00",
+      "acquisition_seconds": 749.787805,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T22:51:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Continued Innovation and Automation Adoption Poised to Drive Industrial Technology Investment Activity",
+      "url": "https://www.prnewswire.com/news-releases/continued-innovation-and-automation-adoption-poised-to-drive-industrial-technology-investment-activity-302971300.html"
     },
     "https://www.prnewswire.com/news-releases/copper-secures-new-investment-to-accelerate-us-expansion-and-clearloop-growth-302970870.html": {
       "acquired": "2026-12-17T15:02:42.241051+00:00",
