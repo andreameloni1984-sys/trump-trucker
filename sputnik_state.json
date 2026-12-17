@@ -1079,15 +1079,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T00:00:10.566981+00:00",
+  "updated_at": "2026-12-17T00:02:24.771896+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "ce081b2407947946ce2884ae",
+    "TRUTH_ARCHIVE": "9e05e69f2109aaf7433b427d",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "9e05e69f2109aaf7433b427d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 16, 2026, 6:49 PM Original Post The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, in",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-17T00:02:22.538911+00:00",
+      "event_id": "9e05e69f2109aaf7433b427d",
+      "action_reaction": {
+        "event_id": "9e05e69f2109aaf7433b427d",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "ce081b2407947946ce2884ae": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8425,29 +8446,6 @@
       "event_id": "7cc65876877d52fca4dd552e",
       "action_reaction": {
         "event_id": "7cc65876877d52fca4dd552e",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "b5bcbe95005519e7f53462af": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43503",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117575646102878399",
-      "title": "Quote post from November 7, 2026",
-      "published": "Sat, 07 Nov 2026 14:33:02 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 7, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117575635652523564 View image Quoted Donald J. Trump View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T20:07:18.941373+00:00",
-      "event_id": "b5bcbe95005519e7f53462af",
-      "action_reaction": {
-        "event_id": "b5bcbe95005519e7f53462af",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20680,11 +20678,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-17T00:00:10.550900+00:00",
+      "at": "2026-12-17T00:02:22.951941+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T00:00:10.550900+00:00",
+      "at": "2026-12-17T00:02:22.951941+00:00",
       "market": false
     }
   },
@@ -20771,7 +20769,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-16"
+    "checked": "2026-12-17"
   },
   "radar": {
     "open": {
@@ -22736,21 +22734,6 @@
   },
   "insiders": {
     "seen": [
-      "0000895345-26-000521",
-      "0000040417-26-000061",
-      "0001193125-26-495695",
-      "0001628280-26-078850",
-      "0001628280-26-078846",
-      "0001785665-26-000010",
-      "0001193125-26-495716",
-      "0001557321-26-000010",
-      "0001193125-26-495713",
-      "0001425450-26-000104",
-      "0001899371-26-000002",
-      "0002086855-26-000002",
-      "0001820740-26-000008",
-      "0001820738-26-000004",
-      "0001921069-26-000007",
       "0002046568-26-000004",
       "0001196018-26-000004",
       "0001193125-26-495782",
@@ -24735,7 +24718,22 @@
       "0001681778-26-000005",
       "0001741344-26-000030",
       "0001741273-26-000027",
-      "0001794887-26-000007"
+      "0001794887-26-000007",
+      "0001104659-26-137966",
+      "0000912282-26-001684",
+      "0002163031-26-000005",
+      "0001719121-26-000023",
+      "0001865504-26-000016",
+      "0000950103-26-019376",
+      "0001193125-26-499802",
+      "0001166573-26-000010",
+      "0001652437-26-000014",
+      "0000009389-26-000136",
+      "0001183010-26-000085",
+      "0001385849-26-000046",
+      "0001628280-26-079872",
+      "0001823297-26-000006",
+      "0001628280-26-079870"
     ],
     "queue": [],
     "buys": {
@@ -29094,6 +29092,17 @@
           "price": 7.44,
           "value": 85827.84000000001,
           "acc": "0001183010-26-000080"
+        },
+        {
+          "ticker": "LEE",
+          "issuer": "LEE ENTERPRISES, Inc",
+          "owner": "Hoffmann David Henry",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 5689.0,
+          "price": 7.28,
+          "value": 41415.92,
+          "acc": "0001183010-26-000085"
         }
       ],
       "CMI": [
@@ -31680,6 +31689,39 @@
           "price": 14.6859,
           "value": 1888577.3682,
           "acc": "0001193125-26-496069"
+        },
+        {
+          "ticker": "LOGC",
+          "issuer": "ContextLogic Holdings Inc.",
+          "owner": "LEVY PAUL S",
+          "title": "consigliere",
+          "date": "2026-12-14",
+          "shares": 24935.0,
+          "price": 14.5118,
+          "value": 361851.733,
+          "acc": "0001193125-26-499802"
+        },
+        {
+          "ticker": "LOGC",
+          "issuer": "ContextLogic Holdings Inc.",
+          "owner": "LEVY PAUL S",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 34322.0,
+          "price": 14.9266,
+          "value": 512310.7652,
+          "acc": "0001193125-26-499802"
+        },
+        {
+          "ticker": "LOGC",
+          "issuer": "ContextLogic Holdings Inc.",
+          "owner": "LEVY PAUL S",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 6186.0,
+          "price": 15.1385,
+          "value": 93646.761,
+          "acc": "0001193125-26-499802"
         }
       ],
       "BSM": [
