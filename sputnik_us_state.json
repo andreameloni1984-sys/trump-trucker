@@ -263,6 +263,22 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801585072993111",
       "url": "https://truthsocial.com/@realDonaldTrump/117801585801595674"
     },
+    "https://truthsocial.com/@realDonaldTrump/117801589170955206": {
+      "acquired": "2026-12-17T13:02:34.762933+00:00",
+      "acquisition_seconds": 2954.762933,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-17T12:13:20+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 17, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117801589170955206"
+    },
     "https://truthsocial.com/@realDonaldTrump/117801590145855627": {
       "acquired": "2026-12-17T12:17:28.895571+00:00",
       "acquisition_seconds": 234.066503,
@@ -279,6 +295,22 @@
       "status": "SCARTARE",
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801589170955206",
       "url": "https://truthsocial.com/@realDonaldTrump/117801590145855627"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117801595023436731": {
+      "acquired": "2026-12-17T13:02:34.762933+00:00",
+      "acquisition_seconds": 2865.762933,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-17T12:14:49+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 17, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117801595023436731"
     },
     "https://truthsocial.com/@realDonaldTrump/117801595875642153": {
       "acquired": "2026-12-17T12:17:28.895571+00:00",
@@ -3481,22 +3513,6 @@
       "title": "77% of Home Buyers and Sellers Don't Expect the Housing Market to Improve in 2027",
       "url": "https://www.prnewswire.com/news-releases/77-of-home-buyers-and-sellers-dont-expect-the-housing-market-to-improve-in-2027-302967377.html"
     },
-    "https://www.prnewswire.com/news-releases/a-401k-alone-isnt-enough-to-meet-employees-financial-needs-betterment-at-work-report-finds-302967302.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "A 401(k) Alone Isn't Enough to Meet Employees' Financial Needs, Betterment at Work Report Finds",
-      "url": "https://www.prnewswire.com/news-releases/a-401k-alone-isnt-enough-to-meet-employees-financial-needs-betterment-at-work-report-finds-302967302.html"
-    },
     "https://www.prnewswire.com/news-releases/a-new-way-to-pay-tokyos-matsuya-ginza-trials-stablecoin-payments-for-international-visitors-302967758.html": {
       "acquired": "2026-12-15T14:02:32.074078+00:00",
       "acquisition_seconds": 452.074078,
@@ -3896,22 +3912,6 @@
       "status": "SCARTARE",
       "title": "A&S Construction of Louisville, Inc. Earns TimberTech Platinum Status, Joining Its TrexPro Platinum Standing",
       "url": "https://www.prnewswire.com/news-releases/as-construction-of-louisville-inc-earns-timbertech-platinum-status-joining-its-trexpro-platinum-standing-302968322.html"
-    },
-    "https://www.prnewswire.com/news-releases/ascensus-highlights-growing-momentum-in-the-pooled-employer-plan-market-302967144.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Ascensus Highlights Growing Momentum in the Pooled Employer Plan Market",
-      "url": "https://www.prnewswire.com/news-releases/ascensus-highlights-growing-momentum-in-the-pooled-employer-plan-market-302967144.html"
     },
     "https://www.prnewswire.com/news-releases/aster-fuhrt-smart-money-ein-und-bringt-damit-fortschrittliche-handelsintelligenz-auf-plattformubergreifende-markte-302969595.html": {
       "acquired": "2026-12-16T17:17:25.788007+00:00",
@@ -4377,22 +4377,6 @@
       "title": "Business Worldwide Magazine Reveals its 2026 CEO Award Winners",
       "url": "https://www.prnewswire.com/news-releases/business-worldwide-magazine-reveals-its-2026-ceo-award-winners-302967978.html"
     },
-    "https://www.prnewswire.com/news-releases/businessolver-expands-benefits-administration-technology-to-support-employer-contributions-to-trump-accounts-302967325.html": {
-      "acquired": "2026-12-15T13:17:28.162755+00:00",
-      "acquisition_seconds": 928.162755,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Businessolver Expands Benefits Administration Technology to Support Employer Contributions to Trump Accounts",
-      "url": "https://www.prnewswire.com/news-releases/businessolver-expands-benefits-administration-technology-to-support-employer-contributions-to-trump-accounts-302967325.html"
-    },
     "https://www.prnewswire.com/news-releases/camden-national-corporation-increases-quarterly-dividend-302968093.html": {
       "acquired": "2026-12-15T21:17:48.749114+00:00",
       "acquisition_seconds": 168.749114,
@@ -4632,6 +4616,22 @@
       "status": "SCARTARE",
       "title": "CIVISTA BANCSHARES, INC. ANNOUNCES FOURTH QUARTER 2026 EARNINGS RELEASE DATE",
       "url": "https://www.prnewswire.com/news-releases/civista-bancshares-inc-announces-fourth-quarter-2026-earnings-release-date-302968360.html"
+    },
+    "https://www.prnewswire.com/news-releases/cleanspark-announces-key-texas-power-milestone-and-strategic-monetization-of-bitcoin-302970145.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 154.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CleanSpark Announces Key Texas Power Milestone and Strategic Monetization of Bitcoin",
+      "url": "https://www.prnewswire.com/news-releases/cleanspark-announces-key-texas-power-milestone-and-strategic-monetization-of-bitcoin-302970145.html"
     },
     "https://www.prnewswire.com/news-releases/clearco-survey-finds-most-holiday-shoppers-walked-away-from-a-black-friday-deal-that-wasnt-deep-enough-302967195.html": {
       "acquired": "2026-12-15T14:02:32.074078+00:00",
@@ -5449,22 +5449,6 @@
       "title": "Farmonaut 2026 Annual Report: A Year of AI-Powered Mineral Exploration",
       "url": "https://www.prnewswire.com/news-releases/farmonaut-2026-annual-report-a-year-of-ai-powered-mineral-exploration-302969192.html"
     },
-    "https://www.prnewswire.com/news-releases/fda-selects-rhaeos-home-hydrocephalus-shunt-monitoring-system-for-readi-home-innovation-challenge-302967824.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "fda",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "FDA Selects Rhaeos' Home Hydrocephalus Shunt Monitoring System for READI-Home Innovation Challenge",
-      "url": "https://www.prnewswire.com/news-releases/fda-selects-rhaeos-home-hydrocephalus-shunt-monitoring-system-for-readi-home-innovation-challenge-302967824.html"
-    },
     "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-announces-executive-purchase-of-its-common-stock-reinforcing-confidence-in-its-growth-strategy-302967334.html": {
       "acquired": "2026-12-15T13:32:32.506576+00:00",
       "acquisition_seconds": 152.506576,
@@ -5625,9 +5609,9 @@
       "title": "Fortune House Opens at Preston Hollow Village, Bringing Shanghai-Style Dumplings to Dallas' Most Walkable Dining Destination",
       "url": "https://www.prnewswire.com/news-releases/fortune-house-opens-at-preston-hollow-village-bringing-shanghai-style-dumplings-to-dallas-most-walkable-dining-destination-302967538.html"
     },
-    "https://www.prnewswire.com/news-releases/free-care-desert-mapping-tool-expands-on-data-usa-to-help-public-officials-pinpoint-health-care-shortages-302966918.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
+    "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 154.902615,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -5635,11 +5619,11 @@
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
+      "published": "2026-12-17T13:00:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "Free Care Desert Mapping Tool Expands on Data USA to Help Public Officials Pinpoint Health Care Shortages",
-      "url": "https://www.prnewswire.com/news-releases/free-care-desert-mapping-tool-expands-on-data-usa-to-help-public-officials-pinpoint-health-care-shortages-302966918.html"
+      "title": "FOUNDATION SOURCE NAMES JAYANT SONSURKAR CHIEF INFORMATION SECURITY OFFICER",
+      "url": "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html"
     },
     "https://www.prnewswire.com/news-releases/frisco-economic-development-corporation-delivers-102-project-wins-10-679-jobs-and-3-2-billion-in-new-taxable-value-through-five-year-strategy-302967145.html": {
       "acquired": "2026-12-15T13:47:34.910743+00:00",
@@ -5656,22 +5640,6 @@
       "status": "SCARTARE",
       "title": "Frisco Economic Development Corporation Delivers 102 Project Wins, 10,679 Jobs and $3.2 Billion in New Taxable Value Through Five-Year Strategy",
       "url": "https://www.prnewswire.com/news-releases/frisco-economic-development-corporation-delivers-102-project-wins-10-679-jobs-and-3-2-billion-in-new-taxable-value-through-five-year-strategy-302967145.html"
-    },
-    "https://www.prnewswire.com/news-releases/fsa-store-announces-in-case-you-missed-it-sale-offering-daily-deals-on-health-essentials-ahead-of-the-december-31-fsa-deadline-302967299.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "FSA Store® Announces \"In Case You Missed It\" Sale, Offering Daily Deals on Health Essentials Ahead of the December 31 FSA Deadline",
-      "url": "https://www.prnewswire.com/news-releases/fsa-store-announces-in-case-you-missed-it-sale-offering-daily-deals-on-health-essentials-ahead-of-the-december-31-fsa-deadline-302967299.html"
     },
     "https://www.prnewswire.com/news-releases/fulcrum-launches-employee-benefits-suite-bringing-the-benefits-renewal-cycle-onto-one-platform-302968099.html": {
       "acquired": "2026-12-15T17:02:30.706652+00:00",
@@ -6153,6 +6121,22 @@
       "title": "Hilco Real Estate & Onyx Asset Advisors Offer 74% Occupied Retail Center in Yorba Linda, California",
       "url": "https://www.prnewswire.com/news-releases/hilco-real-estate--onyx-asset-advisors-offer-74-occupied-retail-center-in-yorba-linda-california-302967470.html"
     },
+    "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 154.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hippo Appoints Operating Leader Anne Raimondi to its Board of Directors",
+      "url": "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html"
+    },
     "https://www.prnewswire.com/news-releases/holiday-gifts-for-undergraduates-12-additional-1-500-scholarships-become-available-through-abes-plain-honest-scholarship-sweepstakes-302968434.html": {
       "acquired": "2026-12-16T14:02:29.078600+00:00",
       "acquisition_seconds": 149.0786,
@@ -6392,6 +6376,22 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Real Estate Experts Chris Thayer and Bart Hickman Explain What Makes Lake Shafer Ideal for a Second Home",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-real-estate-experts-chris-thayer-and-bart-hickman-explain-what-makes-lake-shafer-ideal-for-a-second-home-302969560.html"
+    },
+    "https://www.prnewswire.com/news-releases/index-fund-advisors-expands-ocio-practice-to-preserve-evidence-based-investing-for-nonprofits-302967003.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 154.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Index Fund Advisors Expands OCIO Practice to Preserve Evidence-Based Investing for Nonprofits",
+      "url": "https://www.prnewswire.com/news-releases/index-fund-advisors-expands-ocio-practice-to-preserve-evidence-based-investing-for-nonprofits-302967003.html"
     },
     "https://www.prnewswire.com/news-releases/insurance-agent-brigit-smallridge-identifies-what-minimum-liability-insurance-wont-cover-302967492.html": {
       "acquired": "2026-12-15T15:02:22.386422+00:00",
@@ -6729,6 +6729,22 @@
       "title": "KuCoin Global Disagrees With EU Transaction Ban and Will Seek Its Review",
       "url": "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970734.html"
     },
+    "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970758.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 994.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T12:46:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "KuCoin Global Disagrees With EU Transaction Ban and Will Seek Its Review",
+      "url": "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970758.html"
+    },
     "https://www.prnewswire.com/news-releases/la-banque-royale-du-canada-finalise-lacquisition-de-yarra-capital-management-302970417.html": {
       "acquired": "2026-12-17T07:16:13.950709+00:00",
       "acquisition_seconds": 553.950709,
@@ -6857,22 +6873,6 @@
       "title": "Lockmasters Announces Acquisition of Mayflower",
       "url": "https://www.prnewswire.com/news-releases/lockmasters-announces-acquisition-of-mayflower-302968654.html"
     },
-    "https://www.prnewswire.com/news-releases/lodas-markets-announces-blackstone-and-apollo-fund-auctions-launches-public-auction-calendar-302967132.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "LODAS Markets Announces Blackstone and Apollo Fund Auctions; Launches Public Auction Calendar",
-      "url": "https://www.prnewswire.com/news-releases/lodas-markets-announces-blackstone-and-apollo-fund-auctions-launches-public-auction-calendar-302967132.html"
-    },
     "https://www.prnewswire.com/news-releases/lowes-launches-new-corporate-venture-capital-program-302968301.html": {
       "acquired": "2026-12-16T14:02:29.078600+00:00",
       "acquisition_seconds": 149.0786,
@@ -6985,38 +6985,6 @@
       "title": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
       "url": "https://www.prnewswire.com/news-releases/manulife-john-hancock-investments-launches-disciplined-value-mid-cap-select-etf-302969360.html"
     },
-    "https://www.prnewswire.com/news-releases/manulife-to-host-investor-day-in-toronto-in-2027-302967041.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Manulife to host Investor Day in Toronto in 2027",
-      "url": "https://www.prnewswire.com/news-releases/manulife-to-host-investor-day-in-toronto-in-2027-302967041.html"
-    },
-    "https://www.prnewswire.com/news-releases/manulife-to-host-investor-day-in-toronto-in-2027-826738498.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Manulife to host Investor Day in Toronto in 2027",
-      "url": "https://www.prnewswire.com/news-releases/manulife-to-host-investor-day-in-toronto-in-2027-826738498.html"
-    },
     "https://www.prnewswire.com/news-releases/martin-llp-adds-steve-kruse-as-partner-in-banking--debt-finance-practice-302967501.html": {
       "acquired": "2026-12-15T14:47:28.641205+00:00",
       "acquisition_seconds": 388.641205,
@@ -7080,22 +7048,6 @@
       "status": "SCARTARE",
       "title": "McRAE INDUSTRIES, INC. REPORTS EARNINGS FOR THE FIRST QUARTER OF FISCAL 2027",
       "url": "https://www.prnewswire.com/news-releases/mcrae-industries-inc-reports-earnings-for-the-first-quarter-of-fiscal-2027-302969724.html"
-    },
-    "https://www.prnewswire.com/news-releases/meet-ask-redfin-a-search-companion-that-finds-homes-for-you-302967339.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Meet Ask Redfin: A Search Companion That Finds Homes for You",
-      "url": "https://www.prnewswire.com/news-releases/meet-ask-redfin-a-search-companion-that-finds-homes-for-you-302967339.html"
     },
     "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-national-society-of-accountants-launch-a-small-business-credit-card-302967508.html": {
       "acquired": "2026-12-15T15:02:22.386422+00:00",
@@ -7305,70 +7257,6 @@
       "title": "NatGold Digital lance le trading de NATG sur Uniswap",
       "url": "https://www.prnewswire.com/news-releases/natgold-digital-lance-le-trading-de-natg-sur-uniswap-302968356.html"
     },
-    "https://www.prnewswire.com/news-releases/natgold-digital-lanza-la-negociacion-de-natg-en-uniswap-302967799.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NatGold Digital lanza la negociación de NATG en Uniswap",
-      "url": "https://www.prnewswire.com/news-releases/natgold-digital-lanza-la-negociacion-de-natg-en-uniswap-302967799.html"
-    },
-    "https://www.prnewswire.com/news-releases/natgold-digital-launches-natg-trading-on-uniswap-302967034.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NatGold Digital Launches NATG Trading on Uniswap",
-      "url": "https://www.prnewswire.com/news-releases/natgold-digital-launches-natg-trading-on-uniswap-302967034.html"
-    },
-    "https://www.prnewswire.com/news-releases/natgold-digital-launches-natg-trading-on-uniswap-302967044.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NatGold Digital Launches NATG Trading on Uniswap",
-      "url": "https://www.prnewswire.com/news-releases/natgold-digital-launches-natg-trading-on-uniswap-302967044.html"
-    },
-    "https://www.prnewswire.com/news-releases/natgold-digital-startet-den-handel-mit-natg-auf-uniswap-302967802.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NatGold Digital startet den Handel mit NATG auf Uniswap",
-      "url": "https://www.prnewswire.com/news-releases/natgold-digital-startet-den-handel-mit-natg-auf-uniswap-302967802.html"
-    },
     "https://www.prnewswire.com/news-releases/natural-urges-federal-regulators-to-recognize-ai-agents-as-third-parties-to-banks-302969935.html": {
       "acquired": "2026-12-16T23:02:34.066862+00:00",
       "acquisition_seconds": 214.066862,
@@ -7480,6 +7368,22 @@
       "status": "SCARTARE",
       "title": "NJM Earns American Heart Association Gold Recognition",
       "url": "https://www.prnewswire.com/news-releases/njm-earns-american-heart-association-gold-recognition-302966726.html"
+    },
+    "https://www.prnewswire.com/news-releases/november-2026-monthly-release-302970762.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 874.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T12:48:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "November 2026 Monthly Release",
+      "url": "https://www.prnewswire.com/news-releases/november-2026-monthly-release-302970762.html"
     },
     "https://www.prnewswire.com/news-releases/nusummit-recognized-as-a-major-contender-and-star-performer-in-everest-groups-capital-markets-it-services-peak-matrix-assessment-2026-302968055.html": {
       "acquired": "2026-12-16T13:02:43.137053+00:00",
@@ -7736,22 +7640,6 @@
       "status": "SCARTARE",
       "title": "Phemex viert zevende verjaardag met voorbereidingen op postquantumbeveiliging",
       "url": "https://www.prnewswire.com/news-releases/phemex-viert-zevende-verjaardag-met-voorbereidingen-op-postquantumbeveiliging-302968981.html"
-    },
-    "https://www.prnewswire.com/news-releases/physical-cards-remain-essential-in-the-usa-alongside-strong-digital-card-adoption-as-online-fraud-concerns-rise-idemia-secure-transactions-survey-finds-302967744.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Physical Cards Remain Essential in the USA Alongside Strong Digital Card Adoption, as Online Fraud Concerns Rise, IDEMIA Secure Transactions Survey Finds",
-      "url": "https://www.prnewswire.com/news-releases/physical-cards-remain-essential-in-the-usa-alongside-strong-digital-card-adoption-as-online-fraud-concerns-rise-idemia-secure-transactions-survey-finds-302967744.html"
     },
     "https://www.prnewswire.com/news-releases/pkf-oconnor-davies-and-pkf-littlejohn-to-combine-creating-a-transatlantic-accounting-and-advisory-firm-302968351.html": {
       "acquired": "2026-12-16T13:02:43.137053+00:00",
@@ -8040,6 +7928,22 @@
       "status": "SCARTARE",
       "title": "Realty Income Announces Holding Company Reorganization Into UPREIT Structure",
       "url": "https://www.prnewswire.com/news-releases/realty-income-announces-holding-company-reorganization-into-upreit-structure-302968358.html"
+    },
+    "https://www.prnewswire.com/news-releases/redfin-reports-home-prices-monthly-mortgage-payments-keep-ticking-down-302970224.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 154.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Redfin Reports Home Prices, Monthly Mortgage Payments Keep Ticking Down",
+      "url": "https://www.prnewswire.com/news-releases/redfin-reports-home-prices-monthly-mortgage-payments-keep-ticking-down-302970224.html"
     },
     "https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html": {
       "acquired": "2026-12-16T18:32:33.949168+00:00",
@@ -8376,22 +8280,6 @@
       "status": "SCARTARE",
       "title": "ServiceLink Names Jim Gladden and Dave Howard Division Presidents of Origination Title and Valuation Divisions",
       "url": "https://www.prnewswire.com/news-releases/servicelink-names-jim-gladden-and-dave-howard-division-presidents-of-origination-title-and-valuation-divisions-302969602.html"
-    },
-    "https://www.prnewswire.com/news-releases/setara-financial-and-voltry-begin-evaluating-gpu-condition-data-for-an-independent-benchmark-302967305.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Setara Financial and Voltry Begin Evaluating GPU Condition Data for an Independent Benchmark",
-      "url": "https://www.prnewswire.com/news-releases/setara-financial-and-voltry-begin-evaluating-gpu-condition-data-for-an-independent-benchmark-302967305.html"
     },
     "https://www.prnewswire.com/news-releases/settle-funding-llc-to-auction-the-personal-property-of-farmers-defense-inc-via-public-sale-302968222.html": {
       "acquired": "2026-12-15T21:32:41.649990+00:00",
@@ -8889,22 +8777,6 @@
       "title": "Top 10 Real Estate News: America's Most Interesting Real Estate News",
       "url": "https://www.prnewswire.com/news-releases/top-10-real-estate-news-americas-most-interesting-real-estate-news-302967115.html"
     },
-    "https://www.prnewswire.com/news-releases/touchmark-bancshares-inc-announces-name-change-of-touchmark-national-bank-and-declares-annual-cash-dividend-of-0-65-per-share-302967237.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TOUCHMARK BANCSHARES, INC. ANNOUNCES NAME CHANGE OF TOUCHMARK NATIONAL BANK AND DECLARES ANNUAL CASH DIVIDEND OF $0.65 PER SHARE",
-      "url": "https://www.prnewswire.com/news-releases/touchmark-bancshares-inc-announces-name-change-of-touchmark-national-bank-and-declares-annual-cash-dividend-of-0-65-per-share-302967237.html"
-    },
     "https://www.prnewswire.com/news-releases/trading-volumes-climb-at-retail-platforms-as-us-exchanges-move-toward-23-hour-days-302969705.html": {
       "acquired": "2026-12-16T18:47:24.768941+00:00",
       "acquisition_seconds": 144.768941,
@@ -8984,38 +8856,6 @@
       "status": "SCARTARE",
       "title": "TruGolf Follows Australia With Exclusive Distributors for the United Kingdom and New Zealand, Targeting a Combined $1.5 Million USD in Annual Sales",
       "url": "https://www.prnewswire.com/news-releases/trugolf-follows-australia-with-exclusive-distributors-for-the-united-kingdom-and-new-zealand-targeting-a-combined-1-5-million-usd-in-annual-sales-302967399.html"
-    },
-    "https://www.prnewswire.com/news-releases/truist-foundation-names-six-inspire-awards-finalists-helping-workers-navigate-the-ai-driven-economy-302967296.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Truist Foundation names six Inspire Awards finalists helping workers navigate the AI-driven economy",
-      "url": "https://www.prnewswire.com/news-releases/truist-foundation-names-six-inspire-awards-finalists-helping-workers-navigate-the-ai-driven-economy-302967296.html"
-    },
-    "https://www.prnewswire.com/news-releases/uatp-and-citcon-bring-klarnas-flexible-payment-options-to-airlines-302967330.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "UATP and Citcon Bring Klarna's Flexible Payment Options to Airlines",
-      "url": "https://www.prnewswire.com/news-releases/uatp-and-citcon-bring-klarnas-flexible-payment-options-to-airlines-302967330.html"
     },
     "https://www.prnewswire.com/news-releases/united-community-and-its-foundation-commit-1-million-to-muscs-new-comprehensive-cancer-hospital-302968103.html": {
       "acquired": "2026-12-15T16:22:28.260311+00:00",
@@ -9144,22 +8984,6 @@
       "status": "SCARTARE",
       "title": "Virginia Housing Announces New Board of Commissioner",
       "url": "https://www.prnewswire.com/news-releases/virginia-housing-announces-new-board-of-commissioner-302966844.html"
-    },
-    "https://www.prnewswire.com/news-releases/virtusa-acquires-boutique-insurtech-yovant-to-accelerate-ai-native-transformations-in-property--casualty-insurance-302966507.html": {
-      "acquired": "2026-12-15T13:02:28.792700+00:00",
-      "acquisition_seconds": 148.7927,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Virtusa Acquires Boutique Insurtech Yovant to Accelerate AI Native Transformations in Property & Casualty Insurance",
-      "url": "https://www.prnewswire.com/news-releases/virtusa-acquires-boutique-insurtech-yovant-to-accelerate-ai-native-transformations-in-property--casualty-insurance-302966507.html"
     },
     "https://www.prnewswire.com/news-releases/volitions-nuq-nets-test-enters-1-000-patient-prospective-clinical-investigation-in-intensive-care-302966894.html": {
       "acquired": "2026-12-15T13:20:59.281491+00:00",
@@ -9304,6 +9128,22 @@
       "status": "SCARTARE",
       "title": "Xenia Hotels & Resorts Announces Timing of Fourth Quarter and Full Year 2026 Earnings Release and Conference Call",
       "url": "https://www.prnewswire.com/news-releases/xenia-hotels--resorts-announces-timing-of-fourth-quarter-and-full-year-2026-earnings-release-and-conference-call-302969385.html"
+    },
+    "https://www.prnewswire.com/news-releases/yardi-month-end-close-agent-simplifies-a-key-property-process-302970137.html": {
+      "acquired": "2026-12-17T13:02:34.902615+00:00",
+      "acquisition_seconds": 154.902615,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Yardi Month-End Close Agent simplifies a key property process",
+      "url": "https://www.prnewswire.com/news-releases/yardi-month-end-close-agent-simplifies-a-key-property-process-302970137.html"
     },
     "https://www.prnewswire.com/news-releases/yoummday-acquires-limitless-technology-group-to-accelerate-the-international-growth-of-its-customer-service-platform-302967644.html": {
       "acquired": "2026-12-15T13:17:28.162755+00:00",
