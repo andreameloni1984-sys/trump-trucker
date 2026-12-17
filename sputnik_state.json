@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T02:15:11.324730+00:00",
+  "updated_at": "2026-12-17T02:17:25.771057+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20678,11 +20678,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-17T02:15:11.310609+00:00",
+      "at": "2026-12-17T02:17:25.758518+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T02:15:11.310609+00:00",
+      "at": "2026-12-17T02:17:25.758518+00:00",
       "market": false
     }
   },
@@ -22749,12 +22749,6 @@
   },
   "insiders": {
     "seen": [
-      "0001544530-26-000009",
-      "0001437749-26-039700",
-      "0001193125-26-495929",
-      "0001610717-26-000498",
-      "0000079879-26-000357",
-      "0000732717-26-000433",
       "0001683168-26-009504",
       "0001137774-26-000246",
       "0000079879-26-000356",
@@ -24748,7 +24742,13 @@
       "0001654954-26-010600",
       "0001654954-26-010599",
       "0001628280-26-079893",
-      "0001193125-26-500096"
+      "0001193125-26-500096",
+      "0001213900-26-130234",
+      "0001193125-26-500151",
+      "0001140361-26-048386",
+      "0001794004-26-000013",
+      "0001794156-26-000042",
+      "0001193125-26-500129"
     ],
     "queue": [],
     "buys": {
@@ -31975,6 +31975,17 @@
           "price": 85.1229,
           "value": 1454069.3778000001,
           "acc": "0001193125-26-498098"
+        },
+        {
+          "ticker": "NMM",
+          "issuer": "Navios Maritime Partners L.P.",
+          "owner": "Frangou Angeliki",
+          "title": "See Remarks",
+          "date": "2026-12-14",
+          "shares": 13868.0,
+          "price": 83.4438,
+          "value": 1157198.6184,
+          "acc": "0001193125-26-500151"
         }
       ],
       "SYM": [
