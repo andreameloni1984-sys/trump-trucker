@@ -1079,7 +1079,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T00:45:09.353439+00:00",
+  "updated_at": "2026-12-17T00:47:20.388944+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20678,11 +20678,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/president-trumps-blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/": {
-      "at": "2026-12-17T00:45:09.336434+00:00",
+      "at": "2026-12-17T00:47:20.377964+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T00:45:09.336434+00:00",
+      "at": "2026-12-17T00:47:20.377964+00:00",
       "market": false
     }
   },
@@ -22734,11 +22734,6 @@
   },
   "insiders": {
     "seen": [
-      "0001530997-26-000016",
-      "0001556144-26-000006",
-      "0001437749-26-039685",
-      "0001225208-26-009657",
-      "0001999703-26-000004",
       "0001953147-26-000004",
       "0000079879-26-000346",
       "0000928054-26-000122",
@@ -24733,7 +24728,12 @@
       "0001217160-26-000105",
       "0001437749-26-040073",
       "0001104659-26-137970",
-      "0001048911-26-000178"
+      "0001048911-26-000178",
+      "0001193125-26-499931",
+      "0001217160-26-000109",
+      "0001217160-26-000108",
+      "0001048911-26-000180",
+      "0000906553-26-000068"
     ],
     "queue": [],
     "buys": {
