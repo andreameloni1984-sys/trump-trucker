@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T19:15:15.255395+00:00",
+  "updated_at": "2026-12-17T19:17:17.562515+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20695,11 +20695,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T19:15:15.238881+00:00",
+      "at": "2026-12-17T19:17:17.031895+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T19:15:15.238881+00:00",
+      "at": "2026-12-17T19:17:17.031895+00:00",
       "market": false
     }
   },
@@ -21621,6 +21621,21 @@
         "shares": 5.978871352611555,
         "checks": {},
         "bench_price": 711.6
+      },
+      "CLUSTER|NWFL|2026-12-17": {
+        "key": "CLUSTER|NWFL|2026-12-17",
+        "who": "2 dirigenti di Norwood Financial Corp",
+        "ticker": "NWFL",
+        "name": "Norwood Financial Corp",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 127 mila $, consigliere 31 mila $",
+        "opened_at": "2026-12-17T19:17:15.646897+00:00",
+        "price": 30.52,
+        "eurusd": 1.0722,
+        "eur": 100.0,
+        "shares": 3.504332168486822,
+        "checks": {},
+        "bench_price": 716.605
       }
     },
     "closed": [],
@@ -22804,9 +22819,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-496054",
-      "0001193125-26-496053",
-      "0001845413-26-000004",
       "0001204975-26-000024",
       "0000029534-26-000096",
       "0002062627-26-000004",
@@ -24803,7 +24815,10 @@
       "0001193125-26-500962",
       "0001193125-26-500960",
       "0001193125-26-500959",
-      "0001682546-26-000006"
+      "0001682546-26-000006",
+      "0001193125-26-500977",
+      "0001193125-26-500974",
+      "0002050028-26-000008"
     ],
     "queue": [],
     "buys": {
@@ -31590,6 +31605,160 @@
           "price": 31.71,
           "value": 15855.0,
           "acc": "0001193125-26-495838"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 225.0,
+          "price": 30.755,
+          "value": 6919.875,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 20.0,
+          "price": 30.51,
+          "value": 610.2,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 20.0,
+          "price": 30.5,
+          "value": 610.0,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 275.0,
+          "price": 30.5386,
+          "value": 8398.115,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 40.0,
+          "price": 30.55,
+          "value": 1222.0,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 40.0,
+          "price": 30.49,
+          "value": 1219.6,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 40.0,
+          "price": 30.5,
+          "value": 1220.0,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 100.0,
+          "price": 30.5,
+          "value": 3050.0,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 20.0,
+          "price": 30.49,
+          "value": 609.8,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 20.0,
+          "price": 30.51,
+          "value": 610.2,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 80.0,
+          "price": 30.5,
+          "value": 2440.0,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 20.0,
+          "price": 30.51,
+          "value": 610.2,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 80.0,
+          "price": 30.5,
+          "value": 2440.0,
+          "acc": "0001193125-26-500974"
+        },
+        {
+          "ticker": "NWFL",
+          "issuer": "NORWOOD FINANCIAL CORP",
+          "owner": "Matergia Ralph A",
+          "title": "consigliere",
+          "date": "2026-12-15",
+          "shares": 20.0,
+          "price": 30.51,
+          "value": 610.2,
+          "acc": "0001193125-26-500974"
         }
       ],
       "PKBK": [
@@ -33781,10 +33950,11 @@
       "OXM": "2026-12-16",
       "CE": "2026-12-17",
       "USAR": "2026-12-17",
-      "CMCL": "2026-12-17"
+      "CMCL": "2026-12-17",
+      "NWFL": "2026-12-17"
     },
     "msg_day": {
-      "2026-12-17": 3
+      "2026-12-17": 4
     }
   }
 }
