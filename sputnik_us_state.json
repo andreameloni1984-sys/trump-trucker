@@ -3275,22 +3275,6 @@
       "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
       "url": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4"
     },
-    "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735": {
-      "acquired": "2026-12-15T16:02:27.685931+00:00",
-      "acquisition_seconds": 927.685931,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-15T15:47:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-      "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735"
-    },
     "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556": {
       "acquired": "2026-12-15T21:47:30.669216+00:00",
       "acquisition_seconds": 210.669216,
@@ -4010,6 +3994,22 @@
       "status": "SCARTARE",
       "title": "America Has a Record 29.2 Million Spare Bedrooms. So Who Has Room to Spare?",
       "url": "https://www.prnewswire.com/news-releases/america-has-a-record-29-2-million-spare-bedrooms-so-who-has-room-to-spare-302968334.html"
+    },
+    "https://www.prnewswire.com/news-releases/arco-breaks-ground-on-fairview-one-a-234-578-square-foot-industrial-facility-near-omaha-302970946.html": {
+      "acquired": "2026-12-17T15:47:23.925485+00:00",
+      "acquisition_seconds": 983.925485,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ARCO Breaks Ground on Fairview One, a 234,578-Square-Foot Industrial Facility Near Omaha",
+      "url": "https://www.prnewswire.com/news-releases/arco-breaks-ground-on-fairview-one-a-234-578-square-foot-industrial-facility-near-omaha-302970946.html"
     },
     "https://www.prnewswire.com/news-releases/argosy-real-estate-partners-launches-argosy-real-estate-credit-a-lower-middle-market-commercial-real-estate-lending-platform-302969329.html": {
       "acquired": "2026-12-16T13:47:25.733871+00:00",
@@ -6235,22 +6235,6 @@
       "title": "H.I.G. Capital Expands its Capital Formation Team with the Addition of Sarah Breiner",
       "url": "https://www.prnewswire.com/news-releases/hig-capital-expands-its-capital-formation-team-with-the-addition-of-sarah-breiner-302969719.html"
     },
-    "https://www.prnewswire.com/news-releases/hilco-real-estate--onyx-asset-advisors-offer-74-occupied-retail-center-in-yorba-linda-california-302967470.html": {
-      "acquired": "2026-12-15T15:47:27.262381+00:00",
-      "acquisition_seconds": 147.262381,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T15:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Hilco Real Estate & Onyx Asset Advisors Offer 74% Occupied Retail Center in Yorba Linda, California",
-      "url": "https://www.prnewswire.com/news-releases/hilco-real-estate--onyx-asset-advisors-offer-74-occupied-retail-center-in-yorba-linda-california-302967470.html"
-    },
     "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html": {
       "acquired": "2026-12-17T13:02:34.902615+00:00",
       "acquisition_seconds": 154.902615,
@@ -7195,6 +7179,22 @@
       "title": "JPMorgan Chase and Mercury Now Hold 74% of Startup Deposits Tracked by Kruze Consulting",
       "url": "https://www.prnewswire.com/news-releases/jpmorgan-chase-and-mercury-now-hold-74-of-startup-deposits-tracked-by-kruze-consulting-302970939.html"
     },
+    "https://www.prnewswire.com/news-releases/jumpclouds-2026-recap-advancing-secure-intelligent-it-for-enterprises-302970958.html": {
+      "acquired": "2026-12-17T15:47:23.925485+00:00",
+      "acquisition_seconds": 323.925485,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:42:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "JumpCloud's 2026 Recap: Advancing Secure, Intelligent IT for Enterprises",
+      "url": "https://www.prnewswire.com/news-releases/jumpclouds-2026-recap-advancing-secure-intelligent-it-for-enterprises-302970958.html"
+    },
     "https://www.prnewswire.com/news-releases/junction-appoints-luke-walker-as-chief-financial-officer-302969869.html": {
       "acquired": "2026-12-16T21:32:53.495649+00:00",
       "acquisition_seconds": 473.495649,
@@ -7306,6 +7306,22 @@
       "status": "SCARTARE",
       "title": "KuCoin Global Disagrees With EU Transaction Ban and Will Seek Its Review",
       "url": "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970758.html"
+    },
+    "https://www.prnewswire.com/news-releases/kucoin-global-discrepa-de-la-prohibicion-de-transacciones-impuesta-por-la-ue-y-solicitara-su-revision-302970956.html": {
+      "acquired": "2026-12-17T15:47:23.925485+00:00",
+      "acquisition_seconds": 563.925485,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "KuCoin Global discrepa de la prohibición de transacciones impuesta por la UE y solicitará su revisión",
+      "url": "https://www.prnewswire.com/news-releases/kucoin-global-discrepa-de-la-prohibicion-de-transacciones-impuesta-por-la-ue-y-solicitara-su-revision-302970956.html"
     },
     "https://www.prnewswire.com/news-releases/kucoin-global-ist-mit-dem-eu-transaktionsverbot-nicht-einverstanden-und-wird-eine-uberprufung-beantragen-302970908.html": {
       "acquired": "2026-12-17T15:15:30.613177+00:00",
@@ -7962,6 +7978,22 @@
       "status": "SCARTARE",
       "title": "Nuveen Closes $541 million CLO Issuance Fund",
       "url": "https://www.prnewswire.com/news-releases/nuveen-closes-541-million-clo-issuance-fund-302968490.html"
+    },
+    "https://www.prnewswire.com/news-releases/octane-names-kartik-kothari-as-its-first-chief-strategy-officer-302970950.html": {
+      "acquired": "2026-12-17T15:47:23.925485+00:00",
+      "acquisition_seconds": 383.925485,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:41:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Octane Names Kartik Kothari as its First Chief Strategy Officer",
+      "url": "https://www.prnewswire.com/news-releases/octane-names-kartik-kothari-as-its-first-chief-strategy-officer-302970950.html"
     },
     "https://www.prnewswire.com/news-releases/onramp-issues-year-end-report-on-bitcoin-the-repricing-nyse-content-update-302970805.html": {
       "acquired": "2026-12-17T14:02:26.216061+00:00",
@@ -9050,6 +9082,22 @@
       "status": "SCARTARE",
       "title": "Stratus Clean Hits 20 Years, 9,000+ Entrepreneurs Launched and Four Straight Years as the Fastest-Growing Franchise",
       "url": "https://www.prnewswire.com/news-releases/stratus-clean-hits-20-years-9-000-entrepreneurs-launched-and-four-straight-years-as-the-fastest-growing-franchise-302970922.html"
+    },
+    "https://www.prnewswire.com/news-releases/striker-insurance-services-expands-monoline-commercial-auto-program-into-12-new-states-302968932.html": {
+      "acquired": "2026-12-17T15:47:23.925485+00:00",
+      "acquisition_seconds": 323.925485,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T15:42:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Striker Insurance Services Expands Monoline Commercial Auto Program into 12 New States",
+      "url": "https://www.prnewswire.com/news-releases/striker-insurance-services-expands-monoline-commercial-auto-program-into-12-new-states-302968932.html"
     },
     "https://www.prnewswire.com/news-releases/stuck-with-a-house-you-need-to-sell-joses-home-hub-gives-eastern-pennsylvania-homeowners-a-simple-way-out-302968605.html": {
       "acquired": "2026-12-16T12:02:38.485426+00:00",
