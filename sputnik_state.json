@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T20:15:44.566125+00:00",
+  "updated_at": "2026-12-17T20:17:35.398064+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20695,11 +20695,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T20:15:44.553841+00:00",
+      "at": "2026-12-17T20:17:35.387260+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T20:15:44.553841+00:00",
+      "at": "2026-12-17T20:17:35.387260+00:00",
       "market": false
     }
   },
@@ -22819,8 +22819,6 @@
   },
   "insiders": {
     "seen": [
-      "0000905148-26-005319",
-      "0000905148-26-005318",
       "0002082684-26-000004",
       "0001660799-26-000002",
       "0001280233-26-000002",
@@ -24818,7 +24816,9 @@
       "0001786783-26-000012",
       "0001193125-26-501117",
       "0001437749-26-040150",
-      "0001477932-26-007601"
+      "0001477932-26-007601",
+      "0002133000-26-000009",
+      "0001656842-26-000004"
     ],
     "queue": [],
     "buys": {
@@ -29916,6 +29916,17 @@
           "price": 43.98,
           "value": 8796.0,
           "acc": "0002133572-26-000005"
+        },
+        {
+          "ticker": "EQBK",
+          "issuer": "EQUITY BANCSHARES INC",
+          "owner": "Rogerson Donald Scott",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 1500.0,
+          "price": 41.41,
+          "value": 62114.99999999999,
+          "acc": "0002133000-26-000009"
         }
       ],
       "OFLX": [
