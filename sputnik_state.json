@@ -1093,15 +1093,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T12:32:10.989144+00:00",
+  "updated_at": "2026-12-17T12:32:30.447513+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "9e0c404e7a8a2db5b9aee54e",
+    "TRUTH_ARCHIVE": "308bf0904f132667071210f4",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "308bf0904f132667071210f4": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed Rep. Jason Smith @repjasonsmith · December 14, 2026, 1:31 PM Original Post When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus. Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit. Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years! Donald J. Trump ReTruthed U.S. Congressman Mark Alford (MO-04) @markaalford · December 14, 2026, 1:52 PM Original Post 🚨 19 STRAIGHT MONTHS of ZERO releases at our border! Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY. This is what happens when you enforce the law and put America FIRST. Promises made. Promises KEPT! 🇺🇸 https://www. dhs.gov/news/2026/12/14/trump- administration-delivers-19-straight-months-zero-releases-border www.dhs.gov Trump Ad",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-17T12:32:30.008625+00:00",
+      "event_id": "308bf0904f132667071210f4",
+      "action_reaction": {
+        "event_id": "308bf0904f132667071210f4",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "af35c5b5291758a9891cbe4d": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8437,29 +8459,6 @@
       "event_id": "c11f21fda47e951be02989fa",
       "action_reaction": {
         "event_id": "c11f21fda47e951be02989fa",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "7594c8fc168b8676e48f8537": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43522",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117577355679832817",
-      "title": "Quote post from November 7, 2026",
-      "published": "Sat, 07 Nov 2026 21:47:48 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 7, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117577346685295339 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T23:37:24.996968+00:00",
-      "event_id": "7594c8fc168b8676e48f8537",
-      "action_reaction": {
-        "event_id": "7594c8fc168b8676e48f8537",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20698,11 +20697,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T12:32:10.976649+00:00",
+      "at": "2026-12-17T12:32:30.434959+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T12:32:10.976649+00:00",
+      "at": "2026-12-17T12:32:30.434959+00:00",
       "market": false
     }
   },
@@ -22771,21 +22770,6 @@
   },
   "insiders": {
     "seen": [
-      "0001950061-26-000023",
-      "0001768567-26-000013",
-      "0001662857-26-000004",
-      "0001890219-26-000003",
-      "0001178913-26-005698",
-      "0001824638-26-000008",
-      "0001213900-26-129303",
-      "0001437749-26-039696",
-      "0001844608-26-000005",
-      "0002052363-26-000072",
-      "0002033535-26-000006",
-      "0001665731-26-000002",
-      "0001493152-26-056665",
-      "0001493152-26-056662",
-      "0002018686-26-000016",
       "0002026961-26-000011",
       "0001919883-26-000010",
       "0001140361-26-048018",
@@ -24770,7 +24754,22 @@
       "0001213900-26-130243",
       "0001193125-26-500213",
       "0001193125-26-500273",
-      "0001193125-26-500271"
+      "0001193125-26-500271",
+      "0001976408-26-001058",
+      "0001628280-26-079938",
+      "0001628280-26-079936",
+      "0001628280-26-079934",
+      "0001628280-26-079933",
+      "0001628280-26-079930",
+      "0001628280-26-079929",
+      "0001628280-26-079927",
+      "0001628280-26-079926",
+      "0001628280-26-079925",
+      "0001628280-26-079924",
+      "0001628280-26-079922",
+      "0001628280-26-079921",
+      "0001628280-26-079920",
+      "0001628280-26-079919"
     ],
     "queue": [],
     "buys": {
