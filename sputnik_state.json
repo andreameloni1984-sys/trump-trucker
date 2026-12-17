@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T14:00:22.275286+00:00",
+  "updated_at": "2026-12-17T14:02:16.768096+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20696,11 +20696,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T14:00:22.261246+00:00",
+      "at": "2026-12-17T14:02:16.755918+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T14:00:22.261246+00:00",
+      "at": "2026-12-17T14:02:16.755918+00:00",
       "market": false
     }
   },
@@ -22771,8 +22771,6 @@
   },
   "insiders": {
     "seen": [
-      "0001474432-26-000115",
-      "0000079879-26-000351",
       "0001437749-26-039693",
       "0001093557-26-000219",
       "0000079879-26-000350",
@@ -24770,7 +24768,9 @@
       "0001628280-26-079968",
       "0001628280-26-079967",
       "0001104659-26-138113",
-      "0001878313-26-000109"
+      "0001878313-26-000109",
+      "0001140361-26-048431",
+      "0001140361-26-048428"
     ],
     "queue": [],
     "buys": {
@@ -33517,6 +33517,32 @@
           "price": 58.72,
           "value": 250.0004,
           "acc": "0001628280-26-079967"
+        }
+      ],
+      "TY": [
+        {
+          "ticker": "TY",
+          "issuer": "TRI-CONTINENTAL Corp",
+          "owner": "Clarke Michael G",
+          "title": "President and PEO",
+          "date": "2026-12-16",
+          "shares": 100.0,
+          "price": 28.73,
+          "value": 2873.0,
+          "acc": "0001140361-26-048428"
+        }
+      ],
+      "STK": [
+        {
+          "ticker": "STK",
+          "issuer": "Columbia Seligman Premium Technology Growth Fund, Inc.",
+          "owner": "Clarke Michael G",
+          "title": "President and PEO",
+          "date": "2026-12-16",
+          "shares": 100.0,
+          "price": 48.115,
+          "value": 4811.5,
+          "acc": "0001140361-26-048431"
         }
       ]
     },
