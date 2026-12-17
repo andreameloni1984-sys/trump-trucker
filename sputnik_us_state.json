@@ -3013,6 +3013,22 @@
       "title": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here’s the possible danger to markets.",
       "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056"
     },
+    "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a": {
+      "acquired": "2026-12-17T10:02:26.266564+00:00",
+      "acquisition_seconds": 686.266564,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-17T09:51:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+      "url": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a"
+    },
     "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1": {
       "acquired": "2026-12-16T21:02:34.494907+00:00",
       "acquisition_seconds": 634.494907,
@@ -4277,6 +4293,38 @@
       "title": "Capital Group Selected by New York State Deferred Compensation Plan for $8.1 Billion Active Target Date Mandate",
       "url": "https://www.prnewswire.com/news-releases/capital-group-selected-by-new-york-state-deferred-compensation-plan-for-8-1-billion-active-target-date-mandate-302969137.html"
     },
+    "https://www.prnewswire.com/news-releases/cashbook-and-ispnext-connecting-accounts-payable-and-accounts-receivable-automation-302970562.html": {
+      "acquired": "2026-12-17T10:02:26.208326+00:00",
+      "acquisition_seconds": 146.208326,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cashbook and ISPnext: connecting Accounts Payable and Accounts Receivable automation",
+      "url": "https://www.prnewswire.com/news-releases/cashbook-and-ispnext-connecting-accounts-payable-and-accounts-receivable-automation-302970562.html"
+    },
+    "https://www.prnewswire.com/news-releases/cashbook-and-ispnext-connecting-accounts-payable-and-accounts-receivable-automation-302970584.html": {
+      "acquired": "2026-12-17T10:02:26.208326+00:00",
+      "acquisition_seconds": 146.208326,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Cashbook and ISPnext: connecting Accounts Payable and Accounts Receivable automation",
+      "url": "https://www.prnewswire.com/news-releases/cashbook-and-ispnext-connecting-accounts-payable-and-accounts-receivable-automation-302970584.html"
+    },
     "https://www.prnewswire.com/news-releases/centercheck-raises-2-million-after-signing-150-customers-without-outside-funding-302967958.html": {
       "acquired": "2026-12-15T14:32:30.466337+00:00",
       "acquisition_seconds": 150.466337,
@@ -4852,6 +4900,22 @@
       "status": "SCARTARE",
       "title": "Das philippinische Fintech-Unternehmen GCash und die Sui-Blockchain schließen eine Partnerschaft für nahezu sofortige Überweisungen auf die Philippinen ohne Gasgebühren",
       "url": "https://www.prnewswire.com/news-releases/das-philippinische-fintech-unternehmen-gcash-und-die-sui-blockchain-schlieWen-eine-partnerschaft-fur-nahezu-sofortige-uberweisungen-auf-die-philippinen-ohne-gasgebuhren-302970446.html"
+    },
+    "https://www.prnewswire.com/news-releases/data-driven-investing-2026-alpha-picks-by-seeking-alpha-recognized-for-its-systematic-approach-to-stock-selection-by-expert-consumers-302970461.html": {
+      "acquired": "2026-12-17T10:02:26.208326+00:00",
+      "acquisition_seconds": 146.208326,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-17T10:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Data-Driven Investing (2026): Alpha Picks by Seeking Alpha Recognized for Its Systematic Approach to Stock Selection by Expert Consumers",
+      "url": "https://www.prnewswire.com/news-releases/data-driven-investing-2026-alpha-picks-by-seeking-alpha-recognized-for-its-systematic-approach-to-stock-selection-by-expert-consumers-302970461.html"
     },
     "https://www.prnewswire.com/news-releases/dcp-and-openassets-partner-to-take-japans-tokenized-bank-deposits-cross-border-302967318.html": {
       "acquired": "2026-12-15T13:17:28.162755+00:00",
@@ -7652,22 +7716,6 @@
       "status": "SCARTARE",
       "title": "Phemex feiert sein siebenjähriges Jubiläum mit Vorbereitungen für postquantene Sicherheit",
       "url": "https://www.prnewswire.com/news-releases/phemex-feiert-sein-siebenjahriges-jubilaum-mit-vorbereitungen-fur-postquantene-sicherheit-302968511.html"
-    },
-    "https://www.prnewswire.com/news-releases/phemex-marks-7th-anniversary-with-post-quantum-security-preparations-302967245.html": {
-      "acquired": "2026-12-15T10:02:26.884288+00:00",
-      "acquisition_seconds": 146.884288,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-15T10:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Phemex Marks 7th Anniversary with Post-Quantum Security Preparations",
-      "url": "https://www.prnewswire.com/news-releases/phemex-marks-7th-anniversary-with-post-quantum-security-preparations-302967245.html"
     },
     "https://www.prnewswire.com/news-releases/phemex-viert-zevende-verjaardag-met-voorbereidingen-op-postquantumbeveiliging-302968981.html": {
       "acquired": "2026-12-16T07:32:24.823458+00:00",
