@@ -1093,15 +1093,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T20:45:14.414648+00:00",
+  "updated_at": "2026-12-17T20:47:38.970003+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "381874d57c62590f17eacd5d",
+    "TRUTH_ARCHIVE": "0c0e95dd5790d6f99fc6aeda",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "0c0e95dd5790d6f99fc6aeda": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 17, 2026, 3:34 PM Original Post New York City, Chicago, and L.A. are in a massive crime wave. Murder, Murder everywhere! Why aren’t they asking for my, as President of the United States, HELP? I will solve their problems, and quickly. Awaiting your calls??? President DJT Donald J. Trump @realDonaldTrump · December 17, 2026, 10:03 AM Original Post The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, and even other unnamed “State and local officials,” to prosecute Federal Officials (including Senators and Congressmen!) simply for doing their jobs, and thus ruining their lives. That is a complete and total violation of the Constitution, including the Supremacy Clause, Due Process, and Separation of Powers. This Bill, as written, is an unconstitutional disaster, and I could",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-17T20:47:38.579283+00:00",
+      "event_id": "0c0e95dd5790d6f99fc6aeda",
+      "action_reaction": {
+        "event_id": "0c0e95dd5790d6f99fc6aeda",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "381874d57c62590f17eacd5d": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8434,29 +8456,6 @@
       "event_id": "3e4190e62a81433d271dc5e8",
       "action_reaction": {
         "event_id": "3e4190e62a81433d271dc5e8",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "6974af1e615bae7fe540141c": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43511",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117576894858031741",
-      "title": "Quote post from November 7, 2026",
-      "published": "Sat, 07 Nov 2026 19:50:37 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 7, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117576893933424183 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T23:37:24.997361+00:00",
-      "event_id": "6974af1e615bae7fe540141c",
-      "action_reaction": {
-        "event_id": "6974af1e615bae7fe540141c",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20699,7 +20698,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T20:45:14.398614+00:00",
+      "at": "2026-12-17T20:47:38.959260+00:00",
       "market": false
     }
   },
@@ -22819,16 +22818,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-078953",
-      "0001969439-26-000002",
-      "0002010033-26-000007",
-      "0001628280-26-078952",
-      "0001215011-26-000002",
-      "0001193125-26-496191",
-      "0001652321-26-000007",
-      "0001628280-26-078950",
-      "0001628280-26-078948",
-      "0000891839-26-000545",
       "0001331983-26-000010",
       "0001268885-26-000003",
       "0001225208-26-009663",
@@ -24818,7 +24807,17 @@
       "0001377477-26-000005",
       "0001437749-26-040152",
       "0002053625-26-000011",
-      "0001531536-26-000003"
+      "0001531536-26-000003",
+      "0001628280-26-080036",
+      "0001213900-26-130481",
+      "0001225208-26-009759",
+      "0002097345-26-000023",
+      "0001936662-26-000005",
+      "0001225208-26-009758",
+      "0001225208-26-009757",
+      "0001225208-26-009756",
+      "0001225208-26-009755",
+      "0001255086-26-000006"
     ],
     "queue": [],
     "buys": {
