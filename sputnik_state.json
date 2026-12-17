@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T14:15:39.890631+00:00",
+  "updated_at": "2026-12-17T14:17:18.422594+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20696,11 +20696,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T14:15:39.875211+00:00",
+      "at": "2026-12-17T14:17:17.831862+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T14:15:39.875211+00:00",
+      "at": "2026-12-17T14:17:17.831862+00:00",
       "market": false
     }
   },
@@ -21586,6 +21586,21 @@
         "eurusd": 1.068,
         "eur": 100.0,
         "shares": 2.611749613465721,
+        "checks": {},
+        "bench_price": 696.15
+      },
+      "CLUSTER|USAR|2026-12-17": {
+        "key": "CLUSTER|USAR|2026-12-17",
+        "who": "2 dirigenti di Usa Rare Earth, Inc.",
+        "ticker": "USAR",
+        "name": "Usa Rare Earth, Inc.",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 2,8 mln $, Chief Financial Officer 22 mila $",
+        "opened_at": "2026-12-17T14:17:16.173290+00:00",
+        "price": 4.46,
+        "eurusd": 1.0697,
+        "eur": 100.0,
+        "shares": 23.924404071265062,
         "checks": {},
         "bench_price": 696.15
       }
@@ -22771,7 +22786,6 @@
   },
   "insiders": {
     "seen": [
-      "0001093557-26-000219",
       "0000079879-26-000350",
       "0001137774-26-000242",
       "0001683168-26-009499",
@@ -24770,7 +24784,8 @@
       "0001878313-26-000109",
       "0001140361-26-048431",
       "0001140361-26-048428",
-      "0001216194-26-000008"
+      "0001216194-26-000008",
+      "0002060188-26-000011"
     ],
     "queue": [],
     "buys": {
@@ -33504,6 +33519,17 @@
           "price": 4.66,
           "value": 2796000.0,
           "acc": "0001458423-26-000014"
+        },
+        {
+          "ticker": "USAR",
+          "issuer": "USA Rare Earth, Inc.",
+          "owner": "Steele William Robert Jr",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-16",
+          "shares": 5000.0,
+          "price": 4.4,
+          "value": 22000.0,
+          "acc": "0002060188-26-000011"
         }
       ],
       "ACNB": [
@@ -33597,10 +33623,11 @@
       "BUSE": "2026-12-16",
       "AOMC": "2026-12-16",
       "OXM": "2026-12-16",
-      "CE": "2026-12-17"
+      "CE": "2026-12-17",
+      "USAR": "2026-12-17"
     },
     "msg_day": {
-      "2026-12-17": 1
+      "2026-12-17": 2
     }
   }
 }
