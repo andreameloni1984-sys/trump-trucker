@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T15:30:33.098358+00:00",
+  "updated_at": "2026-12-17T15:32:17.490985+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20695,11 +20695,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T15:30:33.086190+00:00",
+      "at": "2026-12-17T15:32:17.051811+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T15:30:33.086190+00:00",
+      "at": "2026-12-17T15:32:17.051811+00:00",
       "market": false
     }
   },
@@ -21602,6 +21602,21 @@
         "shares": 23.924404071265062,
         "checks": {},
         "bench_price": 696.15
+      },
+      "CLUSTER|CMCL|2026-12-17": {
+        "key": "CLUSTER|CMCL|2026-12-17",
+        "who": "2 dirigenti di Caledonia Mining Corp Plc",
+        "ticker": "CMCL",
+        "name": "Caledonia Mining Corp Plc",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 104 mila $, General Counsel 31 mila $",
+        "opened_at": "2026-12-17T15:32:15.290228+00:00",
+        "price": 17.86,
+        "eurusd": 1.0705,
+        "eur": 100.0,
+        "shares": 5.978871352611555,
+        "checks": {},
+        "bench_price": 711.6
       }
     },
     "closed": [],
@@ -22785,8 +22800,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-496033",
-      "0001193125-26-496032",
       "0001193125-26-496031",
       "0001397187-26-000154",
       "0002064953-26-000112",
@@ -24784,7 +24797,9 @@
       "0001493152-26-057164",
       "0001493152-26-057161",
       "0001493152-26-057159",
-      "0000063754-26-000363"
+      "0000063754-26-000363",
+      "0002112450-26-000003",
+      "0001467437-26-000007"
     ],
     "queue": [],
     "buys": {
@@ -31059,6 +31074,17 @@
           "price": 18.91,
           "value": 104005.0,
           "acc": "0002123122-26-000005"
+        },
+        {
+          "ticker": "CMCL",
+          "issuer": "Caledonia Mining Corp Plc",
+          "owner": "Chester Adam David Mark",
+          "title": "General Counsel",
+          "date": "2026-12-15",
+          "shares": 1719.0,
+          "price": 18.2,
+          "value": 31285.8,
+          "acc": "0002112450-26-000003"
         }
       ],
       "UEC": [
@@ -33634,10 +33660,11 @@
       "AOMC": "2026-12-16",
       "OXM": "2026-12-16",
       "CE": "2026-12-17",
-      "USAR": "2026-12-17"
+      "USAR": "2026-12-17",
+      "CMCL": "2026-12-17"
     },
     "msg_day": {
-      "2026-12-17": 2
+      "2026-12-17": 3
     }
   }
 }
