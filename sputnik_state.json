@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T12:45:10.137588+00:00",
+  "updated_at": "2026-12-17T12:47:30.745574+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20697,11 +20697,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/": {
-      "at": "2026-12-17T12:45:10.124892+00:00",
+      "at": "2026-12-17T12:47:30.735568+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T12:45:10.124892+00:00",
+      "at": "2026-12-17T12:47:30.735568+00:00",
       "market": false
     }
   },
@@ -21090,7 +21090,9 @@
         "eurusd": 1.0867,
         "eur": 100.0,
         "shares": 2.2653834149131957,
-        "checks": {},
+        "checks": {
+          "1 settimana": -11.29
+        },
         "bench_price": 724.75
       },
       "CLUSTER|CLF|2026-12-10": {
@@ -22770,8 +22772,6 @@
   },
   "insiders": {
     "seen": [
-      "0002026961-26-000011",
-      "0001919883-26-000010",
       "0001140361-26-048018",
       "0002009371-26-000010",
       "0002052698-26-000010",
@@ -24769,7 +24769,9 @@
       "0001628280-26-079922",
       "0001628280-26-079921",
       "0001628280-26-079920",
-      "0001628280-26-079919"
+      "0001628280-26-079919",
+      "0000849395-26-000020",
+      "0001341767-26-000012"
     ],
     "queue": [],
     "buys": {
