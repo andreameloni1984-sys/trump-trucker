@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-17T21:21:14.716292+00:00",
+  "updated_at": "2026-12-17T21:24:33.275412+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1102,6 +1102,30 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "f0192b5391dfc07d2a98b55b": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+      "primary_url": "",
+      "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+      "published": "Thu, 17 Dec 2026 21:17:16 +0000",
+      "domains": [
+        "ENERGY",
+        "RATES_MACRO"
+      ],
+      "text": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House. From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Doral Declaration, to extending the longest stretch of zero releases at the […] The post At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-17T21:24:33.173147+00:00",
+      "event_id": "f0192b5391dfc07d2a98b55b",
+      "action_reaction": {
+        "event_id": "f0192b5391dfc07d2a98b55b",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "0c0e95dd5790d6f99fc6aeda": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8437,30 +8461,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "3e4190e62a81433d271dc5e8": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43509",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117576637813209602",
-      "title": "The threats being made by the Democrat Party against innocent Republican Donors and Party Members are absolutely unprecedented, and totally illegal. Please report them to the Department of Justice, IMMEDIATELY! If you would like, send them directly to me, your President. These SLEAZEBAGS should go t",
-      "published": "Sat, 07 Nov 2026 18:45:15 +0000",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "The threats being made by the Democrat Party against innocent Republican Donors and Party Members are absolutely unprecedented, and totally illegal. Please report them to the Department of Justice, IMMEDIATELY! If you would like, send them directly to me, your President. These SLEAZEBAGS should go t The threats being made by the Democrat Party against innocent Republican Donors and Party Members are absolutely unprecedented, and totally illegal. Please report them to the Department of Justice, IMMEDIATELY! If you would like, send them directly to me, your President. These SLEAZEBAGS should go to jail for what they are doing. The Senate must act, and stop being pushed around to the point of the Republican Party losing Elections, and worse! Likewise, the DOJ and House of Representatives. Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T23:37:24.997505+00:00",
-      "event_id": "3e4190e62a81433d271dc5e8",
-      "action_reaction": {
-        "event_id": "3e4190e62a81433d271dc5e8",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13716,7 +13716,8 @@
     "24151c188123773dcad7d16a": "2026-12-15T19:39:08.750004+00:00",
     "f001506fcf0f972872706308": "2026-12-16T03:42:09.950211+00:00",
     "df5ea8e929723ab056a71154": "2026-12-16T20:45:08.704784+00:00",
-    "af35c5b5291758a9891cbe4d": "2026-12-17T12:30:10.041469+00:00"
+    "af35c5b5291758a9891cbe4d": "2026-12-17T12:30:10.041469+00:00",
+    "f0192b5391dfc07d2a98b55b": "2026-12-17T21:24:33.173132+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20698,7 +20699,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-17T21:21:14.699877+00:00",
+      "at": "2026-12-17T21:24:33.262117+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
+      "at": "2026-12-17T21:24:33.262117+00:00",
       "market": false
     }
   },
