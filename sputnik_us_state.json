@@ -3132,6 +3132,22 @@
       "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
       "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5"
     },
+    "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f": {
+      "acquired": "2026-12-18T00:47:35.512042+00:00",
+      "acquisition_seconds": 815.512042,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-18T00:34:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f"
+    },
     "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707": {
       "acquired": "2026-12-16T22:02:44.966287+00:00",
       "acquisition_seconds": 524.966287,
@@ -5787,6 +5803,22 @@
       "status": "SCARTARE",
       "title": "EY announces alliance with Workiva to help CFOs accelerate AI transformation with trust and control",
       "url": "https://www.prnewswire.com/news-releases/ey-announces-alliance-with-workiva-to-help-cfos-accelerate-ai-transformation-with-trust-and-control-302969790.html"
+    },
+    "https://www.prnewswire.com/news-releases/fairmount-biotech-opportunities-corp-announces-pricing-of-75-million-initial-public-offering-302971341.html": {
+      "acquired": "2026-12-18T00:47:35.491246+00:00",
+      "acquisition_seconds": 695.491246,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T00:36:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Fairmount Biotech Opportunities Corp. Announces Pricing of $75 Million Initial Public Offering",
+      "url": "https://www.prnewswire.com/news-releases/fairmount-biotech-opportunities-corp-announces-pricing-of-75-million-initial-public-offering-302971341.html"
     },
     "https://www.prnewswire.com/news-releases/farmer-mac-completes-inaugural-mortgage-reinsurance-transaction-enhancing-growth-capacity-and-capital-efficiency-302969868.html": {
       "acquired": "2026-12-17T21:17:41.422792+00:00",
