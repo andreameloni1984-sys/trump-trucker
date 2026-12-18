@@ -3105,38 +3105,6 @@
       "title": "Nvidia’s stock rallies, but the company’s challenges are mounting",
       "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7"
     },
-    "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185": {
-      "acquired": "2026-12-16T14:02:29.025241+00:00",
-      "acquisition_seconds": 989.025241,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T13:46:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Plunging gas prices give shoppers a boost. Retail sales rose sharply in November.",
-      "url": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185"
-    },
-    "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4": {
-      "acquired": "2026-12-16T13:47:25.731026+00:00",
-      "acquisition_seconds": 145.731026,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T13:45:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
-      "url": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4"
-    },
     "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55": {
       "acquired": "2026-12-16T16:47:34.600559+00:00",
       "acquisition_seconds": 394.600559,
@@ -3793,22 +3761,6 @@
       "title": "ARCO Breaks Ground on Fairview One, a 234,578-Square-Foot Industrial Facility Near Omaha",
       "url": "https://www.prnewswire.com/news-releases/arco-breaks-ground-on-fairview-one-a-234-578-square-foot-industrial-facility-near-omaha-302970946.html"
     },
-    "https://www.prnewswire.com/news-releases/argosy-real-estate-partners-launches-argosy-real-estate-credit-a-lower-middle-market-commercial-real-estate-lending-platform-302969329.html": {
-      "acquired": "2026-12-16T13:47:25.733871+00:00",
-      "acquisition_seconds": 385.733871,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T13:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Argosy Real Estate Partners Launches Argosy Real Estate Credit, a Lower Middle Market Commercial Real Estate Lending Platform",
-      "url": "https://www.prnewswire.com/news-releases/argosy-real-estate-partners-launches-argosy-real-estate-credit-a-lower-middle-market-commercial-real-estate-lending-platform-302969329.html"
-    },
     "https://www.prnewswire.com/news-releases/ariescom-launches-native-desktop-trading-app-written-in-rust-302971351.html": {
       "acquired": "2026-12-18T01:02:33.036840+00:00",
       "acquisition_seconds": 153.03684,
@@ -3984,6 +3936,22 @@
       "status": "SCARTARE",
       "title": "Audit Technology Leader Oath Verified and Six Other Companies Form Coalition to Build Trust in AI for Finance",
       "url": "https://www.prnewswire.com/news-releases/audit-technology-leader-oath-verified-and-six-other-companies-form-coalition-to-build-trust-in-ai-for-finance-302968217.html"
+    },
+    "https://www.prnewswire.com/news-releases/bam-capital-sells-nantucket-cove-apartments-302971042.html": {
+      "acquired": "2026-12-18T13:47:35.524087+00:00",
+      "acquisition_seconds": 935.524087,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T13:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BAM Capital Sells Nantucket Cove Apartments",
+      "url": "https://www.prnewswire.com/news-releases/bam-capital-sells-nantucket-cove-apartments-302971042.html"
     },
     "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html": {
       "acquired": "2026-12-16T14:02:29.078600+00:00",
@@ -4272,22 +4240,6 @@
       "status": "SCARTARE",
       "title": "BobaVida Puts AI to Work Selling Popping Pearls, Gets $5.74 Back per Ad Dollar Over Black Friday",
       "url": "https://www.prnewswire.com/news-releases/bobavida-puts-ai-to-work-selling-popping-pearls-gets-5-74-back-per-ad-dollar-over-black-friday-302970941.html"
-    },
-    "https://www.prnewswire.com/news-releases/boxabl-launches-rewards-program-that-lets-fans-earn-cash-for-spreading-the-word-and-referring-home-sales-302968082.html": {
-      "acquired": "2026-12-16T13:47:25.733871+00:00",
-      "acquisition_seconds": 745.733871,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T13:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BOXABL launches rewards program that lets fans earn cash for spreading the word and referring home sales",
-      "url": "https://www.prnewswire.com/news-releases/boxabl-launches-rewards-program-that-lets-fans-earn-cash-for-spreading-the-word-and-referring-home-sales-302968082.html"
     },
     "https://www.prnewswire.com/news-releases/boyd-group-services-inc-announces-fourth-quarter-2026-cash-dividend-302968563.html": {
       "acquired": "2026-12-17T11:02:27.203380+00:00",
@@ -4593,22 +4545,6 @@
       "title": "Centerspace Declares Fourth Quarter 2026 Dividend",
       "url": "https://www.prnewswire.com/news-releases/centerspace-declares-fourth-quarter-2026-dividend-302971443.html"
     },
-    "https://www.prnewswire.com/news-releases/century-support-services-names-mark-lorimer-chief-executive-officer-302968738.html": {
-      "acquired": "2026-12-16T13:47:25.733871+00:00",
-      "acquisition_seconds": 385.733871,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T13:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Century Support Services Names Mark Lorimer Chief Executive Officer",
-      "url": "https://www.prnewswire.com/news-releases/century-support-services-names-mark-lorimer-chief-executive-officer-302968738.html"
-    },
     "https://www.prnewswire.com/news-releases/cerberus-completes-acquisition-of-airbus-us-space-systems-business-and-becomes-republic-space-302970747.html": {
       "acquired": "2026-12-17T14:32:26.170203+00:00",
       "acquisition_seconds": 146.170203,
@@ -4816,22 +4752,6 @@
       "status": "SCARTARE",
       "title": "Considering Travel Insurance? 6 Lesser-Known Facts to Know First",
       "url": "https://www.prnewswire.com/news-releases/considering-travel-insurance-6-lesser-known-facts-to-know-first-302971722.html"
-    },
-    "https://www.prnewswire.com/news-releases/continental-corporate-services-launches-refreshed-brand-and-website-302968733.html": {
-      "acquired": "2026-12-16T13:47:25.733871+00:00",
-      "acquisition_seconds": 445.733871,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T13:40:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Continental Corporate Services Launches Refreshed Brand and Website",
-      "url": "https://www.prnewswire.com/news-releases/continental-corporate-services-launches-refreshed-brand-and-website-302968733.html"
     },
     "https://www.prnewswire.com/news-releases/continued-innovation-and-automation-adoption-poised-to-drive-industrial-technology-investment-activity-302971300.html": {
       "acquired": "2026-12-17T23:03:29.787805+00:00",
@@ -5489,22 +5409,6 @@
       "title": "Financial Finesse's Aimee Anywhere Wins Gold in the Brandon Hall Group 2026 Excellence in Technology Awards",
       "url": "https://www.prnewswire.com/news-releases/financial-finesses-aimee-anywhere-wins-gold-in-the-brandon-hall-group-2026-excellence-in-technology-awards-302969363.html"
     },
-    "https://www.prnewswire.com/news-releases/fintech-week-sf-returns-april-49-2027-bringing-fintech-ai-and-digital-assets-together-across-san-francisco-302968721.html": {
-      "acquired": "2026-12-16T13:47:25.733871+00:00",
-      "acquisition_seconds": 685.733871,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T13:36:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Fintech Week SF Returns April 4-9, 2027, Bringing Fintech, AI and Digital Assets Together Across San Francisco",
-      "url": "https://www.prnewswire.com/news-releases/fintech-week-sf-returns-april-49-2027-bringing-fintech-ai-and-digital-assets-together-across-san-francisco-302968721.html"
-    },
     "https://www.prnewswire.com/news-releases/first-sites-open-for-patient-enrollment-in-frances-detecseps-sepsis-program-using-volitions-nuq-nets-test-302969679.html": {
       "acquired": "2026-12-17T13:17:49.468506+00:00",
       "acquisition_seconds": 49.468506,
@@ -5969,6 +5873,22 @@
       "title": "Hippo Appoints Operating Leader Anne Raimondi to its Board of Directors",
       "url": "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html"
     },
+    "https://www.prnewswire.com/news-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-hivecoin-to-move-from-solana-to-the-txc-network-and-be-listed-on-the-seeds-exchange-302971331.html": {
+      "acquired": "2026-12-18T13:47:35.524087+00:00",
+      "acquisition_seconds": 755.524087,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T13:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hivecoin And Texitcoin Announce Strategic Partnership; Markethive's Utility Coin, Hivecoin, To Move From Solana To The TXC Network And Be Listed On The Seeds Exchange",
+      "url": "https://www.prnewswire.com/news-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-hivecoin-to-move-from-solana-to-the-txc-network-and-be-listed-on-the-seeds-exchange-302971331.html"
+    },
     "https://www.prnewswire.com/news-releases/holiday-gifts-for-undergraduates-12-additional-1-500-scholarships-become-available-through-abes-plain-honest-scholarship-sweepstakes-302968434.html": {
       "acquired": "2026-12-16T14:02:29.078600+00:00",
       "acquisition_seconds": 149.0786,
@@ -6000,22 +5920,6 @@
       "status": "SCARTARE",
       "title": "Homes & Villas by Marriott Bonvoy Gives Guests More Flexibility in How They Pay for Their Stay with Flex Pay Launch",
       "url": "https://www.prnewswire.com/news-releases/homes--villas-by-marriott-bonvoy-gives-guests-more-flexibility-in-how-they-pay-for-their-stay-with-flex-pay-launch-302970848.html"
-    },
-    "https://www.prnewswire.com/news-releases/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-platform-302968727.html": {
-      "acquired": "2026-12-16T13:47:25.733871+00:00",
-      "acquisition_seconds": 625.733871,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T13:37:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Honey Badger Acquires Fior Data to Bring UK Identity Data Directly Into Its Risk Platform",
-      "url": "https://www.prnewswire.com/news-releases/honey-badger-acquires-fior-data-to-bring-uk-identity-data-directly-into-its-risk-platform-302968727.html"
     },
     "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html": {
       "acquired": "2026-12-17T13:17:26.501940+00:00",
