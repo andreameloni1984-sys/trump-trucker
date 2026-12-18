@@ -753,6 +753,22 @@
       "title": "FDA Pathway Places NeOnc Among the Top Biotech Stories in Focus",
       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424551/0/en/fda-pathway-places-neonc-among-the-top-biotech-stories-in-focus.html"
     },
+    "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html": {
+      "acquired": "2026-12-18T21:48:06.971661+00:00",
+      "acquisition_seconds": 2886.971661,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T21:00:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Kandal M Venture Limited Announces Receipt of Nasdaq Notification Letter Regarding Deficiency of Market Value of Publicly Held Shares",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html"
+    },
     "https://www.govinfo.gov/app/details/BILLS-118hres992ih": {
       "acquired": "2026-12-18T19:14:03.905268+00:00",
       "acquisition_seconds": 663.905268,
@@ -2641,22 +2657,6 @@
       "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
       "url": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34"
     },
-    "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38": {
-      "acquired": "2026-12-16T21:47:34.775103+00:00",
-      "acquisition_seconds": 394.775103,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T21:41:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38"
-    },
     "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e": {
       "acquired": "2026-12-17T16:17:06.305100+00:00",
       "acquisition_seconds": 1026.3051,
@@ -2800,6 +2800,22 @@
       "status": "SCARTARE",
       "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
       "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5"
+    },
+    "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1": {
+      "acquired": "2026-12-18T21:48:06.596545+00:00",
+      "acquisition_seconds": 666.596545,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-18T21:37:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1"
     },
     "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f": {
       "acquired": "2026-12-18T00:47:35.512042+00:00",
