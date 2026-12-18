@@ -3020,6 +3020,22 @@
       "title": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
       "url": "https://www.marketwatch.com/story/the-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse-acbc285c"
     },
+    "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5": {
+      "acquired": "2026-12-18T09:47:50.390350+00:00",
+      "acquisition_seconds": 710.39035,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-18T09:36:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+      "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5"
+    },
     "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012": {
       "acquired": "2026-12-16T11:02:33.496497+00:00",
       "acquisition_seconds": 813.496497,
@@ -4139,6 +4155,22 @@
       "status": "SCARTARE",
       "title": "BrokerTech Ventures Welcomes Liberty Mutual Insurance to its Growing Partner Network; Applications Open for 2027 Accelerator",
       "url": "https://www.prnewswire.com/news-releases/brokertech-ventures-welcomes-liberty-mutual-insurance-to-its-growing-partner-network-applications-open-for-2027-accelerator-302971187.html"
+    },
+    "https://www.prnewswire.com/news-releases/building-race-cars-exploring-careers-vantage-foundation-takes-students-to-ferrari-302971619.html": {
+      "acquired": "2026-12-18T09:47:50.435975+00:00",
+      "acquisition_seconds": 590.435975,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T09:38:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Building Race Cars, Exploring Careers: Vantage Foundation Takes Students to Ferrari",
+      "url": "https://www.prnewswire.com/news-releases/building-race-cars-exploring-careers-vantage-foundation-takes-students-to-ferrari-302971619.html"
     },
     "https://www.prnewswire.com/news-releases/bybit-institutional-lowers-fees-and-introduces-passive-liquidity-protection-for-selected-tradfi-markets-302970774.html": {
       "acquired": "2026-12-17T13:17:26.501940+00:00",
