@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T11:30:23.471392+00:00",
+  "updated_at": "2026-12-18T11:32:26.046443+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20729,11 +20729,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-18T11:30:23.456839+00:00",
+      "at": "2026-12-18T11:32:26.034644+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T11:30:23.456839+00:00",
+      "at": "2026-12-18T11:32:26.034644+00:00",
       "market": false
     }
   },
@@ -22923,7 +22923,6 @@
   },
   "insiders": {
     "seen": [
-      "0002167276-26-000004",
       "0001778564-26-000232",
       "0001193125-26-498044",
       "0001472710-26-000008",
@@ -24922,7 +24921,8 @@
       "0001104659-26-138765",
       "0001493152-26-057281",
       "0001140361-26-048690",
-      "0001714174-26-000123"
+      "0001714174-26-000123",
+      "0001104659-26-138835"
     ],
     "queue": [],
     "buys": {
@@ -25038,6 +25038,28 @@
           "price": 3.3,
           "value": 19965.0,
           "acc": "0001104659-26-137550"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-16",
+          "shares": 6250.0,
+          "price": 3.18,
+          "value": 19875.0,
+          "acc": "0001104659-26-138835"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-17",
+          "shares": 6200.0,
+          "price": 3.18,
+          "value": 19716.0,
+          "acc": "0001104659-26-138835"
         }
       ],
       "FCCO": [
