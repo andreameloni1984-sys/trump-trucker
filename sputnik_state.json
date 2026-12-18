@@ -1121,15 +1121,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T18:00:16.868856+00:00",
+  "updated_at": "2026-12-18T18:02:44.468748+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "3bb9c38866d3e5e0d94ad5f9",
+    "TRUTH_ARCHIVE": "b5e48bd3b85966b1790c5093",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "b5e48bd3b85966b1790c5093": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 18, 2026, 12:44 PM Original Post Previously posted December 6, 2026 Donald J. Trump @realDonaldTrump · December 18, 2026, 11:34 AM Original Post The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 18, 2026, 11:18 AM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 7:10 AM Original Post Trump's squeeze on Cuba produces 709 pardons, and a warning for the Ca",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-18T18:02:42.425751+00:00",
+      "event_id": "b5e48bd3b85966b1790c5093",
+      "action_reaction": {
+        "event_id": "b5e48bd3b85966b1790c5093",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "3bb9c38866d3e5e0d94ad5f9": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8459,29 +8480,6 @@
       "event_id": "1502eca09bd530d4145496b7",
       "action_reaction": {
         "event_id": "1502eca09bd530d4145496b7",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "8ce9f1d46713f88570285a73": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "SPACE",
-        "MEDIA",
-        "RATES_MACRO"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 8, 2026, 11:01 AM Original Post I will be interviewed tonight on “60 Minutes.” Hopefully, they will show all the good things we’ve done over the past 2 years, not even including the First Term, which was incredible. If we get help from the Republican Senate, we can still do things that are unbelievable! President DJT Donald J. Trump @realDonaldTrump · November 8, 2026, 10:14 AM Original Post Donald J. Trump @realDonaldTrump · November 8, 2026, 8:49 AM Original Post America took a giant step back in History with the results of the last Election — Even the Stock Market, which has been a “ROCKETSHIP” under “TRUMP,” took a one day, 3 Trillion Dollar loss. But have no fear, we will be back, BIGGER AND STRONGER THAN EVER BEFORE! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 7, 2026, 10:53 PM Original Post Donald J. Trump @realDonaldTrump · November 7, 2026, 4:54 PM Original Post Donald J. Trump",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-08T16:15:42.383561+00:00",
-      "event_id": "8ce9f1d46713f88570285a73",
-      "action_reaction": {
-        "event_id": "8ce9f1d46713f88570285a73",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20731,7 +20729,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T18:00:16.854604+00:00",
+      "at": "2026-12-18T18:02:44.457120+00:00",
       "market": false
     }
   },
@@ -22942,14 +22940,6 @@
   },
   "insiders": {
     "seen": [
-      "0002033535-26-000008",
-      "0000739421-26-000099",
-      "0000739421-26-000101",
-      "0001493152-26-056956",
-      "0000739421-26-000100",
-      "0000739421-26-000104",
-      "0000739421-26-000103",
-      "0000739421-26-000102",
       "0001786877-26-000009",
       "0001540655-26-000047",
       "0000739421-26-000106",
@@ -24941,7 +24931,15 @@
       "0001437749-26-040263",
       "0001041061-26-000227",
       "0001720602-26-000003",
-      "0001045463-26-000031"
+      "0001045463-26-000031",
+      "0001543091-26-000004",
+      "0000912093-26-000130",
+      "0001225208-26-009790",
+      "0001225208-26-009789",
+      "0001225208-26-009788",
+      "0001225208-26-009787",
+      "0001225208-26-009786",
+      "0001225208-26-009785"
     ],
     "queue": [],
     "buys": {
