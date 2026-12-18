@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T13:45:13.325910+00:00",
+  "updated_at": "2026-12-18T13:47:22.135525+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20732,7 +20732,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T13:45:13.311536+00:00",
+      "at": "2026-12-18T13:47:21.810270+00:00",
       "market": false
     }
   },
@@ -21735,6 +21735,21 @@
         "eurusd": 1.073,
         "eur": 100.0,
         "shares": 3.354184205014666,
+        "checks": {},
+        "bench_price": 719.14
+      },
+      "CLUSTER|LIS|2026-12-18": {
+        "key": "CLUSTER|LIS|2026-12-18",
+        "who": "2 dirigenti di Lis Technologies Inc",
+        "ticker": "LIS",
+        "name": "Lis Technologies Inc",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: President 246 mila $, CEO and Chairman 246 mila $",
+        "opened_at": "2026-12-18T13:47:20.792966+00:00",
+        "price": 9.03,
+        "eurusd": 1.0703,
+        "eur": 100.0,
+        "shares": 11.823110997529605,
         "checks": {},
         "bench_price": 719.14
       }
@@ -22922,10 +22937,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-498034",
-      "0001632468-26-000016",
-      "0002097626-26-000006",
-      "0001743881-26-000063",
       "0001743881-26-000061",
       "0001743881-26-000059",
       "0001786240-26-000009",
@@ -24921,7 +24932,11 @@
       "0001213900-26-130687",
       "0001193125-26-502180",
       "0001193125-26-502178",
-      "0001209929-26-000009"
+      "0001209929-26-000009",
+      "0001304079-26-000016",
+      "0001493152-26-057296",
+      "0001104659-26-138898",
+      "0001493152-26-057295"
     ],
     "queue": [],
     "buys": {
@@ -34602,6 +34617,30 @@
           "value": 15289.22,
           "acc": "0001213900-26-130687"
         }
+      ],
+      "LIS": [
+        {
+          "ticker": "LIS",
+          "issuer": "LIS Technologies Inc",
+          "owner": "Liebenberg Christo Johannes",
+          "title": "President",
+          "date": "2026-12-17",
+          "shares": 41000.0,
+          "price": 6.0,
+          "value": 246000.0,
+          "acc": "0001493152-26-057295"
+        },
+        {
+          "ticker": "LIS",
+          "issuer": "LIS Technologies Inc",
+          "owner": "Yu Jiang",
+          "title": "CEO and Chairman",
+          "date": "2026-12-17",
+          "shares": 41000.0,
+          "price": 6.0,
+          "value": 246000.0,
+          "acc": "0001493152-26-057296"
+        }
       ]
     },
     "signals": {
@@ -34662,10 +34701,11 @@
       "ABSI": "2026-12-17",
       "LIF": "2026-12-17",
       "XPRO": "2026-12-17",
-      "EML": "2026-12-18"
+      "EML": "2026-12-18",
+      "LIS": "2026-12-18"
     },
     "msg_day": {
-      "2026-12-18": 1
+      "2026-12-18": 2
     }
   }
 }
