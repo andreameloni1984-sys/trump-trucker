@@ -1091,9 +1091,37 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "31851aac46b9ea889d4f90cb": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003365",
+      "form": "SCHEDULE 13D/A",
+      "filed_at": "2026-12-17",
+      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003365/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "event_id": "31851aac46b9ea889d4f90cb",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "69119555b1b284dba02a6cf6": {
+      "source": "SEC_EDGAR",
+      "cik": "0000921669",
+      "accession": "0001539497-26-003364",
+      "form": "SCHEDULE 13D/A",
+      "filed_at": "2026-12-17",
+      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
+      "company": "ICAHN CARL C",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003364/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "event_id": "69119555b1b284dba02a6cf6",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T02:30:34.066264+00:00",
+  "updated_at": "2026-12-18T02:32:22.548693+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -19916,7 +19944,9 @@
     "4fdf510767cea5ac390ed05d": "2026-12-12T02:32:14.520961+00:00",
     "1fdb01c17c40e0a5b5d6b816": "2026-12-14T22:17:13.417569+00:00",
     "3e645a95085e0d1239e77c58": "2026-12-16T01:02:13.525130+00:00",
-    "076062db05afcedc3c380be1": "2026-12-17T11:13:50.791100+00:00"
+    "076062db05afcedc3c380be1": "2026-12-17T11:13:50.791100+00:00",
+    "31851aac46b9ea889d4f90cb": "2026-12-18T02:32:18.611151+00:00",
+    "69119555b1b284dba02a6cf6": "2026-12-18T02:32:18.611151+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -20457,7 +20487,7 @@
   "analyst_counts": {
     "Trump": 33,
     "chiamate al mercato": 0,
-    "quote/comunicati": 10,
+    "quote/comunicati": 12,
     "operazioni miliardari": 5
   },
   "analyst_report_week": "2026-W50",
@@ -20699,11 +20729,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-18T02:30:34.047801+00:00",
+      "at": "2026-12-18T02:32:21.752162+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T02:30:34.047801+00:00",
+      "at": "2026-12-18T02:32:21.752162+00:00",
       "market": false
     }
   },
@@ -22893,12 +22923,6 @@
   },
   "insiders": {
     "seen": [
-      "0001827722-26-000007",
-      "0000905148-26-005351",
-      "0001628280-26-079403",
-      "0001193125-26-497963",
-      "0001193125-26-497961",
-      "0001185185-26-006063",
       "0001104659-26-137460",
       "0001104659-26-137459",
       "0001104659-26-137458",
@@ -24892,7 +24916,13 @@
       "0001646649-26-000046",
       "0001680739-26-000017",
       "0001454001-26-000005",
-      "0001104659-26-138689"
+      "0001104659-26-138689",
+      "0001104659-26-138700",
+      "0001104659-26-138699",
+      "0001104659-26-138698",
+      "0001104659-26-138694",
+      "0001104659-26-138692",
+      "0001104659-26-138691"
     ],
     "queue": [],
     "buys": {
