@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T18:45:12.670942+00:00",
+  "updated_at": "2026-12-18T18:47:36.814704+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20726,7 +20726,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T18:45:12.659507+00:00",
+      "at": "2026-12-18T18:47:36.802890+00:00",
       "market": false
     }
   },
@@ -21302,7 +21302,9 @@
         "eurusd": 1.0782,
         "eur": 100.0,
         "shares": 1.7076964001384456,
-        "checks": {},
+        "checks": {
+          "1 settimana": 2.31
+        },
         "bench_price": 709.89
       },
       "CLUSTER|CWGL|2026-12-11": {
@@ -22939,7 +22941,6 @@
   },
   "insiders": {
     "seen": [
-      "0001022671-26-000191",
       "0001022671-26-000190",
       "0001022671-26-000189",
       "0001022671-26-000188",
@@ -24938,7 +24939,8 @@
       "0001357479-26-000005",
       "0001216549-26-000006",
       "0001419536-26-000202",
-      "0001419536-26-000201"
+      "0001419536-26-000201",
+      "0000779152-26-000143"
     ],
     "queue": [],
     "buys": {
