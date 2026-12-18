@@ -753,6 +753,22 @@
       "title": "FDA Pathway Places NeOnc Among the Top Biotech Stories in Focus",
       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424551/0/en/fda-pathway-places-neonc-among-the-top-biotech-stories-in-focus.html"
     },
+    "https://www.govinfo.gov/app/details/BILLS-118hres992ih": {
+      "acquired": "2026-12-18T19:14:03.905268+00:00",
+      "acquisition_seconds": 663.905268,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-18T19:03:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H. Res. 992 (IH) - Recognizing February 4, 2024, as \"World Cancer Day\", and its theme \"Close the Care Gap\", to raise awareness about and launch efforts to eliminate racial and ethnic inequities and disparities in cancer care both in the United States and globally.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-118hres992ih"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hconres126rfs": {
       "acquired": "2026-12-17T06:02:28.421175+00:00",
       "acquisition_seconds": 683.421175,
@@ -2577,22 +2593,6 @@
       "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
       "url": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34"
     },
-    "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903": {
-      "acquired": "2026-12-16T19:32:27.865486+00:00",
-      "acquisition_seconds": 1707.865486,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T19:04:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Here’s how to get your spark back at work",
-      "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903"
-    },
     "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38": {
       "acquired": "2026-12-16T21:47:34.775103+00:00",
       "acquisition_seconds": 394.775103,
@@ -2800,22 +2800,6 @@
       "status": "SCARTARE",
       "title": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
       "url": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d"
-    },
-    "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5": {
-      "acquired": "2026-12-16T19:17:24.596800+00:00",
-      "acquisition_seconds": 324.5968,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T19:12:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
-      "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5"
     },
     "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4": {
       "acquired": "2026-12-17T12:02:29.020853+00:00",
@@ -6368,6 +6352,22 @@
       "status": "SCARTARE",
       "title": "J.F. Lehman & Company Raises $4 Billion for Oversubscribed Fund VII",
       "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-raises-4-billion-for-oversubscribed-fund-vii-302971289.html"
+    },
+    "https://www.prnewswire.com/news-releases/jf-lehman--company-wirbt-4-milliarden-us-dollar-fur-uberzeichneten-fund-vii-ein-302971990.html": {
+      "acquired": "2026-12-18T19:14:03.857654+00:00",
+      "acquisition_seconds": 603.857654,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T19:04:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "J.F. Lehman & Company wirbt 4 Milliarden US-Dollar für überzeichneten Fund VII ein",
+      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-wirbt-4-milliarden-us-dollar-fur-uberzeichneten-fund-vii-ein-302971990.html"
     },
     "https://www.prnewswire.com/news-releases/jll-income-property-trust-expands-allocation-to-attractive-real-estate-debt-investments-302969965.html": {
       "acquired": "2026-12-16T23:47:38.881159+00:00",
