@@ -1093,7 +1093,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T00:30:13.822869+00:00",
+  "updated_at": "2026-12-18T00:32:07.172585+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20699,11 +20699,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-18T00:30:13.808859+00:00",
+      "at": "2026-12-18T00:32:07.161006+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T00:30:13.808859+00:00",
+      "at": "2026-12-18T00:32:07.161006+00:00",
       "market": false
     }
   },
@@ -22893,17 +22893,6 @@
   },
   "insiders": {
     "seen": [
-      "0001526624-26-000025",
-      "0002129863-26-000013",
-      "0002048593-26-000015",
-      "0001950129-26-000008",
-      "0001437827-26-000011",
-      "0002043648-26-000003",
-      "0002068039-26-000004",
-      "0001693376-26-000007",
-      "0001954770-26-000006",
-      "0001915814-26-000012",
-      "0000905148-26-005349",
       "0002074844-26-000018",
       "0002076000-26-000018",
       "0001379160-26-000055",
@@ -24892,7 +24881,18 @@
       "0001628280-26-080187",
       "0001493152-26-057260",
       "0001193125-26-501686",
-      "0001398344-26-021945"
+      "0001398344-26-021945",
+      "0001437749-26-040202",
+      "0002090886-26-000014",
+      "0001887616-26-000026",
+      "0001887627-26-000014",
+      "0001887623-26-000025",
+      "0002141061-26-000006",
+      "0002051813-26-000015",
+      "0001666121-26-000042",
+      "0001666120-26-000057",
+      "0001104659-26-138625",
+      "0001493152-26-057270"
     ],
     "queue": [],
     "buys": {
@@ -26257,6 +26257,61 @@
           "price": 124.6649,
           "value": 473726.62,
           "acc": "0001666120-26-000056"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-16",
+          "shares": 2000.0,
+          "price": 122.484,
+          "value": 244968.0,
+          "acc": "0001666120-26-000057"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-16",
+          "shares": 2100.0,
+          "price": 124.0314,
+          "value": 260465.94,
+          "acc": "0001666120-26-000057"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-16",
+          "shares": 700.0,
+          "price": 121.27,
+          "value": 84889.0,
+          "acc": "0001666120-26-000057"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-16",
+          "shares": 5863.0,
+          "price": 125.1531,
+          "value": 733772.6253,
+          "acc": "0001666120-26-000057"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-16",
+          "shares": 2737.0,
+          "price": 125.9502,
+          "value": 344725.6974,
+          "acc": "0001666120-26-000057"
         }
       ],
       "DCM": [
@@ -34436,6 +34491,19 @@
           "price": 8.899,
           "value": 88989.99999999999,
           "acc": "0001866175-26-000151"
+        }
+      ],
+      "IE": [
+        {
+          "ticker": "IE",
+          "issuer": "Ivanhoe Electric Inc.",
+          "owner": "Melvin Joseph Taylor",
+          "title": "President and CEO",
+          "date": "2026-12-17",
+          "shares": 27000.0,
+          "price": 5.5673,
+          "value": 150317.1,
+          "acc": "0001104659-26-138625"
         }
       ]
     },
