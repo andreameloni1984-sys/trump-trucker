@@ -1121,15 +1121,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T16:45:43.929560+00:00",
+  "updated_at": "2026-12-18T16:47:36.364071+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "c5a4f86e5c09aab731cf182e",
+    "TRUTH_ARCHIVE": "3bb9c38866d3e5e0d94ad5f9",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "3bb9c38866d3e5e0d94ad5f9": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 18, 2026, 11:34 AM Original Post The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into Law. Congratulations to Republicans and Democrats alike! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 18, 2026, 11:18 AM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 7:10 AM Original Post Trump's squeeze on Cuba produces 709 pardons, and a warning for the Castros: https:// justthenews.com/government/whi te-house/trumps-squeeze-cuba-produces-709-pardons-and-warning-cas",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-18T16:47:35.578384+00:00",
+      "event_id": "3bb9c38866d3e5e0d94ad5f9",
+      "action_reaction": {
+        "event_id": "3bb9c38866d3e5e0d94ad5f9",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "c5a4f86e5c09aab731cf182e": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8461,29 +8482,6 @@
       "event_id": "8ce9f1d46713f88570285a73",
       "action_reaction": {
         "event_id": "8ce9f1d46713f88570285a73",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "f3dd016d2288efc8d1a89d79": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43524",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117578791772773790",
-      "title": "Quote post from November 8, 2026",
-      "published": "Sun, 08 Nov 2026 03:53:01 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 8, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117577381997659473 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-08T09:31:37.313495+00:00",
-      "event_id": "f3dd016d2288efc8d1a89d79",
-      "action_reaction": {
-        "event_id": "f3dd016d2288efc8d1a89d79",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20733,7 +20731,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T16:45:43.917073+00:00",
+      "at": "2026-12-18T16:47:36.352481+00:00",
       "market": false
     }
   },
@@ -21275,7 +21273,9 @@
         "eurusd": 1.0791,
         "eur": 100.0,
         "shares": 4.105282017753415,
-        "checks": {},
+        "checks": {
+          "1 settimana": 3.91
+        },
         "bench_price": 708.8
       },
       "CLUSTER|UEC|2026-12-11": {
@@ -22942,14 +22942,6 @@
   },
   "insiders": {
     "seen": [
-      "0001924910-26-000002",
-      "0001366000-26-000003",
-      "0001796635-26-000014",
-      "0001437749-26-039959",
-      "0001437749-26-039958",
-      "0001193125-26-498120",
-      "0001193125-26-498118",
-      "0001214659-26-015489",
       "0001104659-26-137550",
       "0001104659-26-137547",
       "0002170321-26-000004",
@@ -24941,7 +24933,15 @@
       "0001193125-26-502614",
       "0001193125-26-502595",
       "0001193125-26-502592",
-      "0000723188-26-000122"
+      "0000723188-26-000122",
+      "0001193125-26-502645",
+      "0001193125-26-502644",
+      "0001193125-26-502643",
+      "0001193125-26-502640",
+      "0001193125-26-502638",
+      "0001193125-26-502626",
+      "0001193125-26-502620",
+      "0001193125-26-502618"
     ],
     "queue": [],
     "buys": {
