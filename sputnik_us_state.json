@@ -16,22 +16,6 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
     },
-    "https://truthsocial.com/@realDonaldTrump/117798242471807596": {
-      "acquired": "2026-12-16T22:47:34.499097+00:00",
-      "acquisition_seconds": 2721.499097,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-16T22:02:13+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 16, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117798242471807596"
-    },
     "https://truthsocial.com/@realDonaldTrump/117798605415313916": {
       "acquired": "2026-12-17T00:32:26.604875+00:00",
       "acquisition_seconds": 3475.604875,
@@ -2721,6 +2705,22 @@
       "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
       "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae"
     },
+    "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34": {
+      "acquired": "2026-12-18T22:02:43.238085+00:00",
+      "acquisition_seconds": 943.238085,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-18T21:47:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34"
+    },
     "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5": {
       "acquired": "2026-12-17T10:17:29.004943+00:00",
       "acquisition_seconds": 149.004943,
@@ -2832,22 +2832,6 @@
       "status": "SCARTARE",
       "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
       "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f"
-    },
-    "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707": {
-      "acquired": "2026-12-16T22:02:44.966287+00:00",
-      "acquisition_seconds": 524.966287,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T21:54:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
-      "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707"
     },
     "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d": {
       "acquired": "2026-12-17T19:47:29.869324+00:00",
@@ -6400,22 +6384,6 @@
       "status": "SCARTARE",
       "title": "JumpCloud's 2026 Recap: Advancing Secure, Intelligent IT for Enterprises",
       "url": "https://www.prnewswire.com/news-releases/jumpclouds-2026-recap-advancing-secure-intelligent-it-for-enterprises-302970958.html"
-    },
-    "https://www.prnewswire.com/news-releases/keesler-federals-susan-song-named-the-financial-brands-2026-growth-marketing-executive-of-the-year-cmo-category-302969885.html": {
-      "acquired": "2026-12-16T22:02:45.016563+00:00",
-      "acquisition_seconds": 525.016563,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T21:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Keesler Federal's Susan Song Named The Financial Brand's 2026 Growth Marketing Executive of the Year, CMO Category",
-      "url": "https://www.prnewswire.com/news-releases/keesler-federals-susan-song-named-the-financial-brands-2026-growth-marketing-executive-of-the-year-cmo-category-302969885.html"
     },
     "https://www.prnewswire.com/news-releases/kucoin-eu-takes-decisive-steps-to-strengthen-its-independence-and-reaffirms-its-commitment-to-europe-302971063.html": {
       "acquired": "2026-12-17T17:32:28.842363+00:00",
