@@ -16,39 +16,6 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
     },
-    "https://truthsocial.com/@realDonaldTrump/117797459354516285": {
-      "acquired": "2026-12-16T19:32:27.861185+00:00",
-      "acquisition_seconds": 2963.861185,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-16T18:43:04+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 16, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117797459354516285"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117797460129314772": {
-      "acquired": "2026-12-16T18:47:24.804517+00:00",
-      "acquisition_seconds": 250.398255,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-16T18:43:16.210000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117797459354516285",
-      "url": "https://truthsocial.com/@realDonaldTrump/117797460129314772"
-    },
     "https://truthsocial.com/@realDonaldTrump/117798242471807596": {
       "acquired": "2026-12-16T22:47:34.499097+00:00",
       "acquisition_seconds": 2721.499097,
@@ -3138,6 +3105,22 @@
       "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not last, according to these strategists.",
       "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147"
     },
+    "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0": {
+      "acquired": "2026-12-18T18:47:51.658215+00:00",
+      "acquisition_seconds": 651.658215,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-18T18:37:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Warren Buffett’s will is full of information — but is it too much information?",
+      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0"
+    },
     "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef": {
       "acquired": "2026-12-18T10:32:43.016890+00:00",
       "acquisition_seconds": 37963.01689,
@@ -3265,6 +3248,22 @@
       "status": "SCARTARE",
       "title": "14 Press Releases You Need to See This Week",
       "url": "https://www.prnewswire.com/news-releases/14-press-releases-you-need-to-see-this-week-302971419.html"
+    },
+    "https://www.prnewswire.com/news-releases/3-800-plus-passengers-zero-carry-ons-race-for-life-rescues-biggest-year-yet-302971963.html": {
+      "acquired": "2026-12-18T18:47:51.757552+00:00",
+      "acquisition_seconds": 1011.757552,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T18:31:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "3,800-Plus Passengers, Zero Carry-Ons: Race for Life Rescue's Biggest Year Yet",
+      "url": "https://www.prnewswire.com/news-releases/3-800-plus-passengers-zero-carry-ons-race-for-life-rescues-biggest-year-yet-302971963.html"
     },
     "https://www.prnewswire.com/news-releases/8-partners-names-monica-lee-chief-commercial-officer-8-americas-greg-kritz-appointed-global-president-of-world-insurance-wis-302970209.html": {
       "acquired": "2026-12-17T13:47:25.915916+00:00",
@@ -7618,6 +7617,22 @@
       "title": "Royal Bank of Canada voltooit de overname van Yarra Capital Management",
       "url": "https://www.prnewswire.com/news-releases/royal-bank-of-canada-voltooit-de-overname-van-yarra-capital-management-302970452.html"
     },
+    "https://www.prnewswire.com/news-releases/rsm-survey-us-middle-market-companies-gear-up-for-growth-in-2027-amid-persistent-inflation-302971968.html": {
+      "acquired": "2026-12-18T18:47:51.757552+00:00",
+      "acquisition_seconds": 171.757552,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T18:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "RSM Survey: U.S. Middle Market Companies Gear up for Growth in 2027 Amid Persistent Inflation",
+      "url": "https://www.prnewswire.com/news-releases/rsm-survey-us-middle-market-companies-gear-up-for-growth-in-2027-amid-persistent-inflation-302971968.html"
+    },
     "https://www.prnewswire.com/news-releases/san-juan-basin-royalty-trust-declares-no-cash-distribution-for-december-2026-302971428.html": {
       "acquired": "2026-12-18T13:33:01.300596+00:00",
       "acquisition_seconds": 181.300596,
@@ -8097,22 +8112,6 @@
       "status": "SCARTARE",
       "title": "Toto Finance and the Litecoin Foundation Partner to Bring Tokenized Copper to Litecoin",
       "url": "https://www.prnewswire.com/news-releases/toto-finance-and-the-litecoin-foundation-partner-to-bring-tokenized-copper-to-litecoin-302970699.html"
-    },
-    "https://www.prnewswire.com/news-releases/trading-volumes-climb-at-retail-platforms-as-us-exchanges-move-toward-23-hour-days-302969705.html": {
-      "acquired": "2026-12-16T18:47:24.768941+00:00",
-      "acquisition_seconds": 144.768941,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T18:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Trading Volumes Climb at Retail Platforms as U.S. Exchanges Move Toward 23-Hour Days",
-      "url": "https://www.prnewswire.com/news-releases/trading-volumes-climb-at-retail-platforms-as-us-exchanges-move-toward-23-hour-days-302969705.html"
     },
     "https://www.prnewswire.com/news-releases/travis-manion-foundation-receives-5-million-grant-from-lilly-endowment-to-advance-nationwide-veteran-led-volunteer-network-302971283.html": {
       "acquired": "2026-12-17T22:32:46.025278+00:00",
