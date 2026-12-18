@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T12:30:29.870004+00:00",
+  "updated_at": "2026-12-18T12:32:21.000801+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20732,7 +20732,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T12:30:29.855713+00:00",
+      "at": "2026-12-18T12:32:20.983770+00:00",
       "market": false
     }
   },
@@ -22922,7 +22922,6 @@
   },
   "insiders": {
     "seen": [
-      "0001213900-26-129855",
       "0001213900-26-129854",
       "0001213900-26-129853",
       "0001213900-26-129852",
@@ -24921,7 +24920,8 @@
       "0001628280-26-080230",
       "0001628280-26-080228",
       "0001628280-26-080226",
-      "0001628280-26-080224"
+      "0001628280-26-080224",
+      "0001178913-26-005783"
     ],
     "queue": [],
     "buys": {
@@ -26909,6 +26909,28 @@
           "price": 5.3,
           "value": 530.0,
           "acc": "0001178913-26-005737"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 23.0,
+          "price": 5.3,
+          "value": 121.89999999999999,
+          "acc": "0001178913-26-005783"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-17",
+          "shares": 290.0,
+          "price": 5.2379,
+          "value": 1518.991,
+          "acc": "0001178913-26-005783"
         }
       ],
       "BBCI": [
