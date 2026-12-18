@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T19:45:14.533013+00:00",
+  "updated_at": "2026-12-18T19:47:28.642137+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20728,11 +20728,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T19:45:14.513381+00:00",
+      "at": "2026-12-18T19:47:28.630065+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-18T19:45:14.513381+00:00",
+      "at": "2026-12-18T19:47:28.630065+00:00",
       "market": false
     }
   },
@@ -22949,10 +22949,6 @@
   },
   "insiders": {
     "seen": [
-      "0001225208-26-009677",
-      "0001225208-26-009676",
-      "0001225208-26-009675",
-      "0001193125-26-498592",
       "0001193125-26-498589",
       "0002117905-26-000065",
       "0001193125-26-498649",
@@ -24948,7 +24944,11 @@
       "0001253352-26-000014",
       "0001228621-26-000007",
       "0001950129-26-000010",
-      "0000898243-26-000044"
+      "0000898243-26-000044",
+      "0001193125-26-503070",
+      "0001104659-26-139070",
+      "0001631680-26-000002",
+      "0001193125-26-503063"
     ],
     "queue": [],
     "buys": {
