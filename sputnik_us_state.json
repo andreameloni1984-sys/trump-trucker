@@ -6785,22 +6785,6 @@
       "title": "NASB Financial, Inc. Announces Financial Results",
       "url": "https://www.prnewswire.com/news-releases/nasb-financial-inc-announces-financial-results-302971215.html"
     },
-    "https://www.prnewswire.com/news-releases/natural-urges-federal-regulators-to-recognize-ai-agents-as-third-parties-to-banks-302969935.html": {
-      "acquired": "2026-12-16T23:02:34.066862+00:00",
-      "acquisition_seconds": 214.066862,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T22:59:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Natural Urges Federal Regulators to Recognize AI Agents as Third Parties to Banks",
-      "url": "https://www.prnewswire.com/news-releases/natural-urges-federal-regulators-to-recognize-ai-agents-as-third-parties-to-banks-302969935.html"
-    },
     "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html": {
       "acquired": "2026-12-17T13:47:25.915916+00:00",
       "acquisition_seconds": 145.915916,
@@ -8417,6 +8401,22 @@
       "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
     },
+    "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e": {
+      "acquired": "2026-12-18T23:07:59.710861+00:00",
+      "acquisition_seconds": 6920.710861,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "sec",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "agency",
+      "penalized": [],
+      "published": "2026-12-18T21:12:39+00:00",
+      "source": "SEC",
+      "status": "SCARTARE",
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+    },
     "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed": {
       "acquired": "2026-12-17T05:02:22.267597+00:00",
       "acquisition_seconds": 226.267597,
@@ -8432,22 +8432,6 @@
       "status": "SCARTARE",
       "title": "Congressional Bill H.R. 185 Vetoed",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed"
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade": {
-      "acquired": "2026-12-16T23:02:34.105531+00:00",
-      "acquisition_seconds": 526.105531,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-16T22:53:48+00:00",
-      "source": "Casa Bianca – comunicati",
-      "status": "SCARTARE",
-      "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights": {
       "acquired": "2026-12-17T16:02:27.544924+00:00",
