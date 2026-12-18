@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T23:15:13.769264+00:00",
+  "updated_at": "2026-12-18T23:17:17.572146+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20732,7 +20732,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-18T23:15:13.754654+00:00",
+      "at": "2026-12-18T23:17:17.558358+00:00",
       "market": false
     }
   },
@@ -22970,7 +22970,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-079805",
       "0001792549-26-000041",
       "0001628280-26-079804",
       "0001838139-26-000042",
@@ -24969,7 +24968,8 @@
       "0001628280-26-080492",
       "0001183010-26-000086",
       "0001193125-26-503520",
-      "0001663651-26-000028"
+      "0001663651-26-000028",
+      "0001213900-26-131055"
     ],
     "queue": [],
     "buys": {
