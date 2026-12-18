@@ -432,6 +432,22 @@
       "title": "Video post from December 18, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117808553091614613"
     },
+    "https://truthsocial.com/@realDonaldTrump/117808651866525796": {
+      "acquired": "2026-12-18T19:02:28.673995+00:00",
+      "acquisition_seconds": 3180.673995,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-18T18:09:28+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 18, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117808651866525796"
+    },
     "https://truthsocial.com/@realDonaldTrump/117808653204575236": {
       "acquired": "2026-12-18T18:18:25.666277+00:00",
       "acquisition_seconds": 517.749696,
@@ -2497,22 +2513,6 @@
       "title": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
       "url": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9"
     },
-    "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959": {
-      "acquired": "2026-12-16T19:02:30.347121+00:00",
-      "acquisition_seconds": 810.347121,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-16T18:49:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Bond-market warnings about an economic slowdown are growing louder by the day",
-      "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959"
-    },
     "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e": {
       "acquired": "2026-12-17T22:02:38.318584+00:00",
       "acquisition_seconds": 938.318584,
@@ -3264,6 +3264,22 @@
       "status": "SCARTARE",
       "title": "3,800-Plus Passengers, Zero Carry-Ons: Race for Life Rescue's Biggest Year Yet",
       "url": "https://www.prnewswire.com/news-releases/3-800-plus-passengers-zero-carry-ons-race-for-life-rescues-biggest-year-yet-302971963.html"
+    },
+    "https://www.prnewswire.com/news-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experience-302971984.html": {
+      "acquired": "2026-12-18T19:02:28.601028+00:00",
+      "acquisition_seconds": 748.601028,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-18T18:50:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience",
+      "url": "https://www.prnewswire.com/news-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experience-302971984.html"
     },
     "https://www.prnewswire.com/news-releases/8-partners-names-monica-lee-chief-commercial-officer-8-americas-greg-kritz-appointed-global-president-of-world-insurance-wis-302970209.html": {
       "acquired": "2026-12-17T13:47:25.915916+00:00",
@@ -5280,22 +5296,6 @@
       "status": "SCARTARE",
       "title": "Green Courte Partners and OneStreet Residential Form Joint Venture to Develop Active-Adult Cottage Community in Greenville, South Carolina",
       "url": "https://www.prnewswire.com/news-releases/green-courte-partners-and-onestreet-residential-form-joint-venture-to-develop-active-adult-cottage-community-in-greenville-south-carolina-302971035.html"
-    },
-    "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-brazilian-startup-mottu-in-125m-funding-round-at-1-2b-valuation-302969546.html": {
-      "acquired": "2026-12-16T19:02:30.349781+00:00",
-      "acquisition_seconds": 150.349781,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-16T19:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Greenberg Traurig Represents Brazilian Startup Mottu in $125M Funding Round at $1.2B Valuation",
-      "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-represents-brazilian-startup-mottu-in-125m-funding-round-at-1-2b-valuation-302969546.html"
     },
     "https://www.prnewswire.com/news-releases/greenberg-traurigs-dina-conlin-honored-with-connect-cre-2026-lawyers-in-real-estate-award-302970980.html": {
       "acquired": "2026-12-17T18:32:52.857891+00:00",
