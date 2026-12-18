@@ -1121,7 +1121,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T13:12:12.358598+00:00",
+  "updated_at": "2026-12-18T13:14:50.227533+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20732,7 +20732,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T13:12:12.347713+00:00",
+      "at": "2026-12-18T13:14:50.214758+00:00",
       "market": false
     }
   },
@@ -22922,8 +22922,6 @@
   },
   "insiders": {
     "seen": [
-      "0001213900-26-129853",
-      "0001213900-26-129852",
       "0001193125-26-498039",
       "0001577526-26-000204",
       "0001193125-26-498036",
@@ -24921,7 +24919,9 @@
       "0001628280-26-080226",
       "0001628280-26-080224",
       "0001178913-26-005783",
-      "0001193125-26-502157"
+      "0001193125-26-502157",
+      "0000912093-26-000126",
+      "0001213900-26-130687"
     ],
     "queue": [],
     "buys": {
@@ -34588,6 +34588,19 @@
           "price": 5.5673,
           "value": 150317.1,
           "acc": "0001104659-26-138625"
+        }
+      ],
+      "PYPD": [
+        {
+          "ticker": "PYPD",
+          "issuer": "PolyPid Ltd.",
+          "owner": "Akselbrad Dikla Czaczkes",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-17",
+          "shares": 4166.0,
+          "price": 3.67,
+          "value": 15289.22,
+          "acc": "0001213900-26-130687"
         }
       ]
     },
