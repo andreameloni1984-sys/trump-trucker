@@ -1121,15 +1121,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T12:15:30.446651+00:00",
+  "updated_at": "2026-12-18T12:17:22.023502+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "0c0e95dd5790d6f99fc6aeda",
+    "TRUTH_ARCHIVE": "31fe8722ef3b79b27a94b3db",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "31fe8722ef3b79b27a94b3db": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 18, 2026, 7:10 AM Original Post Trump's squeeze on Cuba produces 709 pardons, and a warning for the Castros: https:// justthenews.com/government/whi te-house/trumps-squeeze-cuba-produces-709-pardons-and-warning-castros justthenews.com Trump's squeeze on Cuba produces 709 pardons, and a warning for the Castros \"This is a president of action. That's why I would bet anything that that regime will not survive President Trump's last two years.\" Donald J. Trump @realDonaldTrump · December 18, 2026, 7:10 AM Original Post Trump vetoes second Epstein records legislation, calls it unconstitutional: https:// justthenews.com/politics-polic y/all-things-trump/down-wire-trump-vetos-unconstitutional-epstein-files-transparency justthenews.com Trump vetoes second Epstein records legislation, calls it unconstitutional House lawmakers are set to vote Thursday morning to overturn the president's late-night veto of Epstein Files Tra",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-18T12:17:21.243062+00:00",
+      "event_id": "31fe8722ef3b79b27a94b3db",
+      "action_reaction": {
+        "event_id": "31fe8722ef3b79b27a94b3db",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "f0192b5391dfc07d2a98b55b": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8462,29 +8484,6 @@
       "action_reaction": {
         "event_id": "00bbab8fa0cf521697a3f652",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "400702d6cc01b700c4442a7f": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43508",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117576618491350292",
-      "title": "I am pleased to announce that the Great Dana White, a violent Fighter and Warrior, has been offered the job of Press Secretary of the United States. I have requested that he bring with him assistants, even though some are not from our Country, of Islam Makhachev, Khabib Nurmagomedov, Justin Gaethje,",
-      "published": "Sat, 07 Nov 2026 18:40:20 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "I am pleased to announce that the Great Dana White, a violent Fighter and Warrior, has been offered the job of Press Secretary of the United States. I have requested that he bring with him assistants, even though some are not from our Country, of Islam Makhachev, Khabib Nurmagomedov, Justin Gaethje, I am pleased to announce that the Great Dana White, a violent Fighter and Warrior, has been offered the job of Press Secretary of the United States. I have requested that he bring with him assistants, even though some are not from our Country, of Islam Makhachev, Khabib Nurmagomedov, Justin Gaethje, Daniel Cormier, Amanda Nunes, and Kayla Harris. We need these people to defend us against the Lunatic Left. Dana will be a Press Secretary like none other. Dana, please take the job! President DONALD J. TRUMP View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-07T23:37:24.997632+00:00",
-      "event_id": "400702d6cc01b700c4442a7f",
-      "action_reaction": {
-        "event_id": "400702d6cc01b700c4442a7f",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -20729,11 +20728,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43972": {
-      "at": "2026-12-18T12:15:30.430438+00:00",
+      "at": "2026-12-18T12:17:22.007064+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/": {
-      "at": "2026-12-18T12:15:30.430438+00:00",
+      "at": "2026-12-18T12:17:22.007064+00:00",
       "market": false
     }
   },
@@ -22923,14 +22922,6 @@
   },
   "insiders": {
     "seen": [
-      "0001946978-26-000002",
-      "0001197747-26-000002",
-      "0001866716-26-000002",
-      "0001213900-26-129858",
-      "0002144890-26-000012",
-      "0001495604-26-000004",
-      "0001213900-26-129857",
-      "0001213900-26-129856",
       "0001213900-26-129855",
       "0001213900-26-129854",
       "0001213900-26-129853",
@@ -24922,7 +24913,15 @@
       "0001193125-26-502102",
       "0001193125-26-502099",
       "0001193125-26-502097",
-      "0001213900-26-130679"
+      "0001213900-26-130679",
+      "0001628280-26-080236",
+      "0001628280-26-080233",
+      "0001178913-26-005781",
+      "0001628280-26-080232",
+      "0001628280-26-080230",
+      "0001628280-26-080228",
+      "0001628280-26-080226",
+      "0001628280-26-080224"
     ],
     "queue": [],
     "buys": {
