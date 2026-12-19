@@ -2792,6 +2792,22 @@
       "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
       "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931"
     },
+    "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8": {
+      "acquired": "2026-12-19T19:33:01.185459+00:00",
+      "acquisition_seconds": 121.185459,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-19T19:31:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8"
+    },
     "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04": {
       "acquired": "2026-12-18T16:17:00.468654+00:00",
       "acquisition_seconds": 840.468654,
@@ -4967,22 +4983,6 @@
       "status": "SCARTARE",
       "title": "Trinity Capital Maintains $0.17 Monthly Dividend for First Quarter 2027",
       "url": "https://www.prnewswire.com/news-releases/trinity-capital-maintains-0-17-monthly-dividend-for-first-quarter-2027--302971125.html"
-    },
-    "https://www.prnewswire.com/news-releases/trm-equity-raises-240m-special-situations-fund-302971171.html": {
-      "acquired": "2026-12-17T19:32:34.388228+00:00",
-      "acquisition_seconds": 874.388228,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T19:18:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TRM Equity Raises $240M Special Situations Fund",
-      "url": "https://www.prnewswire.com/news-releases/trm-equity-raises-240m-special-situations-fund-302971171.html"
     },
     "https://www.prnewswire.com/news-releases/vision-house-shawood-showcases-a-new-measure-of-home-value-302971285.html": {
       "acquired": "2026-12-17T22:32:46.025278+00:00",
