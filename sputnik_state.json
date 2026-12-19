@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T02:12:14.134952+00:00",
+  "updated_at": "2026-12-19T02:15:11.769627+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21048,11 +21048,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T02:12:14.120150+00:00",
+      "at": "2026-12-19T02:15:11.759099+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T02:12:14.120150+00:00",
+      "at": "2026-12-19T02:15:11.759099+00:00",
       "market": false
     }
   },
