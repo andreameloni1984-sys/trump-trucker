@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T06:00:14.666488+00:00",
+  "updated_at": "2026-12-19T06:02:18.250939+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20707,7 +20707,7 @@
   },
   "analyst_started_at": "2026-11-21T16:33:10.411603+00:00",
   "analyst_outbox": [],
-  "analyst_brief_date": "2026-12-18",
+  "analyst_brief_date": "2026-12-19",
   "analyst_predictions": {
     "https://www.trumpstruth.org/statuses/43774|NASDAQ100": {
       "instrument": "NASDAQ100",
@@ -21040,15 +21040,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T06:00:14.651882+00:00",
+      "at": "2026-12-19T06:02:17.853444+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T06:00:14.651882+00:00",
+      "at": "2026-12-19T06:02:17.853444+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T06:00:14.651882+00:00",
+      "at": "2026-12-19T06:02:17.853444+00:00",
       "market": false
     }
   },
