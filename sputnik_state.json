@@ -1205,15 +1205,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T20:12:14.064154+00:00",
+  "updated_at": "2026-12-19T20:13:43.578769+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "443e85ef91342a5988c10a5f",
+    "TRUTH_ARCHIVE": "c832ea7ff4afffd76cb0e78d",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "c832ea7ff4afffd76cb0e78d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 19, 2026, 3:03 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:03 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 7:10 AM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 1:09 PM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 1:09 PM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 1:09 PM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 12:44 PM Original Post Previously posted December 6, 2026 Donald J. Trump @realDonaldTrump · December 18, 2026, 11:34 AM Original Post The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan t",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-19T20:13:42.048113+00:00",
+      "event_id": "c832ea7ff4afffd76cb0e78d",
+      "action_reaction": {
+        "event_id": "c832ea7ff4afffd76cb0e78d",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "443e85ef91342a5988c10a5f": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8512,39 +8533,6 @@
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
-      }
-    },
-    "e33e6b73692f905040ceb12c": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "AI_TECH",
-        "SPACE",
-        "MEDIA",
-        "RATES_MACRO"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 9, 2026, 10:07 AM Original Post Does anybody really believe that this “Election” was honest. How could the Polls be so wrong??? Some early voting “dumps” were so large that it was impossible to win, no matter how many people went to vote. It’s all about the machines, which are far more important than the voter! President DJT Donald J. Trump @realDonaldTrump · November 8, 2026, 7:05 PM Original Post I am urging all Senators to vote for The American Affordability and Jobs Act (S. 5653)! This Bill is a BIG WIN for U.S. ENERGY INDEPENDENCE and DOMINANCE. This Landmark Permitting Reform Legislation will codify our America First Energy Agenda, and ensure that we can build Pipelines, Mines, and Power Plants faster than ever before, lowering Energy Costs for American Families, and creating High Paying American Jobs. This Legislation also codifies my RATEPAYER PROTECTION PLEDGE, ensuring Data Centers build and pay for th",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-09T15:33:10.691982+00:00",
-      "event_id": "e33e6b73692f905040ceb12c",
-      "action_reaction": {
-        "event_id": "e33e6b73692f905040ceb12c",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
       }
     }
   },
@@ -21044,11 +21032,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T20:12:14.044238+00:00",
+      "at": "2026-12-19T20:13:43.036773+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T20:12:14.044238+00:00",
+      "at": "2026-12-19T20:13:43.036773+00:00",
       "market": false
     }
   },
