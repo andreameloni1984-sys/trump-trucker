@@ -264,54 +264,6 @@
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
     },
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": {
-      "acquired": "2026-12-17T16:02:27.547517+00:00",
-      "acquisition_seconds": 147.547517,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "fed",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "fed",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "Federal Reserve",
-      "status": "SCARTARE",
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
-    },
-    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": {
-      "acquired": "2026-12-17T16:02:27.547517+00:00",
-      "acquisition_seconds": 147.547517,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "fed",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "fed",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "Federal Reserve",
-      "status": "SCARTARE",
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
-    },
-    "https://www.globenewswire.com/news-release/2026/12/17/3423806/14858/en/hii-advances-u-s-navy-s-and-allies-hybrid-fleet-vision-with-milestone-year-in-unmanned-systems.html": {
-      "acquired": "2026-12-17T16:32:33.553214+00:00",
-      "acquisition_seconds": 1953.553214,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "HII Advances U.S. Navy’s and Allies’ Hybrid Fleet Vision with Milestone Year in Unmanned Systems",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423806/14858/en/hii-advances-u-s-navy-s-and-allies-hybrid-fleet-vision-with-milestone-year-in-unmanned-systems.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/17/3423822/12889/en/smithfield-foods-and-kroger-provide-1-000-holiday-meals-to-hampton-roads-families.html": {
       "acquired": "2026-12-17T16:32:33.553214+00:00",
       "acquisition_seconds": 1353.553214,
@@ -2600,22 +2552,6 @@
       "title": "Public Law 119 - 160 - Skills-Based Federal Contracting Act of 2025",
       "url": "https://www.govinfo.gov/app/details/PLAW-119publ160"
     },
-    "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416": {
-      "acquired": "2026-12-17T16:02:27.615845+00:00",
-      "acquisition_seconds": 327.615845,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-17T15:57:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
-      "url": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416"
-    },
     "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6": {
       "acquired": "2026-12-18T11:47:47.818137+00:00",
       "acquisition_seconds": 467.818137,
@@ -2727,22 +2663,6 @@
       "status": "SCARTARE",
       "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
       "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692"
-    },
-    "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e": {
-      "acquired": "2026-12-17T16:17:06.305100+00:00",
-      "acquisition_seconds": 1026.3051,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-      "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e"
     },
     "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6": {
       "acquired": "2026-12-18T17:47:33.692898+00:00",
@@ -4104,22 +4024,6 @@
       "title": "ERCOT Confirms Inclusion of Canaan's 1 GW Duval County Power Project in Batch Zero",
       "url": "https://www.prnewswire.com/news-releases/ercot-confirms-inclusion-of-canaans-1-gw-duval-county-power-project-in-batch-zero-302971118.html"
     },
-    "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html": {
-      "acquired": "2026-12-17T16:17:06.333852+00:00",
-      "acquisition_seconds": 906.333852,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T16:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-      "url": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html"
-    },
     "https://www.prnewswire.com/news-releases/erez-asset-management-releases-sixth-installment-of-its-right-horse-wrong-jockey-the-case-for-change-at-umh-properties-series-302971262.html": {
       "acquired": "2026-12-17T21:47:41.020755+00:00",
       "acquisition_seconds": 701.020755,
@@ -4423,22 +4327,6 @@
       "status": "SCARTARE",
       "title": "Hilco Global Launches Store Closing Sales at All Party WOW! Locations in Alabama and Mississippi",
       "url": "https://www.prnewswire.com/news-releases/hilco-global-launches-store-closing-sales-at-all-party-wow-locations-in-alabama-and-mississippi-302971943.html"
-    },
-    "https://www.prnewswire.com/news-releases/hilco-global-strengthens-asset-based-lending-origination-capabilities-with-appointment-of-victoria-levine-302970975.html": {
-      "acquired": "2026-12-17T16:02:27.608301+00:00",
-      "acquisition_seconds": 147.608301,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Hilco Global Strengthens Asset-Based Lending Origination Capabilities with Appointment of Victoria Levine",
-      "url": "https://www.prnewswire.com/news-releases/hilco-global-strengthens-asset-based-lending-origination-capabilities-with-appointment-of-victoria-levine-302970975.html"
     },
     "https://www.prnewswire.com/news-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-hivecoin-to-move-from-solana-to-the-txc-network-and-be-listed-on-the-seeds-exchange-302971331.html": {
       "acquired": "2026-12-18T13:47:35.524087+00:00",
@@ -4808,22 +4696,6 @@
       "title": "J.F. Lehman & Company wirbt 4 Milliarden US-Dollar für überzeichneten Fund VII ein",
       "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-wirbt-4-milliarden-us-dollar-fur-uberzeichneten-fund-vii-ein-302971990.html"
     },
-    "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html": {
-      "acquired": "2026-12-17T16:02:27.608301+00:00",
-      "acquisition_seconds": 507.608301,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T15:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "J.P. Morgan Private Bank Launches Latest AI Assistant",
-      "url": "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html"
-    },
     "https://www.prnewswire.com/news-releases/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities-302971010.html": {
       "acquired": "2026-12-17T17:02:30.577561+00:00",
       "acquisition_seconds": 150.577561,
@@ -4968,22 +4840,6 @@
       "title": "Mobility Global 2027 Automotive Outlook: Ten Trends Reshaping the Industry",
       "url": "https://www.prnewswire.com/news-releases/mobility-global-2027-automotive-outlook-ten-trends-reshaping-the-industry-302971785.html"
     },
-    "https://www.prnewswire.com/news-releases/more-native-californians-can-navigate-medi-cal-and-find-care-thanks-to-400-000-investment-from-health-net-302969855.html": {
-      "acquired": "2026-12-17T16:02:27.608301+00:00",
-      "acquisition_seconds": 147.608301,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "More Native Californians Can Navigate Medi-Cal and Find Care Thanks to $400,000 Investment from Health Net",
-      "url": "https://www.prnewswire.com/news-releases/more-native-californians-can-navigate-medi-cal-and-find-care-thanks-to-400-000-investment-from-health-net-302969855.html"
-    },
     "https://www.prnewswire.com/news-releases/mutual-of-america-foundation-announces-winners-of-the-2026-community-partnership-award-302971814.html": {
       "acquired": "2026-12-18T15:14:56.088321+00:00",
       "acquisition_seconds": 176.088321,
@@ -5111,22 +4967,6 @@
       "status": "SCARTARE",
       "title": "North Island Credit Union Foundation Awards $5,000 in Grants to Local Teachers for Creative Classroom Projects",
       "url": "https://www.prnewswire.com/news-releases/north-island-credit-union-foundation-awards-5-000-in-grants-to-local-teachers-for-creative-classroom-projects-302969904.html"
-    },
-    "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-shows-stronger-home-price-performance-than-national-market-302970963.html": {
-      "acquired": "2026-12-17T16:02:27.608301+00:00",
-      "acquisition_seconds": 627.608301,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T15:52:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Northern Virginia Housing Market Shows Stronger Home Price Performance Than National Market",
-      "url": "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-shows-stronger-home-price-performance-than-national-market-302970963.html"
     },
     "https://www.prnewswire.com/news-releases/nxg-cushing-energy-infrastructure-fund-formerly-nxg-cushing-midstream-energy-fund-announces-effectiveness-of-fund-name-and-investment-policy-changes-302972037.html": {
       "acquired": "2026-12-18T21:13:28.654622+00:00",
@@ -5784,22 +5624,6 @@
       "title": "TRM Equity Raises $240M Special Situations Fund",
       "url": "https://www.prnewswire.com/news-releases/trm-equity-raises-240m-special-situations-fund-302971171.html"
     },
-    "https://www.prnewswire.com/news-releases/troops-inc-announces-strategic-alliance-with-blockbox-llc-to-integrate-wield-money-digital-wallet-access-for-eligible-efforce-platform-users-and-secures-equity-call-option-302970907.html": {
-      "acquired": "2026-12-17T16:02:27.608301+00:00",
-      "acquisition_seconds": 147.608301,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TROOPS, Inc. Announces Strategic Alliance with Blockbox LLC to Integrate Wield Money Digital Wallet Access for Eligible EFFORCE Platform Users and Secures Equity Call Option",
-      "url": "https://www.prnewswire.com/news-releases/troops-inc-announces-strategic-alliance-with-blockbox-llc-to-integrate-wield-money-digital-wallet-access-for-eligible-efforce-platform-users-and-secures-equity-call-option-302970907.html"
-    },
     "https://www.prnewswire.com/news-releases/united-planners-celebrates-its-40-year-anniversary-302970351.html": {
       "acquired": "2026-12-17T18:02:27.706376+00:00",
       "acquisition_seconds": 147.706376,
@@ -5943,22 +5767,6 @@
       "status": "SCARTARE",
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights": {
-      "acquired": "2026-12-17T16:02:27.544924+00:00",
-      "acquisition_seconds": 22.544924,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-17T16:02:05+00:00",
-      "source": "Casa Bianca – comunicati",
-      "status": "SCARTARE",
-      "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2": {
       "acquired": "2026-12-18T15:02:41.954891+00:00",
