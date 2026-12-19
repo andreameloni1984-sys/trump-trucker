@@ -234,6 +234,22 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796",
       "url": "https://truthsocial.com/@realDonaldTrump/117808653204575236"
     },
+    "https://truthsocial.com/@realDonaldTrump/117812900896124665": {
+      "acquired": "2026-12-19T13:02:33.198542+00:00",
+      "acquisition_seconds": 3150.198542,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-19T12:10:03+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 19, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117812900896124665"
+    },
     "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through": {
       "acquired": "2026-12-18T18:17:47.085176+00:00",
       "acquisition_seconds": 14080.085176,
@@ -3178,6 +3194,22 @@
       "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
       "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74"
     },
+    "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87": {
+      "acquired": "2026-12-19T13:02:33.217590+00:00",
+      "acquisition_seconds": 153.21759,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-19T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87"
+    },
     "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e": {
       "acquired": "2026-12-18T17:02:32.456387+00:00",
       "acquisition_seconds": 632.456387,
@@ -4250,22 +4282,6 @@
       "title": "Civitas Receives USCIS I-956F Approval in Under Five Months for Harvest Village in Colorado's Aspen Region",
       "url": "https://www.prnewswire.com/news-releases/civitas-receives-uscis-i-956f-approval-in-under-five-months-for-harvest-village-in-colorados-aspen-region-302971782.html"
     },
-    "https://www.prnewswire.com/news-releases/cleanspark-announces-key-texas-power-milestone-and-strategic-monetization-of-bitcoin-302970145.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 154.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CleanSpark Announces Key Texas Power Milestone and Strategic Monetization of Bitcoin",
-      "url": "https://www.prnewswire.com/news-releases/cleanspark-announces-key-texas-power-milestone-and-strategic-monetization-of-bitcoin-302970145.html"
-    },
     "https://www.prnewswire.com/news-releases/clearway-capital-creditor-rights-upheld-at-gzo-focus-now-on-maximum-recovery-302971931.html": {
       "acquired": "2026-12-18T17:47:33.687246+00:00",
       "acquisition_seconds": 273.687246,
@@ -4938,22 +4954,6 @@
       "title": "Fortera Insurance Appoints Kyle Stephens as Vice President",
       "url": "https://www.prnewswire.com/news-releases/fortera-insurance-appoints-kyle-stephens-as-vice-president-302970023.html"
     },
-    "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 154.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "FOUNDATION SOURCE NAMES JAYANT SONSURKAR CHIEF INFORMATION SECURITY OFFICER",
-      "url": "https://www.prnewswire.com/news-releases/foundation-source-names-jayant-sonsurkar-chief-information-security-officer-302969915.html"
-    },
     "https://www.prnewswire.com/news-releases/freedom-financial-holdings-and-the-freedom-bank-of-virginia-announce-retirement-of-h-jason-gold-as-chairman-of-the-board-of-directors-302971418.html": {
       "acquired": "2026-12-18T13:33:01.300596+00:00",
       "acquisition_seconds": 181.300596,
@@ -5194,22 +5194,6 @@
       "title": "Hilco Global Strengthens Asset-Based Lending Origination Capabilities with Appointment of Victoria Levine",
       "url": "https://www.prnewswire.com/news-releases/hilco-global-strengthens-asset-based-lending-origination-capabilities-with-appointment-of-victoria-levine-302970975.html"
     },
-    "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 154.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Hippo Appoints Operating Leader Anne Raimondi to its Board of Directors",
-      "url": "https://www.prnewswire.com/news-releases/hippo-appoints-operating-leader-anne-raimondi-to-its-board-of-directors-302970740.html"
-    },
     "https://www.prnewswire.com/news-releases/hivecoin-and-texitcoin-announce-strategic-partnership-markethives-utility-coin-hivecoin-to-move-from-solana-to-the-txc-network-and-be-listed-on-the-seeds-exchange-302971331.html": {
       "acquired": "2026-12-18T13:47:35.524087+00:00",
       "acquisition_seconds": 755.524087,
@@ -5417,22 +5401,6 @@
       "status": "SCARTARE",
       "title": "In HelloNation, Senior Moving Expert Angela Mae Schlagel Explains Estate Cleanout Services",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-senior-moving-expert-angela-mae-schlagel-explains-estate-cleanout-services-302966048.html"
-    },
-    "https://www.prnewswire.com/news-releases/index-fund-advisors-expands-ocio-practice-to-preserve-evidence-based-investing-for-nonprofits-302967003.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 154.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Index Fund Advisors Expands OCIO Practice to Preserve Evidence-Based Investing for Nonprofits",
-      "url": "https://www.prnewswire.com/news-releases/index-fund-advisors-expands-ocio-practice-to-preserve-evidence-based-investing-for-nonprofits-302967003.html"
     },
     "https://www.prnewswire.com/news-releases/infinite-announces-integrated-senior-leadership-team-302969889.html": {
       "acquired": "2026-12-17T14:32:26.170203+00:00",
@@ -6618,22 +6586,6 @@
       "title": "Northern Virginia Housing Market Shows Stronger Home Price Performance Than National Market",
       "url": "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-shows-stronger-home-price-performance-than-national-market-302970963.html"
     },
-    "https://www.prnewswire.com/news-releases/november-2026-monthly-release-302970762.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 874.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T12:48:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "November 2026 Monthly Release",
-      "url": "https://www.prnewswire.com/news-releases/november-2026-monthly-release-302970762.html"
-    },
     "https://www.prnewswire.com/news-releases/nxg-cushing-energy-infrastructure-fund-formerly-nxg-cushing-midstream-energy-fund-announces-effectiveness-of-fund-name-and-investment-policy-changes-302972037.html": {
       "acquired": "2026-12-18T21:13:28.654622+00:00",
       "acquisition_seconds": 508.654622,
@@ -7017,22 +6969,6 @@
       "status": "SCARTARE",
       "title": "Redaptive Closes $125 Million Multi-Currency Energy-as-a-Service Warehouse Facility with Nomura",
       "url": "https://www.prnewswire.com/news-releases/redaptive-closes-125-million-multi-currency-energy-as-a-service-warehouse-facility-with-nomura-302969876.html"
-    },
-    "https://www.prnewswire.com/news-releases/redfin-reports-home-prices-monthly-mortgage-payments-keep-ticking-down-302970224.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 154.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Redfin Reports Home Prices, Monthly Mortgage Payments Keep Ticking Down",
-      "url": "https://www.prnewswire.com/news-releases/redfin-reports-home-prices-monthly-mortgage-payments-keep-ticking-down-302970224.html"
     },
     "https://www.prnewswire.com/news-releases/remax-plus-appoints-david-stroh-as-ai--technologies-director-302971235.html": {
       "acquired": "2026-12-18T13:02:52.754893+00:00",
@@ -7881,22 +7817,6 @@
       "status": "SCARTARE",
       "title": "Xplor Technologies to Acquire Golf Genius, Expanding Its Golf & Club Technology Portfolio",
       "url": "https://www.prnewswire.com/news-releases/xplor-technologies-to-acquire-golf-genius-expanding-its-golf--club-technology-portfolio-302970678.html"
-    },
-    "https://www.prnewswire.com/news-releases/yardi-month-end-close-agent-simplifies-a-key-property-process-302970137.html": {
-      "acquired": "2026-12-17T13:02:34.902615+00:00",
-      "acquisition_seconds": 154.902615,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Yardi Month-End Close Agent simplifies a key property process",
-      "url": "https://www.prnewswire.com/news-releases/yardi-month-end-close-agent-simplifies-a-key-property-process-302970137.html"
     },
     "https://www.prnewswire.com/news-releases/ziegler-closes-70-250-000-financing-for-the-westminster-canterbury-of-the-blue-ridge-302970974.html": {
       "acquired": "2026-12-17T21:03:00.795992+00:00",
