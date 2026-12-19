@@ -1105,9 +1105,93 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "41b722f18ac8e33a79efd11d": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040354",
+      "form": "4",
+      "filed_at": "2026-12-18",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040354/xslF345X06/rdgdoc.xml",
+      "event_id": "41b722f18ac8e33a79efd11d",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "6e3ff7db9e6bc6d2d827ce8a": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040353",
+      "form": "4",
+      "filed_at": "2026-12-18",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040353/xslF345X06/rdgdoc.xml",
+      "event_id": "6e3ff7db9e6bc6d2d827ce8a",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "802bce823d4adfeb8a81742d": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040352",
+      "form": "4",
+      "filed_at": "2026-12-18",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040352/xslF345X06/rdgdoc.xml",
+      "event_id": "802bce823d4adfeb8a81742d",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "21bdd094d2ed2d2f4ef739b2": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040351",
+      "form": "4",
+      "filed_at": "2026-12-18",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040351/xslF345X06/rdgdoc.xml",
+      "event_id": "21bdd094d2ed2d2f4ef739b2",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "bfd498d280394585b6a61411": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040350",
+      "form": "4",
+      "filed_at": "2026-12-18",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040350/xslF345X06/rdgdoc.xml",
+      "event_id": "bfd498d280394585b6a61411",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "c4634c39d4129fda431d539b": {
+      "source": "SEC_EDGAR",
+      "cik": "0001849635",
+      "accession": "0001437749-26-040348",
+      "form": "4",
+      "filed_at": "2026-12-18",
+      "primary_document": "xslF345X06/rdgdoc.xml",
+      "company": "Trump Media & Technology Group Corp.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040348/xslF345X06/rdgdoc.xml",
+      "event_id": "c4634c39d4129fda431d539b",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T01:15:12.592133+00:00",
+  "updated_at": "2026-12-19T01:16:46.129910+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -19918,7 +20002,13 @@
     "3e645a95085e0d1239e77c58": "2026-12-16T01:02:13.525130+00:00",
     "076062db05afcedc3c380be1": "2026-12-17T11:13:50.791100+00:00",
     "31851aac46b9ea889d4f90cb": "2026-12-18T02:32:18.611151+00:00",
-    "69119555b1b284dba02a6cf6": "2026-12-18T02:32:18.611151+00:00"
+    "69119555b1b284dba02a6cf6": "2026-12-18T02:32:18.611151+00:00",
+    "41b722f18ac8e33a79efd11d": "2026-12-19T01:16:41.673463+00:00",
+    "6e3ff7db9e6bc6d2d827ce8a": "2026-12-19T01:16:41.673463+00:00",
+    "802bce823d4adfeb8a81742d": "2026-12-19T01:16:41.673463+00:00",
+    "21bdd094d2ed2d2f4ef739b2": "2026-12-19T01:16:41.673463+00:00",
+    "bfd498d280394585b6a61411": "2026-12-19T01:16:41.673463+00:00",
+    "c4634c39d4129fda431d539b": "2026-12-19T01:16:41.673463+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -20709,11 +20799,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T01:15:12.579896+00:00",
+      "at": "2026-12-19T01:16:46.112637+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T01:15:12.579896+00:00",
+      "at": "2026-12-19T01:16:46.112637+00:00",
       "market": false
     }
   },
@@ -22951,13 +23041,6 @@
   },
   "insiders": {
     "seen": [
-      "0000935703-26-000143",
-      "0000314489-26-000090",
-      "0001510281-26-000547",
-      "0001185185-26-006081",
-      "0000804328-26-000145",
-      "0000804328-26-000144",
-      "0000804328-26-000143",
       "0000804328-26-000142",
       "0000075288-26-000119",
       "0001185185-26-006078",
@@ -24950,7 +25033,14 @@
       "0001104659-26-139260",
       "0001104659-26-139258",
       "0001104659-26-139257",
-      "0001104659-26-139255"
+      "0001104659-26-139255",
+      "0002056093-26-000008",
+      "0001437749-26-040354",
+      "0001468308-26-000040",
+      "0001437749-26-040353",
+      "0001437749-26-040352",
+      "0001437749-26-040351",
+      "0001437749-26-040350"
     ],
     "queue": [],
     "buys": {
