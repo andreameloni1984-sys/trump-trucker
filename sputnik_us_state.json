@@ -2488,38 +2488,6 @@
       "title": "S. 6085 (ES) - NDO Fairness Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s6085es"
     },
-    "https://www.govinfo.gov/app/details/PLAW-119publ150": {
-      "acquired": "2026-12-17T22:02:38.289814+00:00",
-      "acquisition_seconds": 458.289814,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-17T21:55:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 150 - Shingle Springs Band of Miwok Indians Land Transfer Act of 2025",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ150"
-    },
-    "https://www.govinfo.gov/app/details/PLAW-119publ151": {
-      "acquired": "2026-12-17T22:02:38.289814+00:00",
-      "acquisition_seconds": 458.289814,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-17T21:55:00+00:00",
-      "source": "Leggi federali / GovInfo",
-      "status": "SCARTARE",
-      "title": "Public Law 119 - 151 - Pit River Land Transfer Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/PLAW-119publ151"
-    },
     "https://www.govinfo.gov/app/details/PLAW-119publ157": {
       "acquired": "2026-12-18T20:32:53.660577+00:00",
       "acquisition_seconds": 413.660577,
@@ -4312,22 +4280,6 @@
       "title": "NXG Cushing® Energy Infrastructure Fund (formerly NXG Cushing® Midstream Energy Fund) Announces Effectiveness of Fund Name and Investment Policy Changes",
       "url": "https://www.prnewswire.com/news-releases/nxg-cushing-energy-infrastructure-fund-formerly-nxg-cushing-midstream-energy-fund-announces-effectiveness-of-fund-name-and-investment-policy-changes-302972037.html"
     },
-    "https://www.prnewswire.com/news-releases/nxg-cushing-midstream-energy-fund-nyse-srv-announces-distributions-302971272.html": {
-      "acquired": "2026-12-17T22:02:38.346853+00:00",
-      "acquisition_seconds": 158.346853,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "NXG Cushing® Midstream Energy Fund (NYSE: SRV) Announces Distributions",
-      "url": "https://www.prnewswire.com/news-releases/nxg-cushing-midstream-energy-fund-nyse-srv-announces-distributions-302971272.html"
-    },
     "https://www.prnewswire.com/news-releases/payjoy-introduces-blockchain-publication-of-loan-records-to-strengthen-transparency-302971294.html": {
       "acquired": "2026-12-17T23:32:53.991354+00:00",
       "acquisition_seconds": 893.991354,
@@ -4391,22 +4343,6 @@
       "status": "SCARTARE",
       "title": "Plug and Play and Primetals Technologies join forces to bring startup-driven AI to the global metals industry",
       "url": "https://www.prnewswire.com/news-releases/plug-and-play-and-primetals-technologies-join-forces-to-bring-startup-driven-ai-to-the-global-metals-industry-302966213.html"
-    },
-    "https://www.prnewswire.com/news-releases/primis-financial-corp-announces-reauthorization-of-stock-repurchase-program-302971016.html": {
-      "acquired": "2026-12-17T22:02:38.346853+00:00",
-      "acquisition_seconds": 158.346853,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T22:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Primis Financial Corp. Announces Reauthorization of Stock Repurchase Program",
-      "url": "https://www.prnewswire.com/news-releases/primis-financial-corp-announces-reauthorization-of-stock-repurchase-program-302971016.html"
     },
     "https://www.prnewswire.com/news-releases/qtonic-quantum-corp-releases-the-quantum-almanac-20272028-with-10-findings-on-post-quantum-cybersecurity-302971915.html": {
       "acquired": "2026-12-18T17:32:32.029831+00:00",
