@@ -1107,7 +1107,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T00:45:27.544460+00:00",
+  "updated_at": "2026-12-19T00:47:23.153333+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20709,11 +20709,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T00:45:27.530869+00:00",
+      "at": "2026-12-19T00:47:23.139990+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T00:45:27.530869+00:00",
+      "at": "2026-12-19T00:47:23.139990+00:00",
       "market": false
     }
   },
@@ -22951,10 +22951,6 @@
   },
   "insiders": {
     "seen": [
-      "0001200809-26-000004",
-      "0002095749-26-000001",
-      "0001631925-26-000011",
-      "0001213900-26-130188",
       "0001764337-26-000008",
       "0001227464-26-000003",
       "0002020220-26-000024",
@@ -24950,7 +24946,11 @@
       "0002092269-26-000004",
       "0001510281-26-000557",
       "0001994982-26-000002",
-      "0001930044-26-000015"
+      "0001930044-26-000015",
+      "0001104659-26-139254",
+      "0001231919-26-001746",
+      "0001231919-26-001744",
+      "0001653482-26-000196"
     ],
     "queue": [],
     "buys": {
