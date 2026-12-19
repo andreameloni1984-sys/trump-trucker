@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T22:03:11.177454+00:00",
+  "updated_at": "2026-12-19T22:06:14.165287+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21028,11 +21028,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T22:03:11.166625+00:00",
+      "at": "2026-12-19T22:06:14.146040+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T22:03:11.166625+00:00",
+      "at": "2026-12-19T22:06:14.146040+00:00",
       "market": false
     }
   },
