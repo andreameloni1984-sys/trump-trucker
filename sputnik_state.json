@@ -588,20 +588,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "fdc269e1086febee08b2db29": {
-      "source": "SEC_EDGAR",
-      "cik": "0000921669",
-      "accession": "0001539497-26-002326",
-      "form": "SCHEDULE 13D/A",
-      "filed_at": "2026-08-20",
-      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
-      "company": "ICAHN CARL C",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/921669/000153949726002326/xslSCHEDULE_13D_X02/primary_doc.xml",
-      "event_id": "fdc269e1086febee08b2db29",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "d0ccc9344dace79a7261873a": {
       "source": "SEC_EDGAR",
       "cik": "0001536411",
@@ -1121,7 +1107,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-18T23:57:14.185920+00:00",
+  "updated_at": "2026-12-19T00:00:16.367105+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20723,11 +20709,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-18T23:57:14.166142+00:00",
+      "at": "2026-12-19T00:00:16.349580+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-18T23:57:14.166142+00:00",
+      "at": "2026-12-19T00:00:16.349580+00:00",
       "market": false
     }
   },
