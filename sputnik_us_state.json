@@ -3241,22 +3241,6 @@
       "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch’s former head of technical analysis sees a 12% drop ahead.",
       "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10"
     },
-    "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a": {
-      "acquired": "2026-12-17T13:47:25.923004+00:00",
-      "acquisition_seconds": 265.923004,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-17T13:43:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
-      "url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a"
-    },
     "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d": {
       "acquired": "2026-12-17T15:15:30.648794+00:00",
       "acquisition_seconds": 690.648794,
@@ -3449,6 +3433,22 @@
       "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
       "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517"
     },
+    "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022": {
+      "acquired": "2026-12-19T13:47:55.769817+00:00",
+      "acquisition_seconds": 1015.769817,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-19T13:31:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022"
+    },
     "https://www.prnewswire.com/news-releases/14-press-releases-you-need-to-see-this-week-302971419.html": {
       "acquired": "2026-12-18T11:14:37.643036+00:00",
       "acquisition_seconds": 757.643036,
@@ -3496,22 +3496,6 @@
       "status": "SCARTARE",
       "title": "3Rivers Credit Union Adds Buy Now, Pay Later to Elevate Digital Banking Experience",
       "url": "https://www.prnewswire.com/news-releases/3rivers-credit-union-adds-buy-now-pay-later-to-elevate-digital-banking-experience-302971984.html"
-    },
-    "https://www.prnewswire.com/news-releases/8-partners-names-monica-lee-chief-commercial-officer-8-americas-greg-kritz-appointed-global-president-of-world-insurance-wis-302970209.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 25.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:47:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "+8 Partners Names Monica Lee Chief Commercial Officer, +8 Americas; Greg Kritz Appointed Global President of World Insurance (WIS)",
-      "url": "https://www.prnewswire.com/news-releases/8-partners-names-monica-lee-chief-commercial-officer-8-americas-greg-kritz-appointed-global-president-of-world-insurance-wis-302970209.html"
     },
     "https://www.prnewswire.com/news-releases/a-new-chapter-in-55-living-soho-park-debuts-in-nutley-new-jersey-302970252.html": {
       "acquired": "2026-12-17T14:15:49.688197+00:00",
@@ -6265,22 +6249,6 @@
       "title": "NASB Financial, Inc. Announces Financial Results",
       "url": "https://www.prnewswire.com/news-releases/nasb-financial-inc-announces-financial-results-302971215.html"
     },
-    "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 145.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Newmark Expands Canadian Brokerage Business with Acquisition of ENCOR Advisors",
-      "url": "https://www.prnewswire.com/news-releases/newmark-expands-canadian-brokerage-business-with-acquisition-of-encor-advisors-302969961.html"
-    },
     "https://www.prnewswire.com/news-releases/nexa-lending-welcomes-mortgage-industry-veteran-and-100m-producer-mike-cook-302971347.html": {
       "acquired": "2026-12-18T13:02:52.754893+00:00",
       "acquisition_seconds": 172.754893,
@@ -6537,22 +6505,6 @@
       "title": "Paze: DECK THE HALLS, DODGE THE STRESS: Consumer online shopping and payments expert shares helpful holiday spending tips",
       "url": "https://www.prnewswire.com/news-releases/paze-deck-the-halls-dodge-the-stress-consumer-online-shopping-and-payments-expert-shares-helpful-holiday-spending-tips-302970094.html"
     },
-    "https://www.prnewswire.com/news-releases/pennsylvania-auto-pays-unclaimed-money-up-to-500-but-5-billion-remains-unclaimed-302970198.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 265.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:43:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Pennsylvania Auto-Pays Unclaimed Money Up to $500, but $5 Billion Remains Unclaimed",
-      "url": "https://www.prnewswire.com/news-releases/pennsylvania-auto-pays-unclaimed-money-up-to-500-but-5-billion-remains-unclaimed-302970198.html"
-    },
     "https://www.prnewswire.com/news-releases/perkis-cpa-pc-and-kustal--kustal-cpa-pc-merge-to-form-perkis--kustal-cpa-pllc-302970458.html": {
       "acquired": "2026-12-17T15:15:30.613177+00:00",
       "acquisition_seconds": 750.613177,
@@ -6776,22 +6728,6 @@
       "status": "SCARTARE",
       "title": "RE/MAX Plus Appoints David Stroh as AI & Technologies Director",
       "url": "https://www.prnewswire.com/news-releases/remax-plus-appoints-david-stroh-as-ai--technologies-director-302971235.html"
-    },
-    "https://www.prnewswire.com/news-releases/rent-to-own-labs-unveils-free-database-of-rent-to-own-homes-302970178.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 505.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:39:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Rent to Own Labs Unveils Free Database of Rent to Own Homes",
-      "url": "https://www.prnewswire.com/news-releases/rent-to-own-labs-unveils-free-database-of-rent-to-own-homes-302970178.html"
     },
     "https://www.prnewswire.com/news-releases/rentec-direct-launches-new-rent-comp-tool-powered-by-rentometer-data-302967775.html": {
       "acquired": "2026-12-17T14:02:26.216061+00:00",
@@ -7177,22 +7113,6 @@
       "title": "THE RESIDENCES AT THE NASHVILLE EDITION PARTNERS WITH THE TENNESSEE TITANS",
       "url": "https://www.prnewswire.com/news-releases/the-residences-at-the-nashville-edition-partners-with-the-tennessee-titans-302972035.html"
     },
-    "https://www.prnewswire.com/news-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-302970170.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 625.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:37:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Shape of Banking: The Podcast Bank CEOs Should Be Listening To",
-      "url": "https://www.prnewswire.com/news-releases/the-shape-of-banking-the-podcast-bank-ceos-should-be-listening-to-302970170.html"
-    },
     "https://www.prnewswire.com/news-releases/third-coast-bancshares-inc-declares-quarterly-cash-dividend-on-its-6-75-series-a-convertible-non-cumulative-preferred-stock-302967398.html": {
       "acquired": "2026-12-17T21:17:41.422792+00:00",
       "acquisition_seconds": 161.422792,
@@ -7385,22 +7305,6 @@
       "title": "United Planners Celebrates its 40-Year Anniversary!",
       "url": "https://www.prnewswire.com/news-releases/united-planners-celebrates-its-40-year-anniversary-302970351.html"
     },
-    "https://www.prnewswire.com/news-releases/vertafores-industry-leading-personal-lines-rater-connects-hagerty-with-more-than-10-000-independent-agents-302969946.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 145.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Vertafore's industry-leading personal lines rater connects Hagerty with more than 10,000 independent agents",
-      "url": "https://www.prnewswire.com/news-releases/vertafores-industry-leading-personal-lines-rater-connects-hagerty-with-more-than-10-000-independent-agents-302969946.html"
-    },
     "https://www.prnewswire.com/news-releases/vianexus-adds-prediction-market-data-from-open-mind-data-to-the-vianexus-marketplace-302971069.html": {
       "acquired": "2026-12-17T17:32:28.842363+00:00",
       "acquisition_seconds": 388.842363,
@@ -7497,22 +7401,6 @@
       "title": "Webull Expands Partnership With X, Bringing Real-Time Market Conversation Into Trading Platform",
       "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html"
     },
-    "https://www.prnewswire.com/news-releases/wells-media-group-announces-15-demo-days-for-insurance-technology-discovery-in-2027-302970196.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 385.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:41:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Wells Media Group Announces 15 Demo Days for Insurance Technology Discovery in 2027",
-      "url": "https://www.prnewswire.com/news-releases/wells-media-group-announces-15-demo-days-for-insurance-technology-discovery-in-2027-302970196.html"
-    },
     "https://www.prnewswire.com/news-releases/wildfire-systems-commerce-media-network-revenue-surges-128-as-company-expands-its-market-reach-302970263.html": {
       "acquired": "2026-12-17T14:02:26.216061+00:00",
       "acquisition_seconds": 26.216061,
@@ -7544,22 +7432,6 @@
       "status": "SCARTARE",
       "title": "Winter Driving After Dark: Why Familiar Roads Can Become More Dangerous in December",
       "url": "https://www.prnewswire.com/news-releases/winter-driving-after-dark-why-familiar-roads-can-become-more-dangerous-in-december-302971425.html"
-    },
-    "https://www.prnewswire.com/news-releases/wisconsin-nominee-named-2026-national-outstanding-csr-of-the-year-302970171.html": {
-      "acquired": "2026-12-17T13:47:25.915916+00:00",
-      "acquisition_seconds": 805.915916,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T13:34:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Wisconsin Nominee Named 2026 National Outstanding CSR of the Year",
-      "url": "https://www.prnewswire.com/news-releases/wisconsin-nominee-named-2026-national-outstanding-csr-of-the-year-302970171.html"
     },
     "https://www.prnewswire.com/news-releases/wts-to-launch-ai-token-factory-in-malaysia-powered-by-rafay-302970930.html": {
       "acquired": "2026-12-17T15:17:27.183507+00:00",
