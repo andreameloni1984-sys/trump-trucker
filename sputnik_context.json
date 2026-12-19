@@ -26,6 +26,66 @@
  "money": [
   {
    "kind": "TRADE",
+   "who": "Warren Buffett · Berkshire Hathaway",
+   "filed": "2026-12-18",
+   "themes": [],
+   "action": "ACQUISTATO",
+   "security": "Common Stock",
+   "issuer": "DELTA AIR LINES, INC. (DAL)",
+   "value": 58775546.637
+  },
+  {
+   "kind": "TRADE",
+   "who": "Warren Buffett · Berkshire Hathaway",
+   "filed": "2026-12-18",
+   "themes": [],
+   "action": "ACQUISTATO",
+   "security": "Common Stock",
+   "issuer": "DELTA AIR LINES, INC. (DAL)",
+   "value": 22897719.5328
+  },
+  {
+   "kind": "TRADE",
+   "who": "Warren Buffett · Berkshire Hathaway",
+   "filed": "2026-12-18",
+   "themes": [],
+   "action": "ACQUISTATO",
+   "security": "Common Stock",
+   "issuer": "DELTA AIR LINES, INC. (DAL)",
+   "value": 30177659.661799997
+  },
+  {
+   "kind": "TRADE",
+   "who": "Warren Buffett · Berkshire Hathaway",
+   "filed": "2026-12-18",
+   "themes": [],
+   "action": "ACQUISTATO",
+   "security": "Common Stock",
+   "issuer": "DELTA AIR LINES, INC. (DAL)",
+   "value": 13989157.7058
+  },
+  {
+   "kind": "TRADE",
+   "who": "Warren Buffett · Berkshire Hathaway",
+   "filed": "2026-12-18",
+   "themes": [],
+   "action": "ACQUISTATO",
+   "security": "Common Stock",
+   "issuer": "DELTA AIR LINES, INC. (DAL)",
+   "value": 160086115.97640002
+  },
+  {
+   "kind": "TRADE",
+   "who": "Warren Buffett · Berkshire Hathaway",
+   "filed": "2026-12-18",
+   "themes": [],
+   "action": "ACQUISTATO",
+   "security": "Common Stock",
+   "issuer": "DELTA AIR LINES, INC. (DAL)",
+   "value": 22490353.7816
+  },
+  {
+   "kind": "TRADE",
    "who": "Carl Icahn",
    "filed": "2026-12-08",
    "themes": [],
@@ -186,5 +246,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-18T23:18:14.613906+00:00"
+ "updated_at": "2026-12-19T02:02:22.636763+00:00"
 }
