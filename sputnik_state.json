@@ -1205,15 +1205,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T21:00:12.976999+00:00",
+  "updated_at": "2026-12-19T21:02:20.422173+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "6ed1b16c0940b309ea433c77",
+    "TRUTH_ARCHIVE": "3a89737b91ab44a1f584c2f5",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "3a89737b91ab44a1f584c2f5": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 19, 2026, 3:55 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:54 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:54 PM Original Post The White House Government Transparency Task Force continues to uncover stunning evidence proving the illegal Weaponization of Intelligence and Law Enforcement Agencies against me and my followers, threats to our Elections, COVID coverups, and Waste, Fraud and Abuse in our Government. It recently located some documents that are extremely sensitive that must see the light of day. There is also an important request pending at the National Archives about Barack Hussein Obama's role in masterminding the Russiagate Hoax. My very able Legal Team led by Will Scharf will be working over the holidays to get these declassified and ready for release in the next few weeks. As a result, I have asked John Solomon and his team to stay on the job ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-19T21:02:19.155000+00:00",
+      "event_id": "3a89737b91ab44a1f584c2f5",
+      "action_reaction": {
+        "event_id": "3a89737b91ab44a1f584c2f5",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "6ed1b16c0940b309ea433c77": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8508,31 +8529,6 @@
           "OIL": "DOWN"
         },
         "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "b5e9554fc7ac281fd54836c9": {
-      "source": "WHITE_HOUSE",
-      "url": "https://www.whitehouse.gov/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "METALS",
-        "AI_TECH",
-        "CRYPTO",
-        "MEDIA"
-      ],
-      "text": "Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Scie",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T00:11:00.015823+00:00",
-      "event_id": "b5e9554fc7ac281fd54836c9",
-      "action_reaction": {
-        "event_id": "b5e9554fc7ac281fd54836c9",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
       }
     }
   },
@@ -21032,11 +21028,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T21:00:12.964510+00:00",
+      "at": "2026-12-19T21:02:19.955697+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T21:00:12.964510+00:00",
+      "at": "2026-12-19T21:02:19.955697+00:00",
       "market": false
     }
   },
