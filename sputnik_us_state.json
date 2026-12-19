@@ -3176,22 +3176,6 @@
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
       "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef"
     },
-    "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790": {
-      "acquired": "2026-12-17T15:17:27.113738+00:00",
-      "acquisition_seconds": 147.113738,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-17T15:15:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790"
-    },
     "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7": {
       "acquired": "2026-12-17T16:32:32.858610+00:00",
       "acquisition_seconds": 272.85861,
@@ -3271,6 +3255,22 @@
       "status": "SCARTARE",
       "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
       "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022"
+    },
+    "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736": {
+      "acquired": "2026-12-19T15:18:07.744197+00:00",
+      "acquisition_seconds": 307.744197,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-19T15:13:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the retro tech comeback is just beginning.",
+      "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736"
     },
     "https://www.prnewswire.com/news-releases/14-press-releases-you-need-to-see-this-week-302971419.html": {
       "acquired": "2026-12-18T11:14:37.643036+00:00",
@@ -3511,22 +3511,6 @@
       "status": "SCARTARE",
       "title": "AS EL NIÑO INTENSIFIES, WORLD BUSINESS CHICAGO GOES AFTER THE NORTH POLE'S LARGEST EMPLOYER",
       "url": "https://www.prnewswire.com/news-releases/as-el-nino-intensifies-world-business-chicago-goes-after-the-north-poles-largest-employer-302971150.html"
-    },
-    "https://www.prnewswire.com/news-releases/associated-bank-names-doug-mcclure-chicago-market-president-302970925.html": {
-      "acquired": "2026-12-17T15:32:27.357879+00:00",
-      "acquisition_seconds": 867.357879,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T15:18:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Associated Bank names Doug McClure Chicago Market President",
-      "url": "https://www.prnewswire.com/news-releases/associated-bank-names-doug-mcclure-chicago-market-president-302970925.html"
     },
     "https://www.prnewswire.com/news-releases/bam-capital-sells-nantucket-cove-apartments-302971042.html": {
       "acquired": "2026-12-18T13:47:35.524087+00:00",
@@ -3991,22 +3975,6 @@
       "status": "SCARTARE",
       "title": "Cousins Properties Announces Its Fourth Quarter 2026 Common Stock Dividend",
       "url": "https://www.prnewswire.com/news-releases/cousins-properties-announces-its-fourth-quarter-2026-common-stock-dividend-302971051.html"
-    },
-    "https://www.prnewswire.com/news-releases/crefc-miami-2027-sets-new-registration-record-as-cre-finance-leaders-gather-to-set-the-stage-for-the-year-ahead-302969955.html": {
-      "acquired": "2026-12-17T15:15:30.613177+00:00",
-      "acquisition_seconds": 30.613177,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T15:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CREFC Miami 2027 Sets New Registration Record as CRE Finance Leaders Gather to Set the Stage for the Year Ahead",
-      "url": "https://www.prnewswire.com/news-releases/crefc-miami-2027-sets-new-registration-record-as-cre-finance-leaders-gather-to-set-the-stage-for-the-year-ahead-302969955.html"
     },
     "https://www.prnewswire.com/news-releases/cross-timbers-royalty-trust-declares-december-cash-distribution-302971334.html": {
       "acquired": "2026-12-18T13:02:52.754893+00:00",
@@ -6071,22 +6039,6 @@
       "status": "SCARTARE",
       "title": "Winter Driving After Dark: Why Familiar Roads Can Become More Dangerous in December",
       "url": "https://www.prnewswire.com/news-releases/winter-driving-after-dark-why-familiar-roads-can-become-more-dangerous-in-december-302971425.html"
-    },
-    "https://www.prnewswire.com/news-releases/wts-to-launch-ai-token-factory-in-malaysia-powered-by-rafay-302970930.html": {
-      "acquired": "2026-12-17T15:17:27.183507+00:00",
-      "acquisition_seconds": 147.183507,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "industrial-tech",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T15:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "WTS TO LAUNCH AI TOKEN FACTORY IN MALAYSIA POWERED BY RAFAY",
-      "url": "https://www.prnewswire.com/news-releases/wts-to-launch-ai-token-factory-in-malaysia-powered-by-rafay-302970930.html"
     },
     "https://www.prnewswire.com/news-releases/ziegler-closes-70-250-000-financing-for-the-westminster-canterbury-of-the-blue-ridge-302970974.html": {
       "acquired": "2026-12-17T21:03:00.795992+00:00",
