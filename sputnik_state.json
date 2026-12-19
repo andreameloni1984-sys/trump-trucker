@@ -1205,15 +1205,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T12:15:22.484767+00:00",
+  "updated_at": "2026-12-19T12:17:19.562143+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "0e680a8bed8472848de558f0",
+    "TRUTH_ARCHIVE": "443e85ef91342a5988c10a5f",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "443e85ef91342a5988c10a5f": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 19, 2026, 7:10 AM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 1:09 PM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 1:09 PM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 1:09 PM Original Post Donald J. Trump @realDonaldTrump · December 18, 2026, 12:44 PM Original Post Previously posted December 6, 2026 Donald J. Trump @realDonaldTrump · December 18, 2026, 11:34 AM Original Post The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first President since Ronald Reagan to have now had two Farm Bills passed, and soon to be signed. A strong Bipartisan Victory — Hopefully the first of many I look forward to signing into La",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-19T12:17:18.530197+00:00",
+      "event_id": "443e85ef91342a5988c10a5f",
+      "action_reaction": {
+        "event_id": "443e85ef91342a5988c10a5f",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "7d1acb0212b92db7c0df6de2": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8524,29 +8545,6 @@
           "OIL": "DOWN"
         },
         "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "116693b482d48598121636ce": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43530",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117583463398468108",
-      "title": "Quote post from November 8, 2026",
-      "published": "Sun, 08 Nov 2026 23:41:05 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 8, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117583459253586462 View image Quoted Donald J. Trump View image View video View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-09T06:01:46.562982+00:00",
-      "event_id": "116693b482d48598121636ce",
-      "action_reaction": {
-        "event_id": "116693b482d48598121636ce",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
       }
     }
   },
@@ -21042,15 +21040,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T12:15:22.470725+00:00",
+      "at": "2026-12-19T12:17:19.166539+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T12:15:22.470725+00:00",
+      "at": "2026-12-19T12:17:19.166539+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T12:15:22.470725+00:00",
+      "at": "2026-12-19T12:17:19.166539+00:00",
       "market": false
     }
   },
