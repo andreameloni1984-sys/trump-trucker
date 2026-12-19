@@ -16,38 +16,6 @@
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
     },
-    "https://truthsocial.com/@realDonaldTrump/117801642820392841": {
-      "acquired": "2026-12-17T13:17:26.556406+00:00",
-      "acquisition_seconds": 3027.556406,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-17T12:26:59+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT @markaalford🚨 19 STRAIGHT MONTHS of ZERO releases at our border!Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY.This is what happens when you enforce the law and put America FIRST.Promises made.",
-      "url": "https://truthsocial.com/@realDonaldTrump/117801642820392841"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117801644577985907": {
-      "acquired": "2026-12-17T13:17:26.556406+00:00",
-      "acquisition_seconds": 3001.556406,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-17T12:27:25+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT @repjasonsmithWhen President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our f",
-      "url": "https://truthsocial.com/@realDonaldTrump/117801644577985907"
-    },
     "https://truthsocial.com/@realDonaldTrump/117801846129232633": {
       "acquired": "2026-12-17T13:32:23.945471+00:00",
       "acquisition_seconds": 823.888798,
@@ -2873,6 +2841,22 @@
       "status": "SCARTARE",
       "title": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
       "url": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9"
+    },
+    "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692": {
+      "acquired": "2026-12-19T12:32:48.568284+00:00",
+      "acquisition_seconds": 168.568284,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-19T12:30:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+      "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692"
     },
     "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34": {
       "acquired": "2026-12-17T14:47:43.167376+00:00",
@@ -6233,22 +6217,6 @@
       "status": "SCARTARE",
       "title": "KuCoin EU Takes Decisive Steps to Strengthen Its Independence and Reaffirms Its Commitment to Europe",
       "url": "https://www.prnewswire.com/news-releases/kucoin-eu-takes-decisive-steps-to-strengthen-its-independence-and-reaffirms-its-commitment-to-europe-302971063.html"
-    },
-    "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970734.html": {
-      "acquired": "2026-12-17T12:32:38.317188+00:00",
-      "acquisition_seconds": 818.317188,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T12:19:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "KuCoin Global Disagrees With EU Transaction Ban and Will Seek Its Review",
-      "url": "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970734.html"
     },
     "https://www.prnewswire.com/news-releases/kucoin-global-disagrees-with-eu-transaction-ban-and-will-seek-its-review-302970758.html": {
       "acquired": "2026-12-17T13:02:34.902615+00:00",
