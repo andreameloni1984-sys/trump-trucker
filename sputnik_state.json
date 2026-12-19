@@ -1205,15 +1205,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T22:45:13.649439+00:00",
+  "updated_at": "2026-12-19T22:47:24.935051+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "3a89737b91ab44a1f584c2f5",
+    "TRUTH_ARCHIVE": "10369286f5e8a4b132d8ca26",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "10369286f5e8a4b132d8ca26": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 19, 2026, 5:36 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 5:36 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 5:36 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:55 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:54 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:54 PM Original Post The White House Government Transparency Task Force continues to uncover stunning evidence proving the illegal Weaponization of Intelligence and Law Enforcement Agencies against me and my followers, threats to our Elections, COVID coverups, and Waste, Fraud and Abuse in our Government. It recently located some documents that are extremely sensitive that must see the light of day. There is also an important request pending at the National Archives about Barack Hussein Obama's role in masterminding the Russiaga",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-19T22:47:23.687917+00:00",
+      "event_id": "10369286f5e8a4b132d8ca26",
+      "action_reaction": {
+        "event_id": "10369286f5e8a4b132d8ca26",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "3a89737b91ab44a1f584c2f5": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8497,38 +8518,6 @@
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
-      }
-    },
-    "885934204772fa0da7a20581": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 9, 2026, 6:04 PM Original Post Very important for the U.S. Senate to confirm all of our pending 161 Nominations, including 25 Federal Judges. Thank you for your attention to this matter! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 9, 2026, 4:29 PM Original Post I had an excellent conversation with Sheikh Mohammed bin Abdulrahman bin Jassim Al Thani, the Prime Minister of Qatar, wherein much was discussed with respect to the Islamic Republic of Iran. Most importantly, Qatar, Saudi Arabia, UAE, Bahrain, Kuwait, and others, would prefer the status quo, in other words, a continuation of the Greatest Naval Blockade in History, and the new Operation Iron Gate — Therefore, Land and Sea. All have agreed that Iran cannot have a Nuclear Weapon — That is non-negotiable! Should there be any change with respect to developments in the Middle East, the United States of America is “locked and loaded” a",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T00:11:00.953623+00:00",
-      "event_id": "885934204772fa0da7a20581",
-      "action_reaction": {
-        "event_id": "885934204772fa0da7a20581",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
       }
     }
   },
@@ -21028,11 +21017,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T22:45:13.635483+00:00",
+      "at": "2026-12-19T22:47:24.442220+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T22:45:13.635483+00:00",
+      "at": "2026-12-19T22:47:24.442220+00:00",
       "market": false
     }
   },
