@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T03:00:15.772319+00:00",
+  "updated_at": "2026-12-19T03:02:37.587540+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21040,15 +21040,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T03:00:15.753294+00:00",
+      "at": "2026-12-19T03:02:37.575648+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T03:00:15.753294+00:00",
+      "at": "2026-12-19T03:02:37.575648+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T03:00:15.753294+00:00",
+      "at": "2026-12-19T03:02:37.575648+00:00",
       "market": false
     }
   },
@@ -23331,9 +23331,6 @@
   },
   "insiders": {
     "seen": [
-      "0000813672-26-000134",
-      "0001193125-26-499619",
-      "0001193125-26-499703",
       "0001628280-26-079849",
       "0001628280-26-079848",
       "0001628280-26-079847",
@@ -25330,7 +25327,10 @@
       "0001628280-26-080515",
       "0001628280-26-080511",
       "0001477932-26-007647",
-      "0001628280-26-080518"
+      "0001628280-26-080518",
+      "0001177609-26-000096",
+      "0001193125-26-503603",
+      "0001477932-26-007649"
     ],
     "queue": [],
     "buys": {
