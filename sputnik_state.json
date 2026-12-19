@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T23:00:12.569331+00:00",
+  "updated_at": "2026-12-19T23:02:18.252496+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13070,7 +13070,7 @@
       "cusip": ""
     }
   },
-  "morning_brief_date": "2026-12-19",
+  "morning_brief_date": "2026-12-20",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
@@ -21017,11 +21017,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T23:00:12.557355+00:00",
+      "at": "2026-12-19T23:02:17.976360+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T23:00:12.557355+00:00",
+      "at": "2026-12-19T23:02:17.976360+00:00",
       "market": false
     }
   },
