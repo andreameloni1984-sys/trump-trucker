@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T02:18:12.997519+00:00",
+  "updated_at": "2026-12-19T02:18:33.542707+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1214,6 +1214,29 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "7d1acb0212b92db7c0df6de2": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+      "primary_url": "",
+      "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+      "published": "Sat, 19 Dec 2026 02:12:18 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS: President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our country billions of dollars. Tonight, the State Department announced a sweeping action that sets the stage for the Department of […] The post Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-19T02:18:33.377753+00:00",
+      "event_id": "7d1acb0212b92db7c0df6de2",
+      "action_reaction": {
+        "event_id": "7d1acb0212b92db7c0df6de2",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "d266d7b8ede49556b60daa34": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8525,38 +8548,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "fb899eaac1b9401e612b04bf": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43532",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117583560661477967",
-      "title": "I am urging all Senators to vote for The American Affordability and Jobs Act (S. 5653)! This Bill is a BIG WIN for U.S. ENERGY INDEPENDENCE and DOMINANCE.This Landmark Permitting Reform Legislation will codify our America First Energy Agenda, and ensure that we can build Pipelines, Mines, and Power",
-      "published": "Mon, 09 Nov 2026 00:05:49 +0000",
-      "domains": [
-        "ENERGY",
-        "AI_TECH"
-      ],
-      "text": "I am urging all Senators to vote for The American Affordability and Jobs Act (S. 5653)! This Bill is a BIG WIN for U.S. ENERGY INDEPENDENCE and DOMINANCE.This Landmark Permitting Reform Legislation will codify our America First Energy Agenda, and ensure that we can build Pipelines, Mines, and Power I am urging all Senators to vote for The American Affordability and Jobs Act (S. 5653)! This Bill is a BIG WIN for U.S. ENERGY INDEPENDENCE and DOMINANCE. This Landmark Permitting Reform Legislation will codify our America First Energy Agenda, and ensure that we can build Pipelines, Mines, and Power Plants faster than ever before, lowering Energy Costs for American Families, and creating High Paying American Jobs. This Legislation also codifies my RATEPAYER PROTECTION PLEDGE, ensuring Data Centers build and pay for their own Electricity, and help invest in their local communities. Remember, China will take any Data Center that we don’t want, and pay lots of money for it. We’re Number One — Let’s keep it that way! Call your Senator TODAY, and tell them to vote YES. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-09T06:01:46.562743+00:00",
-      "event_id": "fb899eaac1b9401e612b04bf",
-      "action_reaction": {
-        "event_id": "fb899eaac1b9401e612b04bf",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13941,7 +13932,8 @@
     "af35c5b5291758a9891cbe4d": "2026-12-17T12:30:10.041469+00:00",
     "f0192b5391dfc07d2a98b55b": "2026-12-17T21:24:33.173132+00:00",
     "e2c128ddcdb6dd8b99bc76da": "2026-12-18T19:42:11.868878+00:00",
-    "d266d7b8ede49556b60daa34": "2026-12-18T23:18:14.449121+00:00"
+    "d266d7b8ede49556b60daa34": "2026-12-18T23:18:14.449121+00:00",
+    "7d1acb0212b92db7c0df6de2": "2026-12-19T02:18:33.377739+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21048,11 +21040,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T02:18:12.979084+00:00",
+      "at": "2026-12-19T02:18:33.523232+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T02:18:12.979084+00:00",
+      "at": "2026-12-19T02:18:33.523232+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
+      "at": "2026-12-19T02:18:33.523232+00:00",
       "market": false
     }
   },

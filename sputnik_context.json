@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+   "published": "2026-12-19T02:12:18+00:00",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+   "source": "Casa Bianca",
+   "domains": [
+    "RATES_MACRO"
+   ],
+   "bias": []
+  },
+  {
    "title": "25 America First Wins This Week",
    "published": "2026-12-18T23:11:23+00:00",
    "url": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
@@ -246,5 +256,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-19T02:02:22.636763+00:00"
+ "updated_at": "2026-12-19T02:18:33.526420+00:00"
 }
