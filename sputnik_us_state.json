@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents": {
-      "acquired": "2026-12-17T17:13:10.406886+00:00",
-      "acquisition_seconds": 755.406886,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "NVDA",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-17T17:00:35+00:00",
-      "source": "NVIDIA Blog",
-      "status": "SCARTARE",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents"
-    },
     "https://truthsocial.com/@realDonaldTrump/117803559984172364": {
       "acquired": "2026-12-17T20:47:52.553544+00:00",
       "acquisition_seconds": 800.687238,
@@ -263,22 +247,6 @@
       "status": "SCARTARE",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
-    },
-    "https://www.globenewswire.com/news-release/2026/12/17/3423929/0/en/ims-legal-strategies-appoints-jason-paru-as-chief-financial-officer-to-advance-growth-and-operational-excellence.html": {
-      "acquired": "2026-12-17T18:17:38.257850+00:00",
-      "acquisition_seconds": 4658.25785,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "IMS Legal Strategies Appoints Jason Paru as Chief Financial Officer to Advance Growth and Operational Excellence",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423929/0/en/ims-legal-strategies-appoints-jason-paru-as-chief-financial-officer-to-advance-growth-and-operational-excellence.html"
     },
     "https://www.globenewswire.com/news-release/2026/12/18/3424302/0/en/one-bullion-intersects-gold-mineralization-across-two-target-areas-at-vumba-including-30-meters-at-0-64-g-t-gold-and-7-meters-at-1-87-g-t-gold.html": {
       "acquired": "2026-12-18T13:02:53.230982+00:00",
@@ -3384,22 +3352,6 @@
       "title": "BAM Capital Sells Nantucket Cove Apartments",
       "url": "https://www.prnewswire.com/news-releases/bam-capital-sells-nantucket-cove-apartments-302971042.html"
     },
-    "https://www.prnewswire.com/news-releases/baton-rouge-real-estate-experts-tracy-mathis-and-cory-dibenedetto-of-the-southern-homes-real-estate-team-shares-what-first-time-buyers-in-baton-rouge-should-know-302971038.html": {
-      "acquired": "2026-12-17T17:02:30.577561+00:00",
-      "acquisition_seconds": 150.577561,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Baton Rouge Real Estate Experts Tracy Mathis and Cory DiBenedetto of The Southern Homes Real Estate Team Shares What First-Time Buyers in Baton Rouge Should Know",
-      "url": "https://www.prnewswire.com/news-releases/baton-rouge-real-estate-experts-tracy-mathis-and-cory-dibenedetto-of-the-southern-homes-real-estate-team-shares-what-first-time-buyers-in-baton-rouge-should-know-302971038.html"
-    },
     "https://www.prnewswire.com/news-releases/belgravia-hartford-announces-proposed-5-5-million-credit-facility-expandable-to-8-million-to-advance-gravitioais-bitcoin-prediction-ecosystem-302971070.html": {
       "acquired": "2026-12-17T17:32:28.842363+00:00",
       "acquisition_seconds": 208.842363,
@@ -3784,22 +3736,6 @@
       "title": "CSTS Enterprises and PremierX™ Unveil Asia's First-of-its-Kind \"WTCC-PX Tennis Music Festival\", Pioneering a 3-in-1 Stadium Sports and Live Entertainment Model",
       "url": "https://www.prnewswire.com/news-releases/csts-enterprises-and-premierx-unveil-asias-first-of-its-kind-wtcc-px-tennis-music-festival-pioneering-a-3-in-1-stadium-sports-and-live-entertainment-model-302971577.html"
     },
-    "https://www.prnewswire.com/news-releases/dashing-through-the-snow-beware-of-decembers-riskiest-driving-days-302971040.html": {
-      "acquired": "2026-12-17T17:13:10.308318+00:00",
-      "acquisition_seconds": 670.308318,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Dashing Through the Snow? Beware of December's Riskiest Driving Days",
-      "url": "https://www.prnewswire.com/news-releases/dashing-through-the-snow-beware-of-decembers-riskiest-driving-days-302971040.html"
-    },
     "https://www.prnewswire.com/news-releases/databricks-achieves-valuation-of-236-billion-nyse-content-update-302971757.html": {
       "acquired": "2026-12-18T14:02:31.968768+00:00",
       "acquisition_seconds": 451.968768,
@@ -4167,22 +4103,6 @@
       "status": "SCARTARE",
       "title": "GOL Secures Bank Guarantee for R$2.7 billion BNDES Financing",
       "url": "https://www.prnewswire.com/news-releases/gol-secures-bank-guarantee-for-r2-7-billion-bndes-financing-302971787.html"
-    },
-    "https://www.prnewswire.com/news-releases/green-courte-partners-and-onestreet-residential-form-joint-venture-to-develop-active-adult-cottage-community-in-greenville-south-carolina-302971035.html": {
-      "acquired": "2026-12-17T17:02:30.577561+00:00",
-      "acquisition_seconds": 150.577561,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Green Courte Partners and OneStreet Residential Form Joint Venture to Develop Active-Adult Cottage Community in Greenville, South Carolina",
-      "url": "https://www.prnewswire.com/news-releases/green-courte-partners-and-onestreet-residential-form-joint-venture-to-develop-active-adult-cottage-community-in-greenville-south-carolina-302971035.html"
     },
     "https://www.prnewswire.com/news-releases/greenberg-traurigs-dina-conlin-honored-with-connect-cre-2026-lawyers-in-real-estate-award-302970980.html": {
       "acquired": "2026-12-17T18:32:52.857891+00:00",
@@ -4583,22 +4503,6 @@
       "status": "SCARTARE",
       "title": "J.F. Lehman & Company wirbt 4 Milliarden US-Dollar für überzeichneten Fund VII ein",
       "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-wirbt-4-milliarden-us-dollar-fur-uberzeichneten-fund-vii-ein-302971990.html"
-    },
-    "https://www.prnewswire.com/news-releases/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities-302971010.html": {
-      "acquired": "2026-12-17T17:02:30.577561+00:00",
-      "acquisition_seconds": 150.577561,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "J.P. Morgan Survey Underscores Not-for-Profit Healthcare Investment Offices' Alignment of Portfolio Decisions with Broader Financial and Operational Priorities",
-      "url": "https://www.prnewswire.com/news-releases/jp-morgan-survey-underscores-not-for-profit-healthcare-investment-offices-alignment-of-portfolio-decisions-with-broader-financial-and-operational-priorities-302971010.html"
     },
     "https://www.prnewswire.com/news-releases/jumpcloud-appoints-veteran-tech-leader-matt-bates-as-new-cfo-302971530.html": {
       "acquired": "2026-12-18T13:02:52.754893+00:00",
@@ -5400,38 +5304,6 @@
       "title": "Tres de cada cuatro agentes de Texas Realtors prevén un mercado de compradores en su área en 2027",
       "url": "https://www.prnewswire.com/news-releases/tres-de-cada-cuatro-agentes-de-texas-realtors-preven-un-mercado-de-compradores-en-su-area-en-2027-881568215.html"
     },
-    "https://www.prnewswire.com/news-releases/trez-capital-announces-successful-amendments-to-open-ended-debt-funds-302970932.html": {
-      "acquired": "2026-12-17T17:02:30.577561+00:00",
-      "acquisition_seconds": 150.577561,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Trez Capital Announces Successful Amendments to Open-Ended Debt Funds",
-      "url": "https://www.prnewswire.com/news-releases/trez-capital-announces-successful-amendments-to-open-ended-debt-funds-302970932.html"
-    },
-    "https://www.prnewswire.com/news-releases/trez-capital-announces-successful-amendments-to-open-ended-debt-funds-895282287.html": {
-      "acquired": "2026-12-17T17:02:30.577561+00:00",
-      "acquisition_seconds": 150.577561,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Trez Capital Announces Successful Amendments to Open-Ended Debt Funds",
-      "url": "https://www.prnewswire.com/news-releases/trez-capital-announces-successful-amendments-to-open-ended-debt-funds-895282287.html"
-    },
     "https://www.prnewswire.com/news-releases/trinity-capital-maintains-0-17-monthly-dividend-for-first-quarter-2027--302971125.html": {
       "acquired": "2026-12-17T21:17:41.422792+00:00",
       "acquisition_seconds": 161.422792,
@@ -5512,22 +5384,6 @@
       "title": "VISION House SHAWOOD Showcases a New Measure of Home Value",
       "url": "https://www.prnewswire.com/news-releases/vision-house-shawood-showcases-a-new-measure-of-home-value-302971285.html"
     },
-    "https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html": {
-      "acquired": "2026-12-17T17:02:30.577561+00:00",
-      "acquisition_seconds": 150.577561,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Washington Trust Bancorp, Inc. Announces Quarterly Dividend",
-      "url": "https://www.prnewswire.com/news-releases/washington-trust-bancorp-inc-announces-quarterly-dividend-302971031.html"
-    },
     "https://www.prnewswire.com/news-releases/wealth-industry-visionary-tom-livergood-launches-families-are-first-and-a-client-bill-of-rights--all-focused-on-families-of-wealth-302971480.html": {
       "acquired": "2026-12-18T13:33:01.300596+00:00",
       "acquisition_seconds": 181.300596,
@@ -5607,22 +5463,6 @@
       "status": "SCARTARE",
       "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2": {
-      "acquired": "2026-12-18T15:02:41.954891+00:00",
-      "acquisition_seconds": 79361.954891,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "policy",
-      "penalized": [],
-      "published": "2026-12-17T17:00:00+00:00",
-      "source": "Casa Bianca – comunicati",
-      "status": "SCARTARE",
-      "title": "Presidential Message on Wright Brothers Day",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2"
     }
   },
   "pravda": [],
