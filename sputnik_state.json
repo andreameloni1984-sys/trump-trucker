@@ -1107,7 +1107,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T00:00:16.367105+00:00",
+  "updated_at": "2026-12-19T00:02:21.278064+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20709,11 +20709,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/": {
-      "at": "2026-12-19T00:00:16.349580+00:00",
+      "at": "2026-12-19T00:02:19.492970+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/": {
-      "at": "2026-12-19T00:00:16.349580+00:00",
+      "at": "2026-12-19T00:02:19.492970+00:00",
       "market": false
     }
   },
@@ -20800,7 +20800,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-18"
+    "checked": "2026-12-19"
   },
   "radar": {
     "open": {
@@ -22951,15 +22951,6 @@
   },
   "insiders": {
     "seen": [
-      "0001804729-26-000024",
-      "0001719217-26-000004",
-      "0002096961-26-000021",
-      "0001193125-26-499611",
-      "0002015936-26-000027",
-      "0001193125-26-499607",
-      "0001204816-26-000074",
-      "0001628280-26-079834",
-      "0001628280-26-079833",
       "0001628280-26-079832",
       "0001493152-26-057079",
       "0001628280-26-079831",
@@ -24950,7 +24941,16 @@
       "0002105965-26-000051",
       "0002105965-26-000050",
       "0002014633-26-000029",
-      "0002105965-26-000049"
+      "0002105965-26-000049",
+      "0001683168-26-009683",
+      "0001510281-26-000556",
+      "0001493152-26-057529",
+      "0001493152-26-057528",
+      "0001213900-26-131061",
+      "0001801661-26-000138",
+      "0001628280-26-080497",
+      "0001801661-26-000136",
+      "0000311094-26-000066"
     ],
     "queue": [],
     "buys": {
@@ -35105,6 +35105,107 @@
           "price": 4.7489,
           "value": 16378.9561,
           "acc": "0001601805-26-000005"
+        }
+      ],
+      "PFX": [
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-16",
+          "shares": 30.0,
+          "price": 43.02,
+          "value": 1290.6000000000001,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-16",
+          "shares": 101.0,
+          "price": 42.99,
+          "value": 4341.99,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-16",
+          "shares": 665.0,
+          "price": 45.34,
+          "value": 30151.100000000002,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-17",
+          "shares": 223.0,
+          "price": 43.0,
+          "value": 9589.0,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-17",
+          "shares": 300.0,
+          "price": 43.74,
+          "value": 13122.0,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-17",
+          "shares": 256.0,
+          "price": 44.34,
+          "value": 11351.04,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-18",
+          "shares": 800.0,
+          "price": 43.0,
+          "value": 34400.0,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-18",
+          "shares": 1772.0,
+          "price": 44.54,
+          "value": 78924.88,
+          "acc": "0001213900-26-131061"
+        },
+        {
+          "ticker": "PFX",
+          "issuer": "PhenixFIN Corp",
+          "owner": "Lorber David A",
+          "title": "CHAIRMAN AND CEO",
+          "date": "2026-12-18",
+          "shares": 300.0,
+          "price": 45.55,
+          "value": 13665.0,
+          "acc": "0001213900-26-131061"
         }
       ]
     },
