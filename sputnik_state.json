@@ -1191,15 +1191,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T12:15:15.227254+00:00",
+  "updated_at": "2026-12-20T12:17:19.025578+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "b1c6686a266966f7500dfa92",
+    "TRUTH_ARCHIVE": "4dd5736680b9b8482316a310",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "4dd5736680b9b8482316a310": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 7:15 AM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:15 AM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:15 AM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:14 AM Original Post We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of National Intelligence, and all who worked on this important Report. Thank you also to the White House Government Transparency Task Force, whose time has been extended because their findings are extensive. Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump ReTruthed Schoenlaw @Schoenlaw · December 18, 2026, 4:35 PM Original Post What t",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T12:17:17.836690+00:00",
+      "event_id": "4dd5736680b9b8482316a310",
+      "action_reaction": {
+        "event_id": "4dd5736680b9b8482316a310",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "9f624fe1c34ef1609824dfbd": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8457,29 +8478,6 @@
       "event_id": "49a2bd2f1cdd51539629642a",
       "action_reaction": {
         "event_id": "49a2bd2f1cdd51539629642a",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "c158ed4c6075e52638a1a8af": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43545",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117593181041469747",
-      "title": "I am pleased to nominate Elliot Gaiser to serve as Judge on the United States District Court for the Northern District of Texas. Elliot is currently Assistant Attorney General for the U.S. Department of Justice Office of Legal Counsel and, previously, was Solicitor General of Ohio. A proud graduate",
-      "published": "Tue, 10 Nov 2026 16:52:24 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "I am pleased to nominate Elliot Gaiser to serve as Judge on the United States District Court for the Northern District of Texas. Elliot is currently Assistant Attorney General for the U.S. Department of Justice Office of Legal Counsel and, previously, was Solicitor General of Ohio. A proud graduate I am pleased to nominate Elliot Gaiser to serve as Judge on the United States District Court for the Northern District of Texas. Elliot is currently Assistant Attorney General for the U.S. Department of Justice Office of Legal Counsel and, previously, was Solicitor General of Ohio. A proud graduate of the University of Chicago Law School and Hillsdale College, Elliot clerked for some amazing Judges, including Justice Samuel Alito, Judge Neomi Rao of the D.C. Circuit, and Judge Edith Jones of the Fifth Circuit. Texas will appreciate having such a talented and intelligent Judge on their Federal Bench. Congratulations Elliot! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T21:41:47.014078+00:00",
-      "event_id": "c158ed4c6075e52638a1a8af",
-      "action_reaction": {
-        "event_id": "c158ed4c6075e52638a1a8af",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20994,15 +20992,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43993": {
-      "at": "2026-12-20T12:15:15.211498+00:00",
+      "at": "2026-12-20T12:17:18.604282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T12:15:15.211498+00:00",
+      "at": "2026-12-20T12:17:18.604282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T12:15:15.211498+00:00",
+      "at": "2026-12-20T12:17:18.604282+00:00",
       "market": false
     }
   },
