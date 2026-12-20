@@ -1,38 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117808651866525796": {
-      "acquired": "2026-12-18T19:02:28.673995+00:00",
-      "acquisition_seconds": 3180.673995,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-18T18:09:28+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 18, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117808651866525796"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117808653204575236": {
-      "acquired": "2026-12-18T18:18:25.666277+00:00",
-      "acquisition_seconds": 517.749696,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-18T18:09:48.984000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117808651866525796",
-      "url": "https://truthsocial.com/@realDonaldTrump/117808653204575236"
-    },
     "https://truthsocial.com/@realDonaldTrump/117812900896124665": {
       "acquired": "2026-12-19T13:02:33.198542+00:00",
       "acquisition_seconds": 3150.198542,
@@ -2053,22 +2020,6 @@
       "status": "SCARTARE",
       "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
       "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692"
-    },
-    "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d": {
-      "acquired": "2026-12-18T18:17:47.094169+00:00",
-      "acquisition_seconds": 227.094169,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-18T18:14:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
-      "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d"
     },
     "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7": {
       "acquired": "2026-12-20T15:14:55.620115+00:00",
