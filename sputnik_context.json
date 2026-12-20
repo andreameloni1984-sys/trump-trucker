@@ -1,17 +1,6 @@
 {
  "version": 1,
- "trump": [
-  {
-   "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
-   "published": "2026-12-19T02:12:18+00:00",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
-   "source": "Casa Bianca",
-   "domains": [
-    "RATES_MACRO"
-   ],
-   "bias": []
-  }
- ],
+ "trump": [],
  "money": [
   {
    "kind": "TRADE",
@@ -235,5 +224,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-19T23:12:11.433252+00:00"
+ "updated_at": "2026-12-20T02:15:12.177008+00:00"
 }
