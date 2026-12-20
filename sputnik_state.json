@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T21:36:12.258558+00:00",
+  "updated_at": "2026-12-20T21:39:14.796997+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1200,6 +1200,37 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "a2da08f43999ccfd08e612c7": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44013",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117820795365358354",
+      "title": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMPThis Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas:",
+      "published": "Sun, 20 Dec 2026 21:37:43 +0000",
+      "domains": [
+        "TRADE_POLICY"
+      ],
+      "text": "Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMPThis Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas: Tariffs are bringing Companies from around the World back into the United States! President DONALD J. TRUMP This Ontario company has been paying $500,000 a week in U.S. tariffs. Now it’s moving two production lines to Texas: https://www. thestar.com/business/weekly-u- s-tariffs-of-500-000-could-force-this-niagara-packaging-manufacturer-to-relocate-some-production-to-texas/article_840f8b74-753b-4bc2-8648-7a462443f4a0.html",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T21:39:13.829946+00:00",
+      "event_id": "a2da08f43999ccfd08e612c7",
+      "action_reaction": {
+        "event_id": "a2da08f43999ccfd08e612c7",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "207ad985ab968fca2c1e0d56": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8444,30 +8475,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "ff77b04eaed1f783a56b8d2b": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43547",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117594721408592840",
-      "title": "The Democrats’ attempt to impeach Secretary of War Pete Hegseth has miserably FAILED! Every single Republican, except Thomas Massie, a major LOSER, voted in favor of Pete. Again, Victories in Venezuela and Iran, the Best Recruitment Numbers in the History of the Military (Long waiting lists to get i",
-      "published": "Tue, 10 Nov 2026 23:24:08 +0000",
-      "domains": [
-        "DEFENSE",
-        "AI_TECH"
-      ],
-      "text": "The Democrats’ attempt to impeach Secretary of War Pete Hegseth has miserably FAILED! Every single Republican, except Thomas Massie, a major LOSER, voted in favor of Pete. Again, Victories in Venezuela and Iran, the Best Recruitment Numbers in the History of the Military (Long waiting lists to get i The Democrats’ attempt to impeach Secretary of War Pete Hegseth has miserably FAILED! Every single Republican, except Thomas Massie, a major LOSER, voted in favor of Pete. Again, Victories in Venezuela and Iran, the Best Recruitment Numbers in the History of the Military (Long waiting lists to get in!), and Spirit like rarely seen before, led to the EXONERATION of a Great American Patriot. The Democrats continue to weaponize and abuse the United States of America. They must be stopped! MAKE AMERICA GREAT AGAIN. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-11T00:34:26.709827+00:00",
-      "event_id": "ff77b04eaed1f783a56b8d2b",
-      "action_reaction": {
-        "event_id": "ff77b04eaed1f783a56b8d2b",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13857,7 +13864,8 @@
     "7b3172d3c0843ad8ef4221b3": "2026-12-20T06:12:11.099321+00:00",
     "9ce6a687b8411c67237ef607": "2026-12-20T06:54:12.122790+00:00",
     "9f624fe1c34ef1609824dfbd": "2026-12-20T12:12:15.262000+00:00",
-    "207ad985ab968fca2c1e0d56": "2026-12-20T21:20:00.159799+00:00"
+    "207ad985ab968fca2c1e0d56": "2026-12-20T21:20:00.159799+00:00",
+    "a2da08f43999ccfd08e612c7": "2026-12-20T21:39:13.829936+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20714,7 +20722,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 33,
+    "Trump": 34,
     "chiamate al mercato": 0,
     "quote/comunicati": 12,
     "operazioni miliardari": 11
@@ -20982,15 +20990,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T21:36:12.248063+00:00",
+      "at": "2026-12-20T21:39:13.852979+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T21:36:12.248063+00:00",
+      "at": "2026-12-20T21:39:13.852979+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-20T21:36:12.248063+00:00",
+      "at": "2026-12-20T21:39:13.852979+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44013": {
+      "at": "2026-12-20T21:39:13.852979+00:00",
       "market": false
     }
   },
