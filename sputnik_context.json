@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Video post from December 19, 2026",
+   "published": "2026-12-19T23:26:13+00:00",
+   "url": "https://www.trumpstruth.org/statuses/44000",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "MEDIA"
+   ],
+   "bias": []
+  },
+  {
    "title": "Image post from December 19, 2026",
    "published": "2026-12-19T20:55:03+00:00",
    "url": "https://www.trumpstruth.org/statuses/43993",
@@ -235,5 +245,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-20T06:12:11.114106+00:00"
+ "updated_at": "2026-12-20T06:54:12.135547+00:00"
 }

@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T06:51:12.723386+00:00",
+  "updated_at": "2026-12-20T06:54:12.546748+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1200,6 +1200,29 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "9ce6a687b8411c67237ef607": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44000",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117815559713358996",
+      "title": "Video post from December 19, 2026",
+      "published": "Sat, 19 Dec 2026 23:26:13 +0000",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Video post from December 19, 2026 View video Removed from Truth Social. Removal detected 2026-12-20T06:51:23+00:00.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T06:54:12.122806+00:00",
+      "event_id": "9ce6a687b8411c67237ef607",
+      "action_reaction": {
+        "event_id": "9ce6a687b8411c67237ef607",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "4dff4366ed7fbc73b917ca88": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8462,30 +8485,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "00d94884efff915b61a58dad": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AGRICULTURE",
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 10, 2026, 11:54 AM Original Post I am pleased to nominate James Sullivan to serve as Judge on the United States District Court for the Western District of Texas. James is a Justice on the Supreme Court of Texas and, previously, was General Counsel to Governor Greg Abbott, and Assistant Solicitor General of Texas. Additionally, Senators Ted Cruz and John Cornyn highly recommend him! After graduating from Harvard Law School and Rice University, James clerked for Judge Thomas Griffith of the U.S. Court of Appeals for the D.C. Circuit. James is an incredible jurist and lawyer, and will make an outstanding Federal District Court Judge. Congratulations James! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 10, 2026, 11:52 AM Original Post I am pleased to nominate Elliot Gaiser to serve as Judge on the United States District Court for the Northern District of Texas. Elliot is currently Assistant A",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T21:41:46.846858+00:00",
-      "event_id": "00d94884efff915b61a58dad",
-      "action_reaction": {
-        "event_id": "00d94884efff915b61a58dad",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13872,7 +13871,8 @@
     "e2c128ddcdb6dd8b99bc76da": "2026-12-18T19:42:11.868878+00:00",
     "d266d7b8ede49556b60daa34": "2026-12-18T23:18:14.449121+00:00",
     "7d1acb0212b92db7c0df6de2": "2026-12-19T02:18:33.377739+00:00",
-    "7b3172d3c0843ad8ef4221b3": "2026-12-20T06:12:11.099321+00:00"
+    "7b3172d3c0843ad8ef4221b3": "2026-12-20T06:12:11.099321+00:00",
+    "9ce6a687b8411c67237ef607": "2026-12-20T06:54:12.122790+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20993,7 +20993,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43993": {
-      "at": "2026-12-20T06:51:12.708792+00:00",
+      "at": "2026-12-20T06:54:12.134665+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44000": {
+      "at": "2026-12-20T06:54:12.134665+00:00",
       "market": false
     }
   },
