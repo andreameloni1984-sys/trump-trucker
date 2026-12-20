@@ -1,6 +1,17 @@
 {
  "version": 1,
- "trump": [],
+ "trump": [
+  {
+   "title": "Image post from December 19, 2026",
+   "published": "2026-12-19T20:55:03+00:00",
+   "url": "https://www.trumpstruth.org/statuses/43993",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "MEDIA"
+   ],
+   "bias": []
+  }
+ ],
  "money": [
   {
    "kind": "TRADE",
@@ -224,5 +235,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-20T02:15:12.177008+00:00"
+ "updated_at": "2026-12-20T06:12:11.114106+00:00"
 }
