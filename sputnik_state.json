@@ -1191,15 +1191,59 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T21:18:12.981509+00:00",
+  "updated_at": "2026-12-20T21:20:00.667115+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "3758952247b12bc7dce6162c",
+    "TRUTH_ARCHIVE": "f49d635aabd77deee0ae5e64",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "207ad985ab968fca2c1e0d56": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44012",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117820717798806306",
+      "title": "I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t ha",
+      "published": "Sun, 20 Dec 2026 21:18:00 +0000",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t ha I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put Americ",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T21:20:00.159817+00:00",
+      "event_id": "207ad985ab968fca2c1e0d56",
+      "action_reaction": {
+        "event_id": "207ad985ab968fca2c1e0d56",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
+    "f49d635aabd77deee0ae5e64": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 4:18 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 4:18 PM Original Post I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illi",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T21:19:59.356564+00:00",
+      "event_id": "f49d635aabd77deee0ae5e64",
+      "action_reaction": {
+        "event_id": "f49d635aabd77deee0ae5e64",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "3758952247b12bc7dce6162c": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8424,54 +8468,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "1ad5db67d96464261f7aae05": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43548",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117594826848361683",
-      "title": "A Huge Victory against Fake News BBC, a terrible abuser of the truth, just handed down by highly respected District Court Judge, Jeffrey T. Kuntz, of the Southern District of Florida. In his powerful ruling, Judge Kuntz wrote, “Here, the news entity created the story. BBC admitted as much by confirm",
-      "published": "Tue, 10 Nov 2026 23:50:57 +0000",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "A Huge Victory against Fake News BBC, a terrible abuser of the truth, just handed down by highly respected District Court Judge, Jeffrey T. Kuntz, of the Southern District of Florida. In his powerful ruling, Judge Kuntz wrote, “Here, the news entity created the story. BBC admitted as much by confirm A Huge Victory against Fake News BBC, a terrible abuser of the truth, just handed down by highly respected District Court Judge, Jeffrey T. Kuntz, of the Southern District of Florida. In his powerful ruling, Judge Kuntz wrote, “Here, the news entity created the story. BBC admitted as much by confirming it had edited a video to make it appear as though President Trump made a statement he never made.” We will continue fighting against, and defeating, all of those who try to deceive the American People! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-11T00:34:26.709631+00:00",
-      "event_id": "1ad5db67d96464261f7aae05",
-      "action_reaction": {
-        "event_id": "1ad5db67d96464261f7aae05",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "fe232ef403cff36b9017fa9d": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AGRICULTURE",
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 10, 2026, 6:50 PM Original Post A Huge Victory against Fake News BBC, a terrible abuser of the truth, just handed down by highly respected District Court Judge, Jeffrey T. Kuntz, of the Southern District of Florida. In his powerful ruling, Judge Kuntz wrote, “Here, the news entity created the story. BBC admitted as much by confirming it had edited a video to make it appear as though President Trump made a statement he never made.” We will continue fighting against, and defeating, all of those who try to deceive the American People! Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 10, 2026, 6:24 PM Original Post The Democrats’ attempt to impeach Secretary of War Pete Hegseth has miserably FAILED! Every single Republican, except Thomas Massie, a major LOSER, voted in favor of Pete. Again, Victories in Venezuela and Iran, the Best Recruitment Numbers",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-11T00:01:00.014633+00:00",
-      "event_id": "fe232ef403cff36b9017fa9d",
-      "action_reaction": {
-        "event_id": "fe232ef403cff36b9017fa9d",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13860,7 +13856,8 @@
     "7d1acb0212b92db7c0df6de2": "2026-12-19T02:18:33.377739+00:00",
     "7b3172d3c0843ad8ef4221b3": "2026-12-20T06:12:11.099321+00:00",
     "9ce6a687b8411c67237ef607": "2026-12-20T06:54:12.122790+00:00",
-    "9f624fe1c34ef1609824dfbd": "2026-12-20T12:12:15.262000+00:00"
+    "9f624fe1c34ef1609824dfbd": "2026-12-20T12:12:15.262000+00:00",
+    "207ad985ab968fca2c1e0d56": "2026-12-20T21:20:00.159799+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20985,11 +20982,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T21:18:12.967735+00:00",
+      "at": "2026-12-20T21:20:00.252058+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T21:18:12.967735+00:00",
+      "at": "2026-12-20T21:20:00.252058+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44012": {
+      "at": "2026-12-20T21:20:00.252058+00:00",
       "market": false
     }
   },
