@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117808277516913616": {
-      "acquired": "2026-12-18T16:47:49.178587+00:00",
-      "acquisition_seconds": 813.590775,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-18T16:34:16.446000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The Farm Bill just passed by 88 to 9 in the Senate, after a Big Win of 376 to 43 in the House — Great news for our Farmers! I got our first Farm Bill done, in December of 2018, after the previous President, Barack Hussein Obama, was unable to get it passed. Such a Great Honor to be the first Preside",
-      "url": "https://truthsocial.com/@realDonaldTrump/117808277516913616"
-    },
     "https://truthsocial.com/@realDonaldTrump/117808553091614613": {
       "acquired": "2026-12-18T18:32:40.206976+00:00",
       "acquisition_seconds": 2899.206976,
@@ -342,22 +325,6 @@
       "status": "SCARTARE",
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117818583793659520",
       "url": "https://truthsocial.com/@realDonaldTrump/117818584345696534"
-    },
-    "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer": {
-      "acquired": "2026-12-18T18:17:47.085176+00:00",
-      "acquisition_seconds": 5421.085176,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "fda",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "fda",
-      "penalized": [],
-      "published": "2026-12-18T16:47:26+00:00",
-      "source": "FDA",
-      "status": "SCARTARE",
-      "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer"
     },
     "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html": {
       "acquired": "2026-12-18T21:48:06.971661+00:00",
@@ -2326,22 +2293,6 @@
       "status": "SCARTARE",
       "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
       "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276"
-    },
-    "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe": {
-      "acquired": "2026-12-18T16:47:49.141947+00:00",
-      "acquisition_seconds": 589.141947,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-18T16:38:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-      "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe"
     },
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
       "acquired": "2026-12-20T13:16:23.167074+00:00",
