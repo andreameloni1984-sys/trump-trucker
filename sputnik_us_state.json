@@ -293,6 +293,22 @@
       "title": "Image post from December 20, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117820022867641190"
     },
+    "https://truthsocial.com/@realDonaldTrump/117820275762561847": {
+      "acquired": "2026-12-20T20:17:32.713876+00:00",
+      "acquisition_seconds": 3117.713876,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-20T19:25:35+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 20, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117820275762561847"
+    },
     "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html": {
       "acquired": "2026-12-18T21:48:06.971661+00:00",
       "acquisition_seconds": 2886.971661,
@@ -2341,22 +2357,6 @@
       "title": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
       "url": "https://www.prnewswire.com/news-releases/american-osteopathic-foundation-and-osteopathic-heritage-foundation-launch-1-million-osteopathic-research-and-innovation-fund-302972103.html"
     },
-    "https://www.prnewswire.com/news-releases/capitol-federal-financial-inc-announces-special-dividend-and-stock-buyback-update-302972015.html": {
-      "acquired": "2026-12-18T20:15:06.500482+00:00",
-      "acquisition_seconds": 666.500482,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-18T20:04:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "CAPITOL FEDERAL FINANCIAL, INC.® ANNOUNCES SPECIAL DIVIDEND AND STOCK BUYBACK UPDATE",
-      "url": "https://www.prnewswire.com/news-releases/capitol-federal-financial-inc-announces-special-dividend-and-stock-buyback-update-302972015.html"
-    },
     "https://www.prnewswire.com/news-releases/clearway-capital--les-droits-des-creanciers-confirmes-chez-gzo-priorite-desormais-au-recouvrement-maximal-302972298.html": {
       "acquired": "2026-12-20T07:47:46.614108+00:00",
       "acquisition_seconds": 466.614108,
@@ -2484,6 +2484,22 @@
       "status": "SCARTARE",
       "title": "NXG Cushing® Energy Infrastructure Fund (formerly NXG Cushing® Midstream Energy Fund) Announces Effectiveness of Fund Name and Investment Policy Changes",
       "url": "https://www.prnewswire.com/news-releases/nxg-cushing-energy-infrastructure-fund-formerly-nxg-cushing-midstream-energy-fund-announces-effectiveness-of-fund-name-and-investment-policy-changes-302972037.html"
+    },
+    "https://www.prnewswire.com/news-releases/queens-capital-expands-to-silicon-valley-to-put-robots-to-work-across-america-302972356.html": {
+      "acquired": "2026-12-20T20:17:32.773551+00:00",
+      "acquisition_seconds": 932.773551,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-20T20:02:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
+      "url": "https://www.prnewswire.com/news-releases/queens-capital-expands-to-silicon-valley-to-put-robots-to-work-across-america-302972356.html"
     },
     "https://www.prnewswire.com/news-releases/starwood-property-trust-announces-0-33-per-share-dividend-for-fourth-quarter-2026--302972042.html": {
       "acquired": "2026-12-18T21:17:48.667856+00:00",
