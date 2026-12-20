@@ -2168,22 +2168,6 @@
       "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
       "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7"
     },
-    "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5": {
-      "acquired": "2026-12-19T10:17:30.899301+00:00",
-      "acquisition_seconds": 37950.899301,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-18T23:45:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5"
-    },
     "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b": {
       "acquired": "2026-12-20T15:02:32.034675+00:00",
       "acquisition_seconds": 3752.034675,
@@ -2519,6 +2503,22 @@
       "status": "SCARTARE",
       "title": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
       "url": "https://www.prnewswire.com/news-releases/queens-capital-expands-to-silicon-valley-to-put-robots-to-work-across-america-302972356.html"
+    },
+    "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html": {
+      "acquired": "2026-12-20T23:47:31.964489+00:00",
+      "acquisition_seconds": 751.964489,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-20T23:35:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
+      "url": "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html"
     },
     "https://www.prnewswire.com/news-releases/usbekistans-prasident-stellt-auf-dem-g20-gipfel-die-agenda-der-mittelmachte-vor-302972305.html": {
       "acquired": "2026-12-20T08:47:30.720907+00:00",
