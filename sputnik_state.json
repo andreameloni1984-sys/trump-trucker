@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T21:57:13.512015+00:00",
+  "updated_at": "2026-12-20T22:00:16.201546+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1200,6 +1200,32 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "262323f08f84d1ba2b89213a": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44014",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117820877690251852",
+      "title": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highl",
+      "published": "Sun, 20 Dec 2026 21:58:39 +0000",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highl The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights: Nominations: The Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. In the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges. In the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75% went by unanimous consent (No recorded floor vote). In this Congress, 16 of the 734 went by unanimous consent, representing just over 2% of the total Nominees. More Trump Nominees were confirmed this Congress compared to the first two years of Trump 1.0, and despite unprecedented obstruction. In the six years with Donald J. Trump as President, 322 Judges have been confirmed, one-third of the active Judiciary, and the most currently active in the History of our Country. In the 119th Congress, Judicial Nominations were processed",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T22:00:15.838916+00:00",
+      "event_id": "262323f08f84d1ba2b89213a",
+      "action_reaction": {
+        "event_id": "262323f08f84d1ba2b89213a",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "bf70695f6eff5a752d872d01": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8459,27 +8485,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "efbb2d844b90cd1e60c4d75f": {
-      "source": "OGE",
-      "url": "https://www.oge.gov/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Skip to Main Content An official website of the United States government Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. U.S. Office of Government Ethics Menu About Resources for the Public Resources for Ethics Officials Resources for Federal Employees News Site Index Forms Library Contact Us Search Public service is a public trust, requiring employees to place loyalty to the Constitution, the laws and ethical principles above private gain Learn about our mission Popular Tasks Find an Individual's Ethics Document Find an Agency's Ethics Program Document Find the Ethics Rules I want to... Find a financial disclosure report for an individual or Presidential candidate Learn more about the individual disclosures available on OGE’s website Learn more about the ethics documents available on OGE’s website Find contact information to access ethics documents at other agencies Research an ethics topic Find an ethics statute or regulation Find where to report misconduct by a federal employee File a FOIA Request I want to find information about being a PAS Nominee Go OGE Leadership Leadership Notes OGE uses Leadership Notes to communicate with the public. Read More What's New News | 11/16/2026 On November 19th, the U.S. Senate Committee on H",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-18T14:35:06.574199+00:00",
-      "event_id": "efbb2d844b90cd1e60c4d75f",
-      "action_reaction": {
-        "event_id": "efbb2d844b90cd1e60c4d75f",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13870,7 +13875,8 @@
     "9ce6a687b8411c67237ef607": "2026-12-20T06:54:12.122790+00:00",
     "9f624fe1c34ef1609824dfbd": "2026-12-20T12:12:15.262000+00:00",
     "207ad985ab968fca2c1e0d56": "2026-12-20T21:20:00.159799+00:00",
-    "a2da08f43999ccfd08e612c7": "2026-12-20T21:39:13.829936+00:00"
+    "a2da08f43999ccfd08e612c7": "2026-12-20T21:39:13.829936+00:00",
+    "262323f08f84d1ba2b89213a": "2026-12-20T22:00:15.838900+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20995,19 +21001,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T21:57:13.494265+00:00",
+      "at": "2026-12-20T22:00:15.862856+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T21:57:13.494265+00:00",
+      "at": "2026-12-20T22:00:15.862856+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-20T21:57:13.494265+00:00",
+      "at": "2026-12-20T22:00:15.862856+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-20T21:57:13.494265+00:00",
+      "at": "2026-12-20T22:00:15.862856+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44014": {
+      "at": "2026-12-20T22:00:15.862856+00:00",
       "market": false
     }
   },
