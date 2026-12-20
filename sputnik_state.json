@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T12:09:13.383120+00:00",
+  "updated_at": "2026-12-20T12:12:15.697825+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1200,6 +1200,29 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "9f624fe1c34ef1609824dfbd": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44002",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117818564522503790",
+      "title": "RT @SchoenlawWhat the mainstream media has missed for the most part in this heated discussion about Congress’s recent action on the Jeffrey Epstein files is at least the following:1. President Trump certainly understands the public clamor for more information. He is the one (and the only one among s",
+      "published": "Sun, 20 Dec 2026 12:10:23 +0000",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "RT @SchoenlawWhat the mainstream media has missed for the most part in this heated discussion about Congress’s recent action on the Jeffrey Epstein files is at least the following:1. President Trump certainly understands the public clamor for more information. He is the one (and the only one among s RT @ Schoenlaw What the mainstream media has missed for the most part in this heated discussion about Congress’s recent action on the Jeffrey Epstein files is at least the following: 1. President Trump certainly understands the public clamor for more information. He is the one (and the only one among several Presidents) who ordered the release of the files; 2. The Bill Congress just passed over his veto has significant constitutional problems, most prominently, a separation of powers issue(s). Under Article 2 of our Constitution and as explained in Dept. of the Navy v. Egan, it is for the Executive Branch to determine what material is classified. This Bill would effectively strip that power and allowing limited protective orders is no remedy. It allows any state official unfettered access and corresponding misuse for political purposes. The Bill also risks undermining federal legislation. 3. President Trump offered as an alternative, the Epstein Victims Bill of Rights, which would give tremendous access without the constitutional infirmities; 4. Any suggestion that President Trump has at any time tried to hide anything or has any reason to want to do so is 100% wrong and solely po",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T12:12:15.262020+00:00",
+      "event_id": "9f624fe1c34ef1609824dfbd",
+      "action_reaction": {
+        "event_id": "9f624fe1c34ef1609824dfbd",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "b1c6686a266966f7500dfa92": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8462,29 +8485,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "ae0020e70830872d2d050afa": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43544",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117593189461758553",
-      "title": "I am pleased to nominate James Sullivan to serve as Judge on the United States District Court for the Western District of Texas. James is a Justice on the Supreme Court of Texas and, previously, was General Counsel to Governor Greg Abbott, and Assistant Solicitor General of Texas. Additionally, Sena",
-      "published": "Tue, 10 Nov 2026 16:54:33 +0000",
-      "domains": [
-        "AGRICULTURE"
-      ],
-      "text": "I am pleased to nominate James Sullivan to serve as Judge on the United States District Court for the Western District of Texas. James is a Justice on the Supreme Court of Texas and, previously, was General Counsel to Governor Greg Abbott, and Assistant Solicitor General of Texas. Additionally, Sena I am pleased to nominate James Sullivan to serve as Judge on the United States District Court for the Western District of Texas. James is a Justice on the Supreme Court of Texas and, previously, was General Counsel to Governor Greg Abbott, and Assistant Solicitor General of Texas. Additionally, Senators Ted Cruz and John Cornyn highly recommend him! After graduating from Harvard Law School and Rice University, James clerked for Judge Thomas Griffith of the U.S. Court of Appeals for the D.C. Circuit. James is an incredible jurist and lawyer, and will make an outstanding Federal District Court Judge. Congratulations James! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T21:41:47.013858+00:00",
-      "event_id": "ae0020e70830872d2d050afa",
-      "action_reaction": {
-        "event_id": "ae0020e70830872d2d050afa",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13872,7 +13872,8 @@
     "d266d7b8ede49556b60daa34": "2026-12-18T23:18:14.449121+00:00",
     "7d1acb0212b92db7c0df6de2": "2026-12-19T02:18:33.377739+00:00",
     "7b3172d3c0843ad8ef4221b3": "2026-12-20T06:12:11.099321+00:00",
-    "9ce6a687b8411c67237ef607": "2026-12-20T06:54:12.122790+00:00"
+    "9ce6a687b8411c67237ef607": "2026-12-20T06:54:12.122790+00:00",
+    "9f624fe1c34ef1609824dfbd": "2026-12-20T12:12:15.262000+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20993,11 +20994,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43993": {
-      "at": "2026-12-20T12:09:13.370413+00:00",
+      "at": "2026-12-20T12:12:15.282279+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T12:09:13.370413+00:00",
+      "at": "2026-12-20T12:12:15.282279+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44002": {
+      "at": "2026-12-20T12:12:15.282279+00:00",
       "market": false
     }
   },
