@@ -277,6 +277,22 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117818583793659520",
       "url": "https://truthsocial.com/@realDonaldTrump/117818584345696534"
     },
+    "https://truthsocial.com/@realDonaldTrump/117820022867641190": {
+      "acquired": "2026-12-20T19:14:14.090373+00:00",
+      "acquisition_seconds": 3178.090373,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-20T18:21:16+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 20, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117820022867641190"
+    },
     "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html": {
       "acquired": "2026-12-18T21:48:06.971661+00:00",
       "acquisition_seconds": 2886.971661,
@@ -292,22 +308,6 @@
       "status": "SCARTARE",
       "title": "Kandal M Venture Limited Announces Receipt of Nasdaq Notification Letter Regarding Deficiency of Market Value of Publicly Held Shares",
       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424664/0/en/kandal-m-venture-limited-announces-receipt-of-nasdaq-notification-letter-regarding-deficiency-of-market-value-of-publicly-held-shares.html"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-118hres992ih": {
-      "acquired": "2026-12-18T19:14:03.905268+00:00",
-      "acquisition_seconds": 663.905268,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-18T19:03:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H. Res. 992 (IH) - Recognizing February 4, 2024, as \"World Cancer Day\", and its theme \"Close the Care Gap\", to raise awareness about and launch efforts to eliminate racial and ethnic inequities and disparities in cancer care both in the United States and globally.",
-      "url": "https://www.govinfo.gov/app/details/BILLS-118hres992ih"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11095ih": {
       "acquired": "2026-12-19T06:47:31.074288+00:00",
@@ -2420,22 +2420,6 @@
       "status": "SCARTARE",
       "title": "J.F. Lehman & Company haalt vier miljard dollar op voor overtekend Fonds VII",
       "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-haalt-vier-miljard-dollar-op-voor-overtekend-fonds-vii-302972064.html"
-    },
-    "https://www.prnewswire.com/news-releases/jf-lehman--company-wirbt-4-milliarden-us-dollar-fur-uberzeichneten-fund-vii-ein-302971990.html": {
-      "acquired": "2026-12-18T19:14:03.857654+00:00",
-      "acquisition_seconds": 603.857654,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-18T19:04:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "J.F. Lehman & Company wirbt 4 Milliarden US-Dollar für überzeichneten Fund VII ein",
-      "url": "https://www.prnewswire.com/news-releases/jf-lehman--company-wirbt-4-milliarden-us-dollar-fur-uberzeichneten-fund-vii-ein-302971990.html"
     },
     "https://www.prnewswire.com/news-releases/le-president-de-louzbekistan-presente-le-programme-des-puissances-moyennes-au-sommet-du-g20-302972300.html": {
       "acquired": "2026-12-20T08:32:30.431836+00:00",
