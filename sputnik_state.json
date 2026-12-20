@@ -112,20 +112,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "a4b015fe18c5fd6b3ee61bd5": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-028743",
-      "form": "4",
-      "filed_at": "2026-08-21",
-      "primary_document": "xslF345X06/rdgdoc.xml",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926028743/xslF345X06/rdgdoc.xml",
-      "event_id": "a4b015fe18c5fd6b3ee61bd5",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "821ecbe46353fea6eddf1617": {
       "source": "SEC_EDGAR",
       "cik": "0001067983",
@@ -1205,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-19T23:57:11.941049+00:00",
+  "updated_at": "2026-12-20T00:00:15.295324+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21018,7 +21004,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
-      "at": "2026-12-19T23:57:11.930731+00:00",
+      "at": "2026-12-20T00:00:15.277078+00:00",
       "market": false
     }
   },
