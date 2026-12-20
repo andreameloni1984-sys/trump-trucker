@@ -1191,15 +1191,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T23:45:13.152939+00:00",
+  "updated_at": "2026-12-20T23:47:19.433846+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "8a533480f63e526ef46807bd",
+    "TRUTH_ARCHIVE": "4f21dfe719727ecc4da84769",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "4f21dfe719727ecc4da84769": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 6:37 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 6:30 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 6:30 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 4:58 PM Original Post The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights: Nominations: The Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. In the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges. In the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T23:47:18.365682+00:00",
+      "event_id": "4f21dfe719727ecc4da84769",
+      "action_reaction": {
+        "event_id": "4f21dfe719727ecc4da84769",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "8a533480f63e526ef46807bd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8461,30 +8490,6 @@
       "event_id": "f51ef747fe055bc9f1fbcc8b",
       "action_reaction": {
         "event_id": "f51ef747fe055bc9f1fbcc8b",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "106b04b2069b682b443d8d9f": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43613",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117634065135557984",
-      "title": "Biggest drop in gasoline in 18 years. Notice that they waited until after the “Election?” President DJT",
-      "published": "Tue, 17 Nov 2026 22:09:46 +0000",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Biggest drop in gasoline in 18 years. Notice that they waited until after the “Election?” President DJT RT: https://truthsocial.com/users/Schoenlaw/statuses/117632129147481602 Biggest drop in gasoline in 18 years. Notice that they waited until after the “Election?” President DJT Quoted Schoenlaw https:// tradersunion.com/news/market-v oices/show/4212469-us-gasoline-prices-drop/. Last week saw the biggest drop in retail gas prices at the pump in 18 years! The blockade is working. Where is the media???Credit President Trump!!! @ realDonaldTrump",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-18T14:35:07.173242+00:00",
-      "event_id": "106b04b2069b682b443d8d9f",
-      "action_reaction": {
-        "event_id": "106b04b2069b682b443d8d9f",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21010,19 +21015,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T23:45:13.138234+00:00",
+      "at": "2026-12-20T23:47:19.075552+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-20T23:45:13.138234+00:00",
+      "at": "2026-12-20T23:47:19.075552+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-20T23:45:13.138234+00:00",
+      "at": "2026-12-20T23:47:19.075552+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-20T23:45:13.138234+00:00",
+      "at": "2026-12-20T23:47:19.075552+00:00",
       "market": false
     }
   },
