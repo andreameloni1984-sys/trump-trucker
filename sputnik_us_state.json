@@ -361,6 +361,23 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996",
       "url": "https://truthsocial.com/@realDonaldTrump/117815560514655954"
     },
+    "https://truthsocial.com/@realDonaldTrump/117817060705627340": {
+      "acquired": "2026-12-20T06:02:30.267037+00:00",
+      "acquisition_seconds": 873.38416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-20T05:47:57.270000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen. Great show!!! President DJT",
+      "url": "https://truthsocial.com/@realDonaldTrump/117817060705627340"
+    },
     "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through": {
       "acquired": "2026-12-18T18:17:47.085176+00:00",
       "acquisition_seconds": 14080.085176,
@@ -1129,6 +1146,54 @@
       "title": "H.R. 11510 (IH) - Empowering Independent Workers Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr11510ih"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11515ih": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11515 (IH) - ICE and CBP Offices of Professional Responsibility Transparency Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11515ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11519ih": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11519 (IH) - Tax Credit for Student Parents Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11519ih"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr11521ih": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 11521 (IH) - Alternative Education Opportunity Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr11521ih"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hr11540ih": {
       "acquired": "2026-12-18T11:02:41.928660+00:00",
       "acquisition_seconds": 98.92866,
@@ -1273,6 +1338,22 @@
       "title": "H.R. 2317 (EAH) - An Act to provide for transfer of ownership of certain Federal lands in northern Nevada, to authorize the disposal of certain Federal lands in northern Nevada for economic development, to promote conservation in northern Nevada, and for other purposes.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr2317eah"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119hr2805rds": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 870.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T05:48:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 2805 (RDS) - Proper Leadership to Align Networks for Broadband Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2805rds"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hr3334eh": {
       "acquired": "2026-12-18T06:47:34.000793+00:00",
       "acquisition_seconds": 754.000793,
@@ -1321,6 +1402,38 @@
       "title": "H.R. 3937 (EAS) - An Act to provide for the conveyance of certain Federal land in Chequamegon-Nicolet National Forest, and for other purposes.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr3937eas"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119hr6207rds": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "industrial-tech",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 6207 (RDS) - Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr6207rds"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr7031rds": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 7031 (RDS) - Making National Parks Safer Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7031rds"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hr7254rds": {
       "acquired": "2026-12-20T05:47:31.703839+00:00",
       "acquisition_seconds": 89.703839,
@@ -1352,6 +1465,22 @@
       "status": "SCARTARE",
       "title": "H.R. 7273 (EH) - NASA Authorization Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273eh"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr831rds": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 831 (RDS) - Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr831rds"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr8409rfs": {
       "acquired": "2026-12-20T05:47:31.703839+00:00",
@@ -1400,6 +1529,22 @@
       "status": "SCARTARE",
       "title": "H.R. 9606 (RH) - Less Bureaucracy, Better Child Care for Student Parents Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr9606rh"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hr9785rds": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 90.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T06:01:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 9785 (RDS) - South Dakota Water Feasibility Studies Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9785rds"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hres1702ih": {
       "acquired": "2026-12-18T06:32:29.336197+00:00",
@@ -1513,6 +1658,22 @@
       "title": "S. 1052 (ES) - An Act To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s1052es"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119s1116rs": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 870.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T05:48:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "S. 1116 (RS) - Ensuring Veterans’ Final Resting Place Act of 2026",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s1116rs"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119s1784es": {
       "acquired": "2026-12-18T11:14:37.570488+00:00",
       "acquisition_seconds": 697.570488,
@@ -1592,6 +1753,22 @@
       "status": "SCARTARE",
       "title": "S. 2309 (RS) - Veteran Burial Timeliness and Death Certificate Accountability Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s2309rs"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119s2333rs": {
+      "acquired": "2026-12-20T06:02:30.239074+00:00",
+      "acquisition_seconds": 870.239074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-20T05:48:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "S. 2333 (RS) - Health Records Enhancement Act",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119s2333rs"
     },
     "https://www.govinfo.gov/app/details/BILLS-119s2732rs": {
       "acquired": "2026-12-19T06:47:31.074288+00:00",
