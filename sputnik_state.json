@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T23:00:15.647054+00:00",
+  "updated_at": "2026-12-20T23:02:18.240628+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13041,7 +13041,7 @@
       "cusip": ""
     }
   },
-  "morning_brief_date": "2026-12-20",
+  "morning_brief_date": "2026-12-21",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
@@ -21006,23 +21006,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T23:00:15.630402+00:00",
+      "at": "2026-12-20T23:02:17.948313+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T23:00:15.630402+00:00",
+      "at": "2026-12-20T23:02:17.948313+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-20T23:00:15.630402+00:00",
+      "at": "2026-12-20T23:02:17.948313+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-20T23:00:15.630402+00:00",
+      "at": "2026-12-20T23:02:17.948313+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-20T23:00:15.630402+00:00",
+      "at": "2026-12-20T23:02:17.948313+00:00",
       "market": false
     }
   },
