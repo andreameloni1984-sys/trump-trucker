@@ -1191,15 +1191,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T07:00:14.848479+00:00",
+  "updated_at": "2026-12-20T07:02:18.744709+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "4dff4366ed7fbc73b917ca88",
+    "TRUTH_ARCHIVE": "b1c6686a266966f7500dfa92",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "b1c6686a266966f7500dfa92": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 12:47 AM Original Post Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen. Great show!!! President DJT Donald J. Trump @realDonaldTrump · December 19, 2026, 6:26 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 6:26 PM Removed from Truth Social Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 6:26 PM Removed from Truth Social Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 5:36 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 5:36 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 5:36 PM Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:55 PM Removed from Truth Social Original Post Donald J. Trump @realDonaldTrump · December 19, 2026, 3:54 PM Original Post Donald J. Trump @realDonald",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T07:02:17.985532+00:00",
+      "event_id": "b1c6686a266966f7500dfa92",
+      "action_reaction": {
+        "event_id": "b1c6686a266966f7500dfa92",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "9ce6a687b8411c67237ef607": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8459,27 +8480,6 @@
       "event_id": "ae0020e70830872d2d050afa",
       "action_reaction": {
         "event_id": "ae0020e70830872d2d050afa",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "84ea0ffc7ee2e8ef9cd4cb3a": {
-      "source": "OGE",
-      "url": "https://www.oge.gov/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Skip to Main Content An official website of the United States government Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. U.S. Office of Government Ethics Menu About Resources for the Public Resources for Ethics Officials Resources for Federal Employees News Site Index Forms Library Contact Us Search Public service is a public trust, requiring employees to place loyalty to the Constitution, the laws and ethical principles above private gain Learn about our mission Popular Tasks Find an Individual's Ethics Document Find an Agency's Ethics Program Document Find the Ethics Rules I want to... Find a financial disclosure report for an individual or Presidential candidate Learn more about the individual disclosures available on OGE’s website Learn more about the ethics documents available on OGE’s website Find contact information to access ethics documents at other agencies Research an ethics topic Find an ethics statute or regulation Find where to report misconduct by a federal employee File a FOIA Request I want to find information about being a PAS Nominee Go OGE Leadership Leadership Notes OGE uses Leadership Notes to communicate with the public. Read More What's New News | 11/09/2026 OGE Issues Updates to the Public Financial Discl",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T21:41:46.938510+00:00",
-      "event_id": "84ea0ffc7ee2e8ef9cd4cb3a",
-      "action_reaction": {
-        "event_id": "84ea0ffc7ee2e8ef9cd4cb3a",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20993,11 +20993,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43993": {
-      "at": "2026-12-20T07:00:14.832443+00:00",
+      "at": "2026-12-20T07:02:18.421272+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T07:00:14.832443+00:00",
+      "at": "2026-12-20T07:02:18.421272+00:00",
       "market": false
     }
   },
