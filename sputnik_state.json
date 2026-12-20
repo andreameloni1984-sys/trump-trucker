@@ -1191,15 +1191,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T18:45:10.491858+00:00",
+  "updated_at": "2026-12-20T18:47:19.722972+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "4dd5736680b9b8482316a310",
+    "TRUTH_ARCHIVE": "f26bc78d9d3a6b29338bd74f",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "f26bc78d9d3a6b29338bd74f": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 1:21 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:15 AM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:15 AM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:15 AM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 7:14 AM Original Post We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of National Intelligence, and all who worked on this important Report. Thank you also to the White House Government Transparency Task Force, whose time has been extended because their findings are extensive. Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump ReTr",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T18:47:18.801453+00:00",
+      "event_id": "f26bc78d9d3a6b29338bd74f",
+      "action_reaction": {
+        "event_id": "f26bc78d9d3a6b29338bd74f",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "4dd5736680b9b8482316a310": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8454,30 +8475,6 @@
       "event_id": "2f631b178fd78655c446f5a5",
       "action_reaction": {
         "event_id": "2f631b178fd78655c446f5a5",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "49a2bd2f1cdd51539629642a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43541",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117592400791406646",
-      "title": "Pete Hegseth gets an “A” PLUS, PLUS, PLUS for his defense against a disgruntled, angry, defeated, former Congressman, Thomas Massie, a TOTAL LOSER!President DJT",
-      "published": "Tue, 10 Nov 2026 13:33:59 +0000",
-      "domains": [
-        "DEFENSE",
-        "AI_TECH"
-      ],
-      "text": "Pete Hegseth gets an “A” PLUS, PLUS, PLUS for his defense against a disgruntled, angry, defeated, former Congressman, Thomas Massie, a TOTAL LOSER!President DJT Pete Hegseth gets an “A” PLUS, PLUS, PLUS for his defense against a disgruntled, angry, defeated, former Congressman, Thomas Massie, a TOTAL LOSER! President DJT",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-10T21:41:47.014418+00:00",
-      "event_id": "49a2bd2f1cdd51539629642a",
-      "action_reaction": {
-        "event_id": "49a2bd2f1cdd51539629642a",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -20992,15 +20989,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43993": {
-      "at": "2026-12-20T18:45:10.481824+00:00",
+      "at": "2026-12-20T18:47:19.420408+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T18:45:10.481824+00:00",
+      "at": "2026-12-20T18:47:19.420408+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T18:45:10.481824+00:00",
+      "at": "2026-12-20T18:47:19.420408+00:00",
       "market": false
     }
   },
