@@ -1337,38 +1337,6 @@
       "title": "H.R. 7273 (EH) - NASA Authorization Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273eh"
     },
-    "https://www.govinfo.gov/app/details/BILLS-119hr7273rh": {
-      "acquired": "2026-12-18T01:02:32.943293+00:00",
-      "acquisition_seconds": 92.943293,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-18T01:01:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H.R. 7273 (RH) - NASA Reauthorization Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273rh"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-119hr9250rh": {
-      "acquired": "2026-12-18T01:02:32.943293+00:00",
-      "acquisition_seconds": 92.943293,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-18T01:01:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H.R. 9250 (RH) - America the Beautiful Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9250rh"
-    },
     "https://www.govinfo.gov/app/details/BILLS-119hr9342rds": {
       "acquired": "2026-12-19T06:47:31.074288+00:00",
       "acquisition_seconds": 262.074288,
@@ -1384,22 +1352,6 @@
       "status": "SCARTARE",
       "title": "H.R. 9342 (RDS) - GPO Modernization Act of 2026",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr9342rds"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-119hr9602rh": {
-      "acquired": "2026-12-18T01:02:32.943293+00:00",
-      "acquisition_seconds": 92.943293,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-18T01:01:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H.R. 9602 (RH) - Less Bureaucracy, Better Foreign Gift Transparency Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119hr9602rh"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr9606rh": {
       "acquired": "2026-12-18T06:47:34.000793+00:00",
@@ -3256,22 +3208,6 @@
       "status": "SCARTARE",
       "title": "Arcline Announces Closing of $670 Million Continuation Vehicle for Kings III",
       "url": "https://www.prnewswire.com/news-releases/arcline-announces-closing-of-670-million-continuation-vehicle-for-kings-iii-302971360.html"
-    },
-    "https://www.prnewswire.com/news-releases/ariescom-launches-native-desktop-trading-app-written-in-rust-302971351.html": {
-      "acquired": "2026-12-18T01:02:33.036840+00:00",
-      "acquisition_seconds": 153.03684,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-18T01:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Aries.com Launches Native Desktop Trading App Written in Rust",
-      "url": "https://www.prnewswire.com/news-releases/ariescom-launches-native-desktop-trading-app-written-in-rust-302971351.html"
     },
     "https://www.prnewswire.com/news-releases/bam-capital-sells-nantucket-cove-apartments-302971042.html": {
       "acquired": "2026-12-18T13:47:35.524087+00:00",
