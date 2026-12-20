@@ -2343,6 +2343,22 @@
       "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
       "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e"
     },
+    "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4": {
+      "acquired": "2026-12-20T13:16:23.167074+00:00",
+      "acquisition_seconds": 983.167074,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-20T13:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+      "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
+    },
     "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276": {
       "acquired": "2026-12-19T14:03:05.640779+00:00",
       "acquisition_seconds": 185.640779,
@@ -2376,8 +2392,8 @@
       "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe"
     },
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
-      "acquired": "2026-12-18T13:17:54.795661+00:00",
-      "acquisition_seconds": 174.795661,
+      "acquired": "2026-12-20T13:16:23.167074+00:00",
+      "acquisition_seconds": 56783.167074,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2385,7 +2401,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-18T13:15:00+00:00",
+      "published": "2026-12-19T21:30:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
