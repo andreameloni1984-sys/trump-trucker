@@ -2248,8 +2248,8 @@
       "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8"
     },
     "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04": {
-      "acquired": "2026-12-18T16:17:00.468654+00:00",
-      "acquisition_seconds": 840.468654,
+      "acquired": "2026-12-20T16:17:36.889697+00:00",
+      "acquisition_seconds": 73056.889697,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2257,7 +2257,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-18T16:03:00+00:00",
+      "published": "2026-12-19T20:00:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
@@ -2566,22 +2566,6 @@
       "status": "SCARTARE",
       "title": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
       "url": "https://www.prnewswire.com/news-releases/american-osteopathic-foundation-and-osteopathic-heritage-foundation-launch-1-million-osteopathic-research-and-innovation-fund-302972103.html"
-    },
-    "https://www.prnewswire.com/news-releases/andover-lending-surpasses-1-billion-in-originations-302971841.html": {
-      "acquired": "2026-12-18T16:17:00.530616+00:00",
-      "acquisition_seconds": 540.530616,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-18T16:08:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Andover Lending Surpasses $1 Billion in Originations",
-      "url": "https://www.prnewswire.com/news-releases/andover-lending-surpasses-1-billion-in-originations-302971841.html"
     },
     "https://www.prnewswire.com/news-releases/capitol-federal-financial-inc-announces-special-dividend-and-stock-buyback-update-302972015.html": {
       "acquired": "2026-12-18T20:15:06.500482+00:00",
