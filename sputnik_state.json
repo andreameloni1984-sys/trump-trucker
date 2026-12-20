@@ -1191,15 +1191,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-20T22:00:16.201546+00:00",
+  "updated_at": "2026-12-20T22:02:16.547475+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "bf70695f6eff5a752d872d01",
+    "TRUTH_ARCHIVE": "8a533480f63e526ef46807bd",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "8a533480f63e526ef46807bd": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 4:58 PM Original Post The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights: Nominations: The Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. In the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges. In the 115th Congress, the first two years of President Trump’s First Term, 715 Nominees were confirmed, and 75% went by unanimous consent (No recorded floor vote). In this Congress, 16 of the 734 went by unanimous consent, representing just over 2% of the total Nominees. More Trump Nominees were confirmed this Congress compared to the f",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-20T22:02:15.888920+00:00",
+      "event_id": "8a533480f63e526ef46807bd",
+      "action_reaction": {
+        "event_id": "8a533480f63e526ef46807bd",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "262323f08f84d1ba2b89213a": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8457,30 +8486,6 @@
       "action_reaction": {
         "event_id": "106b04b2069b682b443d8d9f",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "d2aee3b10365cb46cada1cf5": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43616",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117636323928351024",
-      "title": "I am now heading to China, from the Philippines, where we had a wonderful meeting on Trade, National Security, and other subjects. I am pleased to announce that we made a new and completely different Trade Deal with the Philippines, one that will be a true landmark and, in particular, a Deal that wi",
-      "published": "Wed, 18 Nov 2026 07:44:12 +0000",
-      "domains": [
-        "ENERGY",
-        "TRADE_POLICY"
-      ],
-      "text": "I am now heading to China, from the Philippines, where we had a wonderful meeting on Trade, National Security, and other subjects. I am pleased to announce that we made a new and completely different Trade Deal with the Philippines, one that will be a true landmark and, in particular, a Deal that wi I am now heading to China, from the Philippines, where we had a wonderful meeting on Trade, National Security, and other subjects. I am pleased to announce that we made a new and completely different Trade Deal with the Philippines, one that will be a true landmark and, in particular, a Deal that will be great for our Farmers and those in the business of “Energy.” President Marcos is a powerful leader, and a man of high integrity and substance. It was an Honor to be with him, and his beautiful wife and son. See you in China! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-18T14:35:07.172988+00:00",
-      "event_id": "d2aee3b10365cb46cada1cf5",
-      "action_reaction": {
-        "event_id": "d2aee3b10365cb46cada1cf5",
-        "event_type": "TRADE_DE_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21001,23 +21006,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44000": {
-      "at": "2026-12-20T22:00:15.862856+00:00",
+      "at": "2026-12-20T22:02:16.255936+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-20T22:00:15.862856+00:00",
+      "at": "2026-12-20T22:02:16.255936+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-20T22:00:15.862856+00:00",
+      "at": "2026-12-20T22:02:16.255936+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-20T22:00:15.862856+00:00",
+      "at": "2026-12-20T22:02:16.255936+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-20T22:00:15.862856+00:00",
+      "at": "2026-12-20T22:02:16.255936+00:00",
       "market": false
     }
   },
