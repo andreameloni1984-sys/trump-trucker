@@ -1191,15 +1191,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T04:45:13.858184+00:00",
+  "updated_at": "2026-12-21T04:47:17.953319+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "34ec8d2f15d21cfe0de9d241",
+    "TRUTH_ARCHIVE": "c036239dbc3d928697ed2a85",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "c036239dbc3d928697ed2a85": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "MEDIA",
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 11:41 PM Original Post Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed: https:// justthenews.com/government/con gress/jim-jordan-renews-call-prosecute-jack-smith-after-susie-wiles-phone-records justthenews.com Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed Revelations that Jack Smith’s team secretly tracked Trump Chief of Staff Susie Wiles’ phone records have prompted renewed calls for criminal prosecution over his alleged lies to Congress. \"The only thing we get wrong is that it's always worse than we thought,” Jordan told the Just the News, No No... Donald J. Trump @realDonaldTrump · December 20, 2026, 11:40 PM Original Post Mainstream media ignores positive Trump economic indicators in jobs, spending and income data: https:// justthenews.com/nation/economy /top-positive-us-economic-indicators-mains",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T04:47:17.380398+00:00",
+      "event_id": "c036239dbc3d928697ed2a85",
+      "action_reaction": {
+        "event_id": "c036239dbc3d928697ed2a85",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "6e3940dbc4a74f7514413999": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8478,27 +8501,6 @@
       "action_reaction": {
         "event_id": "2b4a310955209acf64b9bc50",
         "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "2f116fd2ea65816c3b0adaba": {
-      "source": "OGE",
-      "url": "https://www.oge.gov/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Skip to Main Content An official website of the United States government Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. U.S. Office of Government Ethics Menu About Resources for the Public Resources for Ethics Officials Resources for Federal Employees News Site Index Forms Library Contact Us Search Public service is a public trust, requiring employees to place loyalty to the Constitution, the laws and ethical principles above private gain Learn about our mission Popular Tasks Find an Individual's Ethics Document Find an Agency's Ethics Program Document Find the Ethics Rules I want to... Find a financial disclosure report for an individual or Presidential candidate Learn more about the individual disclosures available on OGE’s website Learn more about the ethics documents available on OGE’s website Find contact information to access ethics documents at other agencies Research an ethics topic Find an ethics statute or regulation Find where to report misconduct by a federal employee File a FOIA Request I want to find information about being a PAS Nominee Go OGE Leadership Leadership Notes OGE uses Leadership Notes to communicate with the public. Read More What's New Legal Advisory | 11/18/2026 PA-26-04: Updates to the Certification",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T16:34:39.734397+00:00",
-      "event_id": "2f116fd2ea65816c3b0adaba",
-      "action_reaction": {
-        "event_id": "2f116fd2ea65816c3b0adaba",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21027,35 +21029,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T04:45:13.838181+00:00",
+      "at": "2026-12-21T04:47:17.672715+00:00",
       "market": false
     }
   },
