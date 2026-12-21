@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T13:45:15.164797+00:00",
+  "updated_at": "2026-12-21T13:47:27.857178+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21033,35 +21033,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T13:45:15.148107+00:00",
+      "at": "2026-12-21T13:47:27.498394+00:00",
       "market": false
     }
   },
@@ -23344,9 +23344,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-499728",
-      "0001193125-26-499727",
-      "0000909832-26-000189",
       "0001193125-26-499726",
       "0000794170-26-000127",
       "0001437749-26-040067",
@@ -25343,7 +25340,10 @@
       "0001823529-26-000264",
       "0001823529-26-000263",
       "0001823529-26-000262",
-      "0001823529-26-000261"
+      "0001823529-26-000261",
+      "0001140361-26-048942",
+      "0001628280-26-080549",
+      "0001628280-26-080546"
     ],
     "queue": [],
     "buys": {
@@ -32496,6 +32496,17 @@
           "price": 27.55,
           "value": 27550.0,
           "acc": "0001628280-26-078814"
+        },
+        {
+          "ticker": "BBT",
+          "issuer": "Beacon Financial Corp",
+          "owner": "Rosengren Eric S",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 1000.0,
+          "price": 27.075,
+          "value": 27075.0,
+          "acc": "0001628280-26-080546"
         }
       ],
       "NWBI": [
