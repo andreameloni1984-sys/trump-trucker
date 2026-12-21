@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T17:12:14.400790+00:00",
+  "updated_at": "2026-12-21T17:13:55.211857+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21037,43 +21037,43 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-21T17:12:14.381552+00:00",
+      "at": "2026-12-21T17:13:54.898595+00:00",
       "market": false
     }
   },
@@ -23358,7 +23358,6 @@
   },
   "insiders": {
     "seen": [
-      "0001822289-26-000016",
       "0002165723-26-000003",
       "0001628280-26-079862",
       "0001628280-26-079860",
@@ -25357,7 +25356,8 @@
       "0001271244-26-000001",
       "0001225208-26-009815",
       "0002140078-26-000006",
-      "0001921253-26-000010"
+      "0001921253-26-000010",
+      "0001244736-26-000001"
     ],
     "queue": [],
     "buys": {
