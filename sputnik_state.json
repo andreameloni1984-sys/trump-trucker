@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T23:00:14.599025+00:00",
+  "updated_at": "2026-12-21T23:02:28.933556+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13083,7 +13083,7 @@
       "cusip": ""
     }
   },
-  "morning_brief_date": "2026-12-21",
+  "morning_brief_date": "2026-12-22",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
@@ -21079,39 +21079,39 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-21T23:00:14.587541+00:00",
+      "at": "2026-12-21T23:02:28.468612+00:00",
       "market": false
     }
   },
@@ -23447,17 +23447,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-501127",
-      "0001193125-26-501123",
-      "0001786783-26-000012",
-      "0001193125-26-501117",
-      "0001437749-26-040150",
-      "0001477932-26-007601",
-      "0002133000-26-000009",
-      "0001656842-26-000004",
-      "0001213900-26-130474",
-      "0001213900-26-130473",
-      "0001213900-26-130471",
       "0001213900-26-130472",
       "0001213900-26-130470",
       "0002143433-26-000004",
@@ -25446,26 +25435,20 @@
       "0002039770-26-000003",
       "0001193125-26-505792",
       "0001921890-26-000007",
-      "0002013653-26-000005"
+      "0002013653-26-000005",
+      "0000899140-26-001446",
+      "0001193125-26-505843",
+      "0000899140-26-001445",
+      "0002171198-26-000004",
+      "0001008886-26-000271",
+      "0001193125-26-505841",
+      "0001398344-26-022121",
+      "0001702455-26-000016",
+      "0000093410-26-000218",
+      "0000093410-26-000217",
+      "0000093410-26-000216"
     ],
-    "queue": [
-      [
-        "1563665",
-        "0001437749-26-040501"
-      ],
-      [
-        "93410",
-        "0000093410-26-000215"
-      ],
-      [
-        "1660134",
-        "0001628280-26-080728"
-      ],
-      [
-        "801961",
-        "0001193125-26-505817"
-      ]
-    ],
+    "queue": [],
     "buys": {
       "NTHI": [
         {
@@ -28587,6 +28570,28 @@
           "price": 11.7761,
           "value": 1524757.6519,
           "acc": "0001398344-26-021945"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-17",
+          "shares": 125000.0,
+          "price": 11.7952,
+          "value": 1474400.0,
+          "acc": "0001398344-26-022121"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 105000.0,
+          "price": 11.6853,
+          "value": 1226956.5,
+          "acc": "0001398344-26-022121"
         }
       ],
       "CCB": [
@@ -36144,6 +36149,151 @@
           "price": 4.99,
           "value": 24950.0,
           "acc": "0001812044-26-000007"
+        }
+      ],
+      "NNI": [
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 37295.0,
+          "price": 108.115,
+          "value": 4032148.925,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 37295.0,
+          "price": 108.115,
+          "value": 4032148.925,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 37295.0,
+          "price": 108.115,
+          "value": 4032148.925,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 6599.0,
+          "price": 108.115,
+          "value": 713450.885,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 30000.0,
+          "price": 108.115,
+          "value": 3243450.0,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 6599.0,
+          "price": 108.115,
+          "value": 713450.885,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 30000.0,
+          "price": 108.115,
+          "value": 3243450.0,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 6599.0,
+          "price": 108.115,
+          "value": 713450.885,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 30000.0,
+          "price": 108.115,
+          "value": 3243450.0,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 16054.0,
+          "price": 108.115,
+          "value": 1735678.21,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 76012.0,
+          "price": 108.115,
+          "value": 8218037.38,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 16054.0,
+          "price": 108.115,
+          "value": 1735678.21,
+          "acc": "0001008886-26-000271"
+        },
+        {
+          "ticker": "NNI",
+          "issuer": "NELNET INC",
+          "owner": "DUNLAP MICHAEL S",
+          "title": "Executive Chairman of Board",
+          "date": "2026-12-17",
+          "shares": 76012.0,
+          "price": 108.115,
+          "value": 8218037.38,
+          "acc": "0001008886-26-000271"
         }
       ]
     },
