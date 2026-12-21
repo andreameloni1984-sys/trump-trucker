@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "RT @realDonaldTrumpI am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one",
+   "published": "2026-12-21T02:46:29+00:00",
+   "url": "https://www.trumpstruth.org/statuses/44019",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "POLITICAL_CAMPAIGN"
+   ],
+   "bias": []
+  },
+  {
    "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
    "published": "2026-12-21T01:42:46+00:00",
    "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
@@ -278,5 +288,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-21T01:51:12.760523+00:00"
+ "updated_at": "2026-12-21T02:47:29.300429+00:00"
 }
