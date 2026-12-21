@@ -1191,15 +1191,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T02:30:13.156972+00:00",
+  "updated_at": "2026-12-21T02:32:20.279481+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "4f21dfe719727ecc4da84769",
+    "TRUTH_ARCHIVE": "f8d72911ac942d6214fac56a",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "f8d72911ac942d6214fac56a": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 9:24 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 6:37 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 6:30 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 6:30 PM Original Post Donald J. Trump @realDonaldTrump · December 20, 2026, 4:58 PM Original Post The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highlights: Nominations: The Senate last night confirmed its 6th en bloc slate of Nominees — 103 Nominations were included. In the 119th Congress as a whole, 734 Nominees were confirmed — 80 of those are Article III Judges, including 14 Circuit Court Judges. In the 115th Congress, the first tw",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T02:32:19.224296+00:00",
+      "event_id": "f8d72911ac942d6214fac56a",
+      "action_reaction": {
+        "event_id": "f8d72911ac942d6214fac56a",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "3d827b3f14959afcd73e002b": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8468,31 +8497,6 @@
       "action_reaction": {
         "event_id": "e639158fc133a4568d86d213",
         "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "6c4adb0397a3be27a41bb454": {
-      "source": "WHITE_HOUSE",
-      "url": "https://www.whitehouse.gov/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "METALS",
-        "AI_TECH",
-        "CRYPTO",
-        "MEDIA"
-      ],
-      "text": "Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task Force Scie",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-18T20:48:41.042613+00:00",
-      "event_id": "6c4adb0397a3be27a41bb454",
-      "action_reaction": {
-        "event_id": "6c4adb0397a3be27a41bb454",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21018,23 +21022,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-21T02:30:13.137843+00:00",
+      "at": "2026-12-21T02:32:19.928631+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T02:30:13.137843+00:00",
+      "at": "2026-12-21T02:32:19.928631+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T02:30:13.137843+00:00",
+      "at": "2026-12-21T02:32:19.928631+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T02:30:13.137843+00:00",
+      "at": "2026-12-21T02:32:19.928631+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T02:30:13.137843+00:00",
+      "at": "2026-12-21T02:32:19.928631+00:00",
       "market": false
     }
   },
