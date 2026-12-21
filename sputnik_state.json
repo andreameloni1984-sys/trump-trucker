@@ -1191,15 +1191,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T05:15:13.075099+00:00",
+  "updated_at": "2026-12-21T05:17:17.932271+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "c036239dbc3d928697ed2a85",
+    "TRUTH_ARCHIVE": "b34e83c7f4d3d45c31b2a2d2",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "b34e83c7f4d3d45c31b2a2d2": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "AI_TECH",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 21, 2026, 12:12 AM Original Post Anybody looking to build Data Centers should immediately contact the appropriate people in Alabama, Louisiana, and West Virginia. They have everything going, AND WANT YOUR BUSINESS, NOW!!! President DJT Donald J. Trump @realDonaldTrump · December 20, 2026, 11:41 PM Original Post Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed: https:// justthenews.com/government/con gress/jim-jordan-renews-call-prosecute-jack-smith-after-susie-wiles-phone-records justthenews.com Jim Jordan renews call to prosecute Jack Smith after spying on Susie Wiles' phone records revealed Revelations that Jack Smith’s team secretly tracked Trump Chief of Staff Susie Wiles’ phone records have prompted renewed calls for criminal prosecution over his alleged lies to Congress. \"The only thing we get wrong is that it's always worse than we thought,” Jordan told th",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T05:17:17.393089+00:00",
+      "event_id": "b34e83c7f4d3d45c31b2a2d2",
+      "action_reaction": {
+        "event_id": "b34e83c7f4d3d45c31b2a2d2",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "1eb58ba109f4fbe1877b45d7": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8477,30 +8500,6 @@
       "action_reaction": {
         "event_id": "524054ead07315d899e86991",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "ae92361dd7d06df9cc976269": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43630",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117644175826027343",
-      "title": "Heading back to Washington, D.C., from China. It was a Great and Highly Consequential Trip. I will be giving a News Conference tomorrow at 12 P.M., the White House. Also, will be discussing the Trade Deals with Thailand, the Philippines, and others. President DONALD J. TRUMP",
-      "published": "Thu, 19 Nov 2026 17:01:03 +0000",
-      "domains": [
-        "AI_TECH",
-        "TRADE_POLICY"
-      ],
-      "text": "Heading back to Washington, D.C., from China. It was a Great and Highly Consequential Trip. I will be giving a News Conference tomorrow at 12 P.M., the White House. Also, will be discussing the Trade Deals with Thailand, the Philippines, and others. President DONALD J. TRUMP Heading back to Washington, D.C., from China. It was a Great and Highly Consequential Trip. I will be giving a News Conference tomorrow at 12 P.M., the White House. Also, will be discussing the Trade Deals with Thailand, the Philippines, and others. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T17:07:12.078418+00:00",
-      "event_id": "ae92361dd7d06df9cc976269",
-      "action_reaction": {
-        "event_id": "ae92361dd7d06df9cc976269",
-        "event_type": "TRADE_DE_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21030,39 +21029,39 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T05:15:12.777057+00:00",
+      "at": "2026-12-21T05:17:17.651290+00:00",
       "market": false
     }
   },
