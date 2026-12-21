@@ -1191,15 +1191,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T03:00:12.810392+00:00",
+  "updated_at": "2026-12-21T03:02:20.785993+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
-    "TRUTH_ARCHIVE": "686f8cb979bd5e0b533d4fe7",
+    "TRUTH_ARCHIVE": "93f5312e7e320ededfcc99ba",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "93f5312e7e320ededfcc99ba": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "POLITICAL_CAMPAIGN"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 20, 2026, 9:52 PM Original Post This is a big deal. Our Elections are rigged. Mail-In Votes, and much else, are out of control. Thank you to Jay Clayton! President DJT Donald J. Trump @realDonaldTrump · December 20, 2026, 2:36 PM Original Post Donald J. Trump ReTruthed Donald J. Trump @realDonaldTrump · December 20, 2026, 4:18 PM Original Post I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Rom",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T03:02:19.522503+00:00",
+      "event_id": "93f5312e7e320ededfcc99ba",
+      "action_reaction": {
+        "event_id": "93f5312e7e320ededfcc99ba",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "c6877c79bfe4e30864e662af": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8480,29 +8501,6 @@
       "action_reaction": {
         "event_id": "e118753e6b93fe42aa6fb9fa",
         "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3ee8c9e656f36b53e5ec5b60": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43617",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117643321603149165",
-      "title": "Quote post from November 19, 2026",
-      "published": "Thu, 19 Nov 2026 13:23:48 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 19, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117643309018807985 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T13:34:58.213550+00:00",
-      "event_id": "3ee8c9e656f36b53e5ec5b60",
-      "action_reaction": {
-        "event_id": "3ee8c9e656f36b53e5ec5b60",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21029,27 +21027,27 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-21T03:00:12.794014+00:00",
+      "at": "2026-12-21T03:02:20.426423+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T03:00:12.794014+00:00",
+      "at": "2026-12-21T03:02:20.426423+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T03:00:12.794014+00:00",
+      "at": "2026-12-21T03:02:20.426423+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T03:00:12.794014+00:00",
+      "at": "2026-12-21T03:02:20.426423+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T03:00:12.794014+00:00",
+      "at": "2026-12-21T03:02:20.426423+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T03:00:12.794014+00:00",
+      "at": "2026-12-21T03:02:20.426423+00:00",
       "market": false
     }
   },
