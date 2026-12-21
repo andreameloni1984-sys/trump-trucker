@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117812900896124665": {
-      "acquired": "2026-12-19T13:02:33.198542+00:00",
-      "acquisition_seconds": 3150.198542,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-19T12:10:03+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 19, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117812900896124665"
-    },
     "https://truthsocial.com/@realDonaldTrump/117814761470175855": {
       "acquired": "2026-12-19T21:02:38.662174+00:00",
       "acquisition_seconds": 3565.662174,
@@ -1537,6 +1521,22 @@
       "status": "SCARTARE",
       "title": "Die Adecco Group schlägt Detlef Trefzger als nächsten Vorsitzenden des Verwaltungsrats vor",
       "url": "https://www.prnewswire.com/news-releases/die-adecco-group-schlagt-detlef-trefzger-als-nachsten-vorsitzenden-des-verwaltungsrats-vor-302972377.html"
+    },
+    "https://www.prnewswire.com/news-releases/ejh-accelerates-execution-of-rmb1-5-billion-agreement-first-rmb100-million-of-products-and-services-to-be-delivered-by-january-30--2027--302972691.html": {
+      "acquired": "2026-12-21T12:17:53.311112+00:00",
+      "acquisition_seconds": 173.311112,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T12:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "EJH Accelerates Execution of RMB1.5 Billion Agreement; First RMB100 Million of Products and Services to Be Delivered by January 30, 2027",
+      "url": "https://www.prnewswire.com/news-releases/ejh-accelerates-execution-of-rmb1-5-billion-agreement-first-rmb100-million-of-products-and-services-to-be-delivered-by-january-30--2027--302972691.html"
     },
     "https://www.prnewswire.com/news-releases/energy-fuels-announces-australian-monazite-purchase-agreement-to-support-rare-earth-magnet-supply-chain-302972561.html": {
       "acquired": "2026-12-21T11:17:35.356863+00:00",
