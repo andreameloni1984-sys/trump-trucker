@@ -1205,7 +1205,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T21:51:14.004304+00:00",
+  "updated_at": "2026-12-21T21:54:13.997003+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1214,6 +1214,29 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "6fa707839b716482c8fcd39f": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "primary_url": "",
+      "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+      "published": "Mon, 21 Dec 2026 21:29:20 +0000",
+      "domains": [
+        "METALS"
+      ],
+      "text": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor plating, and critical infrastructure. The United States has an […] The post ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T21:54:13.145848+00:00",
+      "event_id": "6fa707839b716482c8fcd39f",
+      "action_reaction": {
+        "event_id": "6fa707839b716482c8fcd39f",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "09dc18a5f162e8db5ac55a27": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8496,29 +8519,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "341795248148b85e0ef00c8a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43635",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117645420344120290",
-      "title": "Quote post from November 19, 2026",
-      "published": "Thu, 19 Nov 2026 22:17:33 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 19, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117645411680534943 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T22:18:44.470559+00:00",
-      "event_id": "341795248148b85e0ef00c8a",
-      "action_reaction": {
-        "event_id": "341795248148b85e0ef00c8a",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13918,7 +13918,8 @@
     "1eb58ba109f4fbe1877b45d7": "2026-12-21T05:15:12.752772+00:00",
     "ce7055d6e5daf9a06cf273ca": "2026-12-21T14:32:34.030817+00:00",
     "fac93ef586080c6a28c0410a": "2026-12-21T16:32:16.960763+00:00",
-    "09dc18a5f162e8db5ac55a27": "2026-12-21T20:47:32.233011+00:00"
+    "09dc18a5f162e8db5ac55a27": "2026-12-21T20:47:32.233011+00:00",
+    "6fa707839b716482c8fcd39f": "2026-12-21T21:54:13.145830+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20776,7 +20777,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 36,
+    "Trump": 37,
     "chiamate al mercato": 0,
     "quote/comunicati": 12,
     "operazioni miliardari": 11
@@ -21060,39 +21061,43 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-21T21:51:13.985462+00:00",
+      "at": "2026-12-21T21:54:13.371813+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
+      "at": "2026-12-21T21:54:13.371813+00:00",
       "market": false
     }
   },
