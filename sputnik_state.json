@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T16:45:53.228515+00:00",
+  "updated_at": "2026-12-21T16:47:19.418663+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21036,43 +21036,43 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-21T16:45:53.204849+00:00",
+      "at": "2026-12-21T16:47:19.013217+00:00",
       "market": false
     }
   },
@@ -23357,11 +23357,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-137958",
-      "0002048377-26-000005",
-      "0001628280-26-079868",
-      "0001743632-26-000007",
-      "0001628280-26-079866",
       "0002127969-26-000006",
       "0002162273-26-000006",
       "0001670779-26-000006",
@@ -25356,7 +25351,12 @@
       "0001180656-26-000012",
       "0001193125-26-504633",
       "0001041061-26-000231",
-      "0001193125-26-504698"
+      "0001193125-26-504698",
+      "0001820740-26-000010",
+      "0001104659-26-139499",
+      "0001437749-26-040393",
+      "0001185533-26-000018",
+      "0001437749-26-040391"
     ],
     "queue": [],
     "buys": {
@@ -25656,6 +25656,17 @@
           "price": 19.824,
           "value": 9912.0,
           "acc": "0001104659-26-138583"
+        },
+        {
+          "ticker": "NBBK",
+          "issuer": "NB Bancorp, Inc.",
+          "owner": "EVANGELISTA PAUL A",
+          "title": "EVP, Dir Cons Lending & Pmts",
+          "date": "2026-12-18",
+          "shares": 1000.0,
+          "price": 19.885,
+          "value": 19885.0,
+          "acc": "0001104659-26-139499"
         }
       ],
       "EMYB": [
