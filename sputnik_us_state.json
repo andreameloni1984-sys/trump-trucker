@@ -1,38 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117815559713358996": {
-      "acquired": "2026-12-20T00:17:32.160280+00:00",
-      "acquisition_seconds": 3079.16028,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-19T23:26:13+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 19, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117815559713358996"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117815560514655954": {
-      "acquired": "2026-12-19T23:32:32.237778+00:00",
-      "acquisition_seconds": 366.923794,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-19T23:26:26.173000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117815559713358996",
-      "url": "https://truthsocial.com/@realDonaldTrump/117815560514655954"
-    },
     "https://truthsocial.com/@realDonaldTrump/117817060705627340": {
       "acquired": "2026-12-20T06:02:30.267037+00:00",
       "acquisition_seconds": 873.38416,
@@ -1523,6 +1490,22 @@
       "status": "SCARTARE",
       "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
       "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e"
+    },
+    "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69": {
+      "acquired": "2026-12-21T23:33:14.711212+00:00",
+      "acquisition_seconds": 494.711212,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-21T23:25:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69"
     },
     "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4": {
       "acquired": "2026-12-20T13:16:23.167074+00:00",
