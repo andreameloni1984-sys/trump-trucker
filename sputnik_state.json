@@ -1191,15 +1191,39 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T17:00:16.102582+00:00",
+  "updated_at": "2026-12-21T17:02:30.698115+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
-    "WHITE_HOUSE": "7da584c3d9bbac27690ed7b0",
+    "WHITE_HOUSE": "20be187a6842d58865d39215",
     "TRUTH_ARCHIVE": "cacb17591068c399df7c27d0",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "20be187a6842d58865d39215": {
+      "source": "WHITE_HOUSE",
+      "url": "https://www.whitehouse.gov/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "METALS",
+        "CRYPTO",
+        "MEDIA"
+      ],
+      "text": "Skip to content Menu Search Search for: Scroll Left News Gallery Livestream Transparency SAVE America Trump Accounts Trump TV Contact News Contact Transparency SAVE America Trump Accounts Gallery Trump TV Livestream Investments Scroll Right Close News Featured Releases Aliens Lab Leak: The True Origins of Covid-19 January 6: A Date Which Will Live in Infamy Arrested: Worst of the Worst This Is Our Why Criminal Aliens Receiving Medicaid The JFK Files The RFK Files Sail On: Columbus Day Army-Navy Briefings & Statements Fact Sheets Presidential Actions Executive Orders Nominations & Appointments Presidential Memoranda Proclamations Remarks Research Administration President Donald J. Trump First Lady Melania Trump Vice President JD Vance Second Lady Usha Vance The Cabinet Executive Office of The President Office of Management and Budget Office of Science and Technology Policy Council of Economic Advisors Office of the National Cyber Director Office of National Drug Control Policy Council on Environmental Quality Media Trump TV Photo Gallery Video Library Livestream White House Wire Media Offenders Arcade Priorities Top Priorities Lead the World in SI Grow the Economy Strengthen National Security Reform Government (DOGE) Make America Healthy Again Secure the Border Unleash American Energy Support Public Safety Protect Religious Liberty Key Initiatives Election Integrity & Government Transparency The SAVE America Act Working Families Tax Cuts Ratepayer Protection Pledge Fraud Task ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T17:02:28.931903+00:00",
+      "event_id": "20be187a6842d58865d39215",
+      "action_reaction": {
+        "event_id": "20be187a6842d58865d39215",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "fac93ef586080c6a28c0410a": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8478,29 +8502,6 @@
       "action_reaction": {
         "event_id": "b673a1e40243cc3cab361ecf",
         "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "22c321e5376a517f76977860": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43633",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117645160100928884",
-      "title": "I have just given a Complete and Total Pardon to the Late, Great Pete Rose, a true Baseball SUPERSTAR & LEGEND, whose record of 4,256 Hits in a Season will never be broken. In addition, Pete played 3,562 career games (Highest Ever!), had 1,314 Runs batted in, 160 Home Runs, a.303 Batting Average, wa",
-      "published": "Thu, 19 Nov 2026 21:11:22 +0000",
-      "domains": [
-        "METALS"
-      ],
-      "text": "I have just given a Complete and Total Pardon to the Late, Great Pete Rose, a true Baseball SUPERSTAR & LEGEND, whose record of 4,256 Hits in a Season will never be broken. In addition, Pete played 3,562 career games (Highest Ever!), had 1,314 Runs batted in, 160 Home Runs, a.303 Batting Average, wa I have just given a Complete and Total Pardon to the Late, Great Pete Rose, a true Baseball SUPERSTAR & LEGEND, whose record of 4,256 Hits in a Season will never be broken. In addition, Pete played 3,562 career games (Highest Ever!), had 1,314 Runs batted in, 160 Home Runs, a.303 Batting Average, was a 17x All-Star, 3x World Series Champion, NL MVP, World Series MVP, NL Rookie of the Year, 2x Recipient of the Gold Glove Award, Silver Slugger Award, Roberto Clemente Award, 3x NL batting champion and, just like the Great Roger Clemens, who won 354 games, was treated terribly by Major League Baseball in not allowing him to go into the Baseball Hall of Fame. Politics, I guess! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T21:18:44.216381+00:00",
-      "event_id": "22c321e5376a517f76977860",
-      "action_reaction": {
-        "event_id": "22c321e5376a517f76977860",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21036,43 +21037,43 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-21T17:00:16.081387+00:00",
+      "at": "2026-12-21T17:02:30.191163+00:00",
       "market": false
     }
   },
@@ -23357,10 +23358,6 @@
   },
   "insiders": {
     "seen": [
-      "0002127969-26-000006",
-      "0002162273-26-000006",
-      "0001670779-26-000006",
-      "0001628280-26-079864",
       "0001822289-26-000016",
       "0002165723-26-000003",
       "0001628280-26-079862",
@@ -25356,7 +25353,11 @@
       "0001104659-26-139499",
       "0001437749-26-040393",
       "0001185533-26-000018",
-      "0001437749-26-040391"
+      "0001437749-26-040391",
+      "0001271244-26-000001",
+      "0001225208-26-009815",
+      "0002140078-26-000006",
+      "0001921253-26-000010"
     ],
     "queue": [],
     "buys": {
