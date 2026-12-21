@@ -1,37 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117814761470175855": {
-      "acquired": "2026-12-19T21:02:38.662174+00:00",
-      "acquisition_seconds": 3565.662174,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-19T20:03:13+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 19, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117814761470175855"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117814761891065731": {
-      "acquired": "2026-12-19T21:02:38.662174+00:00",
-      "acquisition_seconds": 3558.662174,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-19T20:03:20+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 19, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117814761891065731"
-    },
     "https://truthsocial.com/@realDonaldTrump/117814840852994577": {
       "acquired": "2026-12-19T21:13:01.925928+00:00",
       "acquisition_seconds": 2976.925928,
@@ -1347,6 +1315,22 @@
       "status": "SCARTARE",
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b"
+    },
+    "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0": {
+      "acquired": "2026-12-21T20:16:02.537088+00:00",
+      "acquisition_seconds": 962.537088,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-21T20:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0"
     },
     "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd": {
       "acquired": "2026-12-21T15:32:36.026263+00:00",
@@ -3219,6 +3203,22 @@
       "status": "SCARTARE",
       "title": "Vaughn College Receives Grants to Improve Education and Safety",
       "url": "https://www.prnewswire.com/news-releases/vaughn-college-receives-grants-to-improve-education-and-safety-302972856.html"
+    },
+    "https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html": {
+      "acquired": "2026-12-21T20:16:02.548589+00:00",
+      "acquisition_seconds": 542.548589,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T20:07:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
+      "url": "https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html"
     },
     "https://www.prnewswire.com/news-releases/wright-investors-service-launches-enhanced-global-investment-research-platform-covering-approximately-46-000-companies-302972102.html": {
       "acquired": "2026-12-21T13:47:40.017096+00:00",
