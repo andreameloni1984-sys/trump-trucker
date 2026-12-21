@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T14:00:27.903182+00:00",
+  "updated_at": "2026-12-21T14:02:21.847885+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21033,35 +21033,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T14:00:27.887168+00:00",
+      "at": "2026-12-21T14:02:21.363072+00:00",
       "market": false
     }
   },
@@ -23344,8 +23344,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-499726",
-      "0000794170-26-000127",
       "0001437749-26-040067",
       "0001472257-26-000006",
       "0001856906-26-000100",
@@ -25343,7 +25341,9 @@
       "0001823529-26-000261",
       "0001140361-26-048942",
       "0001628280-26-080549",
-      "0001628280-26-080546"
+      "0001628280-26-080546",
+      "0001493152-26-057584",
+      "0001493152-26-057583"
     ],
     "queue": [],
     "buys": {
