@@ -1108,8 +1108,8 @@
       "url": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f"
     },
     "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24": {
-      "acquired": "2026-12-19T15:02:58.770038+00:00",
-      "acquisition_seconds": 178.770038,
+      "acquired": "2026-12-21T15:02:41.999987+00:00",
+      "acquisition_seconds": 221.999987,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1117,7 +1117,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-19T15:00:00+00:00",
+      "published": "2026-12-21T14:59:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
@@ -1346,6 +1346,22 @@
       "status": "SCARTARE",
       "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
       "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
+    },
+    "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a": {
+      "acquired": "2026-12-21T15:02:41.999987+00:00",
+      "acquisition_seconds": 221.999987,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-21T14:59:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
+      "url": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a"
     },
     "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc": {
       "acquired": "2026-12-21T10:32:41.229792+00:00",
@@ -1618,6 +1634,22 @@
       "status": "SCARTARE",
       "title": "Borussia Dortmund re-admitted to the SDAX",
       "url": "https://www.prnewswire.com/news-releases/borussia-dortmund-re-admitted-to-the-sdax-302972660.html"
+    },
+    "https://www.prnewswire.com/news-releases/boxwood-partners-advises-hyve-brand-concierge-on-its-sale-to-concord-a-portfolio-company-of-riverarch-equity-partners-302972837.html": {
+      "acquired": "2026-12-21T15:02:42.003154+00:00",
+      "acquisition_seconds": 822.003154,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:49:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Boxwood Partners Advises HYVE Brand Concierge on its Sale to Concord, a Portfolio Company of Riverarch Equity Partners",
+      "url": "https://www.prnewswire.com/news-releases/boxwood-partners-advises-hyve-brand-concierge-on-its-sale-to-concord-a-portfolio-company-of-riverarch-equity-partners-302972837.html"
     },
     "https://www.prnewswire.com/news-releases/britecap-financial-promotes-amero-to-chief-sales-officer-302972090.html": {
       "acquired": "2026-12-21T13:32:52.098831+00:00",
@@ -2147,6 +2179,22 @@
       "title": "Lion Group Notes Results of Special General Meeting of Skyfame Realty (Holdings) Limited (Provisional Liquidators Appointed) (For Restructuring Purposes)",
       "url": "https://www.prnewswire.com/news-releases/lion-group-notes-results-of-special-general-meeting-of-skyfame-realty-holdings-limited-provisional-liquidators-appointed-for-restructuring-purposes-302972528.html"
     },
+    "https://www.prnewswire.com/news-releases/longuevue-capital-announces-the-successful-exit-of-eca-medical-a-pioneer-in-single-use-surgical-instrumentation-and-procedural-kits-302972836.html": {
+      "acquired": "2026-12-21T15:02:42.003154+00:00",
+      "acquisition_seconds": 822.003154,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:49:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "LongueVue Capital Announces the Successful Exit of ECA Medical, a Pioneer in Single-Use Surgical Instrumentation and Procedural Kits",
+      "url": "https://www.prnewswire.com/news-releases/longuevue-capital-announces-the-successful-exit-of-eca-medical-a-pioneer-in-single-use-surgical-instrumentation-and-procedural-kits-302972836.html"
+    },
     "https://www.prnewswire.com/news-releases/lukka-and-regnology-partner-to-deliver-institutional-grade-digital-asset-reference-data-for-carf-reporting-302971491.html": {
       "acquired": "2026-12-21T14:02:35.387480+00:00",
       "acquisition_seconds": 155.38748,
@@ -2290,6 +2338,22 @@
       "status": "SCARTARE",
       "title": "New Year, New Housing Trends: What Realtor.com® Experts Expect in 2027",
       "url": "https://www.prnewswire.com/news-releases/new-year-new-housing-trends-what-realtorcom-experts-expect-in-2027-302972079.html"
+    },
+    "https://www.prnewswire.com/news-releases/northwind-group-provides-a-77-5-million-predevelopment-loan-for-146-biscayne-a-planned-waterfront-tower-in-downtown-miami-302972434.html": {
+      "acquired": "2026-12-21T15:02:42.003154+00:00",
+      "acquisition_seconds": 162.003154,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Northwind Group Provides a $77.5 Million Predevelopment Loan for 146 Biscayne, a Planned Waterfront Tower in Downtown Miami",
+      "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-77-5-million-predevelopment-loan-for-146-biscayne-a-planned-waterfront-tower-in-downtown-miami-302972434.html"
     },
     "https://www.prnewswire.com/news-releases/novatech-named-hp-commercial-channel-partner-of-the-year-2026-302971839.html": {
       "acquired": "2026-12-21T13:47:40.017096+00:00",
