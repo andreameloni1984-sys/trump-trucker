@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T01:48:12.655190+00:00",
+  "updated_at": "2026-12-21T01:51:13.040848+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1200,6 +1200,29 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "3d827b3f14959afcd73e002b": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
+      "primary_url": "",
+      "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
+      "published": "Mon, 21 Dec 2026 01:42:46 +0000",
+      "domains": [
+        "SPACE"
+      ],
+      "text": "Presidential Message on the Seventh Birthday of the United States Space Force For more than 250 years, our country has drawn its strength from the brilliance and courage of American warriors who have fought for our freedom on land, at sea, and in the air. Today, on the seventh anniversary of the establishment of the United States Space Force, we celebrate the patriots who carry that fight […] The post Presidential Message on the Seventh Birthday of the United States Space Force appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-21T01:51:12.589537+00:00",
+      "event_id": "3d827b3f14959afcd73e002b",
+      "action_reaction": {
+        "event_id": "3d827b3f14959afcd73e002b",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "4f21dfe719727ecc4da84769": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8474,27 +8497,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "f51ef747fe055bc9f1fbcc8b": {
-      "source": "OGE",
-      "url": "https://www.oge.gov/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Skip to Main Content An official website of the United States government Here’s how you know Official websites use .gov A .gov website belongs to an official government organization in the United States. Secure .gov websites use HTTPS A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. U.S. Office of Government Ethics Menu About Resources for the Public Resources for Ethics Officials Resources for Federal Employees News Site Index Forms Library Contact Us Search Public service is a public trust, requiring employees to place loyalty to the Constitution, the laws and ethical principles above private gain Learn about our mission Popular Tasks Find an Individual's Ethics Document Find an Agency's Ethics Program Document Find the Ethics Rules I want to... Find a financial disclosure report for an individual or Presidential candidate Learn more about the individual disclosures available on OGE’s website Learn more about the ethics documents available on OGE’s website Find contact information to access ethics documents at other agencies Research an ethics topic Find an ethics statute or regulation Find where to report misconduct by a federal employee File a FOIA Request I want to find information about being a PAS Nominee Go OGE Leadership Leadership Notes OGE uses Leadership Notes to communicate with the public. Read More What's New Legal Advisory | 11/18/2026 PA-26-04: Updates to the Certification",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-18T14:49:20.045561+00:00",
-      "event_id": "f51ef747fe055bc9f1fbcc8b",
-      "action_reaction": {
-        "event_id": "f51ef747fe055bc9f1fbcc8b",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13886,7 +13888,8 @@
     "9f624fe1c34ef1609824dfbd": "2026-12-20T12:12:15.262000+00:00",
     "207ad985ab968fca2c1e0d56": "2026-12-20T21:20:00.159799+00:00",
     "a2da08f43999ccfd08e612c7": "2026-12-20T21:39:13.829936+00:00",
-    "262323f08f84d1ba2b89213a": "2026-12-20T22:00:15.838900+00:00"
+    "262323f08f84d1ba2b89213a": "2026-12-20T22:00:15.838900+00:00",
+    "3d827b3f14959afcd73e002b": "2026-12-21T01:51:12.589523+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21015,19 +21018,23 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44002": {
-      "at": "2026-12-21T01:48:12.642296+00:00",
+      "at": "2026-12-21T01:51:12.756475+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T01:48:12.642296+00:00",
+      "at": "2026-12-21T01:51:12.756475+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T01:48:12.642296+00:00",
+      "at": "2026-12-21T01:51:12.756475+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T01:48:12.642296+00:00",
+      "at": "2026-12-21T01:51:12.756475+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
+      "at": "2026-12-21T01:51:12.756475+00:00",
       "market": false
     }
   },
