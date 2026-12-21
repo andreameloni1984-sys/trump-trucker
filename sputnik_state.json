@@ -1191,7 +1191,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-21T17:15:12.290671+00:00",
+  "updated_at": "2026-12-21T17:17:22.161135+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21037,43 +21037,43 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44012": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44013": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44014": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-21T17:15:12.276499+00:00",
+      "at": "2026-12-21T17:17:21.818039+00:00",
       "market": false
     }
   },
@@ -23358,7 +23358,6 @@
   },
   "insiders": {
     "seen": [
-      "0002165723-26-000003",
       "0001628280-26-079862",
       "0001628280-26-079860",
       "0001079973-26-001628",
@@ -25357,7 +25356,8 @@
       "0001225208-26-009815",
       "0002140078-26-000006",
       "0001921253-26-000010",
-      "0001244736-26-000001"
+      "0001244736-26-000001",
+      "0002043837-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -32345,6 +32345,17 @@
           "price": 35.66,
           "value": 84228.92,
           "acc": "0001729837-26-000004"
+        },
+        {
+          "ticker": "AROW",
+          "issuer": "ARROW FINANCIAL CORP",
+          "owner": "Duffy Kristine D",
+          "title": "consigliere",
+          "date": "2026-12-03",
+          "shares": 200.0,
+          "price": 35.57,
+          "value": 7114.0,
+          "acc": "0002043837-26-000010"
         }
       ],
       "VYLR": [
