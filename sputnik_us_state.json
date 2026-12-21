@@ -440,6 +440,22 @@
       "title": "Video post from December 20, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117821240624064266"
     },
+    "https://truthsocial.com/@realDonaldTrump/117821266067331382": {
+      "acquired": "2026-12-21T00:32:47.043395+00:00",
+      "acquisition_seconds": 3322.043395,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-20T23:37:25+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 20, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117821266067331382"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hr11095ih": {
       "acquired": "2026-12-19T06:47:31.074288+00:00",
       "acquisition_seconds": 31.074288,
@@ -2391,22 +2407,6 @@
       "status": "SCARTARE",
       "title": "Aleksandr Pritsker Brings New Jersey's Luxury Real Estate, Lifestyle and Entrepreneurial Spirit to REAL Shows Network with Black Star Living - Built Different",
       "url": "https://www.prnewswire.com/news-releases/aleksandr-pritsker-brings-new-jerseys-luxury-real-estate-lifestyle-and-entrepreneurial-spirit-to-real-shows-network-with-black-star-living--built-different-302972113.html"
-    },
-    "https://www.prnewswire.com/news-releases/american-osteopathic-foundation-and-osteopathic-heritage-foundation-launch-1-million-osteopathic-research-and-innovation-fund-302972103.html": {
-      "acquired": "2026-12-19T00:31:32.383528+00:00",
-      "acquisition_seconds": 452.383528,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-19T00:24:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "American Osteopathic Foundation and Osteopathic Heritage Foundation Launch $1 Million Osteopathic Research and Innovation Fund",
-      "url": "https://www.prnewswire.com/news-releases/american-osteopathic-foundation-and-osteopathic-heritage-foundation-launch-1-million-osteopathic-research-and-innovation-fund-302972103.html"
     },
     "https://www.prnewswire.com/news-releases/clearway-capital--les-droits-des-creanciers-confirmes-chez-gzo-priorite-desormais-au-recouvrement-maximal-302972298.html": {
       "acquired": "2026-12-20T07:47:46.614108+00:00",
