@@ -1298,22 +1298,6 @@
       "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
       "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
     },
-    "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276": {
-      "acquired": "2026-12-19T14:03:05.640779+00:00",
-      "acquisition_seconds": 185.640779,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-19T14:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
-      "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276"
-    },
     "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc": {
       "acquired": "2026-12-21T10:32:41.229792+00:00",
       "acquisition_seconds": 701.229792,
@@ -1426,6 +1410,22 @@
       "title": "Adecco Group proposes Detlef Trefzger as next Chair of the Board of Directors",
       "url": "https://www.prnewswire.com/news-releases/adecco-group-proposes-detlef-trefzger-as-next-chair-of-the-board-of-directors-302972346.html"
     },
+    "https://www.prnewswire.com/news-releases/adp-expands-global-hiring-capabilities-in-adp-workforce-now-through-strategic-partnership-with-remote-302972442.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ADP Expands Global Hiring Capabilities in ADP Workforce Now® Through Strategic Partnership with Remote™",
+      "url": "https://www.prnewswire.com/news-releases/adp-expands-global-hiring-capabilities-in-adp-workforce-now-through-strategic-partnership-with-remote-302972442.html"
+    },
     "https://www.prnewswire.com/news-releases/adp-to-announce-second-quarter-fiscal-2027-financial-results-on-january-27-2027-302971101.html": {
       "acquired": "2026-12-21T13:02:37.845844+00:00",
       "acquisition_seconds": 157.845844,
@@ -1457,6 +1457,22 @@
       "status": "SCARTARE",
       "title": "AIP Capital and JetSMART Complete Financing Agreement to Support Fleet Expansion",
       "url": "https://www.prnewswire.com/news-releases/aip-capital-and-jetsmart-complete-financing-agreement-to-support-fleet-expansion-302972616.html"
+    },
+    "https://www.prnewswire.com/news-releases/banner-ridge-raises-1-26-billion-in-oversubscribed-opportunistic-credit-and-special-situations-co-investment-fund-302972049.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BANNER RIDGE RAISES $1.26 BILLION IN OVERSUBSCRIBED OPPORTUNISTIC CREDIT AND SPECIAL SITUATIONS CO-INVESTMENT FUND",
+      "url": "https://www.prnewswire.com/news-releases/banner-ridge-raises-1-26-billion-in-oversubscribed-opportunistic-credit-and-special-situations-co-investment-fund-302972049.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-116-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-9-8-billion-302972652.html": {
       "acquired": "2026-12-21T13:32:52.098831+00:00",
@@ -1618,6 +1634,22 @@
       "title": "Cognizant brings OpenAI to enterprise finance teams with the launch of Agentic Finance Transformation for Oracle",
       "url": "https://www.prnewswire.com/news-releases/cognizant-brings-openai-to-enterprise-finance-teams-with-the-launch-of-agentic-finance-transformation-for-oracle-302972114.html"
     },
+    "https://www.prnewswire.com/news-releases/craftable-appoints-keith-dunphy-as-chief-sales-officer-and-alayna-sullivan-as-vice-president-of-marketing-302971854.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Craftable Appoints Keith Dunphy as Chief Sales Officer and Alayna Sullivan as Vice President of Marketing",
+      "url": "https://www.prnewswire.com/news-releases/craftable-appoints-keith-dunphy-as-chief-sales-officer-and-alayna-sullivan-as-vice-president-of-marketing-302971854.html"
+    },
     "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html": {
       "acquired": "2026-12-21T13:02:37.845844+00:00",
       "acquisition_seconds": 157.845844,
@@ -1761,6 +1793,22 @@
       "status": "SCARTARE",
       "title": "HashKey and HKUST Unveil 2027 Digital Asset Outlook Using 480 AI Agents",
       "url": "https://www.prnewswire.com/news-releases/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents-302972576.html"
+    },
+    "https://www.prnewswire.com/news-releases/hawkeye-360-lands-135-million-in-global-deals-nyse-content-update-302972785.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 455.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "HawkEye 360 Lands $135 Million in Global Deals: NYSE Content Update",
+      "url": "https://www.prnewswire.com/news-releases/hawkeye-360-lands-135-million-in-global-deals-nyse-content-update-302972785.html"
     },
     "https://www.prnewswire.com/news-releases/hazel-network-is-now-open-pilot-banks-proved-it-now-any-domestic-bank-can-use-tokenized-deposits-302972373.html": {
       "acquired": "2026-12-21T13:32:52.098831+00:00",
@@ -1906,6 +1954,22 @@
       "title": "Insurance Expert Ben Buenzow Shows Homeowners How to Document Windstorm Damage for Insurance Claims",
       "url": "https://www.prnewswire.com/news-releases/insurance-expert-ben-buenzow-shows-homeowners-how-to-document-windstorm-damage-for-insurance-claims-302971856.html"
     },
+    "https://www.prnewswire.com/news-releases/kudu-investment-management-announces-executive-appointments-302972796.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 95.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Kudu Investment Management Announces Executive Appointments",
+      "url": "https://www.prnewswire.com/news-releases/kudu-investment-management-announces-executive-appointments-302972796.html"
+    },
     "https://www.prnewswire.com/news-releases/le-president-de-louzbekistan-presente-le-programme-des-puissances-moyennes-au-sommet-du-g20-302972300.html": {
       "acquired": "2026-12-20T08:32:30.431836+00:00",
       "acquisition_seconds": 690.431836,
@@ -1921,6 +1985,22 @@
       "status": "SCARTARE",
       "title": "Le président de l'Ouzbékistan présente le programme des puissances moyennes au sommet du G20",
       "url": "https://www.prnewswire.com/news-releases/le-president-de-louzbekistan-presente-le-programme-des-puissances-moyennes-au-sommet-du-g20-302972300.html"
+    },
+    "https://www.prnewswire.com/news-releases/lukka-and-regnology-partner-to-deliver-institutional-grade-digital-asset-reference-data-for-carf-reporting-302971491.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Lukka and Regnology Partner to Deliver Institutional-Grade Digital Asset Reference Data for CARF Reporting",
+      "url": "https://www.prnewswire.com/news-releases/lukka-and-regnology-partner-to-deliver-institutional-grade-digital-asset-reference-data-for-carf-reporting-302971491.html"
     },
     "https://www.prnewswire.com/news-releases/mattamy-homes-named-one-of-charlottes-best-places-to-work-for-the-eighth-time-302971137.html": {
       "acquired": "2026-12-21T13:16:58.066132+00:00",
@@ -1985,6 +2065,38 @@
       "status": "SCARTARE",
       "title": "MIAX Selected to Join S&P SmallCap 600 Index",
       "url": "https://www.prnewswire.com/news-releases/miax-selected-to-join-sp-smallcap-600-index-302972554.html"
+    },
+    "https://www.prnewswire.com/news-releases/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack-302972253.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "MoonPay Launches MoonPay Cards, Adding Stablecoin Card Programs to Its Full Payments Stack",
+      "url": "https://www.prnewswire.com/news-releases/moonpay-launches-moonpay-cards-adding-stablecoin-card-programs-to-its-full-payments-stack-302972253.html"
+    },
+    "https://www.prnewswire.com/news-releases/more-than-a-third-of-newly-insured-pets-had-a-claim-in-their-first-year--with-bills-topping-64-000--302972375.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "More Than a Third of Newly Insured Pets Had a Claim in Their First Year -- With Bills Topping $64,000",
+      "url": "https://www.prnewswire.com/news-releases/more-than-a-third-of-newly-insured-pets-had-a-claim-in-their-first-year--with-bills-topping-64-000--302972375.html"
     },
     "https://www.prnewswire.com/news-releases/mt-bank-corporation-announces-fourth-quarter-2026-earnings-release-and-conference-call-302972748.html": {
       "acquired": "2026-12-21T12:47:40.850687+00:00",
@@ -2114,6 +2226,22 @@
       "title": "Scott Martinek Joins PKF O'Connor Davies as Partner on Quality Management Team",
       "url": "https://www.prnewswire.com/news-releases/scott-martinek-joins-pkf-oconnor-davies-as-partner-on-quality-management-team-302971952.html"
     },
+    "https://www.prnewswire.com/news-releases/sei-names-zach-womack-head-of-private-banking-north-america-302971964.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "SEI Names Zach Womack Head of Private Banking, North America",
+      "url": "https://www.prnewswire.com/news-releases/sei-names-zach-womack-head-of-private-banking-north-america-302971964.html"
+    },
     "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html": {
       "acquired": "2026-12-20T23:47:31.964489+00:00",
       "acquisition_seconds": 751.964489,
@@ -2129,6 +2257,22 @@
       "status": "SCARTARE",
       "title": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
       "url": "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html"
+    },
+    "https://www.prnewswire.com/news-releases/shiner-law-group-founder-david-shiner-appointed-to-florida-governor-elect-byron-donalds-insurance-subcommittee-302972123.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 515.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T13:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Shiner Law Group Founder David Shiner Appointed to Florida Governor-Elect Byron Donalds' Insurance Subcommittee",
+      "url": "https://www.prnewswire.com/news-releases/shiner-law-group-founder-david-shiner-appointed-to-florida-governor-elect-byron-donalds-insurance-subcommittee-302972123.html"
     },
     "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html": {
       "acquired": "2026-12-21T13:47:40.017096+00:00",
@@ -2209,6 +2353,22 @@
       "status": "SCARTARE",
       "title": "TMRW SPORTS ANNOUNCES SERIES B FUNDING ROUND WITH $1.2 BILLION VALUATION",
       "url": "https://www.prnewswire.com/news-releases/tmrw-sports-announces-series-b-funding-round-with-1-2-billion-valuation-302972751.html"
+    },
+    "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html": {
+      "acquired": "2026-12-21T14:02:35.387480+00:00",
+      "acquisition_seconds": 155.38748,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-21T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Tractian Secures Additional Funding From QIA in Series D Fundraise",
+      "url": "https://www.prnewswire.com/news-releases/tractian-secures-additional-funding-from-qia-in-series-d-fundraise-302972275.html"
     },
     "https://www.prnewswire.com/news-releases/truist-announces-fourth-quarter-2026-earnings-call-details-302972341.html": {
       "acquired": "2026-12-21T13:02:37.845844+00:00",
