@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T16:00:14.617329+00:00",
+  "updated_at": "2026-12-22T16:02:22.322695+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21118,15 +21118,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T16:00:14.606249+00:00",
+      "at": "2026-12-22T16:02:21.943973+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T16:00:14.606249+00:00",
+      "at": "2026-12-22T16:02:21.943973+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T16:00:14.606249+00:00",
+      "at": "2026-12-22T16:02:21.943973+00:00",
       "market": false
     }
   },
@@ -21872,7 +21872,9 @@
         "eurusd": 1.0753,
         "eur": 100.0,
         "shares": 2.5477777566851203,
-        "checks": {},
+        "checks": {
+          "1 settimana": -2.46
+        },
         "bench_price": 693.915
       },
       "CEO|LMND|2026-12-15": {
