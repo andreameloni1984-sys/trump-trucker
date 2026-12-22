@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117820877690251852": {
-      "acquired": "2026-12-20T22:02:28.444600+00:00",
-      "acquisition_seconds": 229.500853,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-20T21:58:39.833000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The Fake and totally Corrupt News Media refuses to write it, but the last several weeks have been among the most productive Legislative Sessions in the History of Congress. Long-awaited Bills, celebrated Bipartisan Reforms, and Generational Policy Victories, have all been enacted. Here are the highl",
-      "url": "https://truthsocial.com/@realDonaldTrump/117820877690251852"
-    },
     "https://truthsocial.com/@realDonaldTrump/117821237654943339": {
       "acquired": "2026-12-21T00:17:32.361897+00:00",
       "acquisition_seconds": 2840.361897,
@@ -3904,6 +3887,22 @@
       "status": "SCARTARE",
       "title": "Antarctic Expeditions Near $30,000. What Happens When Travel Plans Go Wrong?",
       "url": "https://www.prnewswire.com/news-releases/antarctic-expeditions-near-30-000--what-happens-when-travel-plans-go-wrong-302972814.html"
+    },
+    "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html": {
+      "acquired": "2026-12-22T22:03:00.739057+00:00",
+      "acquisition_seconds": 180.739057,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T22:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio",
+      "url": "https://www.prnewswire.com/news-releases/arclight-and-north-carolina-investment-authority-acquire-65-interest-in-3-4-billion-us-hydroelectric-portfolio-302973896.html"
     },
     "https://www.prnewswire.com/news-releases/atrium-therapeutics-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302973175.html": {
       "acquired": "2026-12-21T22:47:52.940058+00:00",
