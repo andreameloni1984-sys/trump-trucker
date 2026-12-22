@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T20:00:17.434210+00:00",
+  "updated_at": "2026-12-22T20:02:19.884933+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21130,19 +21130,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T20:00:17.415313+00:00",
+      "at": "2026-12-22T20:02:19.582998+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T20:00:17.415313+00:00",
+      "at": "2026-12-22T20:02:19.582998+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44038": {
-      "at": "2026-12-22T20:00:17.415313+00:00",
+      "at": "2026-12-22T20:02:19.582998+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44039": {
-      "at": "2026-12-22T20:00:17.415313+00:00",
+      "at": "2026-12-22T20:02:19.582998+00:00",
       "market": false
     }
   },
@@ -23501,11 +23501,6 @@
   },
   "insiders": {
     "seen": [
-      "0000002488-26-000229",
-      "0001628280-26-080066",
-      "0001906340-26-000003",
-      "0002009236-26-000009",
-      "0001104659-26-138468",
       "0001177609-26-000094",
       "0001225208-26-009766",
       "0001253663-26-000003",
@@ -25500,7 +25495,12 @@
       "0001213900-26-131837",
       "0001213900-26-131836",
       "0001213900-26-131835",
-      "0001213900-26-131834"
+      "0001213900-26-131834",
+      "0001493152-26-057855",
+      "0001104659-26-140051",
+      "0001437749-26-040565",
+      "0002055298-26-000009",
+      "0002119764-26-000069"
     ],
     "queue": [],
     "buys": {
@@ -30923,6 +30923,17 @@
           "price": 8.02,
           "value": 49884.399999999994,
           "acc": "0002119764-26-000049"
+        },
+        {
+          "ticker": "CRESY",
+          "issuer": "CRESUD INC",
+          "owner": "Elsztain Alejandro Gustavo",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 11700.0,
+          "price": 8.51,
+          "value": 99567.0,
+          "acc": "0002119764-26-000069"
         }
       ],
       "BBW": [
@@ -36699,6 +36710,19 @@
           "price": 8.17,
           "value": 28390.75,
           "acc": "0001104659-26-139953"
+        }
+      ],
+      "BHM": [
+        {
+          "ticker": "BHM",
+          "issuer": "Bluerock Homes Trust, Inc.",
+          "owner": "Vohs Christopher J.",
+          "title": "CFO and Treasurer",
+          "date": "2026-12-18",
+          "shares": 2400.0,
+          "price": 22.5,
+          "value": 54000.0,
+          "acc": "0001104659-26-140051"
         }
       ]
     },
