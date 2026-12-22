@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T11:12:14.643885+00:00",
+  "updated_at": "2026-12-22T11:14:35.604904+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21114,19 +21114,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-22T11:12:14.630285+00:00",
+      "at": "2026-12-22T11:14:35.204036+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T11:12:14.630285+00:00",
+      "at": "2026-12-22T11:14:35.204036+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T11:12:14.630285+00:00",
+      "at": "2026-12-22T11:14:35.204036+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T11:12:14.630285+00:00",
+      "at": "2026-12-22T11:14:35.204036+00:00",
       "market": false
     }
   },
@@ -23462,8 +23462,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-501418",
-      "0000950142-26-003317",
       "0001447669-26-000118",
       "0000906107-26-000093",
       "0001193125-26-501416",
@@ -25461,7 +25459,9 @@
       "0001493152-26-057739",
       "0001493152-26-057737",
       "0001493152-26-057735",
-      "0001493152-26-057734"
+      "0001493152-26-057734",
+      "0001104659-26-139833",
+      "0002042355-26-000012"
     ],
     "queue": [],
     "buys": {
@@ -25599,6 +25599,17 @@
           "price": 3.18,
           "value": 19716.0,
           "acc": "0001104659-26-138835"
+        },
+        {
+          "ticker": "BZUN",
+          "issuer": "Baozun Inc.",
+          "owner": "Qiu Wenbin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-18",
+          "shares": 6250.0,
+          "price": 3.18,
+          "value": 19875.0,
+          "acc": "0001104659-26-139833"
         }
       ],
       "FCCO": [
