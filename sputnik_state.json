@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T14:15:34.057579+00:00",
+  "updated_at": "2026-12-22T14:15:59.584109+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21114,19 +21114,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-22T14:15:34.034695+00:00",
+      "at": "2026-12-22T14:15:58.950693+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T14:15:34.034695+00:00",
+      "at": "2026-12-22T14:15:58.950693+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T14:15:34.034695+00:00",
+      "at": "2026-12-22T14:15:58.950693+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T14:15:34.034695+00:00",
+      "at": "2026-12-22T14:15:58.950693+00:00",
       "market": false
     }
   },
@@ -22275,6 +22275,21 @@
         "eurusd": 1.0708,
         "eur": 100.0,
         "shares": 17.5102569561586,
+        "checks": {},
+        "bench_price": 731.48
+      },
+      "CLUSTER|UBCP|2026-12-22": {
+        "key": "CLUSTER|UBCP|2026-12-22",
+        "who": "4 dirigenti di United Bancorp Inc /Oh/",
+        "ticker": "UBCP",
+        "name": "United Bancorp Inc /Oh/",
+        "source": "CLUSTER",
+        "reason": "4 dirigenti con soldi propri: consigliere 58 mila $, Chairman, President and CEO 24 mila $, SVP CFO 14 mila $, SVP COO 10 mila $",
+        "opened_at": "2026-12-22T14:15:58.023598+00:00",
+        "price": 14.74,
+        "eurusd": 1.07,
+        "eur": 100.0,
+        "shares": 7.241028984583939,
         "checks": {},
         "bench_price": 731.48
       }
@@ -23462,13 +23477,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-501408",
-      "0001193125-26-501405",
-      "0001193125-26-501407",
-      "0001193125-26-501400",
-      "0001235862-26-000001",
-      "0001193125-26-501404",
-      "0001193125-26-501401",
       "0001493152-26-057221",
       "0001193125-26-501399",
       "0001193125-26-501397",
@@ -25461,7 +25469,14 @@
       "0001435109-26-000179",
       "0002011929-26-000012",
       "0001199012-26-000015",
-      "0000108985-26-000100"
+      "0000108985-26-000100",
+      "0001193125-26-506228",
+      "0001199012-26-000019",
+      "0001493152-26-057807",
+      "0001493152-26-057806",
+      "0001493152-26-057801",
+      "0001199012-26-000018",
+      "0001493152-26-057799"
     ],
     "queue": [],
     "buys": {
@@ -36568,6 +36583,28 @@
           "price": 14.75,
           "value": 58306.75,
           "acc": "0001199012-26-000017"
+        },
+        {
+          "ticker": "UBCP",
+          "issuer": "UNITED BANCORP INC /OH/",
+          "owner": "Branstetter Matthew Fredrick",
+          "title": "SVP COO",
+          "date": "2026-12-21",
+          "shares": 154.0,
+          "price": 14.75,
+          "value": 2271.5,
+          "acc": "0001199012-26-000018"
+        },
+        {
+          "ticker": "UBCP",
+          "issuer": "UNITED BANCORP INC /OH/",
+          "owner": "EVERSON SCOTT A",
+          "title": "Chairman, President and CEO",
+          "date": "2026-12-21",
+          "shares": 1659.0,
+          "price": 14.75,
+          "value": 24470.25,
+          "acc": "0001199012-26-000019"
         }
       ],
       "BORR": [
@@ -36647,10 +36684,11 @@
       "SCM": "2026-12-18",
       "FSSL": "2026-12-21",
       "MCHP": "2026-12-21",
-      "CMCT": "2026-12-21"
+      "CMCT": "2026-12-21",
+      "UBCP": "2026-12-22"
     },
     "msg_day": {
-      "2026-12-21": 3
+      "2026-12-22": 1
     }
   }
 }
