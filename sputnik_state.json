@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T00:45:13.842651+00:00",
+  "updated_at": "2026-12-22T00:47:33.608960+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21079,39 +21079,39 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T00:45:13.823857+00:00",
+      "at": "2026-12-22T00:47:33.348864+00:00",
       "market": false
     }
   },
@@ -23447,9 +23447,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-138438",
-      "0001999642-26-000022",
-      "0001920839-26-000010",
       "0001628280-26-080044",
       "0001104659-26-138465",
       "0001104659-26-138464",
@@ -25446,7 +25443,10 @@
       "0001510281-26-000562",
       "0001638826-26-000142",
       "0001638826-26-000140",
-      "0000938071-26-000077"
+      "0000938071-26-000077",
+      "0001196460-26-000006",
+      "0001104659-26-139762",
+      "0001193125-26-505928"
     ],
     "queue": [],
     "buys": {
@@ -29115,6 +29115,28 @@
           "price": 3.6522,
           "value": 49114.7856,
           "acc": "0001193125-26-503587"
+        },
+        {
+          "ticker": "API",
+          "issuer": "Agora, Inc.",
+          "owner": "Zhao Bin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-18",
+          "shares": 19614.0,
+          "price": 3.7636,
+          "value": 73819.25039999999,
+          "acc": "0001193125-26-505928"
+        },
+        {
+          "ticker": "API",
+          "issuer": "Agora, Inc.",
+          "owner": "Zhao Bin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-21",
+          "shares": 19893.0,
+          "price": 3.7592,
+          "value": 74781.7656,
+          "acc": "0001193125-26-505928"
         }
       ],
       "AMPX": [
