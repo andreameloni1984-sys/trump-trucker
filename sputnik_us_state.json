@@ -2976,22 +2976,6 @@
       "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
       "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69"
     },
-    "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4": {
-      "acquired": "2026-12-20T13:16:23.167074+00:00",
-      "acquisition_seconds": 983.167074,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-20T13:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-      "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4"
-    },
     "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0": {
       "acquired": "2026-12-21T18:17:32.447267+00:00",
       "acquisition_seconds": 872.447267,
@@ -3488,6 +3472,38 @@
       "title": "Blackstone-Backed Safe Harbor Expands Jersey Shore Presence in MidCap-Advised Deal",
       "url": "https://www.prnewswire.com/news-releases/blackstone-backed-safe-harbor-expands-jersey-shore-presence-in-midcap-advised-deal-302972779.html"
     },
+    "https://www.prnewswire.com/news-releases/boardwalk-investment-group-lp-announces-intention-to-vote-against-ceo-dan-daviaus-proposed-privatization-of-canaccord-genuity-group-inc-302973355.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 182.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Boardwalk Investment Group LP Announces Intention to Vote AGAINST CEO Dan Daviau's Proposed Privatization of Canaccord Genuity Group Inc.",
+      "url": "https://www.prnewswire.com/news-releases/boardwalk-investment-group-lp-announces-intention-to-vote-against-ceo-dan-daviaus-proposed-privatization-of-canaccord-genuity-group-inc-302973355.html"
+    },
+    "https://www.prnewswire.com/news-releases/boardwalk-reit-announces-special-distribution-302973275.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 182.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BOARDWALK REIT ANNOUNCES SPECIAL DISTRIBUTION",
+      "url": "https://www.prnewswire.com/news-releases/boardwalk-reit-announces-special-distribution-302973275.html"
+    },
     "https://www.prnewswire.com/news-releases/borussia-dortmund-re-admitted-to-the-sdax-302972660.html": {
       "acquired": "2026-12-21T08:47:32.211864+00:00",
       "acquisition_seconds": 452.211864,
@@ -3888,6 +3904,38 @@
       "title": "Die Adecco Group schlägt Detlef Trefzger als nächsten Vorsitzenden des Verwaltungsrats vor",
       "url": "https://www.prnewswire.com/news-releases/die-adecco-group-schlagt-detlef-trefzger-als-nachsten-vorsitzenden-des-verwaltungsrats-vor-302972377.html"
     },
+    "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-billing-systems-north-america-emea-latam-and-apac-reports-302973289.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 182.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Duck Creek Named a Luminary in Celent's 2026 P&C Billing Systems North America, EMEA, LATAM and APAC Reports",
+      "url": "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-billing-systems-north-america-emea-latam-and-apac-reports-302973289.html"
+    },
+    "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-stand-alone-rating-systems-north-america-and-global-reports-302973287.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 182.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Duck Creek Named a Luminary in Celent's 2026 P&C Stand-Alone Rating Systems: North America and Global Reports",
+      "url": "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-stand-alone-rating-systems-north-america-and-global-reports-302973287.html"
+    },
     "https://www.prnewswire.com/news-releases/dxfeed-christmas-sale-more-market-depth-less-cost-this-holiday-season-302972095.html": {
       "acquired": "2026-12-21T13:47:40.017096+00:00",
       "acquisition_seconds": 700.017096,
@@ -4063,6 +4111,22 @@
       "status": "SCARTARE",
       "title": "Finseca Names Jim MacGregor Senior Director of Political Affairs to Strengthen Its Voice in Washington",
       "url": "https://www.prnewswire.com/news-releases/finseca-names-jim-macgregor-senior-director-of-political-affairs-to-strengthen-its-voice-in-washington-302972940.html"
+    },
+    "https://www.prnewswire.com/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-302973628.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 122.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FP Markets extends trading hours on 10 leading US Share CFDs",
+      "url": "https://www.prnewswire.com/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-302973628.html"
     },
     "https://www.prnewswire.com/news-releases/hashkey-and-hkust-unveil-2027-digital-asset-outlook-using-480-ai-agents-302972576.html": {
       "acquired": "2026-12-21T05:17:31.870078+00:00",
@@ -4303,6 +4367,22 @@
       "status": "SCARTARE",
       "title": "Infinite Launches Infinite Agents, the AI Workforce for Fintechs and Financial Institutions",
       "url": "https://www.prnewswire.com/news-releases/infinite-launches-infinite-agents-the-ai-workforce-for-fintechs-and-financial-institutions-302973557.html"
+    },
+    "https://www.prnewswire.com/news-releases/innovative-eyewears-lucyd-armor-ai-smart-safety-glasses-now-available-on-lowescom-302973093.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 182.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Innovative Eyewear's Lucyd Armor AI Smart Safety Glasses Now Available on Lowes.com",
+      "url": "https://www.prnewswire.com/news-releases/innovative-eyewears-lucyd-armor-ai-smart-safety-glasses-now-available-on-lowescom-302973093.html"
     },
     "https://www.prnewswire.com/news-releases/insurance-expert-ben-buenzow-shows-homeowners-how-to-document-windstorm-damage-for-insurance-claims-302971856.html": {
       "acquired": "2026-12-20T16:32:48.224758+00:00",
@@ -4559,6 +4639,22 @@
       "status": "SCARTARE",
       "title": "Mattamy Homes Named One of Charlotte's Best Places to Work for the Eighth Time",
       "url": "https://www.prnewswire.com/news-releases/mattamy-homes-named-one-of-charlottes-best-places-to-work-for-the-eighth-time-302971137.html"
+    },
+    "https://www.prnewswire.com/news-releases/meauxmentum-strategies--investments-msi-expands-in-leander-with-third-chicken-salad-chick-restaurant-in-the-austin-area-302972794.html": {
+      "acquired": "2026-12-22T13:03:02.872695+00:00",
+      "acquisition_seconds": 182.872695,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Meauxmentum Strategies & Investments (MSI) Expands in Leander with Third Chicken Salad Chick Restaurant in the Austin Area",
+      "url": "https://www.prnewswire.com/news-releases/meauxmentum-strategies--investments-msi-expands-in-leander-with-third-chicken-salad-chick-restaurant-in-the-austin-area-302972794.html"
     },
     "https://www.prnewswire.com/news-releases/metalpha-eyes-encore-success-with-launch-of-flagship-fund-ii-reaffirming-bitcoin-conviction-302972648.html": {
       "acquired": "2026-12-21T08:32:39.426507+00:00",
