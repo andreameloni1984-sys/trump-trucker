@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117820379050979916": {
-      "acquired": "2026-12-20T21:04:21.641394+00:00",
-      "acquisition_seconds": 4350.641394,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-20T19:51:51+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 20, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117820379050979916"
-    },
     "https://truthsocial.com/@realDonaldTrump/117820717798806306": {
       "acquired": "2026-12-20T21:20:14.432640+00:00",
       "acquisition_seconds": 135.280416,
@@ -3811,6 +3795,22 @@
       "title": "ADP to Announce Second Quarter Fiscal 2027 Financial Results on January 27, 2027",
       "url": "https://www.prnewswire.com/news-releases/adp-to-announce-second-quarter-fiscal-2027-financial-results-on-january-27-2027-302971101.html"
     },
+    "https://www.prnewswire.com/news-releases/af-group-announces-the-retirement-of-kelly-fusner-302973890.html": {
+      "acquired": "2026-12-22T20:02:32.330958+00:00",
+      "acquisition_seconds": 152.330958,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T20:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "AF Group announces the retirement of Kelly Fusner",
+      "url": "https://www.prnewswire.com/news-releases/af-group-announces-the-retirement-of-kelly-fusner-302973890.html"
+    },
     "https://www.prnewswire.com/news-releases/aip-capital-and-jetsmart-complete-financing-agreement-to-support-fleet-expansion-302972616.html": {
       "acquired": "2026-12-21T13:02:37.845844+00:00",
       "acquisition_seconds": 157.845844,
@@ -6322,22 +6322,6 @@
       "status": "SCARTARE",
       "title": "轻松存美股 Firstrade 宣布 2027 年 1 月推出手机 App 无费用定期定额功能",
       "url": "https://www.prnewswire.com/news-releases/qing-song-cun-mei-gu-firstrade-xuan-bu-2027-nian-1-yue-tui-chu-shou-ji-app-wu-fei-yong-ding-qi-ding-e-gong-neng--863625048.html"
-    },
-    "https://www.prnewswire.com/news-releases/queens-capital-expands-to-silicon-valley-to-put-robots-to-work-across-america-302972356.html": {
-      "acquired": "2026-12-20T20:17:32.773551+00:00",
-      "acquisition_seconds": 932.773551,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-20T20:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Queens Capital Expands to Silicon Valley to Put Robots to Work Across America",
-      "url": "https://www.prnewswire.com/news-releases/queens-capital-expands-to-silicon-valley-to-put-robots-to-work-across-america-302972356.html"
     },
     "https://www.prnewswire.com/news-releases/real-estate-expert-andrea-peters-compares-seller-concessions-and-price-reductions-for-buyers-302973061.html": {
       "acquired": "2026-12-21T19:02:50.576041+00:00",
