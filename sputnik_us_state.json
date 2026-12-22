@@ -513,6 +513,23 @@
       "title": "Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https:// justthenews.com/accountability /watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china",
       "url": "https://truthsocial.com/@realDonaldTrump/117830175303891571"
     },
+    "https://truthsocial.com/@realDonaldTrump/117830967571222140": {
+      "acquired": "2026-12-22T16:47:35.109275+00:00",
+      "acquisition_seconds": 176.469702,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "contract",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-22T16:44:39.199000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence th",
+      "url": "https://truthsocial.com/@realDonaldTrump/117830967571222140"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": {
       "acquired": "2026-12-21T21:03:04.554102+00:00",
       "acquisition_seconds": 184.554102,
@@ -2848,6 +2865,22 @@
       "status": "SCARTARE",
       "title": "Coinbase CEO says most crypto tokens are ‘noise and speculation’",
       "url": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc"
+    },
+    "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c": {
+      "acquired": "2026-12-22T16:47:35.122368+00:00",
+      "acquisition_seconds": 455.122368,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-22T16:40:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+      "url": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c"
     },
     "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb": {
       "acquired": "2026-12-21T15:16:22.799645+00:00",
@@ -5489,6 +5522,22 @@
       "title": "Kudu Investment Management Announces Executive Appointments",
       "url": "https://www.prnewswire.com/news-releases/kudu-investment-management-announces-executive-appointments-302972796.html"
     },
+    "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html": {
+      "acquired": "2026-12-22T16:47:35.067499+00:00",
+      "acquisition_seconds": 155.067499,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T16:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "LDR Partners Acquires Rosa Operating, Nationwide Manufacturer of TEKtube® Boiler and Heat-Exchanger Tubing",
+      "url": "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html"
+    },
     "https://www.prnewswire.com/news-releases/le-groupe-adecco-propose-detlef-trefzger-comme-prochain-president-du-conseil-dadministration-302972807.html": {
       "acquired": "2026-12-21T14:17:32.435272+00:00",
       "acquisition_seconds": 272.435272,
@@ -6224,6 +6273,38 @@
       "status": "SCARTARE",
       "title": "Ronald Ingram Opens Q-Day Enrollment as the National Quantum Strategy Clock Passes",
       "url": "https://www.prnewswire.com/news-releases/ronald-ingram-opens-q-day-enrollment-as-the-national-quantum-strategy-clock-passes-302973204.html"
+    },
+    "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-nyse-rmt-as-of-nov-30-2026-302973782.html": {
+      "acquired": "2026-12-22T16:47:35.067499+00:00",
+      "acquisition_seconds": 515.067499,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T16:39:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Royce Micro-Cap Trust (NYSE: RMT) as of Nov 30, 2026",
+      "url": "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-nyse-rmt-as-of-nov-30-2026-302973782.html"
+    },
+    "https://www.prnewswire.com/news-releases/royce-small-cap-trust-nyse-rvt-as-of-nov-30-2026-302973779.html": {
+      "acquired": "2026-12-22T16:47:35.067499+00:00",
+      "acquisition_seconds": 815.067499,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T16:34:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Royce Small-Cap Trust (NYSE: RVT) as of Nov 30, 2026",
+      "url": "https://www.prnewswire.com/news-releases/royce-small-cap-trust-nyse-rvt-as-of-nov-30-2026-302973779.html"
     },
     "https://www.prnewswire.com/news-releases/runway-growth-capital-bc-partners-credit-mount-logan-and-affiliated-purchasers-commence-tender-offer-for-initially-up-to-1-975-000-shares-of-runway-growth-finance-corp-nasdaq-rway-at-7-00-per-share-in-cash-302972822.html": {
       "acquired": "2026-12-21T14:32:46.658424+00:00",
