@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T15:30:27.926644+00:00",
+  "updated_at": "2026-12-22T15:32:19.924293+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21118,15 +21118,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T15:30:27.912710+00:00",
+      "at": "2026-12-22T15:32:19.645292+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T15:30:27.912710+00:00",
+      "at": "2026-12-22T15:32:19.645292+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T15:30:27.912710+00:00",
+      "at": "2026-12-22T15:32:19.645292+00:00",
       "market": false
     }
   },
@@ -21855,7 +21855,9 @@
         "eurusd": 1.0752,
         "eur": 100.0,
         "shares": 2.7528611019370777,
-        "checks": {},
+        "checks": {
+          "1 settimana": -5.7
+        },
         "bench_price": 695.12
       },
       "CLUSTER|EQBK|2026-12-15": {
@@ -23477,7 +23479,6 @@
   },
   "insiders": {
     "seen": [
-      "0000030697-26-000196",
       "0001104659-26-138483",
       "0001447669-26-000116",
       "0000950103-26-019451",
@@ -25476,7 +25477,8 @@
       "0001193125-26-506259",
       "0001193125-26-506257",
       "0001032553-26-000056",
-      "0001998460-26-000019"
+      "0001998460-26-000019",
+      "0001104659-26-139953"
     ],
     "queue": [],
     "buys": {
@@ -36640,6 +36642,19 @@
           "price": 4.9985,
           "value": 2499250.0,
           "acc": "0001628280-26-080780"
+        }
+      ],
+      "ESOA": [
+        {
+          "ticker": "ESOA",
+          "issuer": "Energy Services of America CORP",
+          "owner": "Farrell Patrick J",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 3475.0,
+          "price": 8.17,
+          "value": 28390.75,
+          "acc": "0001104659-26-139953"
         }
       ]
     },
