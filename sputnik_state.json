@@ -1233,15 +1233,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T13:30:13.816384+00:00",
+  "updated_at": "2026-12-22T13:32:20.865999+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "a7be37057598ceb828062117",
+    "TRUTH_ARCHIVE": "e452f6649f6cfa5b0b823675",
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "e452f6649f6cfa5b0b823675": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "AI_TECH",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 22, 2026, 8:23 AM Original Post Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump: https:// justthenews.com/accountability /watchdogs/witness-bombshell-political-bias-kept-spy-agencies-giving-trump-china justthenews.com Witness Bombshell: Political bias kept spy agencies from giving intel on China meddling to Trump An internal report obtained by Just the News shows there is also \"credible\" evidence that the senior analyst who blew the whistle on the withholding of intelligence later faced reprisal from the highest levels of the intelligence community. That community feared the info would give Trump a reason... Donald J. Trump @realDonaldTrump · December 21, 2026, 5:28 PM Original Post The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 21, 2026, 5:",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-22T13:32:19.808575+00:00",
+      "event_id": "e452f6649f6cfa5b0b823675",
+      "action_reaction": {
+        "event_id": "e452f6649f6cfa5b0b823675",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "a7be37057598ceb828062117": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8519,29 +8542,6 @@
       "action_reaction": {
         "event_id": "1e1f226e0d40ea80f8794b02",
         "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "3702822785d971e281f74b31": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43636",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117645424343773351",
-      "title": "Quote post from November 19, 2026",
-      "published": "Thu, 19 Nov 2026 22:18:34 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 19, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117645423615781506 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T22:34:37.780762+00:00",
-      "event_id": "3702822785d971e281f74b31",
-      "action_reaction": {
-        "event_id": "3702822785d971e281f74b31",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21114,19 +21114,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-22T13:30:13.802069+00:00",
+      "at": "2026-12-22T13:32:20.505479+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T13:30:13.802069+00:00",
+      "at": "2026-12-22T13:32:20.505479+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T13:30:13.802069+00:00",
+      "at": "2026-12-22T13:32:20.505479+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T13:30:13.802069+00:00",
+      "at": "2026-12-22T13:32:20.505479+00:00",
       "market": false
     }
   },
