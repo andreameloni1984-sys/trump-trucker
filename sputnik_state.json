@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T19:12:14.010295+00:00",
+  "updated_at": "2026-12-22T19:14:04.230326+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21130,19 +21130,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T19:12:13.993935+00:00",
+      "at": "2026-12-22T19:14:03.948406+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T19:12:13.993935+00:00",
+      "at": "2026-12-22T19:14:03.948406+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44038": {
-      "at": "2026-12-22T19:12:13.993935+00:00",
+      "at": "2026-12-22T19:14:03.948406+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44039": {
-      "at": "2026-12-22T19:12:13.993935+00:00",
+      "at": "2026-12-22T19:14:03.948406+00:00",
       "market": false
     }
   },
@@ -23501,8 +23501,6 @@
   },
   "insiders": {
     "seen": [
-      "0001584509-26-000164",
-      "0001628280-26-080068",
       "0000002488-26-000231",
       "0001584509-26-000162",
       "0001232377-26-000018",
@@ -25500,7 +25498,9 @@
       "0002087925-26-000009",
       "0001727262-26-000015",
       "0001193125-26-506618",
-      "0000939057-26-000331"
+      "0000939057-26-000331",
+      "0001836770-26-000011",
+      "0001682546-26-000008"
     ],
     "queue": [],
     "buys": {
