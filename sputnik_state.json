@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T00:30:13.130234+00:00",
+  "updated_at": "2026-12-22T00:32:22.441883+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21079,39 +21079,39 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T00:30:13.118585+00:00",
+      "at": "2026-12-22T00:32:22.027841+00:00",
       "market": false
     }
   },
@@ -23447,12 +23447,6 @@
   },
   "insiders": {
     "seen": [
-      "0001855880-26-000026",
-      "0001411282-26-000030",
-      "0001974721-26-000022",
-      "0001104659-26-138439",
-      "0001628280-26-080047",
-      "0001673776-26-000026",
       "0001104659-26-138438",
       "0001999642-26-000022",
       "0001920839-26-000010",
@@ -25446,7 +25440,13 @@
       "0001638826-26-000136",
       "0001213900-26-131521",
       "0001510281-26-000561",
-      "0000902664-26-004924"
+      "0000902664-26-004924",
+      "0001596532-26-000338",
+      "0001242648-26-000079",
+      "0001510281-26-000562",
+      "0001638826-26-000142",
+      "0001638826-26-000140",
+      "0000938071-26-000077"
     ],
     "queue": [],
     "buys": {
