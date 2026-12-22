@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117821266067331382": {
-      "acquired": "2026-12-21T00:32:47.043395+00:00",
-      "acquisition_seconds": 3322.043395,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-20T23:37:25+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 20, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117821266067331382"
-    },
     "https://truthsocial.com/@realDonaldTrump/117821924544264925": {
       "acquired": "2026-12-21T03:17:33.470942+00:00",
       "acquisition_seconds": 3160.470942,
@@ -6703,22 +6687,6 @@
       "status": "SCARTARE",
       "title": "SEI Names Zach Womack Head of Private Banking, North America",
       "url": "https://www.prnewswire.com/news-releases/sei-names-zach-womack-head-of-private-banking-north-america-302971964.html"
-    },
-    "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html": {
-      "acquired": "2026-12-20T23:47:31.964489+00:00",
-      "acquisition_seconds": 751.964489,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-20T23:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "SHAREHOLDER ALERT - The M&A Class Action Firm Continues to Investigate the Mergers - SHLS, RSSS, BILL and LITE - IS IT A FAIR DEAL FOR YOU?",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-alert---the-ma-class-action-firm-continues-to-investigate-the-mergers--shls-rsss-bill-and-lite---is-it-a-fair-deal-for-you-302972382.html"
     },
     "https://www.prnewswire.com/news-releases/shiner-law-group-founder-david-shiner-appointed-to-florida-governor-elect-byron-donalds-insurance-subcommittee-302972123.html": {
       "acquired": "2026-12-21T14:02:35.387480+00:00",
