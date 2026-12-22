@@ -1219,7 +1219,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T02:15:29.802270+00:00",
+  "updated_at": "2026-12-22T02:17:20.524064+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21083,35 +21083,35 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44019": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44027": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44028": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44029": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44030": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44031": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T02:15:29.788440+00:00",
+      "at": "2026-12-22T02:17:20.153282+00:00",
       "market": false
     }
   },
@@ -23447,7 +23447,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-501349",
       "0001213900-26-130515",
       "0001898808-26-000005",
       "0001628280-26-080062",
@@ -25446,7 +25445,8 @@
       "0001646649-26-000047",
       "0001843103-26-000022",
       "0001193125-26-505986",
-      "0001193125-26-505983"
+      "0001193125-26-505983",
+      "0002147651-26-000001"
     ],
     "queue": [],
     "buys": {
