@@ -1810,6 +1810,22 @@
       "title": "H.R. 1919 (RFS) - Anti-CBDC Surveillance State Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr1919rfs"
     },
+    "https://www.govinfo.gov/app/details/BILLS-119hr2290eah": {
+      "acquired": "2026-12-22T07:47:46.278292+00:00",
+      "acquisition_seconds": 346.278292,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-22T07:42:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H.R. 2290 (EAH) - An Act to provide that the memorial to commemorate the sacrifice and service of the women who worked on the home front to support the efforts of the United States military during World War II may be located on the National Mall, and for other purposes.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr2290eah"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hr2488rds": {
       "acquired": "2026-12-22T07:16:30.863810+00:00",
       "acquisition_seconds": 390.86381,
@@ -1953,6 +1969,22 @@
       "status": "SCARTARE",
       "title": "H.R. 9600 (EAS) - An Act to approve the location of a commemorative work for Thomas Paine, America’s indispensable and unsung Founding Father.",
       "url": "https://www.govinfo.gov/app/details/BILLS-119hr9600eas"
+    },
+    "https://www.govinfo.gov/app/details/BILLS-119hres1697eh": {
+      "acquired": "2026-12-22T07:47:46.278292+00:00",
+      "acquisition_seconds": 346.278292,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "bills",
+      "penalized": [],
+      "published": "2026-12-22T07:42:00+00:00",
+      "source": "Congresso / GovInfo",
+      "status": "SCARTARE",
+      "title": "H. Res. 1697 (EH) - Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments.",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hres1697eh"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hres1705eh": {
       "acquired": "2026-12-22T07:16:30.863810+00:00",
@@ -3329,38 +3361,6 @@
       "status": "SCARTARE",
       "title": "CKX Lands and Brad Jacobs Announce Private Placement of $1.5 Billion",
       "url": "https://www.prnewswire.com/news-releases/ckx-lands-and-brad-jacobs-announce-private-placement-of-1-5-billion-302972701.html"
-    },
-    "https://www.prnewswire.com/news-releases/clearway-capital--les-droits-des-creanciers-confirmes-chez-gzo-priorite-desormais-au-recouvrement-maximal-302972298.html": {
-      "acquired": "2026-12-20T07:47:46.614108+00:00",
-      "acquisition_seconds": 466.614108,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-20T07:40:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Clearway Capital: Les droits des créanciers confirmés chez GZO, priorité désormais au recouvrement maximal",
-      "url": "https://www.prnewswire.com/news-releases/clearway-capital--les-droits-des-creanciers-confirmes-chez-gzo-priorite-desormais-au-recouvrement-maximal-302972298.html"
-    },
-    "https://www.prnewswire.com/news-releases/clearway-capital-glaubigerrechte-bei-gzo-gewahrt-fokus-nun-auf-hochstmoglicher-ruckzahlungsquote-302972297.html": {
-      "acquired": "2026-12-20T07:47:46.614108+00:00",
-      "acquisition_seconds": 826.614108,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-20T07:34:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Clearway Capital: Gläubigerrechte bei GZO gewahrt, Fokus nun auf höchstmöglicher Rückzahlungsquote",
-      "url": "https://www.prnewswire.com/news-releases/clearway-capital-glaubigerrechte-bei-gzo-gewahrt-fokus-nun-auf-hochstmoglicher-ruckzahlungsquote-302972297.html"
     },
     "https://www.prnewswire.com/news-releases/cognizant-brings-openai-to-enterprise-finance-teams-with-the-launch-of-agentic-finance-transformation-for-oracle-302972114.html": {
       "acquired": "2026-12-21T13:02:37.845844+00:00",
