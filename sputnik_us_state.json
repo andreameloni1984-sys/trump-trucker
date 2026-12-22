@@ -3170,6 +3170,22 @@
       "title": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
       "url": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461"
     },
+    "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12": {
+      "acquired": "2026-12-22T11:14:51.460478+00:00",
+      "acquisition_seconds": 771.460478,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-22T11:02:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
+      "url": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12"
+    },
     "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736": {
       "acquired": "2026-12-21T17:32:36.054774+00:00",
       "acquisition_seconds": 696.054774,
@@ -4993,6 +5009,22 @@
       "status": "SCARTARE",
       "title": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
       "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html"
+    },
+    "https://www.prnewswire.com/news-releases/texans-credit-union-brings-gifts-and-holiday-cheer-to-hopekids-families-302973305.html": {
+      "acquired": "2026-12-22T11:14:51.506987+00:00",
+      "acquisition_seconds": 111.506987,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-22T11:13:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Texans Credit Union Brings Gifts and Holiday Cheer to HopeKids Families",
+      "url": "https://www.prnewswire.com/news-releases/texans-credit-union-brings-gifts-and-holiday-cheer-to-hopekids-families-302973305.html"
     },
     "https://www.prnewswire.com/news-releases/the-great-ai-expectation-gap-95-of-ceos-expect-transformation-7-have-achieved-it-302972461.html": {
       "acquired": "2026-12-21T13:02:37.845844+00:00",
