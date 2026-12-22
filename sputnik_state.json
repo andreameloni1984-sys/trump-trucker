@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T16:42:14.837021+00:00",
+  "updated_at": "2026-12-22T16:45:25.962382+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1242,6 +1242,29 @@
     "OGE": "f91307b1fc19e9cfef689409"
   },
   "intelligence_history": {
+    "ce8a20a2b9fd6dcfce3d5c43": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44038",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117830967571222140",
+      "title": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence th",
+      "published": "Tue, 22 Dec 2026 16:44:39 +0000",
+      "domains": [
+        "SPACE"
+      ],
+      "text": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence th A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence that it has never seen before, not even at its creation in 1792. The Red Cross Building needs a lot of work, and is very expensive for the GSA to operate, especially since there is ZERO rental income produced. In that sense, it is considered a very big burden on our Government and American Taxpayers. The main purpose of the purchase would be to make it a part of the adjoining White House Complex and Facility in that the White House, in particular the West Wing, is extremely small, and desperately needs a large amount of additional space. By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form. The Red Cross Building would be, by far, the best place to do this enlargement, in that it is directly opposite the Main Entrance to the White House. Such an expansion would be seamless, but a lot of work would have to be done o",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-22T16:45:25.680451+00:00",
+      "event_id": "ce8a20a2b9fd6dcfce3d5c43",
+      "action_reaction": {
+        "event_id": "ce8a20a2b9fd6dcfce3d5c43",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "e452f6649f6cfa5b0b823675": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8522,30 +8545,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "1e1f226e0d40ea80f8794b02": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "METALS",
-        "AI_TECH",
-        "MEDIA",
-        "TRADE_POLICY"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 19, 2026, 5:48 PM Original Post Image Previously posted November 9, 2026 Donald J. Trump @realDonaldTrump · November 19, 2026, 5:26 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 5:18 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 5:18 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 5:18 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 5:17 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 5:15 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 5:15 PM Original Post Donald J. Trump @realDonaldTrump · November 19, 2026, 4:11 PM Original Post I have just given a Complete and Total Pardon to the Late, Great Pete Rose, a true Baseball SUPERSTAR & LEGEND, whose record of 4,256 Hits in a Season will never be broken. In addition, Pete played 3,562 career games (Highest Ever!), had 1,314 ",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-19T23:06:33.493213+00:00",
-      "event_id": "1e1f226e0d40ea80f8794b02",
-      "action_reaction": {
-        "event_id": "1e1f226e0d40ea80f8794b02",
-        "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13946,7 +13945,8 @@
     "ce7055d6e5daf9a06cf273ca": "2026-12-21T14:32:34.030817+00:00",
     "fac93ef586080c6a28c0410a": "2026-12-21T16:32:16.960763+00:00",
     "09dc18a5f162e8db5ac55a27": "2026-12-21T20:47:32.233011+00:00",
-    "6fa707839b716482c8fcd39f": "2026-12-21T21:54:13.145830+00:00"
+    "6fa707839b716482c8fcd39f": "2026-12-21T21:54:13.145830+00:00",
+    "ce8a20a2b9fd6dcfce3d5c43": "2026-12-22T16:45:25.680435+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21122,11 +21122,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T16:42:14.819553+00:00",
+      "at": "2026-12-22T16:45:25.694579+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T16:42:14.819553+00:00",
+      "at": "2026-12-22T16:45:25.694579+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44038": {
+      "at": "2026-12-22T16:45:25.694579+00:00",
       "market": false
     }
   },
