@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-22T19:30:13.391824+00:00",
+  "updated_at": "2026-12-22T19:32:20.681102+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21130,19 +21130,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/": {
-      "at": "2026-12-22T19:30:13.377653+00:00",
+      "at": "2026-12-22T19:32:20.348828+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/": {
-      "at": "2026-12-22T19:30:13.377653+00:00",
+      "at": "2026-12-22T19:32:20.348828+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44038": {
-      "at": "2026-12-22T19:30:13.377653+00:00",
+      "at": "2026-12-22T19:32:20.348828+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44039": {
-      "at": "2026-12-22T19:30:13.377653+00:00",
+      "at": "2026-12-22T19:32:20.348828+00:00",
       "market": false
     }
   },
@@ -23501,10 +23501,6 @@
   },
   "insiders": {
     "seen": [
-      "0000002488-26-000231",
-      "0001584509-26-000162",
-      "0001232377-26-000018",
-      "0001708062-26-000017",
       "0001973678-26-000022",
       "0001318894-26-000009",
       "0002137804-26-000009",
@@ -25500,7 +25496,11 @@
       "0001193125-26-506618",
       "0000939057-26-000331",
       "0001836770-26-000011",
-      "0001682546-26-000008"
+      "0001682546-26-000008",
+      "0001954922-26-000006",
+      "0001718133-26-000008",
+      "0001807459-26-000024",
+      "0002050028-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -30304,6 +30304,17 @@
           "price": 15.8,
           "value": 15800.0,
           "acc": "0001718133-26-000007"
+        },
+        {
+          "ticker": "XFLT",
+          "issuer": "XAI Floating Rate & Alternative Income Trust",
+          "owner": "Spence John Yogi",
+          "title": "Vice President",
+          "date": "2026-12-21",
+          "shares": 1000.0,
+          "price": 14.33,
+          "value": 14330.0,
+          "acc": "0001718133-26-000008"
         }
       ],
       "CTRN": [
