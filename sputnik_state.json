@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-23T23:33:30.676582+00:00",
+  "updated_at": "2026-12-23T23:36:12.757416+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1256,6 +1256,37 @@
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "83f29920d0f1089e472bddd6": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44072",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117838247318597289",
+      "title": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+      "published": "Wed, 23 Dec 2026 23:35:59 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-23T23:36:11.957411+00:00",
+      "event_id": "83f29920d0f1089e472bddd6",
+      "action_reaction": {
+        "event_id": "83f29920d0f1089e472bddd6",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "2e8d63c0ce5c04d816ac6663": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8552,29 +8583,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "194887911d52fd278e3c828c": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43689",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117660378819768000",
-      "title": "It is going to be very hard for me to work with Chuck Schumer should he become Senate Majority Leader. He failed badly as “Leader” once before, one of the worst history, and I have little doubt that he will fail again. All he did was perpetuate the Russia, Russia, Russia Hoax, and many other Hoaxes",
-      "published": "Sun, 22 Nov 2026 13:41:41 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "It is going to be very hard for me to work with Chuck Schumer should he become Senate Majority Leader. He failed badly as “Leader” once before, one of the worst history, and I have little doubt that he will fail again. All he did was perpetuate the Russia, Russia, Russia Hoax, and many other Hoaxes It is going to be very hard for me to work with Chuck Schumer should he become Senate Majority Leader. He failed badly as “Leader” once before, one of the worst history, and I have little doubt that he will fail again. All he did was perpetuate the Russia, Russia, Russia Hoax, and many other Hoaxes and Scams, making my victory in 2024 an easy and glorious one. Here we go again! President DJT",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T13:49:23.842001+00:00",
-      "event_id": "194887911d52fd278e3c828c",
-      "action_reaction": {
-        "event_id": "194887911d52fd278e3c828c",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13978,7 +13986,8 @@
     "6fa707839b716482c8fcd39f": "2026-12-21T21:54:13.145830+00:00",
     "ce8a20a2b9fd6dcfce3d5c43": "2026-12-22T16:45:25.680435+00:00",
     "1e99d27f0d3d7d9b0ac7dc9a": "2026-12-22T17:32:24.706728+00:00",
-    "a4dce93ea39092a2db9e9fd1": "2026-12-23T03:27:15.589677+00:00"
+    "a4dce93ea39092a2db9e9fd1": "2026-12-23T03:27:15.589677+00:00",
+    "83f29920d0f1089e472bddd6": "2026-12-23T23:36:11.957398+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20839,7 +20848,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 38,
+    "Trump": 39,
     "chiamate al mercato": 0,
     "quote/comunicati": 14,
     "operazioni miliardari": 11
@@ -21171,7 +21180,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44041": {
-      "at": "2026-12-23T23:33:30.661661+00:00",
+      "at": "2026-12-23T23:36:11.969264+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44072": {
+      "at": "2026-12-23T23:36:11.969264+00:00",
       "market": false
     }
   },
