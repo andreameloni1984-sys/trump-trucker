@@ -3870,22 +3870,6 @@
       "title": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
       "url": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639"
     },
-    "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb": {
-      "acquired": "2026-12-21T15:16:22.799645+00:00",
-      "acquisition_seconds": 682.799645,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-21T15:05:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
-      "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb"
-    },
     "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2": {
       "acquired": "2026-12-22T10:32:29.353204+00:00",
       "acquisition_seconds": 869.353204,
@@ -7709,6 +7693,22 @@
       "status": "SCARTARE",
       "title": "Thornburg Expands Active ETF Lineup with Two New Municipal Bond ETFs",
       "url": "https://www.prnewswire.com/news-releases/thornburg-expands-active-etf-lineup-with-two-new-municipal-bond-etfs-302973279.html"
+    },
+    "https://www.prnewswire.com/news-releases/tige-boats-earns-texas-mutual-platinum-safety-partner-award-for-second-consecutive-year-302974410.html": {
+      "acquired": "2026-12-23T15:15:31.713039+00:00",
+      "acquisition_seconds": 151.713039,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T15:13:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Tigé Boats Earns Texas Mutual Platinum Safety Partner Award for Second Consecutive Year",
+      "url": "https://www.prnewswire.com/news-releases/tige-boats-earns-texas-mutual-platinum-safety-partner-award-for-second-consecutive-year-302974410.html"
     },
     "https://www.prnewswire.com/news-releases/trading-terminal-and-benzinga-extend-collaboration-for-real-time-audio-market-news-302973152.html": {
       "acquired": "2026-12-22T12:02:32.878192+00:00",
