@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-23T03:00:12.963084+00:00",
+  "updated_at": "2026-12-23T03:02:23.836668+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21156,11 +21156,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44038": {
-      "at": "2026-12-23T03:00:12.951840+00:00",
+      "at": "2026-12-23T03:02:23.454131+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44039": {
-      "at": "2026-12-23T03:00:12.951840+00:00",
+      "at": "2026-12-23T03:02:23.454131+00:00",
       "market": false
     }
   },
@@ -23584,16 +23584,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-501809",
-      "0001193125-26-501808",
-      "0001193125-26-501816",
-      "0001515184-26-000049",
-      "0001104659-26-138688",
-      "0001104659-26-138687",
-      "0001193125-26-501828",
-      "0001104659-26-138686",
-      "0001104659-26-138685",
-      "0001104659-26-138684",
       "0001104659-26-138683",
       "0001104659-26-138682",
       "0001960048-26-000017",
@@ -25583,7 +25573,17 @@
       "0001628280-26-081028",
       "0001628280-26-081026",
       "0000919574-26-008576",
-      "0001193125-26-507174"
+      "0001193125-26-507174",
+      "0001193125-26-507190",
+      "0002144320-26-000004",
+      "0001601806-26-000009",
+      "0001601805-26-000009",
+      "0001104659-26-140238",
+      "0000904290-26-000013",
+      "0001193125-26-507180",
+      "0001193125-26-507179",
+      "0001573338-26-000023",
+      "0001664898-26-000006"
     ],
     "queue": [],
     "buys": {
@@ -36178,6 +36178,72 @@
           "price": 4.8841,
           "value": 22657.3399,
           "acc": "0001601805-26-000007"
+        },
+        {
+          "ticker": "CMCT",
+          "issuer": "Creative Media & Community Trust Corp",
+          "owner": "RESSLER RICHARD S",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 4132.0,
+          "price": 4.9203,
+          "value": 20330.6796,
+          "acc": "0000904290-26-000013"
+        },
+        {
+          "ticker": "CMCT",
+          "issuer": "Creative Media & Community Trust Corp",
+          "owner": "RESSLER RICHARD S",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 434580.0,
+          "price": 5.83,
+          "value": 2533601.4,
+          "acc": "0000904290-26-000013"
+        },
+        {
+          "ticker": "CMCT",
+          "issuer": "Creative Media & Community Trust Corp",
+          "owner": "Shemesh Avraham",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 4132.0,
+          "price": 4.9203,
+          "value": 20330.6796,
+          "acc": "0001601805-26-000009"
+        },
+        {
+          "ticker": "CMCT",
+          "issuer": "Creative Media & Community Trust Corp",
+          "owner": "Shemesh Avraham",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 434580.0,
+          "price": 5.83,
+          "value": 2533601.4,
+          "acc": "0001601805-26-000009"
+        },
+        {
+          "ticker": "CMCT",
+          "issuer": "Creative Media & Community Trust Corp",
+          "owner": "Kuba Shaul",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 4132.0,
+          "price": 4.9203,
+          "value": 20330.6796,
+          "acc": "0001601806-26-000009"
+        },
+        {
+          "ticker": "CMCT",
+          "issuer": "Creative Media & Community Trust Corp",
+          "owner": "Kuba Shaul",
+          "title": "consigliere",
+          "date": "2026-12-18",
+          "shares": 434580.0,
+          "price": 5.83,
+          "value": 2533601.4,
+          "acc": "0001601806-26-000009"
         }
       ],
       "PFX": [
