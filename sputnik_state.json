@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-23T11:12:12.501868+00:00",
+  "updated_at": "2026-12-23T11:14:37.976423+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21164,15 +21164,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44038": {
-      "at": "2026-12-23T11:12:12.486353+00:00",
+      "at": "2026-12-23T11:14:36.985061+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44039": {
-      "at": "2026-12-23T11:12:12.486353+00:00",
+      "at": "2026-12-23T11:14:36.985061+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44041": {
-      "at": "2026-12-23T11:12:12.486353+00:00",
+      "at": "2026-12-23T11:14:36.985061+00:00",
       "market": false
     }
   },
@@ -22410,6 +22410,36 @@
         "shares": 86.06676790950986,
         "checks": {},
         "bench_price": 728.7
+      },
+      "CLUSTER|TSM|2026-12-23": {
+        "key": "CLUSTER|TSM|2026-12-23",
+        "who": "2 dirigenti di Taiwan Semiconductor Manufacturing Co Ltd",
+        "ticker": "TSM",
+        "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: VP 108 mila $, VP 63 mila $",
+        "opened_at": "2026-12-23T11:14:36.129059+00:00",
+        "price": 347.09,
+        "eurusd": 1.0687,
+        "eur": 100.0,
+        "shares": 0.30713386126967623,
+        "checks": {},
+        "bench_price": 728.7
+      },
+      "CEO|GLSI|2026-12-23": {
+        "key": "CEO|GLSI|2026-12-23",
+        "who": "CEO di Greenwich Lifesciences, Inc.",
+        "ticker": "GLSI",
+        "name": "Greenwich Lifesciences, Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: CEO and CFO 1000 mila $",
+        "opened_at": "2026-12-23T11:14:36.129059+00:00",
+        "price": 15.01,
+        "eurusd": 1.0687,
+        "eur": 100.0,
+        "shares": 7.102138035182674,
+        "checks": {},
+        "bench_price": 728.7
       }
     },
     "closed": [],
@@ -23596,14 +23626,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-138683",
-      "0001104659-26-138682",
-      "0001960048-26-000017",
-      "0001104659-26-138681",
-      "0001104659-26-138680",
-      "0001104659-26-138679",
-      "0001104659-26-138678",
-      "0001646649-26-000046",
       "0001680739-26-000017",
       "0001454001-26-000005",
       "0001104659-26-138689",
@@ -25595,7 +25617,15 @@
       "0001193125-26-507180",
       "0001193125-26-507179",
       "0001573338-26-000023",
-      "0001664898-26-000006"
+      "0001664898-26-000006",
+      "0001493152-26-057973",
+      "0001193125-26-507316",
+      "0001493152-26-057972",
+      "0001418953-26-000011",
+      "0001046179-26-000883",
+      "0001178913-26-005854",
+      "0001046179-26-000882",
+      "0001193125-26-507226"
     ],
     "queue": [],
     "buys": {
@@ -27902,6 +27932,28 @@
           "price": 5.2184,
           "value": 4936.6064,
           "acc": "0001178913-26-005790"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-21",
+          "shares": 644.0,
+          "price": 5.15,
+          "value": 3316.6000000000004,
+          "acc": "0001178913-26-005854"
+        },
+        {
+          "ticker": "ELTK",
+          "issuer": "ELTEK LTD",
+          "owner": "Nissan Yitzhak",
+          "title": "consigliere",
+          "date": "2026-12-22",
+          "shares": 1800.0,
+          "price": 4.79,
+          "value": 8622.0,
+          "acc": "0001178913-26-005854"
         }
       ],
       "BBCI": [
@@ -31014,6 +31066,28 @@
           "price": 70.14,
           "value": 3016.02,
           "acc": "0001046179-26-000868"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Hsu Kuo-Chin",
+          "title": "VP",
+          "date": "2026-12-21",
+          "shares": 300.0,
+          "price": 359.0,
+          "value": 107700.0,
+          "acc": "0001046179-26-000882"
+        },
+        {
+          "ticker": "TSM",
+          "issuer": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+          "owner": "Yuan Lipen",
+          "title": "VP",
+          "date": "2026-12-22",
+          "shares": 1000.0,
+          "price": 62.85,
+          "value": 62850.0,
+          "acc": "0001046179-26-000883"
         }
       ],
       "FRHC": [
@@ -37202,6 +37276,19 @@
           "value": 500015.6,
           "acc": "0001193125-26-507099"
         }
+      ],
+      "GLSI": [
+        {
+          "ticker": "GLSI",
+          "issuer": "Greenwich LifeSciences, Inc.",
+          "owner": "Hallock Kenneth",
+          "title": "CEO and CFO",
+          "date": "2026-12-21",
+          "shares": 62305.0,
+          "price": 16.05,
+          "value": 999995.25,
+          "acc": "0001493152-26-057972"
+        }
       ]
     },
     "signals": {
@@ -37271,10 +37358,12 @@
       "UBCP": "2026-12-22",
       "XZO": "2026-12-22",
       "VRA": "2026-12-22",
-      "IE": "2026-12-22"
+      "IE": "2026-12-22",
+      "TSM": "2026-12-23",
+      "GLSI": "2026-12-23"
     },
     "msg_day": {
-      "2026-12-22": 4
+      "2026-12-23": 2
     }
   }
 }
