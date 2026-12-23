@@ -1231,9 +1231,23 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "2cd7ab9b85cb0fd3a8a062a3": {
+      "source": "SEC_EDGAR",
+      "cik": "0001029160",
+      "accession": "0000902664-26-004953",
+      "form": "SCHEDULE 13D",
+      "filed_at": "2026-12-22",
+      "primary_document": "xslSCHEDULE_13D_X02/primary_doc.xml",
+      "company": "SOROS FUND MANAGEMENT LLC",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1029160/000090266426004953/xslSCHEDULE_13D_X02/primary_doc.xml",
+      "event_id": "2cd7ab9b85cb0fd3a8a062a3",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-23T01:45:28.707538+00:00",
+  "updated_at": "2026-12-23T01:47:21.327807+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20168,7 +20182,8 @@
     "6af1a13168b3a148026d0ce3": "2026-12-19T02:02:18.079984+00:00",
     "98a1d9ce85b3fab7324b19d0": "2026-12-21T21:47:17.086960+00:00",
     "caad69517c6bd076d0a78e5a": "2026-12-21T22:32:19.021374+00:00",
-    "85f105c215b828a807fa6346": "2026-12-22T02:47:17.200973+00:00"
+    "85f105c215b828a807fa6346": "2026-12-22T02:47:17.200973+00:00",
+    "2cd7ab9b85cb0fd3a8a062a3": "2026-12-23T01:47:16.542539+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -20819,7 +20834,7 @@
   "analyst_counts": {
     "Trump": 38,
     "chiamate al mercato": 0,
-    "quote/comunicati": 13,
+    "quote/comunicati": 14,
     "operazioni miliardari": 11
   },
   "analyst_report_week": "2026-W51",
@@ -21141,11 +21156,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44038": {
-      "at": "2026-12-23T01:45:28.694399+00:00",
+      "at": "2026-12-23T01:47:20.391346+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44039": {
-      "at": "2026-12-23T01:45:28.694399+00:00",
+      "at": "2026-12-23T01:47:20.391346+00:00",
       "market": false
     }
   },
@@ -22368,6 +22383,21 @@
         "shares": 19.37978990156849,
         "checks": {},
         "bench_price": 728.7
+      },
+      "SC|0000902664-26-004953": {
+        "key": "SC|0000902664-26-004953",
+        "who": "George Soros · Soros Fund",
+        "ticker": "EVGO",
+        "name": "EVgo Inc.",
+        "source": "13D",
+        "reason": "quota 5,8% della società; vuole influire sul consiglio di amministrazione; critica o vuole cambiare il management; chiede buyback, dividendi o un uso diverso della cassa",
+        "opened_at": "2026-12-23T01:47:16.911776+00:00",
+        "price": 1.24,
+        "eurusd": 1.0699,
+        "eur": 100.0,
+        "shares": 86.06676790950986,
+        "checks": {},
+        "bench_price": 728.7
       }
     },
     "closed": [],
@@ -23554,7 +23584,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-501813",
       "0001193125-26-501812",
       "0001193125-26-501819",
       "0001193125-26-501811",
@@ -25553,7 +25582,8 @@
       "0001628280-26-081022",
       "0001628280-26-081020",
       "0001628280-26-081015",
-      "0001628280-26-081013"
+      "0001628280-26-081013",
+      "0001510281-26-000569"
     ],
     "queue": [],
     "buys": {
