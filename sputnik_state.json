@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-23T22:45:13.909890+00:00",
+  "updated_at": "2026-12-23T22:47:28.067339+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21171,7 +21171,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44041": {
-      "at": "2026-12-23T22:45:13.892133+00:00",
+      "at": "2026-12-23T22:47:27.567694+00:00",
       "market": false
     }
   },
@@ -22492,6 +22492,21 @@
         "shares": 6.551247952539467,
         "checks": {},
         "bench_price": 734.44
+      },
+      "CLUSTER|PRLD|2026-12-23": {
+        "key": "CLUSTER|PRLD|2026-12-23",
+        "who": "2 dirigenti di Prelude Therapeutics Inc",
+        "ticker": "PRLD",
+        "name": "Prelude Therapeutics Inc",
+        "source": "CLUSTER",
+        "reason": "2 dirigenti con soldi propri: consigliere 8,0 mln $, consigliere 8,0 mln $",
+        "opened_at": "2026-12-23T22:47:25.673022+00:00",
+        "price": 4.28,
+        "eurusd": 1.0678,
+        "eur": 100.0,
+        "shares": 24.886288944700166,
+        "checks": {},
+        "bench_price": 734.44
       }
     },
     "closed": [],
@@ -23678,21 +23693,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-503205",
-      "0001193125-26-503204",
-      "0001193125-26-503210",
-      "0001193125-26-503209",
-      "0001178913-26-005786",
-      "0002147950-26-000010",
-      "0001855325-26-000041",
-      "0001940842-26-000012",
-      "0001870221-26-000015",
-      "0001628280-26-080377",
-      "0001897287-26-000005",
-      "0000904454-26-000659",
-      "0001628280-26-080374",
-      "0001104659-26-139109",
-      "0001104659-26-139108",
       "0001628280-26-080372",
       "0001493152-26-057422",
       "0000008858-26-000133",
@@ -25677,7 +25677,22 @@
       "0001493152-26-058229",
       "0001493152-26-058228",
       "0001493152-26-058227",
-      "0001493152-26-058226"
+      "0001493152-26-058226",
+      "0001292814-26-005626",
+      "0001920484-26-000016",
+      "0001818383-26-000303",
+      "0001818383-26-000302",
+      "0001292814-26-005624",
+      "0001292814-26-005622",
+      "0000874015-26-000277",
+      "0001666121-26-000046",
+      "0001666120-26-000061",
+      "0001292814-26-005620",
+      "0000947871-26-001131",
+      "0001292814-26-005618",
+      "0000947871-26-001130",
+      "0001204816-26-000076",
+      "0001292814-26-005616"
     ],
     "queue": [],
     "buys": {
@@ -27339,6 +27354,39 @@
           "price": 129.7824,
           "value": 1101073.8816,
           "acc": "0001666120-26-000060"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-22",
+          "shares": 6406.0,
+          "price": 127.6463,
+          "value": 817702.1978,
+          "acc": "0001666120-26-000061"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-22",
+          "shares": 6194.0,
+          "price": 128.4821,
+          "value": 795818.1274,
+          "acc": "0001666120-26-000061"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-22",
+          "shares": 800.0,
+          "price": 129.4846,
+          "value": 103587.68,
+          "acc": "0001666120-26-000061"
         }
       ],
       "DCM": [
@@ -37540,6 +37588,52 @@
           "value": 33490.0,
           "acc": "0001437749-26-040682"
         }
+      ],
+      "PRLD": [
+        {
+          "ticker": "PRLD",
+          "issuer": "Prelude Therapeutics Inc",
+          "owner": "ORBIMED ADVISORS LLC",
+          "title": "consigliere",
+          "date": "2026-12-21",
+          "shares": 750000.0,
+          "price": 4.0,
+          "value": 3000000.0,
+          "acc": "0000947871-26-001130"
+        },
+        {
+          "ticker": "PRLD",
+          "issuer": "Prelude Therapeutics Inc",
+          "owner": "ORBIMED ADVISORS LLC",
+          "title": "consigliere",
+          "date": "2026-12-21",
+          "shares": 1250000.0,
+          "price": 4.0,
+          "value": 5000000.0,
+          "acc": "0000947871-26-001130"
+        },
+        {
+          "ticker": "PRLD",
+          "issuer": "Prelude Therapeutics Inc",
+          "owner": "Bonita David P",
+          "title": "consigliere",
+          "date": "2026-12-21",
+          "shares": 750000.0,
+          "price": 4.0,
+          "value": 3000000.0,
+          "acc": "0000947871-26-001131"
+        },
+        {
+          "ticker": "PRLD",
+          "issuer": "Prelude Therapeutics Inc",
+          "owner": "Bonita David P",
+          "title": "consigliere",
+          "date": "2026-12-21",
+          "shares": 1250000.0,
+          "price": 4.0,
+          "value": 5000000.0,
+          "acc": "0000947871-26-001131"
+        }
       ]
     },
     "signals": {
@@ -37614,10 +37708,11 @@
       "GLSI": "2026-12-23",
       "ESOA": "2026-12-23",
       "GLNG": "2026-12-23",
-      "NXRT": "2026-12-23"
+      "NXRT": "2026-12-23",
+      "PRLD": "2026-12-23"
     },
     "msg_day": {
-      "2026-12-23": 5
+      "2026-12-23": 6
     }
   }
 }
