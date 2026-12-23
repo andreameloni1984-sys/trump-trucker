@@ -3805,22 +3805,6 @@
       "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
       "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3"
     },
-    "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc": {
-      "acquired": "2026-12-21T17:14:08.164608+00:00",
-      "acquisition_seconds": 428.164608,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-21T17:07:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Coinbase CEO says most crypto tokens are ‘noise and speculation’",
-      "url": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc"
-    },
     "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c": {
       "acquired": "2026-12-22T16:47:35.122368+00:00",
       "acquisition_seconds": 455.122368,
@@ -4364,6 +4348,22 @@
       "status": "SCARTARE",
       "title": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
       "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a"
+    },
+    "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473": {
+      "acquired": "2026-12-23T17:14:52.202841+00:00",
+      "acquisition_seconds": 172.202841,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-23T17:12:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+      "url": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473"
     },
     "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f": {
       "acquired": "2026-12-22T21:03:08.527888+00:00",
@@ -6125,6 +6125,22 @@
       "title": "Flō Networks Issues Statement Regarding Axtel Tender Offers",
       "url": "https://www.prnewswire.com/news-releases/fl-networks-issues-statement-regarding-axtel-tender-offers-302973940.html"
     },
+    "https://www.prnewswire.com/news-releases/fmi-announces-appointment-of-scott-winstead-as-ceo-and-tyler-pare-as-president-of-fmi-consulting-302974480.html": {
+      "acquired": "2026-12-23T17:14:52.291195+00:00",
+      "acquisition_seconds": 412.291195,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "management",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T17:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "FMI Announces Appointment of Scott Winstead as CEO and Tyler Paré as President of FMI Consulting",
+      "url": "https://www.prnewswire.com/news-releases/fmi-announces-appointment-of-scott-winstead-as-ceo-and-tyler-pare-as-president-of-fmi-consulting-302974480.html"
+    },
     "https://www.prnewswire.com/news-releases/for-36th-consecutive-year-northwestern-mutual-earns-the-highest-available-financial-strength-ratings-from-all-four-major-agencies-302973012.html": {
       "acquired": "2026-12-22T14:02:55.461400+00:00",
       "acquisition_seconds": 175.4614,
@@ -7084,22 +7100,6 @@
       "status": "SCARTARE",
       "title": "Nickolas Asset Management, Sequent™ and MELDS™ Announce PMI Acquisition, Adding 120 Million Pounds of Annual U.S. Resin Capacity",
       "url": "https://www.prnewswire.com/news-releases/nickolas-asset-management-sequent-and-melds-announce-pmi-acquisition-adding-120-million-pounds-of-annual-us-resin-capacity-302973222.html"
-    },
-    "https://www.prnewswire.com/news-releases/northeast-delta-receives-4-million-federal-grant-to-transform-behavioral-health-care-in-northeast-louisiana-302972819.html": {
-      "acquired": "2026-12-21T17:14:08.157045+00:00",
-      "acquisition_seconds": 248.157045,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T17:10:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Northeast Delta Receives $4 Million Federal Grant to Transform Behavioral Health Care in Northeast Louisiana",
-      "url": "https://www.prnewswire.com/news-releases/northeast-delta-receives-4-million-federal-grant-to-transform-behavioral-health-care-in-northeast-louisiana-302972819.html"
     },
     "https://www.prnewswire.com/news-releases/northern-virginia-housing-market-forecast-projects-more-inventory-and-modest-price-changes-in-2027-302973131.html": {
       "acquired": "2026-12-21T21:15:31.232310+00:00",
