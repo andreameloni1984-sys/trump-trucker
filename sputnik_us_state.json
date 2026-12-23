@@ -3854,6 +3854,22 @@
       "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
       "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24"
     },
+    "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3": {
+      "acquired": "2026-12-23T13:47:31.920415+00:00",
+      "acquisition_seconds": 691.920415,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-23T13:36:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3"
+    },
     "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc": {
       "acquired": "2026-12-21T17:14:08.164608+00:00",
       "acquisition_seconds": 428.164608,
@@ -5294,22 +5310,6 @@
       "title": "Bizcap strengthens Polish presence with Krakow office and charity partnership",
       "url": "https://www.prnewswire.com/news-releases/bizcap-strengthens-polish-presence-with-krakow-office-and-charity-partnership-302973224.html"
     },
-    "https://www.prnewswire.com/news-releases/blackford-capital-named-to-incs-2026-founder-friendly-investors-list-302972782.html": {
-      "acquired": "2026-12-21T13:47:40.017096+00:00",
-      "acquisition_seconds": 880.017096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T13:33:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Blackford Capital Named to Inc.'s 2026 Founder-Friendly Investors List",
-      "url": "https://www.prnewswire.com/news-releases/blackford-capital-named-to-incs-2026-founder-friendly-investors-list-302972782.html"
-    },
     "https://www.prnewswire.com/news-releases/boardwalk-investment-group-lp-announces-intention-to-vote-against-ceo-dan-daviaus-proposed-privatization-of-canaccord-genuity-group-inc-302973355.html": {
       "acquired": "2026-12-22T13:03:02.872695+00:00",
       "acquisition_seconds": 182.872695,
@@ -5966,22 +5966,6 @@
       "title": "Duck Creek Named a Luminary in Celent's 2026 P&C Stand-Alone Rating Systems: North America and Global Reports",
       "url": "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-stand-alone-rating-systems-north-america-and-global-reports-302973287.html"
     },
-    "https://www.prnewswire.com/news-releases/dxfeed-christmas-sale-more-market-depth-less-cost-this-holiday-season-302972095.html": {
-      "acquired": "2026-12-21T13:47:40.017096+00:00",
-      "acquisition_seconds": 700.017096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T13:36:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "dxFeed Christmas Sale: More Market Depth, Less Cost This Holiday Season",
-      "url": "https://www.prnewswire.com/news-releases/dxfeed-christmas-sale-more-market-depth-less-cost-this-holiday-season-302972095.html"
-    },
     "https://www.prnewswire.com/news-releases/eigenq-signs-new-oem-purchasing-agreement-to-support-us-federal-cybersecurity-initiatives-302974189.html": {
       "acquired": "2026-12-23T12:02:51.252389+00:00",
       "acquisition_seconds": 171.252389,
@@ -6573,6 +6557,22 @@
       "status": "SCARTARE",
       "title": "Holiday Travel Checklist: 5 Steps to Take Before Bad Weather Disrupts Your Plans",
       "url": "https://www.prnewswire.com/news-releases/holiday-travel-checklist-5-steps-to-take-before-bad-weather-disrupts-your-plans-302973104.html"
+    },
+    "https://www.prnewswire.com/news-releases/hometown-financial-group-and-primary-bank-announce-mailing-of-election-materials-to-and-election-deadline-for-primary-bank-shareholders-302974068.html": {
+      "acquired": "2026-12-23T13:47:31.953834+00:00",
+      "acquisition_seconds": 151.953834,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T13:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Hometown Financial Group and Primary Bank Announce Mailing of Election Materials to and Election Deadline for Primary Bank Shareholders",
+      "url": "https://www.prnewswire.com/news-releases/hometown-financial-group-and-primary-bank-announce-mailing-of-election-materials-to-and-election-deadline-for-primary-bank-shareholders-302974068.html"
     },
     "https://www.prnewswire.com/news-releases/hull-tactical-us-etf-announces-estimated-2026-capital-gains-distribution-302973962.html": {
       "acquired": "2026-12-23T13:02:42.439179+00:00",
@@ -7374,22 +7374,6 @@
       "title": "Northwind Group Provides a $77.5 Million Predevelopment Loan for 146 Biscayne, a Planned Waterfront Tower in Downtown Miami",
       "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-77-5-million-predevelopment-loan-for-146-biscayne-a-planned-waterfront-tower-in-downtown-miami-302972434.html"
     },
-    "https://www.prnewswire.com/news-releases/novatech-named-hp-commercial-channel-partner-of-the-year-2026-302971839.html": {
-      "acquired": "2026-12-21T13:47:40.017096+00:00",
-      "acquisition_seconds": 280.017096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T13:43:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Novatech Named HP Commercial Channel Partner of the Year 2026",
-      "url": "https://www.prnewswire.com/news-releases/novatech-named-hp-commercial-channel-partner-of-the-year-2026-302971839.html"
-    },
     "https://www.prnewswire.com/news-releases/ohio-mutual-insurance-group-expands-use-of-the-convr-ai-underwriting-workbench-and-risk-context-platform-302973588.html": {
       "acquired": "2026-12-22T11:47:31.769752+00:00",
       "acquisition_seconds": 811.769752,
@@ -7405,6 +7389,22 @@
       "status": "SCARTARE",
       "title": "Ohio Mutual Insurance Group Expands Use of the Convr® AI Underwriting Workbench and Risk Context Platform",
       "url": "https://www.prnewswire.com/news-releases/ohio-mutual-insurance-group-expands-use-of-the-convr-ai-underwriting-workbench-and-risk-context-platform-302973588.html"
+    },
+    "https://www.prnewswire.com/news-releases/park-edge-advisors-to-launch-the-park-edge-adaptive-risk-etf-closes-section-351-exchange-window-for-eligible-investors-on-january-6th-2027-302974371.html": {
+      "acquired": "2026-12-23T13:47:31.953834+00:00",
+      "acquisition_seconds": 511.953834,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T13:39:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Park Edge Advisors to Launch the Park Edge Adaptive Risk™ ETF, Closes Section 351 Exchange Window for Eligible Investors on January 6th, 2027",
+      "url": "https://www.prnewswire.com/news-releases/park-edge-advisors-to-launch-the-park-edge-adaptive-risk-etf-closes-section-351-exchange-window-for-eligible-investors-on-january-6th-2027-302974371.html"
     },
     "https://www.prnewswire.com/news-releases/patelco-credit-union-launches-buy-now-pay-later-302973139.html": {
       "acquired": "2026-12-21T21:15:31.232310+00:00",
@@ -7629,22 +7629,6 @@
       "status": "SCARTARE",
       "title": "Redfin Reports U.S. Home Prices Slipped 0.1% in November, First Monthly Decline in More Than a Year",
       "url": "https://www.prnewswire.com/news-releases/redfin-reports-us-home-prices-slipped-0-1-in-november-first-monthly-decline-in-more-than-a-year-302973322.html"
-    },
-    "https://www.prnewswire.com/news-releases/resite-closes-25th-year-strong-with-sleeker-cms-and-agentic-page-builder-kicking-off-ongoing-client-innovations-302972118.html": {
-      "acquired": "2026-12-21T13:47:40.017096+00:00",
-      "acquisition_seconds": 40.017096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T13:47:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Resite Closes 25th Year Strong with Sleeker CMS and Agentic Page Builder, Kicking Off Ongoing Client Innovations",
-      "url": "https://www.prnewswire.com/news-releases/resite-closes-25th-year-strong-with-sleeker-cms-and-agentic-page-builder-kicking-off-ongoing-client-innovations-302972118.html"
     },
     "https://www.prnewswire.com/news-releases/roamly-launches-roamly-delivery-insurance-for-operators-who-rent-their-cars-to-gig-drivers-302973276.html": {
       "acquired": "2026-12-22T14:02:55.461400+00:00",
@@ -7917,22 +7901,6 @@
       "status": "SCARTARE",
       "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
       "url": "https://www.prnewswire.com/news-releases/stocks-surge-into-year-end-as-volatility-gauges-tumble-and-chipmakers-lead-302972981.html"
-    },
-    "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html": {
-      "acquired": "2026-12-21T13:47:40.017096+00:00",
-      "acquisition_seconds": 640.017096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T13:37:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TerraCap Management Acquires ~65k SF Industrial Property in Fort Lauderdale, FL",
-      "url": "https://www.prnewswire.com/news-releases/terracap-management-acquires-65k-sf-industrial-property-in-fort-lauderdale-fl-302972096.html"
     },
     "https://www.prnewswire.com/news-releases/texans-credit-union-brings-gifts-and-holiday-cheer-to-hopekids-families-302973305.html": {
       "acquired": "2026-12-22T11:14:51.506987+00:00",
@@ -8333,22 +8301,6 @@
       "status": "SCARTARE",
       "title": "WOODWARD PARK PARTNERS ADVISES BLACKEAGLE ENERGY SERVICES, A DESCO CORPORATION AFFILIATE, IN ITS SALE TO NORRIS ENERGY GROUP",
       "url": "https://www.prnewswire.com/news-releases/woodward-park-partners-advises-blackeagle-energy-services-a-desco-corporation-affiliate-in-its-sale-to-norris-energy-group-302973106.html"
-    },
-    "https://www.prnewswire.com/news-releases/wright-investors-service-launches-enhanced-global-investment-research-platform-covering-approximately-46-000-companies-302972102.html": {
-      "acquired": "2026-12-21T13:47:40.017096+00:00",
-      "acquisition_seconds": 220.017096,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T13:44:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Wright Investors' Service Launches Enhanced Global Investment Research Platform Covering Approximately 46,000 Companies",
-      "url": "https://www.prnewswire.com/news-releases/wright-investors-service-launches-enhanced-global-investment-research-platform-covering-approximately-46-000-companies-302972102.html"
     },
     "https://www.prnewswire.com/news-releases/youlife-group-inc-announces-ads-ratio-change-to-be-effective-on-december-28-2026-302974166.html": {
       "acquired": "2026-12-23T13:02:42.439179+00:00",
