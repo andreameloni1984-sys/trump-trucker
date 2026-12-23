@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117825248937495045": {
-      "acquired": "2026-12-21T16:32:28.666451+00:00",
-      "acquisition_seconds": 129.760844,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-21T16:30:19.772000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "We’re about to win the war with Iran, and the Democrats want to stop all military funding. How does that work??? President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117825248937495045"
-    },
     "https://truthsocial.com/@realDonaldTrump/117826653312463567": {
       "acquired": "2026-12-21T23:14:36.916930+00:00",
       "acquisition_seconds": 2828.91693,
@@ -4286,6 +4269,22 @@
       "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a"
     },
+    "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e": {
+      "acquired": "2026-12-23T16:32:34.674107+00:00",
+      "acquisition_seconds": 574.674107,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-23T16:23:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e"
+    },
     "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5": {
       "acquired": "2026-12-22T19:17:45.595932+00:00",
       "acquisition_seconds": 285.595932,
@@ -5790,6 +5789,22 @@
       "title": "EigenQ Signs New OEM Purchasing Agreement to Support U.S. Federal Cybersecurity Initiatives",
       "url": "https://www.prnewswire.com/news-releases/eigenq-signs-new-oem-purchasing-agreement-to-support-us-federal-cybersecurity-initiatives-302974189.html"
     },
+    "https://www.prnewswire.com/news-releases/eightco-holdings-destaca-los-rapidos-avances-de-openai-en-ia-302974456.html": {
+      "acquired": "2026-12-23T16:32:34.728828+00:00",
+      "acquisition_seconds": 154.728828,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T16:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Eightco Holdings destaca los rápidos avances de OpenAI en IA",
+      "url": "https://www.prnewswire.com/news-releases/eightco-holdings-destaca-los-rapidos-avances-de-openai-en-ia-302974456.html"
+    },
     "https://www.prnewswire.com/news-releases/eightco-holdings-highlights-openais-rapid-ai-advancements-growing-global-adoption-and-projected-212-billion-rd-investment-302974151.html": {
       "acquired": "2026-12-23T13:32:42.563372+00:00",
       "acquisition_seconds": 162.563372,
@@ -5997,22 +6012,6 @@
       "status": "SCARTARE",
       "title": "Finastra brings financial services leaders together in Singapore to shape what's next for banking",
       "url": "https://www.prnewswire.com/news-releases/finastra-brings-financial-services-leaders-together-in-singapore-to-shape-whats-next-for-banking-302973538.html"
-    },
-    "https://www.prnewswire.com/news-releases/finseca-names-jim-macgregor-senior-director-of-political-affairs-to-strengthen-its-voice-in-washington-302972940.html": {
-      "acquired": "2026-12-21T16:47:32.307773+00:00",
-      "acquisition_seconds": 992.307773,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T16:31:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Finseca Names Jim MacGregor Senior Director of Political Affairs to Strengthen Its Voice in Washington",
-      "url": "https://www.prnewswire.com/news-releases/finseca-names-jim-macgregor-senior-director-of-political-affairs-to-strengthen-its-voice-in-washington-302972940.html"
     },
     "https://www.prnewswire.com/news-releases/first-community-corporation-announces-2027-earnings-release-schedule-302973086.html": {
       "acquired": "2026-12-22T14:02:55.461400+00:00",
@@ -6653,22 +6652,6 @@
       "status": "SCARTARE",
       "title": "IRG and PREP Funds Acquire 55-Acre Industrial Park in Columbus, Ohio MSA",
       "url": "https://www.prnewswire.com/news-releases/irg-and-prep-funds-acquire-55-acre-industrial-park-in-columbus-ohio-msa-302973999.html"
-    },
-    "https://www.prnewswire.com/news-releases/iso-claims-services-inc-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed-302972937.html": {
-      "acquired": "2026-12-21T16:32:28.680674+00:00",
-      "acquisition_seconds": 148.680674,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-21T16:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "ISO Claims Services, Inc. Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Customer Data Is Exposed",
-      "url": "https://www.prnewswire.com/news-releases/iso-claims-services-inc-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-customer-data-is-exposed-302972937.html"
     },
     "https://www.prnewswire.com/news-releases/jetro-and-coolwater-capital-announce-third-japan-fund-accelerator-cohort-expanding-to-corporate-venture-capital-302974158.html": {
       "acquired": "2026-12-23T03:47:43.194320+00:00",
@@ -7645,6 +7628,22 @@
       "status": "SCARTARE",
       "title": "Tigé Boats Earns Texas Mutual Platinum Safety Partner Award for Second Consecutive Year",
       "url": "https://www.prnewswire.com/news-releases/tige-boats-earns-texas-mutual-platinum-safety-partner-award-for-second-consecutive-year-302974410.html"
+    },
+    "https://www.prnewswire.com/news-releases/tradezero-launches-235-trading-expanding-access-to-us-equity-markets-302974344.html": {
+      "acquired": "2026-12-23T16:32:34.728828+00:00",
+      "acquisition_seconds": 394.728828,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T16:26:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "TradeZero Launches 23/5 Trading, Expanding Access to U.S. Equity Markets",
+      "url": "https://www.prnewswire.com/news-releases/tradezero-launches-235-trading-expanding-access-to-us-equity-markets-302974344.html"
     },
     "https://www.prnewswire.com/news-releases/trading-terminal-and-benzinga-extend-collaboration-for-real-time-audio-market-news-302973152.html": {
       "acquired": "2026-12-22T12:02:32.878192+00:00",
