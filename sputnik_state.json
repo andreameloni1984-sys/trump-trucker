@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-23T17:45:13.256384+00:00",
+  "updated_at": "2026-12-23T17:47:22.466004+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21172,7 +21172,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44041": {
-      "at": "2026-12-23T17:45:13.242093+00:00",
+      "at": "2026-12-23T17:47:21.664956+00:00",
       "market": false
     }
   },
@@ -22003,7 +22003,9 @@
         "eurusd": 1.0673,
         "eur": 100.0,
         "shares": 1.3861524843231765,
-        "checks": {},
+        "checks": {
+          "1 settimana": -2.8
+        },
         "bench_price": 694.35
       },
       "CLUSTER|FISI|2026-12-16": {
@@ -22440,6 +22442,21 @@
         "shares": 7.102138035182674,
         "checks": {},
         "bench_price": 728.7
+      },
+      "CLUSTER|ESOA|2026-12-23": {
+        "key": "CLUSTER|ESOA|2026-12-23",
+        "who": "3 dirigenti di Energy Services Of America Corp",
+        "ticker": "ESOA",
+        "name": "Energy Services Of America Corp",
+        "source": "CLUSTER",
+        "reason": "3 dirigenti con soldi propri: consigliere 865 mila $, President 101 mila $, consigliere 28 mila $",
+        "opened_at": "2026-12-23T17:47:19.819578+00:00",
+        "price": 8.66,
+        "eurusd": 1.068,
+        "eur": 100.0,
+        "shares": 12.301762902224798,
+        "checks": {},
+        "bench_price": 731.67
       }
     },
     "closed": [],
@@ -23626,13 +23643,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-138819",
-      "0001104659-26-138817",
-      "0001104659-26-138814",
-      "0001104659-26-138812",
-      "0001104659-26-138809",
-      "0001104659-26-138805",
-      "0001104659-26-138803",
       "0001104659-26-138800",
       "0001104659-26-138798",
       "0001104659-26-138797",
@@ -25625,7 +25635,14 @@
       "0001193125-26-507945",
       "0000022356-26-000258",
       "0001193125-26-507954",
-      "0001628280-26-081091"
+      "0001628280-26-081091",
+      "0001510281-26-000571",
+      "0001104659-26-140492",
+      "0001213900-26-132293",
+      "0001213900-26-132291",
+      "0001213900-26-132290",
+      "0001213900-26-132289",
+      "0001104659-26-140490"
     ],
     "queue": [],
     "buys": {
@@ -37044,6 +37061,39 @@
           "price": 8.17,
           "value": 28390.75,
           "acc": "0001104659-26-139953"
+        },
+        {
+          "ticker": "ESOA",
+          "issuer": "Energy Services of America CORP",
+          "owner": "REYNOLDS MARSHALL T",
+          "title": "consigliere",
+          "date": "2026-12-21",
+          "shares": 100000.0,
+          "price": 8.65,
+          "value": 865000.0,
+          "acc": "0001104659-26-140490"
+        },
+        {
+          "ticker": "ESOA",
+          "issuer": "Energy Services of America CORP",
+          "owner": "REYNOLDS DOUGLAS V",
+          "title": "President",
+          "date": "2026-12-18",
+          "shares": 10800.0,
+          "price": 8.17,
+          "value": 88236.0,
+          "acc": "0001104659-26-140492"
+        },
+        {
+          "ticker": "ESOA",
+          "issuer": "Energy Services of America CORP",
+          "owner": "REYNOLDS DOUGLAS V",
+          "title": "President",
+          "date": "2026-12-21",
+          "shares": 1500.0,
+          "price": 8.51,
+          "value": 12765.0,
+          "acc": "0001104659-26-140492"
         }
       ],
       "BHM": [
@@ -37360,10 +37410,11 @@
       "VRA": "2026-12-22",
       "IE": "2026-12-22",
       "TSM": "2026-12-23",
-      "GLSI": "2026-12-23"
+      "GLSI": "2026-12-23",
+      "ESOA": "2026-12-23"
     },
     "msg_day": {
-      "2026-12-23": 2
+      "2026-12-23": 3
     }
   }
 }
