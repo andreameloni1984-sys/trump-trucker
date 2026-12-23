@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117822033297257042": {
-      "acquired": "2026-12-21T03:02:47.518715+00:00",
-      "acquisition_seconds": 615.457242,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-21T02:52:32.996000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039 This is a big deal. Our Elections are rigged. Mail-In Votes, and much else, are out of control. Thank you to Jay Clayton! President DJT",
-      "url": "https://truthsocial.com/@realDonaldTrump/117822033297257042"
-    },
     "https://truthsocial.com/@realDonaldTrump/117822319214473074": {
       "acquired": "2026-12-21T04:17:30.476263+00:00",
       "acquisition_seconds": 735.143959,
@@ -559,6 +542,22 @@
       "status": "SCARTARE",
       "title": "Greenland Mines Applies to Expand Its Skaergaard License Position to 984 km², Adding Planning Options and Potential for a Different Style of Mineralization",
       "url": "https://www.globenewswire.com/news-release/2026/12/22/3426250/0/en/greenland-mines-applies-to-expand-its-skaergaard-license-position-to-984-km-adding-planning-options-and-potential-for-a-different-style-of-mineralization.html"
+    },
+    "https://www.globenewswire.com/news-release/2026/12/23/3426552/0/en/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia.html": {
+      "acquired": "2026-12-23T03:02:46.399942+00:00",
+      "acquisition_seconds": 1366.399942,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T02:40:00+00:00",
+      "source": "GlobeNewswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Brookfield Agrees to Sell Arc Infrastructure to the State of Western Australia",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426552/0/en/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia.html"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hconres130ih": {
       "acquired": "2026-12-22T08:17:46.704876+00:00",
