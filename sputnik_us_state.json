@@ -4094,8 +4094,8 @@
       "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c"
     },
     "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8": {
-      "acquired": "2026-12-21T19:32:33.399003+00:00",
-      "acquisition_seconds": 153.399003,
+      "acquired": "2026-12-23T19:32:39.543274+00:00",
+      "acquisition_seconds": 999.543274,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -4103,7 +4103,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-21T19:30:00+00:00",
+      "published": "2026-12-23T19:16:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -4908,6 +4908,22 @@
       "status": "SCARTARE",
       "title": "Belay Investment Group and Birtcher Anderson & Davis Acquire Roosevelt Park Industrial Center in Clearwater, Florida",
       "url": "https://www.prnewswire.com/news-releases/belay-investment-group-and-birtcher-anderson--davis-acquire-roosevelt-park-industrial-center-in-clearwater-florida-302973968.html"
+    },
+    "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html": {
+      "acquired": "2026-12-23T19:32:39.572566+00:00",
+      "acquisition_seconds": 819.572566,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-23T19:19:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Berger Montague PC Investigating Potential Claims on Behalf of Investors in Freedom Holding Corp. (NASDAQ: FRHC)",
+      "url": "https://www.prnewswire.com/news-releases/berger-montague-pc-investigating-potential-claims-on-behalf-of-investors-in-freedom-holding-corp-nasdaq-frhc-302974458.html"
     },
     "https://www.prnewswire.com/news-releases/binance-kgi-financial-and-bnb-chain-sign-mou-to-explore-tokenization-and-digital-asset-solutions-302973728.html": {
       "acquired": "2026-12-23T02:03:05.764734+00:00",
