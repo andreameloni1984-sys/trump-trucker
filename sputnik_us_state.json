@@ -624,6 +624,22 @@
       "title": "Image post from December 24, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117838652978167684"
     },
+    "https://truthsocial.com/@realDonaldTrump/117841189766628822": {
+      "acquired": "2026-12-24T13:02:39.715295+00:00",
+      "acquisition_seconds": 3502.715295,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-24T12:04:17+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 24, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117841189766628822"
+    },
     "https://www.globenewswire.com/news-release/2026/12/22/3425998/0/en/bion-and-agrifinery-execute-letter-of-intent-to-explore-organic-nitrogen-fertilizer-partnership.html": {
       "acquired": "2026-12-22T14:02:56.051268+00:00",
       "acquisition_seconds": 176.051268,
@@ -2480,22 +2496,6 @@
       "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
       "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da"
     },
-    "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053": {
-      "acquired": "2026-12-22T13:16:50.329356+00:00",
-      "acquisition_seconds": 950.329356,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-22T13:01:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053"
-    },
     "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360": {
       "acquired": "2026-12-22T18:32:47.476664+00:00",
       "acquisition_seconds": 707.476664,
@@ -2783,6 +2783,22 @@
       "status": "SCARTARE",
       "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
       "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51"
+    },
+    "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad": {
+      "acquired": "2026-12-24T13:02:39.756747+00:00",
+      "acquisition_seconds": 459.756747,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-24T12:55:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "How Nvidia tumbled from its perch as America’s most valuable company — in one chart",
+      "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad"
     },
     "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb": {
       "acquired": "2026-12-23T10:16:17.609557+00:00",
@@ -3872,38 +3888,6 @@
       "title": "BiyaPay Launches Coin-Margined Flexible Savings, Offering a New Option for Digital Asset Growth",
       "url": "https://www.prnewswire.com/news-releases/biyapay-launches-coin-margined-flexible-savings-offering-a-new-option-for-digital-asset-growth-302974218.html"
     },
-    "https://www.prnewswire.com/news-releases/boardwalk-investment-group-lp-announces-intention-to-vote-against-ceo-dan-daviaus-proposed-privatization-of-canaccord-genuity-group-inc-302973355.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 182.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "management",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Boardwalk Investment Group LP Announces Intention to Vote AGAINST CEO Dan Daviau's Proposed Privatization of Canaccord Genuity Group Inc.",
-      "url": "https://www.prnewswire.com/news-releases/boardwalk-investment-group-lp-announces-intention-to-vote-against-ceo-dan-daviaus-proposed-privatization-of-canaccord-genuity-group-inc-302973355.html"
-    },
-    "https://www.prnewswire.com/news-releases/boardwalk-reit-announces-special-distribution-302973275.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 182.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "BOARDWALK REIT ANNOUNCES SPECIAL DISTRIBUTION",
-      "url": "https://www.prnewswire.com/news-releases/boardwalk-reit-announces-special-distribution-302973275.html"
-    },
     "https://www.prnewswire.com/news-releases/boqii-announces-fiscal-2027-first-half-unaudited-financial-results-302974537.html": {
       "acquired": "2026-12-23T21:32:38.980212+00:00",
       "acquisition_seconds": 158.980212,
@@ -4256,6 +4240,22 @@
       "title": "Commercial Real Estate Expert Brandon McClain Explains Commercial Property Management in HelloNation",
       "url": "https://www.prnewswire.com/news-releases/commercial-real-estate-expert-brandon-mcclain-explains-commercial-property-management-in-hellonation-302955381.html"
     },
+    "https://www.prnewswire.com/news-releases/creatorgroup-and-founder-raoul-plickat-announce-complete-exit-from-copecart-after-nine-years-302974786.html": {
+      "acquired": "2026-12-24T13:02:39.754998+00:00",
+      "acquisition_seconds": 519.754998,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-24T12:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CreatorGroup and Founder Raoul Plickat Announce Complete Exit from CopeCart After Nine Years",
+      "url": "https://www.prnewswire.com/news-releases/creatorgroup-and-founder-raoul-plickat-announce-complete-exit-from-copecart-after-nine-years-302974786.html"
+    },
     "https://www.prnewswire.com/news-releases/davidson-kempner-announces-strategic-investment-in-heniff-transportation-systems-alongside-olympus-partners-302973638.html": {
       "acquired": "2026-12-22T14:02:55.461400+00:00",
       "acquisition_seconds": 175.4614,
@@ -4351,38 +4351,6 @@
       "status": "SCARTARE",
       "title": "Docupace Appoints Wealthtech Veteran Biju Babu as Executive Vice President of Engineering",
       "url": "https://www.prnewswire.com/news-releases/docupace-appoints-wealthtech-veteran-biju-babu-as-executive-vice-president-of-engineering-302972964.html"
-    },
-    "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-billing-systems-north-america-emea-latam-and-apac-reports-302973289.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 182.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Duck Creek Named a Luminary in Celent's 2026 P&C Billing Systems North America, EMEA, LATAM and APAC Reports",
-      "url": "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-billing-systems-north-america-emea-latam-and-apac-reports-302973289.html"
-    },
-    "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-stand-alone-rating-systems-north-america-and-global-reports-302973287.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 182.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Duck Creek Named a Luminary in Celent's 2026 P&C Stand-Alone Rating Systems: North America and Global Reports",
-      "url": "https://www.prnewswire.com/news-releases/duck-creek-named-a-luminary-in-celents-2026-pc-stand-alone-rating-systems-north-america-and-global-reports-302973287.html"
     },
     "https://www.prnewswire.com/news-releases/eigenq-signs-new-oem-purchasing-agreement-to-support-us-federal-cybersecurity-initiatives-302974189.html": {
       "acquired": "2026-12-23T12:02:51.252389+00:00",
@@ -4752,22 +4720,6 @@
       "title": "FP Markets étend les heures de négociation de 10 contrats sur différence (CFD) sur des actions américaines de premier plan",
       "url": "https://www.prnewswire.com/news-releases/fp-markets-etend-les-heures-de-negociation-de-10-contrats-sur-difference-cfd-sur-des-actions-americaines-de-premier-plan-302973689.html"
     },
-    "https://www.prnewswire.com/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-302973628.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 122.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:01:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "FP Markets extends trading hours on 10 leading US Share CFDs",
-      "url": "https://www.prnewswire.com/news-releases/fp-markets-extends-trading-hours-on-10-leading-us-share-cfds-302973628.html"
-    },
     "https://www.prnewswire.com/news-releases/fp-markets-verlangert-die-handelszeiten-fur-10-fuhrende-us-share-cfds-302973691.html": {
       "acquired": "2026-12-22T14:32:36.274033+00:00",
       "acquisition_seconds": 516.274033,
@@ -5120,22 +5072,6 @@
       "title": "In HelloNation, Wisconsin Attorney Andrew Rosenburg-Knuteson Details the Real Estate Legal Review Wisconsin Homebuyers Need Before Closing",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-wisconsin-attorney-andrew-rosenburg-knuteson-details-the-real-estate-legal-review-wisconsin-homebuyers-need-before-closing-302973759.html"
     },
-    "https://www.prnewswire.com/news-releases/innovative-eyewears-lucyd-armor-ai-smart-safety-glasses-now-available-on-lowescom-302973093.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 182.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Innovative Eyewear's Lucyd Armor AI Smart Safety Glasses Now Available on Lowes.com",
-      "url": "https://www.prnewswire.com/news-releases/innovative-eyewears-lucyd-armor-ai-smart-safety-glasses-now-available-on-lowescom-302973093.html"
-    },
     "https://www.prnewswire.com/news-releases/insurance-agent-matthew-abel-explains-how-depreciation--deductibles-affect-roof-insurance-payments-302974593.html": {
       "acquired": "2026-12-23T22:17:52.481906+00:00",
       "acquisition_seconds": 232.481906,
@@ -5343,22 +5279,6 @@
       "status": "SCARTARE",
       "title": "Let's talk about what no one wants to talk about: dying in the U.S. is expensive, and going home is even harder",
       "url": "https://www.prnewswire.com/news-releases/lets-talk-about-what-no-one-wants-to-talk-about-dying-in-the-us-is-expensive-and-going-home-is-even-harder-302973603.html"
-    },
-    "https://www.prnewswire.com/news-releases/meauxmentum-strategies--investments-msi-expands-in-leander-with-third-chicken-salad-chick-restaurant-in-the-austin-area-302972794.html": {
-      "acquired": "2026-12-22T13:03:02.872695+00:00",
-      "acquisition_seconds": 182.872695,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T13:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Meauxmentum Strategies & Investments (MSI) Expands in Leander with Third Chicken Salad Chick Restaurant in the Austin Area",
-      "url": "https://www.prnewswire.com/news-releases/meauxmentum-strategies--investments-msi-expands-in-leander-with-third-chicken-salad-chick-restaurant-in-the-austin-area-302972794.html"
     },
     "https://www.prnewswire.com/news-releases/medicare-insurance-expert-david-wiley-explains-small-group-health-insurance-eligibility-in-hellonation-302950745.html": {
       "acquired": "2026-12-23T13:16:47.180798+00:00",
