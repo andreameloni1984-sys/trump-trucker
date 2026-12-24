@@ -2749,22 +2749,6 @@
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
       "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e"
     },
-    "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5": {
-      "acquired": "2026-12-22T19:17:45.595932+00:00",
-      "acquisition_seconds": 285.595932,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-22T19:13:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
-      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5"
-    },
     "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a": {
       "acquired": "2026-12-23T11:02:32.692587+00:00",
       "acquisition_seconds": 272.692587,
@@ -2828,6 +2812,22 @@
       "status": "SCARTARE",
       "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
       "url": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f"
+    },
+    "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16": {
+      "acquired": "2026-12-24T19:13:33.214171+00:00",
+      "acquisition_seconds": 333.214171,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-24T19:08:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
+      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16"
     },
     "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c": {
       "acquired": "2026-12-23T16:47:38.889671+00:00",
@@ -5548,22 +5548,6 @@
       "status": "SCARTARE",
       "title": "Tradition or procrastination? 49% of consumers plan on Christmas Eve shopping, Achieve survey finds",
       "url": "https://www.prnewswire.com/news-releases/tradition-or-procrastination-49-of-consumers-plan-on-christmas-eve-shopping-achieve-survey-finds-302974564.html"
-    },
-    "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-numbers-hit-lowest-levels-in-decades-302973884.html": {
-      "acquired": "2026-12-22T19:14:17.956583+00:00",
-      "acquisition_seconds": 377.956583,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T19:08:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Treasurer Maria Pappas: Cook County Tax Sale Numbers Hit Lowest Levels in Decades",
-      "url": "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-numbers-hit-lowest-levels-in-decades-302973884.html"
     },
     "https://www.prnewswire.com/news-releases/two-moneylion-rankings-name-accredited-debt-relief-best-for-customer-experience-and-best-for-customer-support-302974035.html": {
       "acquired": "2026-12-23T10:02:34.439605+00:00",
