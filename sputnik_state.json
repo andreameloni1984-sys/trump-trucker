@@ -1247,15 +1247,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-24T01:30:14.112141+00:00",
+  "updated_at": "2026-12-24T01:32:21.774597+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "82bf88afb4a3b5ff20ffc2ac",
+    "TRUTH_ARCHIVE": "1f7acc65af4e2a211f8bcd9d",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "1f7acc65af4e2a211f8bcd9d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 23, 2026, 8:19 PM Original Post Donald J. Trump @realDonaldTrump · December 23, 2026, 6:48 PM Original Post Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:35 PM Original Post The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:33 PM Original Post The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago. Today marks an important step forward toward PEACE, and",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-24T01:32:20.593107+00:00",
+      "event_id": "1f7acc65af4e2a211f8bcd9d",
+      "action_reaction": {
+        "event_id": "1f7acc65af4e2a211f8bcd9d",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "82bf88afb4a3b5ff20ffc2ac": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8555,28 +8577,6 @@
       "event_id": "82cce27ae4b2687822bcc2bb",
       "action_reaction": {
         "event_id": "82cce27ae4b2687822bcc2bb",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "f8ffac822e9e9b1bef96fc51": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 22, 2026, 10:09 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:09 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:09 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:09 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:08 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:08 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:07 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:07 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:07 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:01 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:01 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 10:01 AM Original Post Donald J. Trump @realDonaldTrump · November 2",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T15:19:00.636030+00:00",
-      "event_id": "f8ffac822e9e9b1bef96fc51",
-      "action_reaction": {
-        "event_id": "f8ffac822e9e9b1bef96fc51",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21179,11 +21179,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44041": {
-      "at": "2026-12-24T01:30:14.097288+00:00",
+      "at": "2026-12-24T01:32:21.362981+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44072": {
-      "at": "2026-12-24T01:30:14.097288+00:00",
+      "at": "2026-12-24T01:32:21.362981+00:00",
       "market": false
     }
   },
@@ -22133,7 +22133,9 @@
         "eurusd": 1.068,
         "eur": 100.0,
         "shares": 2.611749613465721,
-        "checks": {},
+        "checks": {
+          "1 settimana": 9.13
+        },
         "bench_price": 696.15
       },
       "CLUSTER|USAR|2026-12-17": {
