@@ -3005,22 +3005,6 @@
       "title": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
       "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8"
     },
-    "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce": {
-      "acquired": "2026-12-22T18:17:36.182926+00:00",
-      "acquisition_seconds": 756.182926,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-22T18:05:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "What ‘Trump accounts’ can teach children about investing",
-      "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce"
-    },
     "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2": {
       "acquired": "2026-12-23T17:47:48.949669+00:00",
       "acquisition_seconds": 708.949669,
@@ -3484,6 +3468,22 @@
       "status": "SCARTARE",
       "title": "/C O R R E C T I O N - CenterCheck/",
       "url": "https://www.prnewswire.com/news-releases/centercheck-raises-2-million-after-signing-150-customers-without-outside-funding-302967958.html"
+    },
+    "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html": {
+      "acquired": "2026-12-24T18:17:48.693825+00:00",
+      "acquisition_seconds": 768.693825,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-24T18:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+      "url": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html"
     },
     "https://www.prnewswire.com/news-releases/century-living-acquires-former-regal-continental-theater-site-in-denver-begins-construction-on-two-building-333-unit-apartment-community-302973344.html": {
       "acquired": "2026-12-23T15:02:35.222922+00:00",
@@ -5580,22 +5580,6 @@
       "status": "SCARTARE",
       "title": "Treasurer Maria Pappas: Cook County Tax Sale Numbers Hit Lowest Levels in Decades",
       "url": "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-numbers-hit-lowest-levels-in-decades-302973884.html"
-    },
-    "https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html": {
-      "acquired": "2026-12-22T18:17:36.262761+00:00",
-      "acquisition_seconds": 336.262761,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T18:12:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "TRM Equity Acquires UPG Electrical Business",
-      "url": "https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html"
     },
     "https://www.prnewswire.com/news-releases/two-moneylion-rankings-name-accredited-debt-relief-best-for-customer-experience-and-best-for-customer-support-302974035.html": {
       "acquired": "2026-12-23T10:02:34.439605+00:00",
