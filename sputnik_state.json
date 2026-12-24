@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-24T15:30:49.160998+00:00",
+  "updated_at": "2026-12-24T15:32:19.406166+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21182,7 +21182,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44072": {
-      "at": "2026-12-24T15:30:49.147130+00:00",
+      "at": "2026-12-24T15:32:19.127414+00:00",
       "market": false
     }
   },
@@ -22166,7 +22166,9 @@
         "eurusd": 1.0705,
         "eur": 100.0,
         "shares": 5.978871352611555,
-        "checks": {},
+        "checks": {
+          "1 settimana": 3.86
+        },
         "bench_price": 711.6
       },
       "CLUSTER|NWFL|2026-12-17": {
