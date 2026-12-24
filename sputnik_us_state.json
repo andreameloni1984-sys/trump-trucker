@@ -5341,22 +5341,6 @@
       "title": "RapidAPI, the API Marketplace, Becomes an Independent Company",
       "url": "https://www.prnewswire.com/news-releases/rapidapi-the-api-marketplace-becomes-an-independent-company-302974187.html"
     },
-    "https://www.prnewswire.com/news-releases/recast-capital-selected-by-empire-state-development-to-provide-technical-assistance-for-new-york-fund-managers-302973900.html": {
-      "acquired": "2026-12-22T19:47:37.869458+00:00",
-      "acquisition_seconds": 817.869458,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T19:34:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Recast Capital Selected by Empire State Development to Provide Technical Assistance for New York Fund Managers",
-      "url": "https://www.prnewswire.com/news-releases/recast-capital-selected-by-empire-state-development-to-provide-technical-assistance-for-new-york-fund-managers-302973900.html"
-    },
     "https://www.prnewswire.com/news-releases/rocketlane-unveils-propel27-to-take-professional-services-delivery-from-craft-to-factory-302974358.html": {
       "acquired": "2026-12-23T13:16:47.180798+00:00",
       "acquisition_seconds": 167.180798,
@@ -5708,6 +5692,22 @@
       "status": "SCARTARE",
       "title": "Congressional Bill H.R. 11270 Signed into Law",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995": {
+      "acquired": "2026-12-24T19:47:33.880699+00:00",
+      "acquisition_seconds": 774.880699,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-24T19:34:39+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "Presidential Message on Christmas",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995"
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research": {
       "acquired": "2026-12-23T23:32:34.899053+00:00",
