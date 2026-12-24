@@ -3328,8 +3328,8 @@
       "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7"
     },
     "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0": {
-      "acquired": "2026-12-22T14:47:55.094917+00:00",
-      "acquisition_seconds": 175.094917,
+      "acquired": "2026-12-24T14:47:43.171265+00:00",
+      "acquisition_seconds": 7183.171265,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -3337,7 +3337,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-22T14:45:00+00:00",
+      "published": "2026-12-24T12:48:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "You could have over $400 in unused perks hiding in your subscriptions",
@@ -3518,22 +3518,6 @@
       "status": "SCARTARE",
       "title": "AXG with Taobao Shangou Completes More Than 200 Customer Redemptions of Carbon Credit Benefits",
       "url": "https://www.prnewswire.com/news-releases/axg-with-taobao-shangou-completes-more-than-200-customer-redemptions-of-carbon-credit-benefits-302974795.html"
-    },
-    "https://www.prnewswire.com/news-releases/banking-expert-tori-noah-clarifies-the-differences-between-cds--savings-accounts-302973696.html": {
-      "acquired": "2026-12-22T14:47:55.147833+00:00",
-      "acquisition_seconds": 475.147833,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T14:40:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Banking Expert Tori Noah Clarifies the Differences Between CDs & Savings Accounts",
-      "url": "https://www.prnewswire.com/news-releases/banking-expert-tori-noah-clarifies-the-differences-between-cds--savings-accounts-302973696.html"
     },
     "https://www.prnewswire.com/news-releases/belay-investment-group-and-birtcher-anderson--davis-acquire-roosevelt-park-industrial-center-in-clearwater-florida-302973968.html": {
       "acquired": "2026-12-22T21:13:39.006135+00:00",
