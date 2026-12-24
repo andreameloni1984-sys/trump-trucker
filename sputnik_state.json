@@ -1247,15 +1247,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-24T12:15:13.148127+00:00",
+  "updated_at": "2026-12-24T12:17:21.172292+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "1f7acc65af4e2a211f8bcd9d",
+    "TRUTH_ARCHIVE": "c94ba48c3f8b06c754d08f1d",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "c94ba48c3f8b06c754d08f1d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 24, 2026, 7:04 AM Original Post Donald J. Trump @realDonaldTrump · December 23, 2026, 8:19 PM Original Post Donald J. Trump @realDonaldTrump · December 23, 2026, 6:48 PM Original Post Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:35 PM Original Post The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:33 PM Original Post The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-24T12:17:20.476034+00:00",
+      "event_id": "c94ba48c3f8b06c754d08f1d",
+      "action_reaction": {
+        "event_id": "c94ba48c3f8b06c754d08f1d",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "1f7acc65af4e2a211f8bcd9d": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8554,29 +8576,6 @@
       "event_id": "c7ce282738a1eea429c21cc7",
       "action_reaction": {
         "event_id": "c7ce282738a1eea429c21cc7",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "82cce27ae4b2687822bcc2bb": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43692",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117660725477492021",
-      "title": "Quote post from November 22, 2026",
-      "published": "Sun, 22 Nov 2026 15:09:51 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 22, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117660724070925141 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T15:19:21.049114+00:00",
-      "event_id": "82cce27ae4b2687822bcc2bb",
-      "action_reaction": {
-        "event_id": "82cce27ae4b2687822bcc2bb",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21183,7 +21182,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44072": {
-      "at": "2026-12-24T12:15:13.131770+00:00",
+      "at": "2026-12-24T12:17:20.834955+00:00",
       "market": false
     }
   },
