@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117831150056298432": {
-      "acquired": "2026-12-22T17:32:39.749498+00:00",
-      "acquisition_seconds": 96.62908,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-22T17:31:03.700000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The New York Times wrote another article trying to disparage my many Victories like Greenland, which is effectively a purchase for ZERO Dollars instead of the 10 Trillion Dollars which some say it’s worth or, Venezuela, which was a Complete and Total Victory, and which War has been paid for itself t",
-      "url": "https://truthsocial.com/@realDonaldTrump/117831150056298432"
-    },
     "https://truthsocial.com/@realDonaldTrump/117832842515250045": {
       "acquired": "2026-12-23T01:32:30.600925+00:00",
       "acquisition_seconds": 3062.600925,
@@ -3758,22 +3741,6 @@
       "title": "Farmer Mac Announces Jeffrey A. Kaufmann as New Presidentially Appointed Director",
       "url": "https://www.prnewswire.com/news-releases/farmer-mac-announces-jeffrey-a-kaufmann-as-new-presidentially-appointed-director-302973949.html"
     },
-    "https://www.prnewswire.com/news-releases/farmers-insurance-group-closes-525-million-catastrophe-bond-its-largest-to-date-302973815.html": {
-      "acquired": "2026-12-22T17:32:39.808087+00:00",
-      "acquisition_seconds": 639.808087,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T17:22:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Farmers Insurance Group® Closes $525 Million Catastrophe Bond, Its Largest to Date",
-      "url": "https://www.prnewswire.com/news-releases/farmers-insurance-group-closes-525-million-catastrophe-bond-its-largest-to-date-302973815.html"
-    },
     "https://www.prnewswire.com/news-releases/fl-networks-issues-statement-regarding-axtel-tender-offers-302973940.html": {
       "acquired": "2026-12-22T20:32:33.305505+00:00",
       "acquisition_seconds": 213.305505,
@@ -3933,22 +3900,6 @@
       "status": "SCARTARE",
       "title": "H.I.G. Capital Completes the Sale of CORE Linen Services",
       "url": "https://www.prnewswire.com/news-releases/hig-capital-completes-the-sale-of-core-linen-services-302973262.html"
-    },
-    "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html": {
-      "acquired": "2026-12-22T17:47:37.395193+00:00",
-      "acquisition_seconds": 1057.395193,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T17:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "/C O R R E C T I O N - Highland Opportunities and Income Fund/",
-      "url": "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html"
     },
     "https://www.prnewswire.com/news-releases/holiday-travel-checklist-5-steps-to-take-before-bad-weather-disrupts-your-plans-302973104.html": {
       "acquired": "2026-12-22T23:02:39.085588+00:00",
@@ -4270,6 +4221,22 @@
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302974859.html"
     },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-hormel-foods-corporation---hrl-302974874.html": {
+      "acquired": "2026-12-24T17:32:37.931800+00:00",
+      "acquisition_seconds": 757.9318,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-24T17:20:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Hormel Foods Corporation - HRL",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-hormel-foods-corporation---hrl-302974874.html"
+    },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-icahn-enterprises-lp---iep-302974832.html": {
       "acquired": "2026-12-24T15:47:34.167322+00:00",
       "acquisition_seconds": 754.167322,
@@ -4413,6 +4380,38 @@
       "status": "SCARTARE",
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of RH - RH",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-rh---rh-302974837.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302974881.html": {
+      "acquired": "2026-12-24T17:32:37.931800+00:00",
+      "acquisition_seconds": 457.9318,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-24T17:25:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302974881.html"
+    },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-simmons-first-national-corporation---sfnc-302974878.html": {
+      "acquired": "2026-12-24T17:32:37.931800+00:00",
+      "acquisition_seconds": 337.9318,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-24T17:27:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-simmons-first-national-corporation---sfnc-302974878.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-the-lovesac-company---love-302974870.html": {
       "acquired": "2026-12-24T17:14:44.930493+00:00",
