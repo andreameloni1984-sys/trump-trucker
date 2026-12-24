@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117830967571222140": {
-      "acquired": "2026-12-22T16:47:35.109275+00:00",
-      "acquisition_seconds": 176.469702,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "contract",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-22T16:44:39.199000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence th",
-      "url": "https://truthsocial.com/@realDonaldTrump/117830967571222140"
-    },
     "https://truthsocial.com/@realDonaldTrump/117831150056298432": {
       "acquired": "2026-12-22T17:32:39.749498+00:00",
       "acquisition_seconds": 96.62908,
@@ -2303,9 +2286,9 @@
       "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
       "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3"
     },
-    "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c": {
-      "acquired": "2026-12-22T16:47:35.122368+00:00",
-      "acquisition_seconds": 455.122368,
+    "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0": {
+      "acquired": "2026-12-24T16:47:36.400295+00:00",
+      "acquisition_seconds": 156.400295,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2313,11 +2296,11 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-22T16:40:00+00:00",
+      "published": "2026-12-24T16:45:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
-      "url": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c"
+      "title": "Cyberattacks are driving the next big AI trade",
+      "url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0"
     },
     "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed": {
       "acquired": "2026-12-24T11:47:43.377162+00:00",
@@ -4239,6 +4222,22 @@
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Beyond Meat, Inc. - BYND",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-beyond-meat-inc---bynd-302974857.html"
     },
+    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-d-market-elektronik-hizmetler-ve-ticaret-as---heps-302974866.html": {
+      "acquired": "2026-12-24T16:47:36.431475+00:00",
+      "acquisition_seconds": 456.431475,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-24T16:40:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-d-market-elektronik-hizmetler-ve-ticaret-as---heps-302974866.html"
+    },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302974859.html": {
       "acquired": "2026-12-24T16:17:06.928047+00:00",
       "acquisition_seconds": 426.928047,
@@ -4831,22 +4830,6 @@
       "title": "Lazard Global Total Return and Income Fund Declares Monthly Distribution and Issues Estimated Sources of the Distribution Announced in November",
       "url": "https://www.prnewswire.com/news-releases/lazard-global-total-return-and-income-fund-declares-monthly-distribution-and-issues-estimated-sources-of-the-distribution-announced-in-november-302974610.html"
     },
-    "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html": {
-      "acquired": "2026-12-22T16:47:35.067499+00:00",
-      "acquisition_seconds": 155.067499,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "m-and-a",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T16:45:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "LDR Partners Acquires Rosa Operating, Nationwide Manufacturer of TEKtube® Boiler and Heat-Exchanger Tubing",
-      "url": "https://www.prnewswire.com/news-releases/ldr-partners-acquires-rosa-operating-nationwide-manufacturer-of-tektube-boiler-and-heat-exchanger-tubing-302973764.html"
-    },
     "https://www.prnewswire.com/news-releases/lets-talk-about-what-no-one-wants-to-talk-about-dying-in-the-us-is-expensive-and-going-home-is-even-harder-302973603.html": {
       "acquired": "2026-12-22T23:02:39.085588+00:00",
       "acquisition_seconds": 159.085588,
@@ -5246,54 +5229,6 @@
       "status": "SCARTARE",
       "title": "Roundhill Announces Reverse Split of MSTW ETF",
       "url": "https://www.prnewswire.com/news-releases/roundhill-announces-reverse-split-of-mstw-etf-302973976.html"
-    },
-    "https://www.prnewswire.com/news-releases/royce-global-trust-nyse-rgt-as-of-nov-30-2026-302973785.html": {
-      "acquired": "2026-12-22T17:02:39.827196+00:00",
-      "acquisition_seconds": 939.827196,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T16:47:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Royce Global Trust (NYSE: RGT) as of Nov 30, 2026",
-      "url": "https://www.prnewswire.com/news-releases/royce-global-trust-nyse-rgt-as-of-nov-30-2026-302973785.html"
-    },
-    "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-nyse-rmt-as-of-nov-30-2026-302973782.html": {
-      "acquired": "2026-12-22T16:47:35.067499+00:00",
-      "acquisition_seconds": 515.067499,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T16:39:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Royce Micro-Cap Trust (NYSE: RMT) as of Nov 30, 2026",
-      "url": "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-nyse-rmt-as-of-nov-30-2026-302973782.html"
-    },
-    "https://www.prnewswire.com/news-releases/royce-small-cap-trust-nyse-rvt-as-of-nov-30-2026-302973779.html": {
-      "acquired": "2026-12-22T16:47:35.067499+00:00",
-      "acquisition_seconds": 815.067499,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T16:34:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Royce Small-Cap Trust (NYSE: RVT) as of Nov 30, 2026",
-      "url": "https://www.prnewswire.com/news-releases/royce-small-cap-trust-nyse-rvt-as-of-nov-30-2026-302973779.html"
     },
     "https://www.prnewswire.com/news-releases/shawne-merriman-seeks-at-least-10-million-in-counterclaims-against-zack-ellison-ari-secured-growth-credit-fund-and-ari-agent-alleging-loan-to-own-takeover-and-breach-of-fiduciary-duty-302974466.html": {
       "acquired": "2026-12-23T17:02:57.141517+00:00",
