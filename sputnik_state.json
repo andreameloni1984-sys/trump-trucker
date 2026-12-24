@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-24T22:12:11.931374+00:00",
+  "updated_at": "2026-12-24T22:14:32.745075+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21182,7 +21182,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44072": {
-      "at": "2026-12-24T22:12:11.920005+00:00",
+      "at": "2026-12-24T22:14:32.382087+00:00",
       "market": false
     }
   },
@@ -22217,7 +22217,9 @@
         "eurusd": 1.073,
         "eur": 100.0,
         "shares": 2.8277943984681104,
-        "checks": {},
+        "checks": {
+          "1 settimana": 8.45
+        },
         "bench_price": 719.14
       },
       "CEO|XPRO|2026-12-17": {
