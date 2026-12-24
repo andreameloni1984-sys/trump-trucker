@@ -1247,15 +1247,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-24T00:00:16.862215+00:00",
+  "updated_at": "2026-12-24T00:02:24.966721+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "9977166b29ae3ace790a7319",
+    "TRUTH_ARCHIVE": "82bf88afb4a3b5ff20ffc2ac",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "82bf88afb4a3b5ff20ffc2ac": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 23, 2026, 6:48 PM Original Post Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:35 PM Original Post The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:33 PM Original Post The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago. Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine. ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-24T00:02:20.987399+00:00",
+      "event_id": "82bf88afb4a3b5ff20ffc2ac",
+      "action_reaction": {
+        "event_id": "82bf88afb4a3b5ff20ffc2ac",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "9977166b29ae3ace790a7319": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8555,29 +8577,6 @@
       "event_id": "f8ffac822e9e9b1bef96fc51",
       "action_reaction": {
         "event_id": "f8ffac822e9e9b1bef96fc51",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "8e95ff1095606d785ab17db6": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43690",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117660692611602783",
-      "title": "Quote post from November 22, 2026",
-      "published": "Sun, 22 Nov 2026 15:01:29 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 22, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117660691191971810 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T15:07:09.912366+00:00",
-      "event_id": "8e95ff1095606d785ab17db6",
-      "action_reaction": {
-        "event_id": "8e95ff1095606d785ab17db6",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21180,11 +21179,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44041": {
-      "at": "2026-12-24T00:00:16.843603+00:00",
+      "at": "2026-12-24T00:02:21.688787+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44072": {
-      "at": "2026-12-24T00:00:16.843603+00:00",
+      "at": "2026-12-24T00:02:21.688787+00:00",
       "market": false
     }
   },
@@ -21271,7 +21270,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-23"
+    "checked": "2026-12-24"
   },
   "radar": {
     "open": {
@@ -23712,22 +23711,6 @@
   },
   "insiders": {
     "seen": [
-      "0001452859-26-000010",
-      "0001279714-26-000035",
-      "0001021771-26-000126",
-      "0001437749-26-040298",
-      "0001231589-26-000027",
-      "0001628280-26-080445",
-      "0001628280-26-080444",
-      "0001104659-26-139160",
-      "0001628280-26-080443",
-      "0001628280-26-080442",
-      "0001493152-26-057429",
-      "0001493152-26-057432",
-      "0001628280-26-080441",
-      "0001693924-26-000009",
-      "0001877170-26-000013",
-      "0001628280-26-080439",
       "0000796848-26-000016",
       "0001193125-26-503318",
       "0001193125-26-503317",
@@ -25711,9 +25694,66 @@
       "0001140361-26-049487",
       "0000950103-26-019780",
       "0001718218-26-000003",
-      "0001730168-26-000102"
+      "0001730168-26-000102",
+      "0001731122-26-001554",
+      "0001731122-26-001553",
+      "0001804565-26-000005",
+      "0001921602-26-000014",
+      "0001731122-26-001552",
+      "0001968270-26-000017",
+      "0001778564-26-000239",
+      "0001778610-26-000031",
+      "0001193125-26-508921",
+      "0001731122-26-001551",
+      "0001731122-26-001549",
+      "0001249802-26-000018",
+      "0001598424-26-000014",
+      "0001731122-26-001547",
+      "0001970041-26-000004",
+      "0001354116-26-000004"
     ],
-    "queue": [],
+    "queue": [
+      [
+        "1419951",
+        "0001731122-26-001551"
+      ],
+      [
+        "1564408",
+        "0001193125-26-508921"
+      ],
+      [
+        "1535527",
+        "0001778610-26-000031"
+      ],
+      [
+        "1535527",
+        "0001778564-26-000239"
+      ],
+      [
+        "1535527",
+        "0001968270-26-000017"
+      ],
+      [
+        "1419951",
+        "0001731122-26-001552"
+      ],
+      [
+        "1535527",
+        "0001921602-26-000014"
+      ],
+      [
+        "1717547",
+        "0001804565-26-000005"
+      ],
+      [
+        "1419951",
+        "0001731122-26-001553"
+      ],
+      [
+        "1419951",
+        "0001731122-26-001554"
+      ]
+    ],
     "buys": {
       "NTHI": [
         {
