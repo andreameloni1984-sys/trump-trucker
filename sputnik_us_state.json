@@ -608,6 +608,22 @@
       "title": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
       "url": "https://truthsocial.com/@realDonaldTrump/117838297741606497"
     },
+    "https://truthsocial.com/@realDonaldTrump/117838652978167684": {
+      "acquired": "2026-12-24T02:17:35.814370+00:00",
+      "acquisition_seconds": 3506.81437,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-24T01:19:09+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 24, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117838652978167684"
+    },
     "https://www.globenewswire.com/news-release/2026/12/22/3425998/0/en/bion-and-agrifinery-execute-letter-of-intent-to-explore-organic-nitrogen-fertilizer-partnership.html": {
       "acquired": "2026-12-22T14:02:56.051268+00:00",
       "acquisition_seconds": 176.051268,
@@ -7647,22 +7663,6 @@
       "status": "SCARTARE",
       "title": "Treasurer Maria Pappas: Cook County Tax Sale Numbers Hit Lowest Levels in Decades",
       "url": "https://www.prnewswire.com/news-releases/treasurer-maria-pappas-cook-county-tax-sale-numbers-hit-lowest-levels-in-decades-302973884.html"
-    },
-    "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html": {
-      "acquired": "2026-12-22T02:20:32.776396+00:00",
-      "acquisition_seconds": 272.776396,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-22T02:16:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Trident Maritime Systems Announces Strategic Divestiture of Lake Shore Systems",
-      "url": "https://www.prnewswire.com/news-releases/trident-maritime-systems-announces-strategic-divestiture-of-lake-shore-systems-302973250.html"
     },
     "https://www.prnewswire.com/news-releases/trm-equity-acquires-upg-electrical-business-302973854.html": {
       "acquired": "2026-12-22T18:17:36.262761+00:00",
