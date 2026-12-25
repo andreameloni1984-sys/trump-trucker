@@ -1247,15 +1247,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-25T15:30:14.505862+00:00",
+  "updated_at": "2026-12-25T15:32:29.681097+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "5b95bc0a5537534e0e46860c",
+    "TRUTH_ARCHIVE": "cba001e1edcaf69ab8ecca02",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "cba001e1edcaf69ab8ecca02": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 25, 2026, 10:25 AM Original Post MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years. In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, D.C., Memphis, Tennessee, and New Orleans, Louisiana. In D.C., Crime is down 90%, and only getting better. People can’t believe the change. Once closed and failed restaurants are now BOOMING, and the simple task of getting a restaurant re",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-25T15:32:27.817184+00:00",
+      "event_id": "cba001e1edcaf69ab8ecca02",
+      "action_reaction": {
+        "event_id": "cba001e1edcaf69ab8ecca02",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "5b95bc0a5537534e0e46860c": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8562,30 +8585,6 @@
       "event_id": "7b9e38a0ab267d413e6f5880",
       "action_reaction": {
         "event_id": "7b9e38a0ab267d413e6f5880",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "4b4bb37a65be7cfed382b163": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43701",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117661238591305263",
-      "title": "The Market is down more than 6 Trillion Dollars since the Democrats’ rather strange “win” on November 3rd. NASDAQ, by itself, is down 20%. This is 100% due to the fact that the Democrats are “BAD” due to their Anti Growth, and Retribution Only, Policies, and worse. If they don't change, FAST, it wil",
-      "published": "Sun, 22 Nov 2026 17:20:20 +0000",
-      "domains": [
-        "AI_TECH",
-        "RATES_MACRO"
-      ],
-      "text": "The Market is down more than 6 Trillion Dollars since the Democrats’ rather strange “win” on November 3rd. NASDAQ, by itself, is down 20%. This is 100% due to the fact that the Democrats are “BAD” due to their Anti Growth, and Retribution Only, Policies, and worse. If they don't change, FAST, it wil The Market is down more than 6 Trillion Dollars since the Democrats’ rather strange “win” on November 3rd. NASDAQ, by itself, is down 20%. This is 100% due to the fact that the Democrats are “BAD” due to their Anti Growth, and Retribution Only, Policies, and worse. If they don't change, FAST, it will only get worse. But fear not, our Country will soon be STRONG AGAIN — Lots of good things happening! President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T17:25:32.476546+00:00",
-      "event_id": "4b4bb37a65be7cfed382b163",
-      "action_reaction": {
-        "event_id": "4b4bb37a65be7cfed382b163",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21197,7 +21196,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44076": {
-      "at": "2026-12-25T15:30:14.487327+00:00",
+      "at": "2026-12-25T15:32:28.589091+00:00",
       "market": false
     }
   },
