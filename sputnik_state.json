@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-25T21:00:16.516968+00:00",
+  "updated_at": "2026-12-25T21:02:21.916680+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21211,7 +21211,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44076": {
-      "at": "2026-12-25T21:00:16.502654+00:00",
+      "at": "2026-12-25T21:02:21.642751+00:00",
       "market": false
     }
   },
@@ -23700,7 +23700,7 @@
       "0001040273",
       "0001791786"
     ],
-    "vol_date": "2026-12-24",
+    "vol_date": "2026-12-25",
     "cusip_tickers": {
       "037833100": "AAPL",
       "025816109": "AXP",
