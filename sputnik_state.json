@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-25T00:02:17.239899+00:00",
+  "updated_at": "2026-12-25T00:09:13.282790+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1256,6 +1256,37 @@
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "4805b75ee3fdb5809b158780": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44076",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117844033745177599",
+      "title": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "published": "Fri, 25 Dec 2026 00:07:33 +0000",
+      "domains": [
+        "TRADE_POLICY"
+      ],
+      "text": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-25T00:09:12.403391+00:00",
+      "event_id": "4805b75ee3fdb5809b158780",
+      "action_reaction": {
+        "event_id": "4805b75ee3fdb5809b158780",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "c94ba48c3f8b06c754d08f1d": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8558,29 +8589,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "c7ce282738a1eea429c21cc7": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43694",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117660723274437760",
-      "title": "Quote post from November 22, 2026",
-      "published": "Sun, 22 Nov 2026 15:09:17 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 22, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117660722020393630 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T15:19:21.049273+00:00",
-      "event_id": "c7ce282738a1eea429c21cc7",
-      "action_reaction": {
-        "event_id": "c7ce282738a1eea429c21cc7",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13985,7 +13993,8 @@
     "ce8a20a2b9fd6dcfce3d5c43": "2026-12-22T16:45:25.680435+00:00",
     "1e99d27f0d3d7d9b0ac7dc9a": "2026-12-22T17:32:24.706728+00:00",
     "a4dce93ea39092a2db9e9fd1": "2026-12-23T03:27:15.589677+00:00",
-    "83f29920d0f1089e472bddd6": "2026-12-23T23:36:11.957398+00:00"
+    "83f29920d0f1089e472bddd6": "2026-12-23T23:36:11.957398+00:00",
+    "4805b75ee3fdb5809b158780": "2026-12-25T00:09:12.403378+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20846,7 +20855,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 39,
+    "Trump": 40,
     "chiamate al mercato": 0,
     "quote/comunicati": 14,
     "operazioni miliardari": 11
@@ -21183,6 +21192,10 @@
     },
     "https://www.trumpstruth.org/statuses/44072": {
       "at": "2026-12-24T23:33:29.945894+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44076": {
+      "at": "2026-12-25T00:09:12.413787+00:00",
       "market": false
     }
   },
