@@ -1815,8 +1815,8 @@
       "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a"
     },
     "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3": {
-      "acquired": "2026-12-23T10:17:29.683779+00:00",
-      "acquisition_seconds": 149.683779,
+      "acquired": "2026-12-25T10:15:29.210961+00:00",
+      "acquisition_seconds": 46829.210961,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1824,7 +1824,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-23T10:15:00+00:00",
+      "published": "2026-12-24T21:15:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -1877,6 +1877,22 @@
       "status": "SCARTARE",
       "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
       "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961"
+    },
+    "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581": {
+      "acquired": "2026-12-25T10:15:29.210961+00:00",
+      "acquisition_seconds": 629.210961,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-25T10:05:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+      "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581"
     },
     "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125": {
       "acquired": "2026-12-24T10:02:41.041622+00:00",
