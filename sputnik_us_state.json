@@ -217,6 +217,38 @@
       "title": "Video post from December 25, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117848364614888566"
     },
+    "https://truthsocial.com/@realDonaldTrump/117848366409136527": {
+      "acquired": "2026-12-25T19:17:50.433812+00:00",
+      "acquisition_seconds": 2906.433812,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-25T18:29:24+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT @realDonaldTrumpMERRY CHRISTMAS TO ALL! Have a great day — It will be an incredible year for America! President DONALD J. TRUMP",
+      "url": "https://truthsocial.com/@realDonaldTrump/117848366409136527"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117848366522164562": {
+      "acquired": "2026-12-25T19:17:50.433812+00:00",
+      "acquisition_seconds": 2904.433812,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-25T18:29:26+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT @realDonaldTrumpMERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, wher",
+      "url": "https://truthsocial.com/@realDonaldTrump/117848366522164562"
+    },
     "https://www.govinfo.gov/app/details/BILLS-119hjres224rds": {
       "acquired": "2026-12-25T02:47:51.402366+00:00",
       "acquisition_seconds": 767.402366,
@@ -1674,8 +1706,8 @@
       "url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec"
     },
     "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8": {
-      "acquired": "2026-12-23T19:32:39.543274+00:00",
-      "acquisition_seconds": 999.543274,
+      "acquired": "2026-12-25T19:17:50.420908+00:00",
+      "acquisition_seconds": 85670.420908,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1683,7 +1715,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-23T19:16:00+00:00",
+      "published": "2026-12-24T19:30:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
