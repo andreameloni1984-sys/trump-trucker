@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-25T21:45:15.110234+00:00",
+  "updated_at": "2026-12-25T21:47:18.140227+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21211,7 +21211,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44076": {
-      "at": "2026-12-25T21:45:15.092173+00:00",
+      "at": "2026-12-25T21:47:17.865669+00:00",
       "market": false
     }
   },
@@ -22314,7 +22314,9 @@
         "eurusd": 1.0668,
         "eur": 100.0,
         "shares": 17.70608426515249,
-        "checks": {},
+        "checks": {
+          "1 settimana": 0.87
+        },
         "bench_price": 727.39
       },
       "F4|0001067983|DAL|2026-12-16": {
