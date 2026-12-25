@@ -1247,15 +1247,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-25T11:00:14.357122+00:00",
+  "updated_at": "2026-12-25T11:02:20.291848+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "48b4d599e78af82506e7d5fd",
+    "TRUTH_ARCHIVE": "f788e442f454f2f6466cea64",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "f788e442f454f2f6466cea64": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 25, 2026, 6:00 AM Original Post Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https:// abcnews.com/International/witk off-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597 abcnews.com Witkoff, Kushner oversee Russia-Ukraine prisoner exchange Ukraine and Russia agreed to the largest exchange since the war began. Donald J. Trump @realDonaldTrump · December 24, 2026, 7:07 PM Original Post I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 24, 2026, 7:04 AM Original Post Donald J. Trump @realDonaldTrump · December 23, 2026, 8:19 PM Original Post Do",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-25T11:02:19.083179+00:00",
+      "event_id": "f788e442f454f2f6466cea64",
+      "action_reaction": {
+        "event_id": "f788e442f454f2f6466cea64",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "48b4d599e78af82506e7d5fd": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8561,29 +8584,6 @@
       "event_id": "5218385b162ce83315196fa7",
       "action_reaction": {
         "event_id": "5218385b162ce83315196fa7",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "8f2feb3f9d61a07a22adee5c": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43698",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117660772187019609",
-      "title": "Quote post from November 22, 2026",
-      "published": "Sun, 22 Nov 2026 15:21:43 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 22, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117660771450282590 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T15:26:10.014659+00:00",
-      "event_id": "8f2feb3f9d61a07a22adee5c",
-      "action_reaction": {
-        "event_id": "8f2feb3f9d61a07a22adee5c",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21195,7 +21195,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44076": {
-      "at": "2026-12-25T11:00:14.345604+00:00",
+      "at": "2026-12-25T11:02:19.875710+00:00",
       "market": false
     }
   },
