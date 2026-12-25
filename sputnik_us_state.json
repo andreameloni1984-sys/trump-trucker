@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117837976506616897": {
-      "acquired": "2026-12-23T22:32:38.346406+00:00",
-      "acquisition_seconds": 332.621621,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-23T22:27:07.066000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: https://www. youtube.com/watch?v=OM8uxnfCqw o",
-      "url": "https://truthsocial.com/@realDonaldTrump/117837976506616897"
-    },
     "https://truthsocial.com/@realDonaldTrump/117838237324657769": {
       "acquired": "2026-12-23T23:47:41.967617+00:00",
       "acquisition_seconds": 856.153586,
