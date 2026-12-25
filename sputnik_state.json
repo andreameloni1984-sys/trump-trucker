@@ -1247,15 +1247,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-25T00:15:13.438157+00:00",
+  "updated_at": "2026-12-25T00:17:25.239729+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "c94ba48c3f8b06c754d08f1d",
+    "TRUTH_ARCHIVE": "48b4d599e78af82506e7d5fd",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "48b4d599e78af82506e7d5fd": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 24, 2026, 7:07 PM Original Post I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 24, 2026, 7:04 AM Original Post Donald J. Trump @realDonaldTrump · December 23, 2026, 8:19 PM Original Post Donald J. Trump @realDonaldTrump · December 23, 2026, 6:48 PM Original Post Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 23, 2026, 6:35 PM Original Post The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-25T00:17:24.247788+00:00",
+      "event_id": "48b4d599e78af82506e7d5fd",
+      "action_reaction": {
+        "event_id": "48b4d599e78af82506e7d5fd",
+        "event_type": "TRADE_DE_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "4805b75ee3fdb5809b158780": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8561,29 +8584,6 @@
       "event_id": "8f2feb3f9d61a07a22adee5c",
       "action_reaction": {
         "event_id": "8f2feb3f9d61a07a22adee5c",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "4389bb33aefe8a886b22dfe0": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43696",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117660716526739941",
-      "title": "Quote post from November 22, 2026",
-      "published": "Sun, 22 Nov 2026 15:07:34 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 22, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117660715234270781 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T15:19:21.049391+00:00",
-      "event_id": "4389bb33aefe8a886b22dfe0",
-      "action_reaction": {
-        "event_id": "4389bb33aefe8a886b22dfe0",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21195,7 +21195,7 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44076": {
-      "at": "2026-12-25T00:15:13.426615+00:00",
+      "at": "2026-12-25T00:17:24.874294+00:00",
       "market": false
     }
   },
@@ -22264,7 +22264,9 @@
         "eurusd": 1.073,
         "eur": 100.0,
         "shares": 3.354184205014666,
-        "checks": {},
+        "checks": {
+          "1 settimana": 4.48
+        },
         "bench_price": 719.14
       },
       "CLUSTER|LIS|2026-12-18": {
