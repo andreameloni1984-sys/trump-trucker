@@ -589,6 +589,23 @@
       "title": "Video post from December 24, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117841189766628822"
     },
+    "https://truthsocial.com/@realDonaldTrump/117844033745177599": {
+      "acquired": "2026-12-25T00:17:37.292907+00:00",
+      "acquisition_seconds": 604.800416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "tariffs",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-25T00:07:33.190000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a Happy New Year to our great U.S. Coal Miners. President DONALD J. TRUMP",
+      "url": "https://truthsocial.com/@realDonaldTrump/117844033745177599"
+    },
     "https://www.globenewswire.com/news-release/2026/12/23/3426552/0/en/brookfield-agrees-to-sell-arc-infrastructure-to-the-state-of-western-australia.html": {
       "acquired": "2026-12-23T03:02:46.399942+00:00",
       "acquisition_seconds": 1366.399942,
@@ -2430,8 +2447,8 @@
       "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad"
     },
     "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb": {
-      "acquired": "2026-12-23T10:16:17.609557+00:00",
-      "acquisition_seconds": 36377.609557,
+      "acquired": "2026-12-25T00:17:37.372956+00:00",
+      "acquisition_seconds": 13657.372956,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2439,7 +2456,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-23T00:10:00+00:00",
+      "published": "2026-12-24T20:30:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
