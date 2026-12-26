@@ -1,17 +1,6 @@
 {
  "version": 1,
- "trump": [
-  {
-   "title": "I have just signed documents imposing a 100% Tariff on Anthracite Coal Imports that will make our coal mines BOOM, while at the same time providing additional National Security. Merry Christmas and a ",
-   "published": "2026-12-25T00:07:33+00:00",
-   "url": "https://www.trumpstruth.org/statuses/44076",
-   "source": "Truth Social (Trump)",
-   "domains": [
-    "TRADE_POLICY"
-   ],
-   "bias": []
-  }
- ],
+ "trump": [],
  "money": [
   {
    "kind": "TRADE",
@@ -235,5 +224,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-25T00:09:12.414735+00:00"
+ "updated_at": "2026-12-26T00:09:25.490180+00:00"
 }
