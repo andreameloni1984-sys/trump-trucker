@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-26T20:27:11.860731+00:00",
+  "updated_at": "2026-12-26T23:02:37.411705+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13161,7 +13161,7 @@
       "cusip": ""
     }
   },
-  "morning_brief_date": "2026-12-26",
+  "morning_brief_date": "2026-12-27",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
