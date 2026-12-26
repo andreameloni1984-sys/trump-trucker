@@ -919,8 +919,8 @@
       "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8"
     },
     "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a": {
-      "acquired": "2026-12-24T16:18:31.950024+00:00",
-      "acquisition_seconds": 211.950024,
+      "acquired": "2026-12-26T16:15:37.665415+00:00",
+      "acquisition_seconds": 72217.665415,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -928,7 +928,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-24T16:15:00+00:00",
+      "published": "2026-12-25T20:12:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
@@ -1126,38 +1126,6 @@
       "title": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
       "url": "https://www.prnewswire.com/news-releases/huaan-securities-industry-research-centre-supporting-emerging-industries-through-sector-research-302975031.html"
     },
-    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-albemarle-corporation---alb-302974850.html": {
-      "acquired": "2026-12-24T16:17:06.928047+00:00",
-      "acquisition_seconds": 126.928047,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-24T16:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Albemarle Corporation - ALB",
-      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-albemarle-corporation---alb-302974850.html"
-    },
-    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974849.html": {
-      "acquired": "2026-12-24T16:17:06.928047+00:00",
-      "acquisition_seconds": 726.928047,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-24T16:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Aurora Innovation, Inc. - AUR",
-      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-aurora-innovation-inc---aur-302974849.html"
-    },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-beyond-meat-inc---bynd-302974857.html": {
       "acquired": "2026-12-24T16:32:47.567758+00:00",
       "acquisition_seconds": 767.567758,
@@ -1253,22 +1221,6 @@
       "status": "SCARTARE",
       "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of D-Market Elektronik Hizmetler ve Ticaret A.S. - HEPS",
       "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-d-market-elektronik-hizmetler-ve-ticaret-as---heps-302974866.html"
-    },
-    "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302974859.html": {
-      "acquired": "2026-12-24T16:17:06.928047+00:00",
-      "acquisition_seconds": 426.928047,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-24T16:10:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Ford Motor Company - F",
-      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-ford-motor-company---f-302974859.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-hormel-foods-corporation---hrl-302974874.html": {
       "acquired": "2026-12-24T17:32:37.931800+00:00",
