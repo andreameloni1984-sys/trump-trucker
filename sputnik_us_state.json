@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117838297741606497": {
-      "acquired": "2026-12-24T00:02:36.956282+00:00",
-      "acquisition_seconds": 829.232807,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-23T23:48:48.723000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117838297741606497"
-    },
     "https://truthsocial.com/@realDonaldTrump/117838652978167684": {
       "acquired": "2026-12-24T02:17:35.814370+00:00",
       "acquisition_seconds": 3506.81437,
