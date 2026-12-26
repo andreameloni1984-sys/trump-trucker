@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-26T08:02:34.737492+00:00",
+  "updated_at": "2026-12-26T12:02:19.539843+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20886,10 +20886,6 @@
   "analyst_posts_seen": {
     "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/": {
       "at": "2026-11-26T14:29:46.154159+00:00",
-      "market": false
-    },
-    "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/": {
-      "at": "2026-11-26T12:00:26.274370+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/43731": {
