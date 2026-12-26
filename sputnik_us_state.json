@@ -839,8 +839,8 @@
       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3"
     },
     "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625": {
-      "acquired": "2026-12-24T13:16:18.473446+00:00",
-      "acquisition_seconds": 78.473446,
+      "acquired": "2026-12-26T13:17:44.279708+00:00",
+      "acquisition_seconds": 64964.279708,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -848,10 +848,10 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-24T13:15:00+00:00",
+      "published": "2026-12-25T19:15:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
-      "title": "I’m the Secret Santa for an unpopular coworker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People?’",
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
       "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625"
     },
     "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd": {
@@ -1013,22 +1013,6 @@
       "status": "SCARTARE",
       "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
       "url": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0"
-    },
-    "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39": {
-      "acquired": "2026-12-24T13:16:18.473446+00:00",
-      "acquisition_seconds": 78.473446,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-24T13:15:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39"
     },
     "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb": {
       "acquired": "2026-12-26T12:47:31.461917+00:00",
