@@ -1247,7 +1247,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-26T02:02:19.279347+00:00",
+  "updated_at": "2026-12-26T02:17:18.974919+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -22336,7 +22336,9 @@
         "eurusd": 1.0671,
         "eur": 100.0,
         "shares": 1.3036557441333927,
-        "checks": {},
+        "checks": {
+          "1 settimana": 2.35
+        },
         "bench_price": 727.39
       },
       "F4|0001067983|DAL|2026-12-17": {
@@ -22351,7 +22353,9 @@
         "eurusd": 1.0671,
         "eur": 100.0,
         "shares": 1.3036557441333927,
-        "checks": {},
+        "checks": {
+          "1 settimana": 2.35
+        },
         "bench_price": 727.39
       },
       "F4|0001067983|DAL|2026-12-18": {
@@ -22366,7 +22370,9 @@
         "eurusd": 1.0671,
         "eur": 100.0,
         "shares": 1.3036557441333927,
-        "checks": {},
+        "checks": {
+          "1 settimana": 2.35
+        },
         "bench_price": 727.39
       },
       "CLUSTER|FSSL|2026-12-21": {
