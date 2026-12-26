@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117838652978167684": {
-      "acquired": "2026-12-24T02:17:35.814370+00:00",
-      "acquisition_seconds": 3506.81437,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-24T01:19:09+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 24, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117838652978167684"
-    },
     "https://truthsocial.com/@realDonaldTrump/117841189766628822": {
       "acquired": "2026-12-24T13:02:39.715295+00:00",
       "acquisition_seconds": 3502.715295,
@@ -180,6 +164,22 @@
       "status": "SCARTARE",
       "title": "RT @realDonaldTrumpMERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, wher",
       "url": "https://truthsocial.com/@realDonaldTrump/117848366522164562"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117849843840720612": {
+      "acquired": "2026-12-26T01:32:33.792280+00:00",
+      "acquisition_seconds": 2845.79228,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-26T00:45:08+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 26, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117849843840720612"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hjres224rds": {
       "acquired": "2026-12-25T02:47:51.402366+00:00",
