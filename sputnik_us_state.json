@@ -822,6 +822,22 @@
       "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
       "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb"
     },
+    "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a": {
+      "acquired": "2026-12-26T14:14:12.563102+00:00",
+      "acquisition_seconds": 612.563102,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-26T14:04:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "url": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a"
+    },
     "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3": {
       "acquired": "2026-12-25T10:15:29.210961+00:00",
       "acquisition_seconds": 46829.210961,
@@ -1110,22 +1126,6 @@
       "title": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
       "url": "https://www.prnewswire.com/news-releases/eightco-holdings-evidenzia-i-rapidi-progressi-dellia-di-openai-la-crescente-adozione-a-livello-globale-e-linvestimento-previsto-in-rs-di-212-miliardi-di-dollari-302974903.html"
     },
-    "https://www.prnewswire.com/news-releases/el-experto-en-seguros-jose-gomez-de-chicago-comparte-como-elegir-un-agente-de-seguros-de-confianza-en-un-nuevo-articulo-de-hellonation-840763231.html": {
-      "acquired": "2026-12-24T14:16:19.438451+00:00",
-      "acquisition_seconds": 679.438451,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-24T14:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "El experto en seguros José Gómez de Chicago comparte cómo elegir un agente de seguros de confianza en un nuevo artículo de HelloNation",
-      "url": "https://www.prnewswire.com/news-releases/el-experto-en-seguros-jose-gomez-de-chicago-comparte-como-elegir-un-agente-de-seguros-de-confianza-en-un-nuevo-articulo-de-hellonation-840763231.html"
-    },
     "https://www.prnewswire.com/news-releases/huaan-securities-industry-research-centre-supporting-emerging-industries-through-sector-research-302975031.html": {
       "acquired": "2026-12-26T08:17:22.162536+00:00",
       "acquisition_seconds": 682.162536,
@@ -1141,22 +1141,6 @@
       "status": "SCARTARE",
       "title": "Huaan Securities Industry Research Centre: Supporting Emerging Industries Through Sector Research",
       "url": "https://www.prnewswire.com/news-releases/huaan-securities-industry-research-centre-supporting-emerging-industries-through-sector-research-302975031.html"
-    },
-    "https://www.prnewswire.com/news-releases/insurance-expert-jose-gomez-of-chicago-shares-how-to-choose-a-trusted-insurance-agent-in-new-hellonation-feature-302974606.html": {
-      "acquired": "2026-12-24T14:16:19.438451+00:00",
-      "acquisition_seconds": 679.438451,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-24T14:05:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Insurance Expert Jose Gomez of Chicago Shares How to Choose a Trusted Insurance Agent in New HelloNation Feature",
-      "url": "https://www.prnewswire.com/news-releases/insurance-expert-jose-gomez-of-chicago-shares-how-to-choose-a-trusted-insurance-agent-in-new-hellonation-feature-302974606.html"
     },
     "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-albemarle-corporation---alb-302974850.html": {
       "acquired": "2026-12-24T16:17:06.928047+00:00",
