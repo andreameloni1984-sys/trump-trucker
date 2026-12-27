@@ -98,20 +98,6 @@
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
     },
-    "e0c78bc8b26e57ed2abc2adf": {
-      "source": "SEC_EDGAR",
-      "cik": "0001849635",
-      "accession": "0001437749-26-029174",
-      "form": "8-K",
-      "filed_at": "2026-08-28",
-      "primary_document": "djt20260824_8k.htm",
-      "company": "Trump Media & Technology Group Corp.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926029174/djt20260824_8k.htm",
-      "event_id": "e0c78bc8b26e57ed2abc2adf",
-      "evidence": "PRIMARY_DOCUMENT",
-      "status": "CONFIRMED",
-      "transaction_type": "DISCLOSURE_ONLY"
-    },
     "821ecbe46353fea6eddf1617": {
       "source": "SEC_EDGAR",
       "cik": "0001067983",
@@ -1247,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-26T23:09:28.189751+00:00",
+  "updated_at": "2026-12-27T00:00:13.027106+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
