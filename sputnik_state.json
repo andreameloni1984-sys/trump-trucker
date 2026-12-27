@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-27T21:24:17.841301+00:00",
+  "updated_at": "2026-12-27T21:27:28.212135+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1242,6 +1242,71 @@
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "9df80e76c0b1edc4634805b9": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44093",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117860385300539003",
+      "title": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in",
+      "published": "Sun, 27 Dec 2026 21:25:58 +0000",
+      "domains": [
+        "DEFENSE",
+        "RATES_MACRO"
+      ],
+      "text": "Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in Interest Expense is our Number One cost, higher than the Military, or anything else! With Switzerland at ZERO, only because we buy so much from them, and other countries near ZERO, the United States has to seriously look at its going forward Cost Structure. We should pay the lowest Interest Rates in the World because almost all of these countries that are paying a lower Interest Rate than us, are being substantially subsidized by the United States, and they are far less credit worthy. The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy. When they destroy our Wealth, and refuse to allow the Great Economic Engine, that over the last two years has been built, to not do the job for which it was intended, very bad things happen, and happen FAST. The United States of America should have THE LOWEST INTEREST RATE IN THE WORLD! President DONALD J. TRUMP View image",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-27T21:27:25.847847+00:00",
+      "event_id": "9df80e76c0b1edc4634805b9",
+      "action_reaction": {
+        "event_id": "9df80e76c0b1edc4634805b9",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
+    "98bcc5b63f48a03ce07c9e80": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44092",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117860386332225859",
+      "title": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems",
+      "published": "Sun, 27 Dec 2026 21:26:13 +0000",
+      "domains": [
+        "AGRICULTURE",
+        "AI_TECH",
+        "TRADE_POLICY"
+      ],
+      "text": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History — Now, all of that is DEAD — And this, in order to show false bravado, and how “tough” certain Senators are. We already have Legislation that gives us the powers necessary to do what has to be done to protect Chips, etc. Remember, almost all Chips are made in China (Taiwan!), but I’m the one solving that problem because the Biggest Chipma",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-27T21:27:25.847257+00:00",
+      "event_id": "98bcc5b63f48a03ce07c9e80",
+      "action_reaction": {
+        "event_id": "98bcc5b63f48a03ce07c9e80",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "bf67a1bd94015598eec2d3e8": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8536,55 +8601,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "91e868ce3c53c70aebccb79f": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 23, 2026, 12:08 AM Original Post Donald J. Trump @realDonaldTrump · November 23, 2026, 12:07 AM Original Post Donald J. Trump @realDonaldTrump · November 23, 2026, 12:07 AM Original Post Donald J. Trump @realDonaldTrump · November 22, 2026, 9:54 PM Original Post I hope the Board of Nvidia rehires Jensen Huang. It would be the best thing for the Company, and also, for the U.S.A. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 22, 2026, 4:53 PM Original Post It’s incredible that Somalians have been able to completely take over the once great State of Minnesota. They own it, “lock, stock, and barrel” and, almost 95% are on some form of welfare. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 22, 2026, 4:49 PM Original Post Isn’t it interesting that Oil prices have dropped precipitously after the Midterm Elections? I said that was going to happen.",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T05:09:39.483030+00:00",
-      "event_id": "91e868ce3c53c70aebccb79f",
-      "action_reaction": {
-        "event_id": "91e868ce3c53c70aebccb79f",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "d844fc8f59b9aaff9f2d4d52": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA",
-        "RATES_MACRO"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 22, 2026, 9:54 PM Original Post I hope the Board of Nvidia rehires Jensen Huang. It would be the best thing for the Company, and also, for the U.S.A. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 22, 2026, 4:53 PM Original Post It’s incredible that Somalians have been able to completely take over the once great State of Minnesota. They own it, “lock, stock, and barrel” and, almost 95% are on some form of welfare. MAKE AMERICA GREAT AGAIN! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 22, 2026, 4:49 PM Original Post Isn’t it interesting that Oil prices have dropped precipitously after the Midterm Elections? I said that was going to happen. The whole thing is a Giant Hoax! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 22, 2026, 4:47 PM Original Post As everyone remembers, I predicted two things concerning the November 3rd Midterm Elections. On",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T03:10:28.675810+00:00",
-      "event_id": "d844fc8f59b9aaff9f2d4d52",
-      "action_reaction": {
-        "event_id": "d844fc8f59b9aaff9f2d4d52",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13991,7 +14007,9 @@
     "a4dce93ea39092a2db9e9fd1": "2026-12-23T03:27:15.589677+00:00",
     "83f29920d0f1089e472bddd6": "2026-12-23T23:36:11.957398+00:00",
     "4805b75ee3fdb5809b158780": "2026-12-25T00:09:12.403378+00:00",
-    "f901e506bf4f473730acad66": "2026-12-27T17:06:14.257492+00:00"
+    "f901e506bf4f473730acad66": "2026-12-27T17:06:14.257492+00:00",
+    "98bcc5b63f48a03ce07c9e80": "2026-12-27T21:27:25.847243+00:00",
+    "9df80e76c0b1edc4634805b9": "2026-12-27T21:27:25.847841+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20853,7 +20871,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 40,
+    "Trump": 42,
     "chiamate al mercato": 0,
     "quote/comunicati": 14,
     "operazioni miliardari": 11
@@ -21149,7 +21167,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-27T21:24:17.827789+00:00",
+      "at": "2026-12-27T21:27:25.863152+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44092": {
+      "at": "2026-12-27T21:27:25.863152+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44093": {
+      "at": "2026-12-27T21:27:25.863152+00:00",
       "market": false
     }
   },
