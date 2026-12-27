@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-27T15:45:14.390258+00:00",
+  "updated_at": "2026-12-27T17:06:15.296511+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1242,6 +1242,29 @@
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "f901e506bf4f473730acad66": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44088",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117859348987577600",
+      "title": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and radical jihadists. To",
+      "published": "Sun, 27 Dec 2026 17:02:25 +0000",
+      "domains": [
+        "RATES_MACRO"
+      ],
+      "text": "Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and radical jihadists. To Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Dollars from the American People, and who are sending this money back to Somalia where it routinely winds up in the hands of criminals, terrorists, and radical jihadists. To stop these scammers, and protect American National Security, I am directing my Administration to institute a BAN on these money transfers from the United States to Somalia known as “remittances.” This will soon be fully-implemented via an upcoming Executive Order. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-27T17:06:14.257506+00:00",
+      "event_id": "f901e506bf4f473730acad66",
+      "action_reaction": {
+        "event_id": "f901e506bf4f473730acad66",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "cc6ba033779c79361f0c6556": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8568,30 +8591,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "c465dfe433a2d7a1d89ad14a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43706",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117662290160182921",
-      "title": "As everyone remembers, I predicted two things concerning the November 3rd Midterm Elections. One, that if the Democrats win, the Stock Markets would go down, substantially, which they have, and two, that the Islamic Republic of Iran, which has killed 81,000 protestors as of today, will grow more agg",
-      "published": "Sun, 22 Nov 2026 21:47:46 +0000",
-      "domains": [
-        "ENERGY",
-        "DEFENSE"
-      ],
-      "text": "As everyone remembers, I predicted two things concerning the November 3rd Midterm Elections. One, that if the Democrats win, the Stock Markets would go down, substantially, which they have, and two, that the Islamic Republic of Iran, which has killed 81,000 protestors as of today, will grow more agg As everyone remembers, I predicted two things concerning the November 3rd Midterm Elections. One, that if the Democrats win, the Stock Markets would go down, substantially, which they have, and two, that the Islamic Republic of Iran, which has killed 81,000 protestors as of today, will grow more aggressive in their attacks, which has also occurred. Iran has launched more drones and missiles in the last week than at any time for over a year. Don’t worry, they’ve all been knocked down, and done no damage. Iranian leaders consider the Democrats weak, ineffective, and Country destroying, but I won’t let that happen! Both the Dems and Iran fought like hell to keep the Oil price up as long as possible and, since the Election, the Oil price has dropped by a record level. Too bad the Voters didn’t understand this before they pulled the trigger, but the whole Election was very “strange.” In the end, America will win! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-22T21:49:01.126458+00:00",
-      "event_id": "c465dfe433a2d7a1d89ad14a",
-      "action_reaction": {
-        "event_id": "c465dfe433a2d7a1d89ad14a",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -13997,7 +13996,8 @@
     "1e99d27f0d3d7d9b0ac7dc9a": "2026-12-22T17:32:24.706728+00:00",
     "a4dce93ea39092a2db9e9fd1": "2026-12-23T03:27:15.589677+00:00",
     "83f29920d0f1089e472bddd6": "2026-12-23T23:36:11.957398+00:00",
-    "4805b75ee3fdb5809b158780": "2026-12-25T00:09:12.403378+00:00"
+    "4805b75ee3fdb5809b158780": "2026-12-25T00:09:12.403378+00:00",
+    "f901e506bf4f473730acad66": "2026-12-27T17:06:14.257492+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21152,6 +21152,10 @@
     },
     "https://www.trumpstruth.org/statuses/44076": {
       "at": "2026-12-26T00:06:13.857524+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44088": {
+      "at": "2026-12-27T17:06:14.274365+00:00",
       "market": false
     }
   },
