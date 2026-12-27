@@ -1233,15 +1233,49 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-27T21:30:13.448638+00:00",
+  "updated_at": "2026-12-27T21:32:21.646064+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "bf67a1bd94015598eec2d3e8",
+    "TRUTH_ARCHIVE": "1ad4f2f1338894efa0603249",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "1ad4f2f1338894efa0603249": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AGRICULTURE",
+        "DEFENSE",
+        "AI_TECH",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 27, 2026, 4:26 PM Original Post I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China, a country which no one has been tougher on than President Donald J. Trump. It was me, if you remember, many years ago, who called out the problems of allowing China to dominate World Trade. I was the lone voice into the wind, and now I am the lone voice of reason in the exact opposite direction. Importantly, the Export Controls Modernization Act of 2026 hurts the Farmers of the United States more than any other Legislation ever put forth. These are Farm purchases, the magnitude of which, would have transformed the Heartland. China was preparing to double its purchase of Agriculture, including Soybeans, Wheat, Corn, Pork, and everything else, with the Biggest Ag Order, by far, in American History — Now, all of that is DEAD — And t",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-27T21:32:20.165300+00:00",
+      "event_id": "1ad4f2f1338894efa0603249",
+      "action_reaction": {
+        "event_id": "1ad4f2f1338894efa0603249",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "9df80e76c0b1edc4634805b9": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8574,29 +8608,6 @@
       "action_reaction": {
         "event_id": "ea1279af08e3e0c508a69d4b",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "11f7d39b735e5ecbbcd55032": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43711",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117664023227213831",
-      "title": "Quote post from November 23, 2026",
-      "published": "Mon, 23 Nov 2026 05:08:30 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 23, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117664020137490731 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T05:09:40.224149+00:00",
-      "event_id": "11f7d39b735e5ecbbcd55032",
-      "action_reaction": {
-        "event_id": "11f7d39b735e5ecbbcd55032",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21167,15 +21178,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-27T21:30:13.432091+00:00",
+      "at": "2026-12-27T21:32:20.879730+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-27T21:30:13.432091+00:00",
+      "at": "2026-12-27T21:32:20.879730+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-27T21:30:13.432091+00:00",
+      "at": "2026-12-27T21:32:20.879730+00:00",
       "market": false
     }
   },
