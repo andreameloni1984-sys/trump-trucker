@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-27T14:18:13.896109+00:00",
+  "updated_at": "2026-12-27T14:51:12.098191+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20866,10 +20866,6 @@
   },
   "analyst_report_week": "2026-W52",
   "analyst_posts_seen": {
-    "https://www.trumpstruth.org/statuses/43745": {
-      "at": "2026-11-27T14:51:07.943561+00:00",
-      "market": false
-    },
     "https://www.trumpstruth.org/statuses/43746": {
       "at": "2026-11-27T15:42:13.903717+00:00",
       "market": false
