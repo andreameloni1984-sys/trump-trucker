@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117847642946250770": {
-      "acquired": "2026-12-25T15:32:43.143485+00:00",
-      "acquisition_seconds": 438.468852,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-25T15:25:25.229000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowes",
-      "url": "https://truthsocial.com/@realDonaldTrump/117847642946250770"
-    },
     "https://truthsocial.com/@realDonaldTrump/117848048572416243": {
       "acquired": "2026-12-25T18:02:40.485806+00:00",
       "acquisition_seconds": 3246.485806,
@@ -466,6 +449,22 @@
       "status": "SCARTARE",
       "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
       "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7"
+    },
+    "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2": {
+      "acquired": "2026-12-27T15:32:37.523812+00:00",
+      "acquisition_seconds": 457.523812,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-27T15:25:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2"
     },
     "https://www.prnewswire.com/news-releases/cerebras-systems-inc-nasdaq-cbrs-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302975009.html": {
       "acquired": "2026-12-27T11:47:30.463040+00:00",
