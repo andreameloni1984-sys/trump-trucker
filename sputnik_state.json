@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-27T00:00:13.027106+00:00",
+  "updated_at": "2026-12-27T00:02:22.816247+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21274,7 +21274,7 @@
       }
     },
     "benchmark_start": 679.17,
-    "checked": "2026-12-26"
+    "checked": "2026-12-27"
   },
   "radar": {
     "open": {
