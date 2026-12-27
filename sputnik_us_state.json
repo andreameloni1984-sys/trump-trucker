@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117846600589294507": {
-      "acquired": "2026-12-25T11:02:33.803464+00:00",
-      "acquisition_seconds": 134.18532,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-25T11:00:20.123000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: https:// abcnews.com/International/witk off-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
-      "url": "https://truthsocial.com/@realDonaldTrump/117846600589294507"
-    },
     "https://truthsocial.com/@realDonaldTrump/117847312579250729": {
       "acquired": "2026-12-25T14:02:50.466667+00:00",
       "acquisition_seconds": 86.792462,
