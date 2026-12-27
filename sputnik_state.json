@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-27T00:02:22.816247+00:00",
+  "updated_at": "2026-12-27T00:39:13.546005+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20870,10 +20870,6 @@
   },
   "analyst_report_week": "2026-W52",
   "analyst_posts_seen": {
-    "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/": {
-      "at": "2026-11-27T00:36:48.866906+00:00",
-      "market": false
-    },
     "https://www.trumpstruth.org/statuses/43734": {
       "at": "2026-11-27T05:12:10.395669+00:00",
       "market": false
