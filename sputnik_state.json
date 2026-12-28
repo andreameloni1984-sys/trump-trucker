@@ -1233,15 +1233,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T16:00:27.828465+00:00",
+  "updated_at": "2026-12-28T16:02:20.299346+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "da99c839fae47fe3991a5a41",
+    "TRUTH_ARCHIVE": "aa792b1e26cc1d16e4fe04c9",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "aa792b1e26cc1d16e4fe04c9": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 11:00 AM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 8:29 AM Original Post Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT Donald J. Trump @realDonaldTrump · December 28, 2026, 2:08 AM Original Post A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of Americ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T16:02:19.340943+00:00",
+      "event_id": "aa792b1e26cc1d16e4fe04c9",
+      "action_reaction": {
+        "event_id": "aa792b1e26cc1d16e4fe04c9",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "da99c839fae47fe3991a5a41": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8611,29 +8633,6 @@
       "action_reaction": {
         "event_id": "683b4f99d2209a1b556cbc4e",
         "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "eb290bb915ae61eb8d59cfe6": {
-      "source": "WHITE_HOUSE_RSS",
-      "feed_url": "https://www.whitehouse.gov/feed/",
-      "url": "https://www.whitehouse.gov/releases/2026/11/icymi-white-house-convenes-elite-team-to-prevent-air-traffic-outages-ahead-of-thanksgiving/",
-      "primary_url": "",
-      "title": "ICYMI: “White House Convenes Elite Team To Prevent Air Traffic Outages Ahead Of Thanksgiving”",
-      "published": "Mon, 23 Nov 2026 16:11:31 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "ICYMI: “White House Convenes Elite Team To Prevent Air Traffic Outages Ahead Of Thanksgiving” As millions of Americans prepare to travel for the Thanksgiving holiday, President Donald J. Trump is making sure the skies stay open and the systems run smoothly. Under President Trump’s leadership, the White House has assembled an elite, interagency team to keep America’s air traffic control systems strong and reliable throughout the holiday season. From […] The post ICYMI: “White House Convenes Elite Team To Prevent Air Traffic Outages Ahead Of Thanksgiving” appeared first on The White House.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T16:24:39.863100+00:00",
-      "event_id": "eb290bb915ae61eb8d59cfe6",
-      "action_reaction": {
-        "event_id": "eb290bb915ae61eb8d59cfe6",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21201,19 +21200,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-28T16:00:27.810933+00:00",
+      "at": "2026-12-28T16:02:19.679056+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T16:00:27.810933+00:00",
+      "at": "2026-12-28T16:02:19.679056+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T16:00:27.810933+00:00",
+      "at": "2026-12-28T16:02:19.679056+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T16:00:27.810933+00:00",
+      "at": "2026-12-28T16:02:19.679056+00:00",
       "market": false
     }
   },
@@ -23767,8 +23766,6 @@
   },
   "insiders": {
     "seen": [
-      "0001065088-26-000261",
-      "0001628280-26-080462",
       "0001193125-26-503367",
       "0001022671-26-000196",
       "0001493152-26-057485",
@@ -25766,7 +25763,9 @@
       "0001193125-26-509556",
       "0002144594-26-000008",
       "0000921895-26-003399",
-      "0001174567-26-000008"
+      "0001174567-26-000008",
+      "0001193125-26-509724",
+      "0001415199-26-000008"
     ],
     "queue": [],
     "buys": {
