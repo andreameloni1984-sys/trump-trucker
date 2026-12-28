@@ -1233,15 +1233,49 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T05:45:13.438311+00:00",
+  "updated_at": "2026-12-28T05:47:19.786486+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "04bcfb47d43c436f81f7b4e4",
+    "TRUTH_ARCHIVE": "a58b37f6c3d4e10cc2aeb8ba",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "a58b37f6c3d4e10cc2aeb8ba": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AGRICULTURE",
+        "DEFENSE",
+        "AI_TECH",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 12:31 AM Original Post Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: https://www. newsmax.com/newsfront/trump-ny times-defamation/2026/11/19/id/1276942/ www.newsmax.com Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed President Donald Trump scored a significant legal victory Thursday in his defamation lawsuit against The New York Times, with a federal judge in Florida refusing to dismiss four counts of his lawsuit and finding that allegations involving accusations of tax fraud and other... Donald J. Trump @realDonaldTrump · December 28, 2026, 12:30 AM Original Post White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: https://www. newsmax.com/finance/streettalk /white-house-donald-trump-economy/2026/11/30/id/1277931/ www.newsmax.com White House: Trump Economy 'Roaring, Soaring' as",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T05:47:18.051906+00:00",
+      "event_id": "a58b37f6c3d4e10cc2aeb8ba",
+      "action_reaction": {
+        "event_id": "a58b37f6c3d4e10cc2aeb8ba",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "04bcfb47d43c436f81f7b4e4": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8604,31 +8638,6 @@
       "action_reaction": {
         "event_id": "30ea34cb62f0d7ffdacc246f",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "bc9ceb04038d5627effbd91a": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA",
-        "TRADE_POLICY"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 23, 2026, 9:07 AM Original Post The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO. The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy. The United States Government has no reason to believe that Jensen’s return to NVIDIA poses any risk to National Security. The Attorney General of the United States has confirmed that the U.S. Government does not possess evidence that he has engaged in any unlawful conduct. On a personal note, I have gotten to know Jensen, and he is a Great Patriot and National Treasure. Separately, NVIDIA should continue its thorough internal investigation of the Company’s compliance with U.S. export controls in order to ensure that it is fulfilling its legal obligations and Patriotic Duty to protect U.S. National Security. Congratulations",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T14:09:02.966979+00:00",
-      "event_id": "bc9ceb04038d5627effbd91a",
-      "action_reaction": {
-        "event_id": "bc9ceb04038d5627effbd91a",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21199,15 +21208,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-28T05:45:13.420608+00:00",
+      "at": "2026-12-28T05:47:18.829841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T05:45:13.420608+00:00",
+      "at": "2026-12-28T05:47:18.829841+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T05:45:13.420608+00:00",
+      "at": "2026-12-28T05:47:18.829841+00:00",
       "market": false
     }
   },
