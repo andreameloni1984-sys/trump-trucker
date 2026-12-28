@@ -1233,15 +1233,37 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T07:16:00.254621+00:00",
+  "updated_at": "2026-12-28T07:17:21.625698+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "a58b37f6c3d4e10cc2aeb8ba",
+    "TRUTH_ARCHIVE": "6458116b535091d4a6ca0784",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "6458116b535091d4a6ca0784": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 2:08 AM Original Post A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T07:17:20.252624+00:00",
+      "event_id": "6458116b535091d4a6ca0784",
+      "action_reaction": {
+        "event_id": "6458116b535091d4a6ca0784",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "dc1c77deb6be6c8f4041173e": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8615,29 +8637,6 @@
       "action_reaction": {
         "event_id": "e42d0d5c3e4a85621cbf81b4",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "ad7e92a49ccdcfe239aac748": {
-      "source": "WHITE_HOUSE_RSS",
-      "feed_url": "https://www.whitehouse.gov/feed/",
-      "url": "https://www.whitehouse.gov/releases/2026/11/voting-begins-for-the-2026-national-thanksgiving-turkey-pardon-ceremony/",
-      "primary_url": "",
-      "title": "Voting Begins for the 2026 National Thanksgiving Turkey Pardon Ceremony",
-      "published": "Mon, 23 Nov 2026 14:47:18 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Voting Begins for the 2026 National Thanksgiving Turkey Pardon Ceremony President Donald J. Trump will celebrate a uniquely American Thanksgiving tradition as the White House hosts the 79th National Thanksgiving Turkey presentation and pardoning ceremony on Tuesday, November 24, 2026. This year’s turkeys, named Freedom and Feathers by the American people via an online poll last week, were raised in West Virginia, under the direction of […] The post Voting Begins for the 2026 National Thanksgiving Turkey Pardon Ceremony appeared first on The White House.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T14:57:00.143864+00:00",
-      "event_id": "ad7e92a49ccdcfe239aac748",
-      "action_reaction": {
-        "event_id": "ad7e92a49ccdcfe239aac748",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21209,19 +21208,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-28T07:16:00.240132+00:00",
+      "at": "2026-12-28T07:17:20.900717+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T07:16:00.240132+00:00",
+      "at": "2026-12-28T07:17:20.900717+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T07:16:00.240132+00:00",
+      "at": "2026-12-28T07:17:20.900717+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T07:16:00.240132+00:00",
+      "at": "2026-12-28T07:17:20.900717+00:00",
       "market": false
     }
   },
