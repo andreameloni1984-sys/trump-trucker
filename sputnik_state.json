@@ -1233,15 +1233,49 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T05:31:19.813831+00:00",
+  "updated_at": "2026-12-28T05:32:26.596965+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "edae6a0104341a9278745cd0",
+    "TRUTH_ARCHIVE": "04bcfb47d43c436f81f7b4e4",
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "04bcfb47d43c436f81f7b4e4": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "AGRICULTURE",
+        "DEFENSE",
+        "AI_TECH",
+        "MEDIA",
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 12:30 AM Original Post White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: https://www. newsmax.com/finance/streettalk /white-house-donald-trump-economy/2026/11/30/id/1277931/ www.newsmax.com White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records The Trump administration is pointing to a powerful wave of economic growth, record-breaking holiday shopping, accelerating job creation, and a resurgence in U.S. manufacturing as evidence that President Donald Trump's economic agenda is delivering results. Donald J. Trump @realDonaldTrump · December 28, 2026, 12:30 AM Original Post Trump Hits 17 Major Accomplishments in 2026: https://www. newsmax.com/newsfront/donald-t rump-congress-economy/2026/12/25/id/1280734/ www.newsmax.com Trump Hits 17 Major Accomplishments in 2026 President Donald Trump is closing out 2026 with a series of significant legislative, economi",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T05:32:25.354158+00:00",
+      "event_id": "04bcfb47d43c436f81f7b4e4",
+      "action_reaction": {
+        "event_id": "04bcfb47d43c436f81f7b4e4",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "edae6a0104341a9278745cd0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8595,29 +8629,6 @@
       "action_reaction": {
         "event_id": "bc9ceb04038d5627effbd91a",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "2faeb222c0fc729f46e04b58": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43712",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117665529427047942",
-      "title": "Quote post from November 23, 2026",
-      "published": "Mon, 23 Nov 2026 11:31:33 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "Quote post from November 23, 2026 RT: https://truthsocial.com/users/realDonaldTrump/statuses/117665528575591688 View image Quoted Donald J. Trump View video",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T11:35:06.938416+00:00",
-      "event_id": "2faeb222c0fc729f46e04b58",
-      "action_reaction": {
-        "event_id": "2faeb222c0fc729f46e04b58",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21188,15 +21199,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-28T05:31:19.797794+00:00",
+      "at": "2026-12-28T05:32:25.935883+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T05:31:19.797794+00:00",
+      "at": "2026-12-28T05:32:25.935883+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T05:31:19.797794+00:00",
+      "at": "2026-12-28T05:32:25.935883+00:00",
       "market": false
     }
   },
