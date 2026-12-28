@@ -1233,15 +1233,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T22:00:13.699721+00:00",
+  "updated_at": "2026-12-28T22:02:29.891237+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "3e6e465c937e3db98c362afc",
+    "TRUTH_ARCHIVE": "37607d82b73c80707d69aec5",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "37607d82b73c80707d69aec5": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 4:48 PM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 1:23 PM Original Post The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T22:02:28.406613+00:00",
+      "event_id": "37607d82b73c80707d69aec5",
+      "action_reaction": {
+        "event_id": "37607d82b73c80707d69aec5",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "3971be012a8cc6bf52dcec48": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8587,37 +8610,6 @@
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
-      }
-    },
-    "f1e7782edfffd9845409f4f9": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "DEFENSE",
-        "MEDIA",
-        "TRADE_POLICY"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 23, 2026, 1:55 PM Original Post EXTREME CLIMATE SCIENCE “BITES THE DUST!” Climate Change activists always described their Extreme Climate Science assumptions as “settled science,” and the scenarios of doom and destruction based on “Climate Change” have dominated their outlook. Well, their Climate Science has now been debunked, withdrawn, and taken down by the UN IPCC. That’s right, the same organization that published these projections as “settled science” has now determined they are not reliable and have withdrawn them. No more catastrophic predictions. GONE! GONE! GONE! Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 23, 2026, 1:00 PM Original Post Iowa is a very special place to me, a place that I won, by substantial margins, in all three Elections but, whether I won or lost, would never deter me from making a correct decision. As everyone kno",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T19:02:13.708631+00:00",
-      "event_id": "f1e7782edfffd9845409f4f9",
-      "action_reaction": {
-        "event_id": "f1e7782edfffd9845409f4f9",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
       }
     }
   },
@@ -21196,15 +21188,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T22:00:13.687002+00:00",
+      "at": "2026-12-28T22:02:29.083596+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-28T22:00:13.687002+00:00",
+      "at": "2026-12-28T22:02:29.083596+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-28T22:00:13.687002+00:00",
+      "at": "2026-12-28T22:02:29.083596+00:00",
       "market": false
     }
   },
@@ -22392,7 +22384,9 @@
         "eurusd": 1.0705,
         "eur": 100.0,
         "shares": 1.6445809696233231,
-        "checks": {},
+        "checks": {
+          "1 settimana": 4.61
+        },
         "bench_price": 731.48
       },
       "CLUSTER|CMCT|2026-12-21": {
@@ -23776,42 +23770,6 @@
   },
   "insiders": {
     "seen": [
-      "0001104659-26-139261",
-      "0001104659-26-139260",
-      "0001104659-26-139258",
-      "0001104659-26-139257",
-      "0001104659-26-139255",
-      "0002056093-26-000008",
-      "0001437749-26-040354",
-      "0001468308-26-000040",
-      "0001437749-26-040353",
-      "0001437749-26-040352",
-      "0001437749-26-040351",
-      "0001437749-26-040350",
-      "0001182473-26-000013",
-      "0001836662-26-000012",
-      "0001287040-26-000019",
-      "0001392029-26-000003",
-      "0001193125-26-503574",
-      "0001422996-26-000014",
-      "0001653881-26-000011",
-      "0001771961-26-000016",
-      "0000077543-26-000244",
-      "0001104659-26-139278",
-      "0001193125-26-503585",
-      "0001954320-26-000018",
-      "0001794156-26-000044",
-      "0001477932-26-007645",
-      "0001833511-26-000045",
-      "0001833462-26-000024",
-      "0001193125-26-503587",
-      "0001628280-26-080516",
-      "0001628280-26-080515",
-      "0001628280-26-080511",
-      "0001477932-26-007647",
-      "0001628280-26-080518",
-      "0001177609-26-000096",
-      "0001193125-26-503603",
       "0001477932-26-007649",
       "0001193125-26-503752",
       "0001213900-26-131091",
@@ -25775,7 +25733,43 @@
       "0000885639-26-000205",
       "0001493152-26-058453",
       "0001628280-26-081315",
-      "0000885639-26-000203"
+      "0000885639-26-000203",
+      "0001193125-26-510873",
+      "0001202557-26-000016",
+      "0001705407-26-000018",
+      "0000902664-26-004993",
+      "0000897069-26-002084",
+      "0001677721-26-000030",
+      "0001493152-26-058481",
+      "0000897069-26-002082",
+      "0001628280-26-081327",
+      "0001193125-26-510866",
+      "0000897069-26-002080",
+      "0001104659-26-141032",
+      "0001493152-26-058473",
+      "0001225208-26-009870",
+      "0001225208-26-009869",
+      "0001225208-26-009868",
+      "0001225208-26-009867",
+      "0001225208-26-009866",
+      "0001225208-26-009865",
+      "0001193125-26-510865",
+      "0001225208-26-009864",
+      "0001225208-26-009863",
+      "0001225208-26-009862",
+      "0001225208-26-009861",
+      "0001225208-26-009860",
+      "0001225208-26-009859",
+      "0001225208-26-009858",
+      "0001225208-26-009857",
+      "0001225208-26-009856",
+      "0001628280-26-081323",
+      "0000947871-26-001134",
+      "0001746256-26-000006",
+      "0000897069-26-002078",
+      "0001193125-26-510855",
+      "0001628280-26-081319",
+      "0001219888-26-000004"
     ],
     "queue": [],
     "buys": {
@@ -27905,6 +27899,17 @@
           "price": 35.5762,
           "value": 1102.8622,
           "acc": "0001628280-26-079783"
+        },
+        {
+          "ticker": "XRN",
+          "issuer": "Chiron Real Estate Inc.",
+          "owner": "HAWKINS PHILIP L",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 3000.0,
+          "price": 37.9874,
+          "value": 113962.2,
+          "acc": "0001628280-26-081327"
         }
       ],
       "AUGO": [
@@ -37927,6 +37932,28 @@
           "price": 11.9,
           "value": 1249.5,
           "acc": "0001104659-26-140735"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Ling Antony",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 150.0,
+          "price": 11.9,
+          "value": 1785.0,
+          "acc": "0001104659-26-141032"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Ling Antony",
+          "title": "consigliere",
+          "date": "2026-12-16",
+          "shares": 150.0,
+          "price": 11.9,
+          "value": 1785.0,
+          "acc": "0001104659-26-141032"
         }
       ],
       "QNBC": [
