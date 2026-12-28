@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T07:09:13.794351+00:00",
+  "updated_at": "2026-12-28T07:12:12.869441+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1242,6 +1242,29 @@
     "OGE": "bce88ac1647c0ec93d5f21e9"
   },
   "intelligence_history": {
+    "dc1c77deb6be6c8f4041173e": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44108",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117862674195337436",
+      "title": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facil",
+      "published": "Mon, 28 Dec 2026 07:08:03 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "A STATEMENT FROM THE PRESIDENT OF THE UNITED STATESAt my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facil A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping the",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T07:12:11.739002+00:00",
+      "event_id": "dc1c77deb6be6c8f4041173e",
+      "action_reaction": {
+        "event_id": "dc1c77deb6be6c8f4041173e",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "a58b37f6c3d4e10cc2aeb8ba": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8619,29 +8642,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "30ea34cb62f0d7ffdacc246f": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43714",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117666141823845971",
-      "title": "The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO. The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy. The United States Government has no r",
-      "published": "Mon, 23 Nov 2026 14:07:17 +0000",
-      "domains": [
-        "TRADE_POLICY"
-      ],
-      "text": "The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO. The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy. The United States Government has no r The NVIDIA Board of Directors has made the correct and proper decision to return Jensen Huang to the position of CEO. The Country needs Jensen’s leadership at NVIDIA in order to ensure the Success and Prosperity of not only the Company, but the American Economy. The United States Government has no reason to believe that Jensen’s return to NVIDIA poses any risk to National Security. The Attorney General of the United States has confirmed that the U.S. Government does not possess evidence that he has engaged in any unlawful conduct. On a personal note, I have gotten to know Jensen, and he is a Great Patriot and National Treasure. Separately, NVIDIA should continue its thorough internal investigation of the Company’s compliance with U.S. export controls in order to ensure that it is fulfilling its legal obligations and Patriotic Duty to protect U.S. National Security. Congratulations to Jensen, the NVIDIA Board, to the People of the United States — and, indeed, the World! Thank you for your attention to this matter. President DONALD J. TRUMP",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T14:09:03.616453+00:00",
-      "event_id": "30ea34cb62f0d7ffdacc246f",
-      "action_reaction": {
-        "event_id": "30ea34cb62f0d7ffdacc246f",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14050,7 +14050,8 @@
     "4805b75ee3fdb5809b158780": "2026-12-25T00:09:12.403378+00:00",
     "f901e506bf4f473730acad66": "2026-12-27T17:06:14.257492+00:00",
     "98bcc5b63f48a03ce07c9e80": "2026-12-27T21:27:25.847243+00:00",
-    "9df80e76c0b1edc4634805b9": "2026-12-27T21:27:25.847841+00:00"
+    "9df80e76c0b1edc4634805b9": "2026-12-27T21:27:25.847841+00:00",
+    "dc1c77deb6be6c8f4041173e": "2026-12-28T07:12:11.738986+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20912,7 +20913,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 42,
+    "Trump": 43,
     "chiamate al mercato": 0,
     "quote/comunicati": 14,
     "operazioni miliardari": 11
@@ -21208,15 +21209,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-28T07:09:13.778029+00:00",
+      "at": "2026-12-28T07:12:11.750856+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T07:09:13.778029+00:00",
+      "at": "2026-12-28T07:12:11.750856+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T07:09:13.778029+00:00",
+      "at": "2026-12-28T07:12:11.750856+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44108": {
+      "at": "2026-12-28T07:12:11.750856+00:00",
       "market": false
     }
   },
