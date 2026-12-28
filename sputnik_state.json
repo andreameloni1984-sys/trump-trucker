@@ -1233,13 +1233,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T16:15:28.575353+00:00",
+  "updated_at": "2026-12-28T16:16:51.886553+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
     "TRUTH_ARCHIVE": "aa792b1e26cc1d16e4fe04c9",
-    "OGE": "bce88ac1647c0ec93d5f21e9"
+    "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
     "aa792b1e26cc1d16e4fe04c9": {
@@ -21200,19 +21200,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44088": {
-      "at": "2026-12-28T16:15:28.562284+00:00",
+      "at": "2026-12-28T16:16:51.147344+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T16:15:28.562284+00:00",
+      "at": "2026-12-28T16:16:51.147344+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T16:15:28.562284+00:00",
+      "at": "2026-12-28T16:16:51.147344+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T16:15:28.562284+00:00",
+      "at": "2026-12-28T16:16:51.147344+00:00",
       "market": false
     }
   },
@@ -23766,7 +23766,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-503367",
       "0001022671-26-000196",
       "0001493152-26-057485",
       "0000950103-26-019543",
@@ -25765,7 +25764,8 @@
       "0000921895-26-003399",
       "0001174567-26-000008",
       "0001193125-26-509724",
-      "0001415199-26-000008"
+      "0001415199-26-000008",
+      "0002058079-26-000015"
     ],
     "queue": [],
     "buys": {
