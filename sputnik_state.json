@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T22:46:55.807068+00:00",
+  "updated_at": "2026-12-28T22:47:24.152045+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,15 +21188,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T22:46:55.790851+00:00",
+      "at": "2026-12-28T22:47:23.014222+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-28T22:46:55.790851+00:00",
+      "at": "2026-12-28T22:47:23.014222+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-28T22:46:55.790851+00:00",
+      "at": "2026-12-28T22:47:23.014222+00:00",
       "market": false
     }
   },
@@ -22401,7 +22401,9 @@
         "eurusd": 1.0708,
         "eur": 100.0,
         "shares": 17.5102569561586,
-        "checks": {},
+        "checks": {
+          "1 settimana": 17.99
+        },
         "bench_price": 731.48
       },
       "CLUSTER|UBCP|2026-12-22": {
@@ -23770,12 +23772,6 @@
   },
   "insiders": {
     "seen": [
-      "0001823529-26-000261",
-      "0001140361-26-048942",
-      "0001628280-26-080549",
-      "0001628280-26-080546",
-      "0001493152-26-057584",
-      "0001493152-26-057583",
       "0001202557-26-000015",
       "0001388144-26-000004",
       "0001388249-26-000004",
@@ -25769,7 +25765,13 @@
       "0001865702-26-000006",
       "0000897069-26-002096",
       "0001193125-26-510902",
-      "0001193125-26-510899"
+      "0001193125-26-510899",
+      "0001628280-26-081332",
+      "0001193125-26-510930",
+      "0002112895-26-000007",
+      "0002112899-26-000006",
+      "0002080452-26-000017",
+      "0002112900-26-000008"
     ],
     "queue": [],
     "buys": {
@@ -38116,6 +38118,41 @@
           "price": 12.67,
           "value": 170672.70472,
           "acc": "0002014737-26-000007"
+        }
+      ],
+      "DOLE": [
+        {
+          "ticker": "DOLE",
+          "issuer": "Dole plc",
+          "owner": "McCann Carl Patrick",
+          "title": "Executive Chairman",
+          "date": "2026-12-22",
+          "shares": 947.2716,
+          "price": 13.4069,
+          "value": 12699.97561404,
+          "acc": "0002112900-26-000008"
+        },
+        {
+          "ticker": "DOLE",
+          "issuer": "Dole plc",
+          "owner": "Byrne Rory Patrick",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-22",
+          "shares": 895.0599,
+          "price": 13.4069,
+          "value": 11999.97857331,
+          "acc": "0002112899-26-000006"
+        },
+        {
+          "ticker": "DOLE",
+          "issuer": "Dole plc",
+          "owner": "Devine Jacinta Frances",
+          "title": "Chief Financial Officer",
+          "date": "2026-12-22",
+          "shares": 947.2716,
+          "price": 13.4069,
+          "value": 12699.97561404,
+          "acc": "0002112895-26-000007"
         }
       ]
     },
