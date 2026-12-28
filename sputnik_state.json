@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T23:15:44.849523+00:00",
+  "updated_at": "2026-12-28T23:17:22.100557+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,15 +21188,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T23:15:44.036305+00:00",
+      "at": "2026-12-28T23:17:21.355287+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-28T23:15:44.036305+00:00",
+      "at": "2026-12-28T23:17:21.355287+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-28T23:15:44.036305+00:00",
+      "at": "2026-12-28T23:17:21.355287+00:00",
       "market": false
     }
   },
@@ -23772,10 +23772,6 @@
   },
   "insiders": {
     "seen": [
-      "0002116435-26-000006",
-      "0001104659-26-139462",
-      "0001193125-26-504574",
-      "0001003078-26-000147",
       "0001628280-26-080564",
       "0002116619-26-000004",
       "0001104659-26-139470",
@@ -25771,7 +25767,11 @@
       "0002127025-26-000011",
       "0000354190-26-000237",
       "0001104659-26-141056",
-      "0001299581-26-000009"
+      "0001299581-26-000009",
+      "0001213900-26-133213",
+      "0002041385-26-000082",
+      "0001193125-26-510972",
+      "0002041385-26-000081"
     ],
     "queue": [],
     "buys": {
@@ -33048,6 +33048,39 @@
           "price": 25.1925,
           "value": 1692003.8775,
           "acc": "0001193125-26-505619"
+        },
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-23",
+          "shares": 187125.0,
+          "price": 26.3593,
+          "value": 4932484.0125,
+          "acc": "0001193125-26-510972"
+        },
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-24",
+          "shares": 248390.0,
+          "price": 26.4654,
+          "value": 6573740.705999999,
+          "acc": "0001193125-26-510972"
+        },
+        {
+          "ticker": "UTI",
+          "issuer": "UNIVERSAL TECHNICAL INSTITUTE INC",
+          "owner": "Coliseum Capital Management, LLC",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 515098.0,
+          "price": 26.67,
+          "value": 13737663.66,
+          "acc": "0001193125-26-510972"
         }
       ],
       "PESI": [
