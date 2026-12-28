@@ -618,22 +618,6 @@
       "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3"
     },
-    "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6": {
-      "acquired": "2026-12-26T18:16:26.291441+00:00",
-      "acquisition_seconds": 266.291441,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-26T18:12:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6"
-    },
     "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8": {
       "acquired": "2026-12-28T00:32:48.978465+00:00",
       "acquisition_seconds": 1068.978465,
@@ -665,6 +649,22 @@
       "status": "SCARTARE",
       "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
       "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961"
+    },
+    "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943": {
+      "acquired": "2026-12-28T18:17:32.812331+00:00",
+      "acquisition_seconds": 272.812331,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-28T18:13:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943"
     },
     "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff": {
       "acquired": "2026-12-28T15:47:39.552226+00:00",
@@ -1401,6 +1401,22 @@
       "status": "SCARTARE",
       "title": "Lion Announces Plan to Implement ADS Ratio Change",
       "url": "https://www.prnewswire.com/news-releases/lion-announces-plan-to-implement-ads-ratio-change-302974498.html"
+    },
+    "https://www.prnewswire.com/news-releases/mason-named-highest-ranked-virginia-based-firm-on-the-2026-forbes--veritant-top-ria-firms-list-302975418.html": {
+      "acquired": "2026-12-28T18:17:32.824458+00:00",
+      "acquisition_seconds": 812.824458,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-28T18:04:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Mason Named Highest Ranked Virginia-Based Firm on the 2026 Forbes | Veritant Top RIA Firms List",
+      "url": "https://www.prnewswire.com/news-releases/mason-named-highest-ranked-virginia-based-firm-on-the-2026-forbes--veritant-top-ria-firms-list-302975418.html"
     },
     "https://www.prnewswire.com/news-releases/mercantile-bank-corporation-announces-fourth-quarter-and-full-year-2026-results-conference-call-and-webcast-302974465.html": {
       "acquired": "2026-12-28T14:02:33.040346+00:00",
