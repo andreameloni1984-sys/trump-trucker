@@ -1233,15 +1233,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-28T18:30:58.391480+00:00",
+  "updated_at": "2026-12-28T18:32:22.634067+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "aa792b1e26cc1d16e4fe04c9",
+    "TRUTH_ARCHIVE": "3e6e465c937e3db98c362afc",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "3e6e465c937e3db98c362afc": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 1:23 PM Original Post The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including helping Europe with Ukraine, and keeping the Strait of Hormuz OPEN, so that Europe, and many other parts of the World, continue to get more Oil than wha",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-28T18:32:21.391615+00:00",
+      "event_id": "3e6e465c937e3db98c362afc",
+      "action_reaction": {
+        "event_id": "3e6e465c937e3db98c362afc",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "ac7eab6ef5bd1edb1c4ee3ae": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8592,37 +8615,6 @@
       "event_id": "5cdd674f3ab8ac9a5c70d220",
       "action_reaction": {
         "event_id": "5cdd674f3ab8ac9a5c70d220",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "b1fe6bd3d161953055134648": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43717",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117667060434959655",
-      "title": "Iowa is a very special place to me, a place that I won, by substantial margins, in all three Elections but, whether I won or lost, would never deter me from making a correct decision. As everyone knows, there is a Military “clean up” operation, without which, a very dangerous situation exists. In 20",
-      "published": "Mon, 23 Nov 2026 18:00:54 +0000",
-      "domains": [
-        "DEFENSE"
-      ],
-      "text": "Iowa is a very special place to me, a place that I won, by substantial margins, in all three Elections but, whether I won or lost, would never deter me from making a correct decision. As everyone knows, there is a Military “clean up” operation, without which, a very dangerous situation exists. In 20 Iowa is a very special place to me, a place that I won, by substantial margins, in all three Elections but, whether I won or lost, would never deter me from making a correct decision. As everyone knows, there is a Military “clean up” operation, without which, a very dangerous situation exists. In 2009, the Obama Administration improperly stored a vast number of explosives, and the Experts, who know it well, and have been studying it for many years, feel there is a substantial chance that this material will explode of its own volition, perhaps sometime in the near future. We have an opportunity to do a highly controlled detonation of these dangerous and rapidly corroding materials. The Experts, in particular the United States Military, feel that this approach will be a far safer one than allowing the situation to fester, not knowing when they will detonate by themselves. This operation would, in other words, be a controlled one rather than a large, spontaneous explosion. The weather, right now, is optimal for this planned response to take place. I feel the proper course is to get rid of this longterm problem but, at the same time, have ordered the Military not to do so until such t",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T18:05:53.762653+00:00",
-      "event_id": "b1fe6bd3d161953055134648",
-      "action_reaction": {
-        "event_id": "b1fe6bd3d161953055134648",
         "event_type": "TRADE_ESCALATION",
         "historical_matches": [
           "china_tariff_escalation_2025_10"
@@ -21204,19 +21196,19 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44092": {
-      "at": "2026-12-28T18:30:58.377480+00:00",
+      "at": "2026-12-28T18:32:22.048964+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44093": {
-      "at": "2026-12-28T18:30:58.377480+00:00",
+      "at": "2026-12-28T18:32:22.048964+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-28T18:30:58.377480+00:00",
+      "at": "2026-12-28T18:32:22.048964+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-28T18:30:58.377480+00:00",
+      "at": "2026-12-28T18:32:22.048964+00:00",
       "market": false
     }
   },
@@ -23770,11 +23762,6 @@
   },
   "insiders": {
     "seen": [
-      "0002033348-26-000016",
-      "0001888932-26-000015",
-      "0001493152-26-057466",
-      "0001213900-26-130981",
-      "0001213900-26-130980",
       "0001214659-26-015644",
       "0001140361-26-048884",
       "0002021896-26-000014",
@@ -25769,7 +25756,12 @@
       "0000073309-26-000147",
       "0001225208-26-009851",
       "0001477932-26-007750",
-      "0000726958-26-000104"
+      "0000726958-26-000104",
+      "0001104659-26-140912",
+      "0001803506-26-000004",
+      "0001104659-26-140911",
+      "0001104659-26-140909",
+      "0001493152-26-058366"
     ],
     "queue": [],
     "buys": {
@@ -28276,6 +28268,72 @@
           "price": 3.0,
           "value": 499998.0,
           "acc": "0001493152-26-057312"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-17",
+          "shares": 19119.0,
+          "price": 4.09,
+          "value": 78196.70999999999,
+          "acc": "0001493152-26-058366"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-18",
+          "shares": 19000.0,
+          "price": 4.08,
+          "value": 77520.0,
+          "acc": "0001493152-26-058366"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-21",
+          "shares": 20358.0,
+          "price": 3.43,
+          "value": 69827.94,
+          "acc": "0001493152-26-058366"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-22",
+          "shares": 20000.0,
+          "price": 3.55,
+          "value": 71000.0,
+          "acc": "0001493152-26-058366"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-23",
+          "shares": 20676.0,
+          "price": 3.96,
+          "value": 81876.96,
+          "acc": "0001493152-26-058366"
+        },
+        {
+          "ticker": "BBCI",
+          "issuer": "Bradbury Capital Inc.",
+          "owner": "LOO SEE YUEN",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-24",
+          "shares": 15000.0,
+          "price": 3.83,
+          "value": 57450.0,
+          "acc": "0001493152-26-058366"
         }
       ],
       "BHVN": [
@@ -35927,6 +35985,17 @@
           "price": 9.93,
           "value": 50000.00271,
           "acc": "0001531536-26-000003"
+        },
+        {
+          "ticker": "TPYTX",
+          "issuer": "TCW Private Asset Income Fund",
+          "owner": "Swell Michael",
+          "title": "consigliere",
+          "date": "2026-12-24",
+          "shares": 1346.59,
+          "price": 9.9,
+          "value": 13331.241,
+          "acc": "0001803506-26-000004"
         }
       ],
       "EML": [
