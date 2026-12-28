@@ -730,22 +730,6 @@
       "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
       "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a"
     },
-    "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e": {
-      "acquired": "2026-12-26T15:13:07.941379+00:00",
-      "acquisition_seconds": 187.941379,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-26T15:10:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e"
-    },
     "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b": {
       "acquired": "2026-12-28T10:02:33.965048+00:00",
       "acquisition_seconds": 273.965048,
@@ -809,6 +793,22 @@
       "status": "SCARTARE",
       "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
       "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39"
+    },
+    "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d": {
+      "acquired": "2026-12-28T15:16:17.252070+00:00",
+      "acquisition_seconds": 77.25207,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-28T15:15:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+      "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d"
     },
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
       "acquired": "2026-12-27T20:32:34.241418+00:00",
@@ -969,6 +969,22 @@
       "status": "SCARTARE",
       "title": "AI and Technology Help Bank Hapoalim Accelerate Its Efficiency Plan, Exceeding Its Target Two Years Early",
       "url": "https://www.prnewswire.com/news-releases/ai-and-technology-help-bank-hapoalim-accelerate-its-efficiency-plan-exceeding-its-target-two-years-early-302975287.html"
+    },
+    "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html": {
+      "acquired": "2026-12-28T15:16:17.205256+00:00",
+      "acquisition_seconds": 677.205256,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-28T15:05:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint",
+      "url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html": {
       "acquired": "2026-12-28T13:32:35.417590+00:00",
@@ -1289,6 +1305,22 @@
       "status": "SCARTARE",
       "title": "Northwind Group Provides a $37.5 Million Acquisition and Predevelopment Loan for 815 Second Avenue, a Planned Office-to-Residential Conversion in Midtown East",
       "url": "https://www.prnewswire.com/news-releases/northwind-group-provides-a-37-5-million-acquisition-and-predevelopment-loan-for-815-second-avenue-a-planned-office-to-residential-conversion-in-midtown-east-302975330.html"
+    },
+    "https://www.prnewswire.com/news-releases/nvidia-nasdaq-nvda-investor-alert-january-8-2027-deadline--investors-who-purchased-more-than-1-million-in-shares-should-contact-the-shareholders-foundation-302974175.html": {
+      "acquired": "2026-12-28T15:16:17.205256+00:00",
+      "acquisition_seconds": 77.205256,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-28T15:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "NVIDIA (NASDAQ: NVDA) INVESTOR ALERT: JANUARY 8, 2027 DEADLINE - Investors Who Purchased More Than $1 Million in Shares Should Contact the Shareholders Foundation",
+      "url": "https://www.prnewswire.com/news-releases/nvidia-nasdaq-nvda-investor-alert-january-8-2027-deadline--investors-who-purchased-more-than-1-million-in-shares-should-contact-the-shareholders-foundation-302974175.html"
     },
     "https://www.prnewswire.com/news-releases/real-estate-expert-rick-visca-details-what-to-consider-before-selling-a-house-as-is-in-hellonation-302974085.html": {
       "acquired": "2026-12-28T13:02:30.480482+00:00",
