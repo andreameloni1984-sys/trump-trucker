@@ -666,6 +666,22 @@
       "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
       "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961"
     },
+    "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff": {
+      "acquired": "2026-12-28T15:47:39.552226+00:00",
+      "acquisition_seconds": 519.552226,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-28T15:39:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Markets face two new threats as a wild year draws to a close",
+      "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff"
+    },
     "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8": {
       "acquired": "2026-12-28T14:17:43.683634+00:00",
       "acquisition_seconds": 163.683634,
@@ -842,22 +858,6 @@
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
     },
-    "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2": {
-      "acquired": "2026-12-26T18:47:33.791928+00:00",
-      "acquisition_seconds": 11133.791928,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-26T15:42:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-      "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2"
-    },
     "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c": {
       "acquired": "2026-12-28T15:02:41.348543+00:00",
       "acquisition_seconds": 101.348543,
@@ -1001,6 +1001,22 @@
       "status": "SCARTARE",
       "title": "Aniai Raises $15M in Series A Round to Scale Robot Grills and Automation to U.S. Foodservice Kitchens in a Flat-top Footprint",
       "url": "https://www.prnewswire.com/news-releases/aniai-raises-15m-in-series-a-round-to-scale-robot-grills-and-automation-to-us-foodservice-kitchens-in-a-flat-top-footprint-302974906.html"
+    },
+    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-117-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-1-milliards-de-dollars-302975360.html": {
+      "acquired": "2026-12-28T15:47:39.524613+00:00",
+      "acquisition_seconds": 939.524613,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-28T15:32:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,117 millions de jetons, et que ses avoirs totaux en cryptomonnaies ainsi qu'en liquidités et titres négociables s'élèvent à 10,1 milliards de dollars",
+      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-117-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-1-milliards-de-dollars-302975360.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html": {
       "acquired": "2026-12-28T13:32:35.417590+00:00",
