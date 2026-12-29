@@ -1233,15 +1233,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T01:30:13.210866+00:00",
+  "updated_at": "2026-12-29T01:32:37.497789+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "37607d82b73c80707d69aec5",
+    "TRUTH_ARCHIVE": "cbd22fcebb2aa11abd973a11",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "cbd22fcebb2aa11abd973a11": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 28, 2026, 8:23 PM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 4:48 PM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 1:23 PM Original Post The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be! The Cuban problem should have been taken care of by other Presidents years ago. Unlike Emmanuel, I take care of business, including ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-29T01:32:35.514117+00:00",
+      "event_id": "cbd22fcebb2aa11abd973a11",
+      "action_reaction": {
+        "event_id": "cbd22fcebb2aa11abd973a11",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "37607d82b73c80707d69aec5": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8583,30 +8606,6 @@
       "action_reaction": {
         "event_id": "6cc1023ced4d239cb3926168",
         "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "fe8819f08272f9829e320c4a": {
-      "source": "WHITE_HOUSE_RSS",
-      "feed_url": "https://www.whitehouse.gov/feed/",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
-      "primary_url": "",
-      "title": "First Lady Melania Trump Hails America’s Armed Forces",
-      "published": "Mon, 23 Nov 2026 19:20:12 +0000",
-      "domains": [
-        "DEFENSE",
-        "AI_TECH"
-      ],
-      "text": "First Lady Melania Trump Hails America’s Armed Forces Declaring precision and mental strength the foundation of global military superiority As families across American prepare to celebrate Thanksgiving, First Lady Melania Trump addressed members of America’s armed forces at Joint Base Andrews, “The US military is the most powerful military in the world because of its people. Our warriors train relentlessly, pushing the boundaries […] The post First Lady Melania Trump Hails America’s Armed Forces appeared first on The White House.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T19:30:11.438164+00:00",
-      "event_id": "fe8819f08272f9829e320c4a",
-      "action_reaction": {
-        "event_id": "fe8819f08272f9829e320c4a",
-        "event_type": "GEOPOLITICAL_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21188,15 +21187,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-29T01:30:13.198096+00:00",
+      "at": "2026-12-29T01:32:36.370966+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T01:30:13.198096+00:00",
+      "at": "2026-12-29T01:32:36.370966+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T01:30:13.198096+00:00",
+      "at": "2026-12-29T01:32:36.370966+00:00",
       "market": false
     }
   },
@@ -23772,8 +23771,6 @@
   },
   "insiders": {
     "seen": [
-      "0001855763-26-000009",
-      "0001385613-26-000152",
       "0001225208-26-009819",
       "0001225208-26-009818",
       "0001401225-26-000001",
@@ -25771,7 +25768,9 @@
       "0001854939-26-000002",
       "0001104659-26-141085",
       "0001104659-26-141084",
-      "0001104659-26-141083"
+      "0001104659-26-141083",
+      "0001193125-26-511057",
+      "0001104659-26-141087"
     ],
     "queue": [],
     "buys": {
