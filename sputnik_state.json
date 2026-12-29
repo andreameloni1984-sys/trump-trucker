@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T14:27:15.602328+00:00",
+  "updated_at": "2026-12-29T14:29:49.388142+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1242,6 +1242,31 @@
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "ed80aed8bca4a57248ec3708": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44117",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
+      "title": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A.",
+      "published": "Tue, 29 Dec 2026 14:27:30 +0000",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "RATES_MACRO"
+      ],
+      "text": "Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn’t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-29T14:29:47.152067+00:00",
+      "event_id": "ed80aed8bca4a57248ec3708",
+      "action_reaction": {
+        "event_id": "ed80aed8bca4a57248ec3708",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "cba5ad302ea85963586aa312": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8579,37 +8604,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "d867611cd2946024648f544d": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "DEFENSE",
-        "MEDIA",
-        "TRADE_POLICY"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 24, 2026, 12:08 PM Original Post I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United States! After hosting the Most Successful World Cup in History, no Country is better positioned than the United States to be home to the largest Women's Sporting Event in History. The FIFA Women's World Cup 2031 will bring Generational Economic Impact to the United States, grow the sport of Soccer throughout our Country and the World, and showcase America’s Exceptionalism. Thank you to Gianni Infantino, and his great staff, for working to bring the Tournament to the U.S.A. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · November 23, 2026, 1:55 PM Original Post EXTREME CLIMATE SCIENCE “BITES THE DUST!” Climate Change activists always described their Extreme Climate Science assumptions as “settled science,” and the scenarios of doom and destruction based on “Climate Change” have d",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-24T17:16:21.230174+00:00",
-      "event_id": "d867611cd2946024648f544d",
-      "action_reaction": {
-        "event_id": "d867611cd2946024648f544d",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14021,7 +14015,8 @@
     "9df80e76c0b1edc4634805b9": "2026-12-27T21:27:25.847841+00:00",
     "dc1c77deb6be6c8f4041173e": "2026-12-28T07:12:11.738986+00:00",
     "ac7eab6ef5bd1edb1c4ee3ae": "2026-12-28T18:24:15.293384+00:00",
-    "3971be012a8cc6bf52dcec48": "2026-12-28T19:12:16.077033+00:00"
+    "3971be012a8cc6bf52dcec48": "2026-12-28T19:12:16.077033+00:00",
+    "ed80aed8bca4a57248ec3708": "2026-12-29T14:29:47.152052+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21191,11 +21186,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T14:27:15.587421+00:00",
+      "at": "2026-12-29T14:29:47.167796+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T14:27:15.587421+00:00",
+      "at": "2026-12-29T14:29:47.167796+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44117": {
+      "at": "2026-12-29T14:29:47.167796+00:00",
       "market": false
     }
   },
