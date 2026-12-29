@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117855848548247821": {
-      "acquired": "2026-12-27T03:02:26.775262+00:00",
-      "acquisition_seconds": 3014.775262,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-27T02:12:12+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 27, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117855848548247821"
-    },
     "https://truthsocial.com/@realDonaldTrump/117859348987577600": {
       "acquired": "2026-12-27T17:13:41.507036+00:00",
       "acquisition_seconds": 677.134862,
@@ -426,6 +410,22 @@
       "status": "SCARTARE",
       "title": "Video post from December 28, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117866137126861663"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117866982208571279": {
+      "acquired": "2026-12-29T02:17:43.613019+00:00",
+      "acquisition_seconds": 3245.613019,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-29T01:23:38+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Image post from December 29, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117866982208571279"
     },
     "https://www.globenewswire.com/news-release/2026/12/28/3427651/0/en/frank-s-kraut-and-snowfloss-kraut-bring-120-years-of-family-crafted-flavor-to-a-new-year-s-tradition-of-good-luck.html": {
       "acquired": "2026-12-28T12:47:45.352309+00:00",
