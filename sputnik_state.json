@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T14:15:30.259875+00:00",
+  "updated_at": "2026-12-29T14:15:50.822482+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21191,11 +21191,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T14:15:30.243524+00:00",
+      "at": "2026-12-29T14:15:49.571374+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T14:15:30.243524+00:00",
+      "at": "2026-12-29T14:15:49.571374+00:00",
       "market": false
     }
   },
@@ -22584,6 +22584,21 @@
         "shares": 114.46609304673822,
         "checks": {},
         "bench_price": 738.64
+      },
+      "CEO|MDXG|2026-12-29": {
+        "key": "CEO|MDXG|2026-12-29",
+        "who": "CEO di Mimedx Group, Inc.",
+        "ticker": "MDXG",
+        "name": "Mimedx Group, Inc.",
+        "source": "CEO",
+        "reason": "1 dirigente con soldi propri: Chief Executive Officer 958 mila $",
+        "opened_at": "2026-12-29T14:15:47.953755+00:00",
+        "price": 3.34,
+        "eurusd": 1.0683,
+        "eur": 100.0,
+        "shares": 31.905147247961626,
+        "checks": {},
+        "bench_price": 738.58
       }
     },
     "closed": [],
@@ -23771,10 +23786,6 @@
   },
   "insiders": {
     "seen": [
-      "0001221355-26-000005",
-      "0001849061-26-000002",
-      "0001519822-26-000013",
-      "0000080424-26-000301",
       "0000080424-26-000300",
       "0002022145-26-000010",
       "0002109627-26-000009",
@@ -25770,7 +25781,11 @@
       "0001104659-26-141169",
       "0001213900-26-133349",
       "0001582883-26-000010",
-      "0001435109-26-000182"
+      "0001435109-26-000182",
+      "0000947871-26-001138",
+      "0000947871-26-001137",
+      "0001376339-26-000101",
+      "0000947871-26-001136"
     ],
     "queue": [],
     "buys": {
@@ -38265,6 +38280,19 @@
           "value": 3800.0,
           "acc": "0001437749-26-040787"
         }
+      ],
+      "MDXG": [
+        {
+          "ticker": "MDXG",
+          "issuer": "MIMEDX GROUP, INC.",
+          "owner": "Capper Joseph H",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-24",
+          "shares": 286500.0,
+          "price": 3.3451,
+          "value": 958371.15,
+          "acc": "0001376339-26-000101"
+        }
       ]
     },
     "signals": {
@@ -38341,10 +38369,11 @@
       "GLNG": "2026-12-23",
       "NXRT": "2026-12-23",
       "PRLD": "2026-12-23",
-      "NA": "2026-12-28"
+      "NA": "2026-12-28",
+      "MDXG": "2026-12-29"
     },
     "msg_day": {
-      "2026-12-28": 1
+      "2026-12-29": 1
     }
   }
 }
