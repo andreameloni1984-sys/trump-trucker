@@ -427,6 +427,22 @@
       "title": "Image post from December 29, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117866982208571279"
     },
+    "https://truthsocial.com/@realDonaldTrump/117869486558353463": {
+      "acquired": "2026-12-29T12:47:48.146208+00:00",
+      "acquisition_seconds": 2836.146208,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-29T12:00:32+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from December 29, 2026",
+      "url": "https://truthsocial.com/@realDonaldTrump/117869486558353463"
+    },
     "https://truthsocial.com/@realDonaldTrump/117869487473543002": {
       "acquired": "2026-12-29T12:02:33.994826+00:00",
       "acquisition_seconds": 108.925246,
@@ -1068,6 +1084,22 @@
       "title": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy — 15% won’t cut it",
       "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4"
     },
+    "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a": {
+      "acquired": "2026-12-29T12:47:48.155903+00:00",
+      "acquisition_seconds": 708.155903,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-29T12:36:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
+      "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a"
+    },
     "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb": {
       "acquired": "2026-12-27T14:17:36.239060+00:00",
       "acquisition_seconds": 156.23906,
@@ -1627,6 +1659,22 @@
       "status": "SCARTARE",
       "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
       "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2"
+    },
+    "https://www.prnewswire.com/news-releases/4-in-5-travelers-dont-know-how-annual-travel-insurance-compares-to-single-trip-plans-302974541.html": {
+      "acquired": "2026-12-29T12:47:48.187952+00:00",
+      "acquisition_seconds": 648.187952,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T12:37:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "4 in 5 Travelers Don't Know How Annual Travel Insurance Compares to Single-Trip Plans",
+      "url": "https://www.prnewswire.com/news-releases/4-in-5-travelers-dont-know-how-annual-travel-insurance-compares-to-single-trip-plans-302974541.html"
     },
     "https://www.prnewswire.com/news-releases/a-year-with-kucoin-celebrating-a-year-of-trading-and-nine-years-of-shared-growth-302975131.html": {
       "acquired": "2026-12-28T10:02:33.996012+00:00",
