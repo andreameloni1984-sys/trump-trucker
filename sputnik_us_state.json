@@ -1580,22 +1580,6 @@
       "title": "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession?",
       "url": "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a"
     },
-    "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7": {
-      "acquired": "2026-12-27T14:02:30.444680+00:00",
-      "acquisition_seconds": 150.44468,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "annuncio futuro",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-27T14:00:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-      "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7"
-    },
     "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f": {
       "acquired": "2026-12-29T02:47:42.412087+00:00",
       "acquisition_seconds": 522.412087,
@@ -2364,6 +2348,22 @@
       "title": "Longtime Fort Wayne Pak Mail Location Transitions to New Ownership After 20 Years of Service",
       "url": "https://www.prnewswire.com/news-releases/longtime-fort-wayne-pak-mail-location-transitions-to-new-ownership-after-20-years-of-service-302975518.html"
     },
+    "https://www.prnewswire.com/news-releases/longtime-fort-wayne-pak-mail-location-transitions-to-new-ownership-after-33-years-of-service-302975516.html": {
+      "acquired": "2026-12-29T14:02:44.303912+00:00",
+      "acquisition_seconds": 944.303912,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T13:47:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Longtime Fort Wayne Pak Mail Location Transitions to New Ownership After 33 Years of Service",
+      "url": "https://www.prnewswire.com/news-releases/longtime-fort-wayne-pak-mail-location-transitions-to-new-ownership-after-33-years-of-service-302975516.html"
+    },
     "https://www.prnewswire.com/news-releases/mason-named-highest-ranked-virginia-based-firm-on-the-2026-forbes--veritant-top-ria-firms-list-302975418.html": {
       "acquired": "2026-12-28T18:17:32.824458+00:00",
       "acquisition_seconds": 812.824458,
@@ -2620,6 +2620,22 @@
       "title": "SHAREHOLDER ALERT: Purcell & Lefkowitz LLP Announces Shareholder Investigation of Senseonics Holdings, Inc. (NASDAQ: SENS)",
       "url": "https://www.prnewswire.com/news-releases/shareholder-alert-purcell--lefkowitz-llp-announces-shareholder-investigation-of-senseonics-holdings-inc-nasdaq-sens-302975104.html"
     },
+    "https://www.prnewswire.com/news-releases/sooth-releases-2027-eli-report-on-consumer-spending-nyse-content-update-302975841.html": {
+      "acquired": "2026-12-29T14:02:44.303912+00:00",
+      "acquisition_seconds": 464.303912,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update",
+      "url": "https://www.prnewswire.com/news-releases/sooth-releases-2027-eli-report-on-consumer-spending-nyse-content-update-302975841.html"
+    },
     "https://www.prnewswire.com/news-releases/the-human-cost-of-specialty-drugs-sharx-highlights-one-familys-fight-for-access-302975760.html": {
       "acquired": "2026-12-29T13:16:14.102617+00:00",
       "acquisition_seconds": 614.102617,
@@ -2635,6 +2651,22 @@
       "status": "SCARTARE",
       "title": "The Human Cost of Specialty Drugs: SHARx Highlights One Family's Fight for Access",
       "url": "https://www.prnewswire.com/news-releases/the-human-cost-of-specialty-drugs-sharx-highlights-one-familys-fight-for-access-302975760.html"
+    },
+    "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html": {
+      "acquired": "2026-12-29T14:02:44.303912+00:00",
+      "acquisition_seconds": 164.303912,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "THE MEXICO FUND, INC. ISSUES ITS 2026 ANNUAL REPORT",
+      "url": "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html"
     },
     "https://www.prnewswire.com/news-releases/todays-down-payments-are-smaller-but-take-longer-to-save-for-302975048.html": {
       "acquired": "2026-12-28T11:02:47.968339+00:00",
