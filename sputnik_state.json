@@ -1233,15 +1233,39 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T14:30:29.499159+00:00",
+  "updated_at": "2026-12-29T14:32:53.795828+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "cba5ad302ea85963586aa312",
+    "TRUTH_ARCHIVE": "ce54306af224f334446fabb0",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "ce54306af224f334446fabb0": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 29, 2026, 9:27 AM Original Post Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn’t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 29, 2026, 9:21 AM Original Post The final 1,400 Prisoners of War covered by ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-29T14:32:48.692583+00:00",
+      "event_id": "ce54306af224f334446fabb0",
+      "action_reaction": {
+        "event_id": "ce54306af224f334446fabb0",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "ed80aed8bca4a57248ec3708": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8580,29 +8604,6 @@
           "OIL": "DOWN"
         },
         "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "14b48b05bb9668c79391e185": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43720",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117672619106081295",
-      "title": "I want to thank Uzbekistan's Highly Respected President, Shavkat Mirziyoyev, for the beautiful Uzbek Gazebos (or “Aywans”) gifted to me in honor of our Country’s 250 years of Independence. It was my Honor to do a flyover in Marine One during last week’s Gazebo Ceremony featuring Uzbek Ambassador Fur",
-      "published": "Tue, 24 Nov 2026 17:34:33 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "I want to thank Uzbekistan's Highly Respected President, Shavkat Mirziyoyev, for the beautiful Uzbek Gazebos (or “Aywans”) gifted to me in honor of our Country’s 250 years of Independence. It was my Honor to do a flyover in Marine One during last week’s Gazebo Ceremony featuring Uzbek Ambassador Fur I want to thank Uzbekistan's Highly Respected President, Shavkat Mirziyoyev, for the beautiful Uzbek Gazebos (or “Aywans”) gifted to me in honor of our Country’s 250 years of Independence. It was my Honor to do a flyover in Marine One during last week’s Gazebo Ceremony featuring Uzbek Ambassador Furqat Sidikov and Interior Secretary Doug Burgum — and the Gazebos look STUNNING! Uzbek master craftsmen left their families in Uzbekistan for several months, and skillfully built these Gazebos out of 200-year-old mountain walnut trees, in tough weather conditions. They had real talent! Rather than keep this gift as “private,” I wanted to donate these beautiful Gazebos to the Public, right next to the Tidal Basin, with views of the Jefferson Memorial and Washington Monument, in our now Safe and Beautiful Capital. A year from now, when the National Garden of Heroes opens, these Gazebos will be one of the “hottest” places in town for marriage proposals, diplomatic receptions, photoshoots during the Cherry Blossom Festival, and every day visits to the Tidal Basin. I also want to thank the Uzbek Embassy in Washington and the National Park Service, who worked closely alongside the Great Uzbek ",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-24T17:39:10.453264+00:00",
-      "event_id": "14b48b05bb9668c79391e185",
-      "action_reaction": {
-        "event_id": "14b48b05bb9668c79391e185",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
       }
     }
   },
@@ -21186,15 +21187,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T14:30:29.476128+00:00",
+      "at": "2026-12-29T14:32:48.896458+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T14:30:29.476128+00:00",
+      "at": "2026-12-29T14:32:48.896458+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44117": {
-      "at": "2026-12-29T14:30:29.476128+00:00",
+      "at": "2026-12-29T14:32:48.896458+00:00",
       "market": false
     }
   },
@@ -23787,11 +23788,6 @@
   },
   "insiders": {
     "seen": [
-      "0002022145-26-000010",
-      "0002109627-26-000009",
-      "0001822993-26-000210",
-      "0001822993-26-000209",
-      "0001822993-26-000208",
       "0001609077-26-000012",
       "0001822993-26-000207",
       "0001822993-26-000206",
@@ -25786,7 +25782,12 @@
       "0000947871-26-001137",
       "0001376339-26-000101",
       "0000947871-26-001136",
-      "0000947871-26-001139"
+      "0000947871-26-001139",
+      "0000947871-26-001144",
+      "0000947871-26-001143",
+      "0000947871-26-001142",
+      "0000947871-26-001141",
+      "0000947871-26-001140"
     ],
     "queue": [],
     "buys": {
