@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T00:45:13.197843+00:00",
+  "updated_at": "2026-12-29T00:47:40.036157+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,15 +21188,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-29T00:45:13.182546+00:00",
+      "at": "2026-12-29T00:47:36.475757+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T00:45:13.182546+00:00",
+      "at": "2026-12-29T00:47:36.475757+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T00:45:13.182546+00:00",
+      "at": "2026-12-29T00:47:36.475757+00:00",
       "market": false
     }
   },
@@ -23772,10 +23772,6 @@
   },
   "insiders": {
     "seen": [
-      "0001921253-26-000010",
-      "0001244736-26-000001",
-      "0002043837-26-000010",
-      "0001638727-26-000001",
       "0001921069-26-000009",
       "0002035175-26-000001",
       "0001388161-26-000014",
@@ -25771,7 +25767,11 @@
       "0001193125-26-511000",
       "0002157459-26-000002",
       "0001193125-26-511029",
-      "0001193125-26-511028"
+      "0001193125-26-511028",
+      "0001193125-26-511036",
+      "0001193125-26-511032",
+      "0001437749-26-040787",
+      "0001079973-26-001662"
     ],
     "queue": [],
     "buys": {
@@ -38208,6 +38208,19 @@
           "price": 13.4069,
           "value": 12699.97561404,
           "acc": "0002112895-26-000007"
+        }
+      ],
+      "OVLY": [
+        {
+          "ticker": "OVLY",
+          "issuer": "Oak Valley Bancorp",
+          "owner": "Leonard Daniel J",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 125.0,
+          "price": 30.4,
+          "value": 3800.0,
+          "acc": "0001437749-26-040787"
         }
       ]
     },
