@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T20:45:14.113005+00:00",
+  "updated_at": "2026-12-29T20:47:25.670715+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21180,11 +21180,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44117": {
-      "at": "2026-12-29T20:45:14.096831+00:00",
+      "at": "2026-12-29T20:47:25.097583+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T20:45:14.096831+00:00",
+      "at": "2026-12-29T20:47:25.097583+00:00",
       "market": false
     }
   },
@@ -23777,9 +23777,6 @@
   },
   "insiders": {
     "seen": [
-      "0001976381-26-000010",
-      "0001213900-26-131312",
-      "0001193125-26-505159",
       "0001213900-26-131311",
       "0001822993-26-000213",
       "0001822993-26-000212",
@@ -25776,7 +25773,10 @@
       "0001437749-26-040810",
       "0001813364-26-000006",
       "0001398344-26-022410",
-      "0001628280-26-081399"
+      "0001628280-26-081399",
+      "0001193125-26-513282",
+      "0001628280-26-081401",
+      "0001294280-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -34803,6 +34803,17 @@
           "price": 3.56,
           "value": 17800.0,
           "acc": "0002032661-26-000004"
+        },
+        {
+          "ticker": "CULP",
+          "issuer": "CULP INC",
+          "owner": "CULP ROBERT GEORGE IV",
+          "title": "President & CEO",
+          "date": "2026-12-28",
+          "shares": 4417.0,
+          "price": 4.17,
+          "value": 18418.89,
+          "acc": "0001294280-26-000010"
         }
       ],
       "SMID": [
@@ -38340,6 +38351,19 @@
           "price": 6.48,
           "value": 3233.5200000000004,
           "acc": "0001628280-26-081399"
+        }
+      ],
+      "RICK": [
+        {
+          "ticker": "RICK",
+          "issuer": "RCI HOSPITALITY HOLDINGS, INC.",
+          "owner": "Molina Albert M.",
+          "title": "Interim CFO",
+          "date": "2026-12-29",
+          "shares": 400.0,
+          "price": 21.5,
+          "value": 8600.0,
+          "acc": "0001628280-26-081401"
         }
       ]
     },
