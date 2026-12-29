@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117859658060474633": {
-      "acquired": "2026-12-27T18:32:36.974182+00:00",
-      "acquisition_seconds": 696.426251,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-27T18:21:01.322000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Iran says that their Nuclear Activity is “stronger than before.” What is that all about? President DJT",
-      "url": "https://truthsocial.com/@realDonaldTrump/117859658060474633"
-    },
     "https://truthsocial.com/@realDonaldTrump/117859999398720037": {
       "acquired": "2026-12-27T20:47:31.739905+00:00",
       "acquisition_seconds": 3582.739905,
@@ -588,22 +571,6 @@
       "status": "SCARTARE",
       "title": "Atlas Trinity Tech Limited Announces Unaudited Financial Results for the Six Months Ended September 30, 2026",
       "url": "https://www.globenewswire.com/news-release/2026/12/29/3428055/0/en/atlas-trinity-tech-limited-announces-unaudited-financial-results-for-the-six-months-ended-september-30-2026.html"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-109hr4912rh": {
-      "acquired": "2026-12-27T18:32:36.928633+00:00",
-      "acquisition_seconds": 36.928633,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-27T18:32:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "H.R. 4912 (RH) - Rural Health Care Capital Access Act of 2006",
-      "url": "https://www.govinfo.gov/app/details/BILLS-109hr4912rh"
     },
     "https://www.govinfo.gov/app/details/BILLS-119hr11487ih": {
       "acquired": "2026-12-29T03:02:35.764229+00:00",
@@ -1564,22 +1531,6 @@
       "status": "SCARTARE",
       "title": "The retirement cost families aren’t talking about",
       "url": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53"
-    },
-    "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39": {
-      "acquired": "2026-12-27T18:32:36.899486+00:00",
-      "acquisition_seconds": 216.899486,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-27T18:29:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39"
     },
     "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d": {
       "acquired": "2026-12-28T15:16:17.252070+00:00",
