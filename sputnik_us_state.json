@@ -1550,22 +1550,6 @@
       "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
       "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d"
     },
-    "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
-      "acquired": "2026-12-27T20:32:34.241418+00:00",
-      "acquisition_seconds": 18154.241418,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-27T15:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053"
-    },
     "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd": {
       "acquired": "2026-12-28T19:14:26.137642+00:00",
       "acquisition_seconds": 266.137642,
@@ -1693,22 +1677,6 @@
       "status": "SCARTARE",
       "title": "What student loan borrowers should be watching in 2027",
       "url": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c"
-    },
-    "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2": {
-      "acquired": "2026-12-27T15:32:37.523812+00:00",
-      "acquisition_seconds": 457.523812,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-27T15:25:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "url": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2"
     },
     "https://www.prnewswire.com/news-releases/2027-hiring-forecast-84-of-us-hiring-managers-remain-positive-despite-persistent-talent-shortages-302975372.html": {
       "acquired": "2026-12-29T13:47:45.353904+00:00",
@@ -2621,6 +2589,22 @@
       "status": "SCARTARE",
       "title": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
       "url": "https://www.prnewswire.com/news-releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-302975646.html"
+    },
+    "https://www.prnewswire.com/news-releases/prodeal-and-lightning-docs-partner-to-support-lenders-from-diligence-through-closing-302975883.html": {
+      "acquired": "2026-12-29T15:32:48.788091+00:00",
+      "acquisition_seconds": 288.788091,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T15:28:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Prodeal and Lightning Docs Partner to Support Lenders from Diligence Through Closing",
+      "url": "https://www.prnewswire.com/news-releases/prodeal-and-lightning-docs-partner-to-support-lenders-from-diligence-through-closing-302975883.html"
     },
     "https://www.prnewswire.com/news-releases/qoeagent-delivers-the-complete-ai-quality-of-earnings-with-cpa-review-built-in-302975812.html": {
       "acquired": "2026-12-29T13:47:45.353904+00:00",
