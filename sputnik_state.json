@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T20:30:12.462833+00:00",
+  "updated_at": "2026-12-29T20:32:20.955893+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21180,11 +21180,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44117": {
-      "at": "2026-12-29T20:30:12.447606+00:00",
+      "at": "2026-12-29T20:32:20.154636+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T20:30:12.447606+00:00",
+      "at": "2026-12-29T20:32:20.154636+00:00",
       "market": false
     }
   },
@@ -23777,8 +23777,6 @@
   },
   "insiders": {
     "seen": [
-      "0002107369-26-000014",
-      "0001437749-26-040434",
       "0001976381-26-000010",
       "0001213900-26-131312",
       "0001193125-26-505159",
@@ -25776,7 +25774,9 @@
       "0001225208-26-009878",
       "0001193125-26-513104",
       "0001437749-26-040810",
-      "0001813364-26-000006"
+      "0001813364-26-000006",
+      "0001398344-26-022410",
+      "0001628280-26-081399"
     ],
     "queue": [],
     "buys": {
@@ -29329,6 +29329,17 @@
           "price": 11.5082,
           "value": 345246.0,
           "acc": "0001398344-26-022295"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 75000.0,
+          "price": 11.6377,
+          "value": 872827.5,
+          "acc": "0001398344-26-022410"
         }
       ],
       "CCB": [
@@ -38316,6 +38327,19 @@
           "price": 3.3451,
           "value": 958371.15,
           "acc": "0001376339-26-000101"
+        }
+      ],
+      "GWRS": [
+        {
+          "ticker": "GWRS",
+          "issuer": "Global Water Resources, Inc.",
+          "owner": "Cohn Andrew M.",
+          "title": "consigliere",
+          "date": "2026-12-24",
+          "shares": 499.0,
+          "price": 6.48,
+          "value": 3233.5200000000004,
+          "acc": "0001628280-26-081399"
         }
       ]
     },
