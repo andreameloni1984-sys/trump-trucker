@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T01:00:26.492722+00:00",
+  "updated_at": "2026-12-29T01:02:22.512148+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,15 +21188,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44108": {
-      "at": "2026-12-29T01:00:26.478411+00:00",
+      "at": "2026-12-29T01:02:21.668874+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T01:00:26.478411+00:00",
+      "at": "2026-12-29T01:02:21.668874+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T01:00:26.478411+00:00",
+      "at": "2026-12-29T01:02:21.668874+00:00",
       "market": false
     }
   },
@@ -23772,14 +23772,6 @@
   },
   "insiders": {
     "seen": [
-      "0001921069-26-000009",
-      "0002035175-26-000001",
-      "0001388161-26-000014",
-      "0001566345-26-000016",
-      "0001193125-26-504839",
-      "0001103780-26-000002",
-      "0001498509-26-000007",
-      "0001454513-26-000006",
       "0001629963-26-000011",
       "0001966801-26-000007",
       "0001940653-26-000009",
@@ -25771,7 +25763,15 @@
       "0001193125-26-511036",
       "0001193125-26-511032",
       "0001437749-26-040787",
-      "0001079973-26-001662"
+      "0001079973-26-001662",
+      "0001778610-26-000033",
+      "0001778564-26-000241",
+      "0001921602-26-000016",
+      "0001214659-26-015849",
+      "0001718219-26-000002",
+      "0001193125-26-511047",
+      "0001193125-26-511045",
+      "0001193125-26-511039"
     ],
     "queue": [],
     "buys": {
@@ -27776,6 +27776,50 @@
           "price": 4.2415,
           "value": 42415.0,
           "acc": "0001214659-26-015707"
+        },
+        {
+          "ticker": "DCM",
+          "issuer": "DeFi Capital Markets, Inc.",
+          "owner": "AULT MILTON C III",
+          "title": "consigliere",
+          "date": "2026-12-23",
+          "shares": 100.0,
+          "price": 4.1972,
+          "value": 419.71999999999997,
+          "acc": "0001214659-26-015849"
+        },
+        {
+          "ticker": "DCM",
+          "issuer": "DeFi Capital Markets, Inc.",
+          "owner": "AULT MILTON C III",
+          "title": "consigliere",
+          "date": "2026-12-23",
+          "shares": 1000.0,
+          "price": 4.3026,
+          "value": 4302.6,
+          "acc": "0001214659-26-015849"
+        },
+        {
+          "ticker": "DCM",
+          "issuer": "DeFi Capital Markets, Inc.",
+          "owner": "AULT MILTON C III",
+          "title": "consigliere",
+          "date": "2026-12-24",
+          "shares": 2000.0,
+          "price": 4.1229,
+          "value": 8245.8,
+          "acc": "0001214659-26-015849"
+        },
+        {
+          "ticker": "DCM",
+          "issuer": "DeFi Capital Markets, Inc.",
+          "owner": "AULT MILTON C III",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 3780.0,
+          "price": 4.2258,
+          "value": 15973.523999999998,
+          "acc": "0001214659-26-015849"
         }
       ],
       "MLP": [
