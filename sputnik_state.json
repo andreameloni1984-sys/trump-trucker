@@ -1233,7 +1233,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T11:45:28.754410+00:00",
+  "updated_at": "2026-12-29T11:47:19.532814+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21191,11 +21191,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T11:45:28.739534+00:00",
+      "at": "2026-12-29T11:47:18.839727+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T11:45:28.739534+00:00",
+      "at": "2026-12-29T11:47:18.839727+00:00",
       "market": false
     }
   },
@@ -23771,8 +23771,6 @@
   },
   "insiders": {
     "seen": [
-      "0000811589-26-000171",
-      "0001193125-26-505044",
       "0000752642-26-000145",
       "0001764157-26-000006",
       "0001700969-26-000004",
@@ -25770,7 +25768,9 @@
       "0001193125-26-511235",
       "0001193125-26-511231",
       "0001185185-26-006267",
-      "0001185185-26-006266"
+      "0001185185-26-006266",
+      "0001753926-26-002508",
+      "0002109337-26-000027"
     ],
     "queue": [],
     "buys": {
