@@ -1233,15 +1233,39 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T22:00:13.841247+00:00",
+  "updated_at": "2026-12-29T22:02:45.606734+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "e960b6ecb186887e241bffe0",
+    "TRUTH_ARCHIVE": "8c6276839bcf3f3b9e656084",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "8c6276839bcf3f3b9e656084": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA",
+        "RATES_MACRO"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 29, 2026, 4:48 PM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 2:23 PM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 2:23 PM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 2:23 PM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 2:23 PM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 2:23 PM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 9:27 AM Original Post Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from their very evil minds. We are on the one ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-29T22:02:43.696025+00:00",
+      "event_id": "8c6276839bcf3f3b9e656084",
+      "action_reaction": {
+        "event_id": "8c6276839bcf3f3b9e656084",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "e960b6ecb186887e241bffe0": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8552,38 +8576,6 @@
       "event_id": "72ad5b0ee269ff88b430a0d8",
       "action_reaction": {
         "event_id": "72ad5b0ee269ff88b430a0d8",
-        "event_type": "TRADE_ESCALATION",
-        "historical_matches": [
-          "china_tariff_escalation_2025_10"
-        ],
-        "historical_directions": {
-          "US_EQUITIES": "DOWN",
-          "NASDAQ": "DOWN",
-          "USD": "DOWN",
-          "TREASURY_YIELDS": "DOWN",
-          "OIL": "DOWN"
-        },
-        "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "bdf6fcc37fa048cd5b50c531": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "DEFENSE",
-        "AI_TECH",
-        "MEDIA",
-        "TRADE_POLICY"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 24, 2026, 1:58 PM Original Post Judge Ana C. Reyes, who was appointed by Crooked Joe Biden, and is handling the East Potomac Golf Course, referred to as Trash Island because it has been in such bad shape for so many years, is doing everything in her power to stop the Department of the Interior from bringing an old, decrepit, and very unsafe Golf Course from being built into a Course that Washington and, indeed, the U.S.A., can be proud of. The new Course will be open to the Public, and for residents of Washington, D.C., at a substantially reduced rate. It will also be a Course designed to the Highest Standards of Golf. The Department of the Interior has an absolute right to renovate the Course, but the judge is not allowing them to do so, at great danger and peril to the Public. She wants to become a Golf Course Designer and approve every move we make — And it just doesn’t work that way. This Project can be done",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-24T19:32:13.153986+00:00",
-      "event_id": "bdf6fcc37fa048cd5b50c531",
-      "action_reaction": {
-        "event_id": "bdf6fcc37fa048cd5b50c531",
         "event_type": "TRADE_ESCALATION",
         "historical_matches": [
           "china_tariff_escalation_2025_10"
@@ -21180,11 +21172,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44117": {
-      "at": "2026-12-29T22:00:13.822954+00:00",
+      "at": "2026-12-29T22:02:44.491025+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T22:00:13.822954+00:00",
+      "at": "2026-12-29T22:02:44.491025+00:00",
       "market": false
     }
   },
@@ -23794,16 +23786,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-505326",
-      "0001628280-26-080682",
-      "0000858877-26-000220",
-      "0001809519-26-000250",
-      "0001819810-26-000149",
-      "0001375820-26-000005",
-      "0002048500-26-000020",
-      "0001193125-26-505310",
-      "0001193125-26-505309",
-      "0001491154-26-000011",
       "0001193125-26-505307",
       "0002048593-26-000019",
       "0002078559-26-000018",
@@ -25793,7 +25775,17 @@
       "0002051876-26-000005",
       "0001178913-26-005931",
       "0002064832-26-000385",
-      "0001439019-26-000006"
+      "0001439019-26-000006",
+      "0000078128-26-000086",
+      "0001862739-26-000006",
+      "0001065920-26-000004",
+      "0001487805-26-000006",
+      "0001231919-26-001797",
+      "0001701247-26-000016",
+      "0001882764-26-000010",
+      "0001716998-26-000006",
+      "0001193125-26-513632",
+      "0001193125-26-513629"
     ],
     "queue": [],
     "buys": {
@@ -38416,6 +38408,30 @@
           "price": 11.71,
           "value": 9953.5,
           "acc": "0002016863-26-000015"
+        }
+      ],
+      "BBTX": [
+        {
+          "ticker": "BBTX",
+          "issuer": "Bambusa Therapeutics, Inc.",
+          "owner": "RA CAPITAL MANAGEMENT, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-24",
+          "shares": 12195.0,
+          "price": 14.88,
+          "value": 181461.6,
+          "acc": "0001231919-26-001797"
+        },
+        {
+          "ticker": "BBTX",
+          "issuer": "Bambusa Therapeutics, Inc.",
+          "owner": "RA CAPITAL MANAGEMENT, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-29",
+          "shares": 73902.0,
+          "price": 14.81,
+          "value": 1094488.62,
+          "acc": "0001231919-26-001797"
         }
       ]
     },
