@@ -1100,22 +1100,6 @@
       "title": "How weak U.S. Treasury auctions are leading global bond markets lower",
       "url": "https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a"
     },
-    "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb": {
-      "acquired": "2026-12-27T14:17:36.239060+00:00",
-      "acquisition_seconds": 156.23906,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-27T14:15:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb"
-    },
     "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac": {
       "acquired": "2026-12-27T16:47:33.777729+00:00",
       "acquisition_seconds": 153.777729,
@@ -2636,6 +2620,22 @@
       "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update",
       "url": "https://www.prnewswire.com/news-releases/sooth-releases-2027-eli-report-on-consumer-spending-nyse-content-update-302975841.html"
     },
+    "https://www.prnewswire.com/news-releases/steward-partners-closes-a-record-setting-2026-with-more-than-8-billion-in-new-assets-302975629.html": {
+      "acquired": "2026-12-29T14:16:05.851430+00:00",
+      "acquisition_seconds": 485.85143,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T14:08:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Steward Partners Closes a Record-Setting 2026 With More Than $8 Billion in New Assets",
+      "url": "https://www.prnewswire.com/news-releases/steward-partners-closes-a-record-setting-2026-with-more-than-8-billion-in-new-assets-302975629.html"
+    },
     "https://www.prnewswire.com/news-releases/the-human-cost-of-specialty-drugs-sharx-highlights-one-familys-fight-for-access-302975760.html": {
       "acquired": "2026-12-29T13:16:14.102617+00:00",
       "acquisition_seconds": 614.102617,
@@ -2779,6 +2779,22 @@
       "status": "SCARTARE",
       "title": "Westfield Specialty Names Ray Ash Chief Operating Officer, Specialty U.S.",
       "url": "https://www.prnewswire.com/news-releases/westfield-specialty-names-ray-ash-chief-operating-officer-specialty-us-302973871.html"
+    },
+    "https://www.prnewswire.com/news-releases/when-el-nino-leaves-roads-damaged-what-drivers-should-know-about-potholes-debris-and-auto-claims-302975624.html": {
+      "acquired": "2026-12-29T14:16:05.851430+00:00",
+      "acquisition_seconds": 605.85143,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-29T14:06:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "When El Niño Leaves Roads Damaged: What Drivers Should Know About Potholes, Debris and Auto Claims",
+      "url": "https://www.prnewswire.com/news-releases/when-el-nino-leaves-roads-damaged-what-drivers-should-know-about-potholes-debris-and-auto-claims-302975624.html"
     },
     "https://www.prnewswire.com/news-releases/yiren-digital-to-report-third-quarter-2026-financial-results-on-december-30-2026-302975088.html": {
       "acquired": "2026-12-28T11:02:47.968339+00:00",
