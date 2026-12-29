@@ -1233,15 +1233,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-29T12:00:14.912630+00:00",
+  "updated_at": "2026-12-29T12:02:21.925710+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "cbd22fcebb2aa11abd973a11",
+    "TRUTH_ARCHIVE": "cba5ad302ea85963586aa312",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "cba5ad302ea85963586aa312": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 29, 2026, 7:00 AM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 7:00 AM Original Post Donald J. Trump @realDonaldTrump · December 29, 2026, 7:00 AM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 8:23 PM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 4:48 PM Original Post Donald J. Trump @realDonaldTrump · December 28, 2026, 1:23 PM Original Post The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-29T12:02:20.106205+00:00",
+      "event_id": "cba5ad302ea85963586aa312",
+      "action_reaction": {
+        "event_id": "cba5ad302ea85963586aa312",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "cbd22fcebb2aa11abd973a11": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8586,29 +8609,6 @@
           "OIL": "DOWN"
         },
         "evidence": "HISTORICAL_ANALOGUE"
-      }
-    },
-    "6cc1023ced4d239cb3926168": {
-      "source": "WHITE_HOUSE_RSS",
-      "feed_url": "https://www.whitehouse.gov/feed/",
-      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
-      "primary_url": "",
-      "title": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
-      "published": "Mon, 23 Nov 2026 23:39:52 +0000",
-      "domains": [
-        "REAL_ESTATE"
-      ],
-      "text": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law On Monday, November 23, 2026, the President signed into law: H.R. 1550, the “Strengthening America’s Turning Point Act,” which redesignates the Saratoga National Historical Park as the Saratoga National Battlefield Park; H.R. 4930, which expands U.S. Customs and Border Protection’s authority to share information about imports suspected of violating United States intellectual-property-rights with the rights holders, online […] The post Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law appeared first on The White House.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-23T23:51:12.079528+00:00",
-      "event_id": "6cc1023ced4d239cb3926168",
-      "action_reaction": {
-        "event_id": "6cc1023ced4d239cb3926168",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
       }
     }
   },
@@ -21191,11 +21191,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44111": {
-      "at": "2026-12-29T12:00:14.897752+00:00",
+      "at": "2026-12-29T12:02:20.871755+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
-      "at": "2026-12-29T12:00:14.897752+00:00",
+      "at": "2026-12-29T12:02:20.871755+00:00",
       "market": false
     }
   },
@@ -23771,7 +23771,6 @@
   },
   "insiders": {
     "seen": [
-      "0000752642-26-000145",
       "0001764157-26-000006",
       "0001700969-26-000004",
       "0000080424-26-000299",
@@ -25770,7 +25769,8 @@
       "0001185185-26-006267",
       "0001185185-26-006266",
       "0001753926-26-002508",
-      "0002109337-26-000027"
+      "0002109337-26-000027",
+      "0001104659-26-141144"
     ],
     "queue": [],
     "buys": {
