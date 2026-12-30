@@ -1415,8 +1415,8 @@
       "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903"
     },
     "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235": {
-      "acquired": "2026-12-28T18:02:34.138829+00:00",
-      "acquisition_seconds": 1054.138829,
+      "acquired": "2026-12-30T17:47:42.953440+00:00",
+      "acquisition_seconds": 6702.95344,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1424,7 +1424,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-28T17:45:00+00:00",
+      "published": "2026-12-30T15:56:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
@@ -2214,6 +2214,22 @@
       "title": "Anchor Loans Closes $50 Million Borrowing Base Production Facility for Chesapeake Homes",
       "url": "https://www.prnewswire.com/news-releases/anchor-loans-closes-50-million-borrowing-base-production-facility-for-chesapeake-homes-302975471.html"
     },
+    "https://www.prnewswire.com/news-releases/bank-of-botetourt-announces-full-service-banking-office-at-the-glebe-retirement-community-302976529.html": {
+      "acquired": "2026-12-30T17:47:43.007222+00:00",
+      "acquisition_seconds": 223.007222,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T17:44:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Bank of Botetourt Announces Full-Service Banking Office at The Glebe Retirement Community",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-botetourt-announces-full-service-banking-office-at-the-glebe-retirement-community-302976529.html"
+    },
     "https://www.prnewswire.com/news-releases/benzinga-teams-up-with-nasdaq-private-market-to-distribute-private-company-data-302974999.html": {
       "acquired": "2026-12-29T12:02:34.120799+00:00",
       "acquisition_seconds": 154.120799,
@@ -2421,22 +2437,6 @@
       "status": "SCARTARE",
       "title": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
       "url": "https://www.prnewswire.com/news-releases/city-of-atlanta-and-operation-hope-set-100-point-credit-score-goal-in-neighborhood-reinvestment-push-302976104.html"
-    },
-    "https://www.prnewswire.com/news-releases/consumer-watchdog-smoke--mirrors-podcast-warns-fire-survivors-not-to-wait-to-sue-insurers-past-jan-7-302975409.html": {
-      "acquired": "2026-12-28T18:02:34.199235+00:00",
-      "acquisition_seconds": 934.199235,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T17:47:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Consumer Watchdog: Smoke & Mirrors Podcast Warns Fire Survivors Not to Wait to Sue Insurers Past Jan 7",
-      "url": "https://www.prnewswire.com/news-releases/consumer-watchdog-smoke--mirrors-podcast-warns-fire-survivors-not-to-wait-to-sue-insurers-past-jan-7-302975409.html"
     },
     "https://www.prnewswire.com/news-releases/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart-executive-as-chief-communications-officer-302976132.html": {
       "acquired": "2026-12-29T23:47:29.873034+00:00",
