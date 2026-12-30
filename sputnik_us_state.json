@@ -1558,8 +1558,8 @@
       "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961"
     },
     "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678": {
-      "acquired": "2026-12-28T19:17:34.072233+00:00",
-      "acquisition_seconds": 154.072233,
+      "acquired": "2026-12-30T19:17:36.419778+00:00",
+      "acquisition_seconds": 1416.419778,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -1567,7 +1567,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-28T19:15:00+00:00",
+      "published": "2026-12-30T18:54:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
@@ -3124,22 +3124,6 @@
       "status": "SCARTARE",
       "title": "Real Estate Expert Ann Jones Details Key Considerations Before Buying Land in Northwest Florida in HelloNation",
       "url": "https://www.prnewswire.com/news-releases/real-estate-expert-ann-jones-details-key-considerations-before-buying-land-in-northwest-florida-in-hellonation-302973850.html"
-    },
-    "https://www.prnewswire.com/news-releases/real-shows-network-announces-porch--stable-living-hosted-by-amy-cherry-taylor-and-team-302975466.html": {
-      "acquired": "2026-12-28T19:17:34.150775+00:00",
-      "acquisition_seconds": 154.150775,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T19:15:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "REAL Shows Network Announces Porch & Stable Living, Hosted by Amy Cherry Taylor and Team",
-      "url": "https://www.prnewswire.com/news-releases/real-shows-network-announces-porch--stable-living-hosted-by-amy-cherry-taylor-and-team-302975466.html"
     },
     "https://www.prnewswire.com/news-releases/senate-federal-donates-70-000-to-nonprofits-in-year-end-giving-initiative-302976056.html": {
       "acquired": "2026-12-29T19:47:48.787559+00:00",
