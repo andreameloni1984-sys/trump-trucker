@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T20:30:14.302896+00:00",
+  "updated_at": "2026-12-30T20:32:32.975471+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21197,11 +21197,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T20:30:14.284748+00:00",
+      "at": "2026-12-30T20:32:32.457381+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-30T20:30:14.284748+00:00",
+      "at": "2026-12-30T20:32:32.457381+00:00",
       "market": false
     }
   },
@@ -23823,9 +23823,6 @@
   },
   "insiders": {
     "seen": [
-      "0001266824-26-000302",
-      "0001266824-26-000301",
-      "0001266824-26-000300",
       "0001266824-26-000299",
       "0001266824-26-000298",
       "0001266824-26-000297",
@@ -25822,7 +25819,10 @@
       "0001075736-26-000166",
       "0001425450-26-000108",
       "0001953760-26-000002",
-      "0001075736-26-000164"
+      "0001075736-26-000164",
+      "0001437749-26-040887",
+      "0001096906-26-002096",
+      "0001434653-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -38631,6 +38631,19 @@
           "price": 10.05,
           "value": 55275.00000000001,
           "acc": "0001953760-26-000002"
+        }
+      ],
+      "OFG": [
+        {
+          "ticker": "OFG",
+          "issuer": "OFG BANCORP",
+          "owner": "Garcia Rodriguez Roberto",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 1842.0,
+          "price": 43.2,
+          "value": 79574.40000000001,
+          "acc": "0001434653-26-000010"
         }
       ]
     },
