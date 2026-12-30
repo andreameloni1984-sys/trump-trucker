@@ -1317,6 +1317,22 @@
       "title": "Aptiv investors get more bad news. Wall Street still thinks the stock can take off.",
       "url": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d"
     },
+    "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c": {
+      "acquired": "2026-12-30T22:47:35.398909+00:00",
+      "acquisition_seconds": 335.398909,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-30T22:42:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
+      "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c"
+    },
     "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f": {
       "acquired": "2026-12-29T19:47:48.765857+00:00",
       "acquisition_seconds": 408.765857,
@@ -2884,6 +2900,22 @@
       "status": "SCARTARE",
       "title": "Longtime Fort Wayne Pak Mail Location Transitions to New Ownership After 33 Years of Service",
       "url": "https://www.prnewswire.com/news-releases/longtime-fort-wayne-pak-mail-location-transitions-to-new-ownership-after-33-years-of-service-302975516.html"
+    },
+    "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html": {
+      "acquired": "2026-12-30T22:47:35.425636+00:00",
+      "acquisition_seconds": 155.425636,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T22:45:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Luminate Bank to acquire Interlinc Mortgage, Adding a Nationally Recognized Mortgage Lender to Its Growing Platform",
+      "url": "https://www.prnewswire.com/news-releases/luminate-bank-to-acquire-interlinc-mortgage-adding-a-nationally-recognized-mortgage-lender-to-its-growing-platform-302976673.html"
     },
     "https://www.prnewswire.com/news-releases/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-302976181.html": {
       "acquired": "2026-12-30T02:47:30.931131+00:00",
