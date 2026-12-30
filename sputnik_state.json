@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T23:12:14.860234+00:00",
+  "updated_at": "2026-12-30T23:14:14.539331+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,11 +21188,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T23:12:14.843457+00:00",
+      "at": "2026-12-30T23:14:13.566970+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-30T23:12:14.843457+00:00",
+      "at": "2026-12-30T23:14:13.566970+00:00",
       "market": false
     }
   },
@@ -23820,11 +23820,6 @@
   },
   "insiders": {
     "seen": [
-      "0000939057-26-000331",
-      "0001836770-26-000011",
-      "0001682546-26-000008",
-      "0001954922-26-000006",
-      "0001718133-26-000008",
       "0001807459-26-000024",
       "0002050028-26-000010",
       "0001292814-26-005598",
@@ -25819,7 +25814,12 @@
       "0001035422-26-000026",
       "0001193125-26-515524",
       "0001209992-26-000058",
-      "0001193125-26-515520"
+      "0001193125-26-515520",
+      "0001213900-26-134162",
+      "0000904548-26-000017",
+      "0001213900-26-134161",
+      "0001193125-26-515534",
+      "0001193125-26-515533"
     ],
     "queue": [],
     "buys": {
@@ -38825,6 +38825,85 @@
           "price": 8.54,
           "value": 2121839.86,
           "acc": "0001193125-26-515397"
+        }
+      ],
+      "KYMR": [
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 4258.0,
+          "price": 151.8692,
+          "value": 646659.0536,
+          "acc": "0001193125-26-515534"
+        },
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 27631.0,
+          "price": 152.0759,
+          "value": 4202009.1929,
+          "acc": "0001193125-26-515534"
+        },
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 5699.0,
+          "price": 152.2122,
+          "value": 867457.3278,
+          "acc": "0001193125-26-515534"
+        },
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 3269.0,
+          "price": 152.3148,
+          "value": 497917.08119999996,
+          "acc": "0001193125-26-515534"
+        },
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-28",
+          "shares": 50998.0,
+          "price": 152.8184,
+          "value": 7793432.7632,
+          "acc": "0001193125-26-515534"
+        },
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-29",
+          "shares": 2622.0,
+          "price": 150.4858,
+          "value": 394573.7676,
+          "acc": "0001193125-26-515534"
+        },
+        {
+          "ticker": "KYMR",
+          "issuer": "Kymera Therapeutics, Inc.",
+          "owner": "BAKER BROS. ADVISORS LP",
+          "title": "consigliere",
+          "date": "2026-12-29",
+          "shares": 36983.0,
+          "price": 151.3618,
+          "value": 5597813.449399999,
+          "acc": "0001193125-26-515534"
         }
       ]
     },
