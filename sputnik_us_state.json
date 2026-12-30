@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117861484835504835": {
-      "acquired": "2026-12-28T02:17:35.166333+00:00",
-      "acquisition_seconds": 719.946404,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-28T02:05:35.697000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The Kennedy Center Honors is now airing on CBS. Watch it, it’s really a great Show! President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117861484835504835"
-    },
     "https://truthsocial.com/@realDonaldTrump/117862290112322521": {
       "acquired": "2026-12-28T05:32:40.367881+00:00",
       "acquisition_seconds": 138.434271,
