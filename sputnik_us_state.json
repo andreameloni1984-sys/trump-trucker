@@ -1,22 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117864172960691863": {
-      "acquired": "2026-12-28T13:32:35.356816+00:00",
-      "acquisition_seconds": 203.110897,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-28T13:29:13.232000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-      "url": "https://truthsocial.com/@realDonaldTrump/117864172960691863"
-    },
     "https://truthsocial.com/@realDonaldTrump/117864767166802159": {
       "acquired": "2026-12-28T16:47:35.513237+00:00",
       "acquisition_seconds": 2835.513237,
@@ -2070,22 +2053,6 @@
       "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
       "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623"
     },
-    "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c": {
-      "acquired": "2026-12-28T13:32:35.368273+00:00",
-      "acquisition_seconds": 155.368273,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-28T13:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "What student loan borrowers should be watching in 2027",
-      "url": "https://www.marketwatch.com/story/what-student-loan-borrowers-should-be-watching-in-2027-9d47f35c"
-    },
     "https://www.prnewswire.com/news-releases/2027-hiring-forecast-84-of-us-hiring-managers-remain-positive-despite-persistent-talent-shortages-302975372.html": {
       "acquired": "2026-12-29T13:47:45.353904+00:00",
       "acquisition_seconds": 405.353904,
@@ -2294,6 +2261,22 @@
       "title": "Benzinga Teams Up with Nasdaq Private Market to Distribute Private Company Data",
       "url": "https://www.prnewswire.com/news-releases/benzinga-teams-up-with-nasdaq-private-market-to-distribute-private-company-data-302974999.html"
     },
+    "https://www.prnewswire.com/news-releases/bevriai-introduces-next-generation-mortgage-los-unveiling-an-intelligent-ecosystem-built-to-transform-mortgage-lending-302976119.html": {
+      "acquired": "2026-12-30T13:32:36.964931+00:00",
+      "acquisition_seconds": 156.964931,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T13:30:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "bevri.ai Introduces Next-Generation Mortgage LOS, Unveiling an Intelligent Ecosystem Built to Transform Mortgage Lending",
+      "url": "https://www.prnewswire.com/news-releases/bevriai-introduces-next-generation-mortgage-los-unveiling-an-intelligent-ecosystem-built-to-transform-mortgage-lending-302976119.html"
+    },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-117-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-1-milliards-de-dollars-302975360.html": {
       "acquired": "2026-12-28T15:47:39.524613+00:00",
       "acquisition_seconds": 939.524613,
@@ -2310,22 +2293,6 @@
       "title": "Bitmine Immersion Technologies (BMNR) annonce que ses avoirs en ETH atteignent 6,117 millions de jetons, et que ses avoirs totaux en cryptomonnaies ainsi qu'en liquidités et titres négociables s'élèvent à 10,1 milliards de dollars",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annonce-que-ses-avoirs-en-eth-atteignent-6-117-millions-de-jetons-et-que-ses-avoirs-totaux-en-cryptomonnaies-ainsi-quen-liquidites-et-titres-negociables-selevent-a-10-1-milliards-de-dollars-302975360.html"
     },
-    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html": {
-      "acquired": "2026-12-28T13:32:35.417590+00:00",
-      "acquisition_seconds": 155.41759,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Bitmine Immersion Technologies (BMNR) Announces ETH Holdings Reach 6.117 Million Tokens, and Total Crypto and Total Cash & Marketable Securities Holdings of $10.1 Billion",
-      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-117-million-tokens-and-total-crypto-and-total-cash--marketable-securities-holdings-of-10-1-billion-302975132.html"
-    },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-117-000-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-10-1-miliardi-di-302976144.html": {
       "acquired": "2026-12-30T00:17:37.585504+00:00",
       "acquisition_seconds": 337.585504,
@@ -2341,22 +2308,6 @@
       "status": "SCARTARE",
       "title": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6.117.000 token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 10,1 miliardi di dollari",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-117-000-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-10-1-miliardi-di-302976144.html"
-    },
-    "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-117-millones-de-tokens-302975211.html": {
-      "acquired": "2026-12-28T13:32:35.417590+00:00",
-      "acquisition_seconds": 155.41759,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T13:30:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Bitmine Immersion Technologies (BMNR) anuncia que sus tenencias de ETH alcanzan los 6,117 millones de tokens",
-      "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-anuncia-que-sus-tenencias-de-eth-alcanzan-los-6-117-millones-de-tokens-302975211.html"
     },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-der-eth-bestand-6-117-millionen-token-erreicht-hat-und-sich-der-gesamtbestand-an-kryptowahrungen-sowie-barmitteln-und-marktfahigen-wertpapieren-auf-10-1-milliarden-us-dollar-302975520.html": {
       "acquired": "2026-12-28T21:03:06.318178+00:00",
