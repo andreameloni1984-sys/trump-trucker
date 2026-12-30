@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117866137126861663": {
-      "acquired": "2026-12-28T22:47:39.495251+00:00",
-      "acquisition_seconds": 3535.495251,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-28T21:48:44+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 28, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117866137126861663"
-    },
     "https://truthsocial.com/@realDonaldTrump/117866982208571279": {
       "acquired": "2026-12-29T02:17:43.613019+00:00",
       "acquisition_seconds": 3245.613019,
