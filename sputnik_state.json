@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T14:30:30.298247+00:00",
+  "updated_at": "2026-12-30T14:32:27.945286+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21193,11 +21193,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
-      "at": "2026-12-30T14:30:30.280280+00:00",
+      "at": "2026-12-30T14:32:26.765601+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T14:30:30.280280+00:00",
+      "at": "2026-12-30T14:32:26.765601+00:00",
       "market": false
     }
   },
@@ -23817,7 +23817,6 @@
   },
   "insiders": {
     "seen": [
-      "0001795119-26-000002",
       "0001958267-26-000005",
       "0001437749-26-040517",
       "0001974235-26-000002",
@@ -25816,7 +25815,8 @@
       "0001628280-26-081463",
       "0001193125-26-514068",
       "0001037868-26-000209",
-      "0000911971-26-000062"
+      "0000911971-26-000062",
+      "0001628280-26-081467"
     ],
     "queue": [],
     "buys": {
