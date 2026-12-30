@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T14:57:11.833299+00:00",
+  "updated_at": "2026-12-30T15:00:47.875567+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21193,11 +21193,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
-      "at": "2026-12-30T14:57:11.818545+00:00",
+      "at": "2026-12-30T15:00:47.855788+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T14:57:11.818545+00:00",
+      "at": "2026-12-30T15:00:47.855788+00:00",
       "market": false
     }
   },
