@@ -261,6 +261,22 @@
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
     },
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm": {
+      "acquired": "2026-12-30T19:02:36.048291+00:00",
+      "acquisition_seconds": 156.048291,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "fed",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "fed",
+      "penalized": [],
+      "published": "2026-12-30T19:00:00+00:00",
+      "source": "Federal Reserve",
+      "status": "SCARTARE",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
     "https://www.globenewswire.com/news-release/2026/12/29/3428055/0/en/atlas-trinity-tech-limited-announces-unaudited-financial-results-for-the-six-months-ended-september-30-2026.html": {
       "acquired": "2026-12-29T15:47:47.254576+00:00",
       "acquisition_seconds": 6467.254576,
@@ -2932,6 +2948,22 @@
       "status": "SCARTARE",
       "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
       "url": "https://www.prnewswire.com/news-releases/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-302976181.html"
+    },
+    "https://www.prnewswire.com/news-releases/new-battery-electric-trains-for-bostons-fairmount-line-302976549.html": {
+      "acquired": "2026-12-30T19:02:36.127648+00:00",
+      "acquisition_seconds": 276.127648,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T18:58:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "New Battery-Electric Trains for Boston's Fairmount Line",
+      "url": "https://www.prnewswire.com/news-releases/new-battery-electric-trains-for-bostons-fairmount-line-302976549.html"
     },
     "https://www.prnewswire.com/news-releases/new-research-fears-over-ai-banking-disruptions-and-personal-savings-threats-surge-thirteenfold-302975920.html": {
       "acquired": "2026-12-29T16:47:34.297284+00:00",
