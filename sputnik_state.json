@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T11:45:14.647573+00:00",
+  "updated_at": "2026-12-30T11:47:18.139771+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21195,11 +21195,11 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44117": {
-      "at": "2026-12-30T11:45:14.629611+00:00",
+      "at": "2026-12-30T11:47:17.485961+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/": {
-      "at": "2026-12-30T11:45:14.629611+00:00",
+      "at": "2026-12-30T11:47:17.485961+00:00",
       "market": false
     }
   },
@@ -23819,7 +23819,6 @@
   },
   "insiders": {
     "seen": [
-      "0000093410-26-000222",
       "0001628280-26-080734",
       "0001437749-26-040503",
       "0001628280-26-080732",
@@ -25818,7 +25817,8 @@
       "0001104659-26-141466",
       "0002029760-26-000012",
       "0001104659-26-141473",
-      "0001213900-26-133809"
+      "0001213900-26-133809",
+      "0001972190-26-000004"
     ],
     "queue": [],
     "buys": {
