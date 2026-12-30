@@ -261,6 +261,23 @@
       "title": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117873332616341920",
       "url": "https://truthsocial.com/@realDonaldTrump/117873334808007853"
     },
+    "https://truthsocial.com/@realDonaldTrump/117875578860643972": {
+      "acquired": "2026-12-30T14:02:39.205644+00:00",
+      "acquisition_seconds": 766.692032,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "annuncio futuro",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "primary_verified": true,
+      "published": "2026-12-30T13:49:53.454000+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, wh",
+      "url": "https://truthsocial.com/@realDonaldTrump/117875578860643972"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm": {
       "acquired": "2026-12-29T19:03:18.134598+00:00",
       "acquisition_seconds": 198.134598,
@@ -276,22 +293,6 @@
       "status": "SCARTARE",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
-    },
-    "https://www.globenewswire.com/news-release/2026/12/28/3427715/0/en/greenland-mines-calls-on-chipmakers-to-back-new-rare-earth-supply-amid-china-export-concerns.html": {
-      "acquired": "2026-12-28T14:17:43.988884+00:00",
-      "acquisition_seconds": 1063.988884,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T14:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Greenland Mines Calls on Chipmakers to Back New Rare Earth Supply Amid China Export Concerns",
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427715/0/en/greenland-mines-calls-on-chipmakers-to-back-new-rare-earth-supply-amid-china-export-concerns.html"
     },
     "https://www.globenewswire.com/news-release/2026/12/28/3427811/0/en/bureau-veritas-disclosure-of-treasury-shares-transactions-carried-out-from-december-21-to-december-24-2026.html": {
       "acquired": "2026-12-28T21:32:59.404453+00:00",
@@ -1717,6 +1718,22 @@
       "title": "OpenAI may lead the next big wave of IPOs after a historic 2026 on Wall Street",
       "url": "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0"
     },
+    "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327": {
+      "acquired": "2026-12-30T14:02:39.038480+00:00",
+      "acquisition_seconds": 159.03848,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-30T14:00:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+      "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327"
+    },
     "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e": {
       "acquired": "2026-12-28T16:02:42.119954+00:00",
       "acquisition_seconds": 282.119954,
@@ -2517,6 +2534,22 @@
       "title": "Cresivus Investment LLC Invests in Thedex Inc., a Silicon Valley-Based AI-Native Security Platform",
       "url": "https://www.prnewswire.com/news-releases/cresivus-investment-llc-invests-in-thedex-inc-a-silicon-valley-based-ai-native-security-platform-302975620.html"
     },
+    "https://www.prnewswire.com/news-releases/cresyn-secures-temporary-certificate-of-occupancy-offering-immediate-move-in-in-long-island-city-302975948.html": {
+      "acquired": "2026-12-30T14:02:39.095416+00:00",
+      "acquisition_seconds": 939.095416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T13:47:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "CRESYN Secures Temporary Certificate of Occupancy, Offering Immediate Move-In in Long Island City",
+      "url": "https://www.prnewswire.com/news-releases/cresyn-secures-temporary-certificate-of-occupancy-offering-immediate-move-in-in-long-island-city-302975948.html"
+    },
     "https://www.prnewswire.com/news-releases/de-grote-herwaardering-van-physical-ai-waarde-verschuift-naar-hardware-nu-kasstromen-doorslaggevend-worden-302976139.html": {
       "acquired": "2026-12-30T00:17:37.585504+00:00",
       "acquisition_seconds": 937.585504,
@@ -2581,6 +2614,22 @@
       "title": "Empire Auto Protect Reports Over $100 Million in Claims Paid Across Its Vehicle Service Contract Programs",
       "url": "https://www.prnewswire.com/news-releases/empire-auto-protect-reports-over-100-million-in-claims-paid-across-its-vehicle-service-contract-programs-302975370.html"
     },
+    "https://www.prnewswire.com/news-releases/faith-investor-services-spotlights-newest-etfs-nyse-content-update-302976381.html": {
+      "acquired": "2026-12-30T14:02:39.095416+00:00",
+      "acquisition_seconds": 459.095416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Faith Investor Services Spotlights Newest ETFs: NYSE Content Update",
+      "url": "https://www.prnewswire.com/news-releases/faith-investor-services-spotlights-newest-etfs-nyse-content-update-302976381.html"
+    },
     "https://www.prnewswire.com/news-releases/financial-expert-brad-bailey-explains-how-credit-union-membership-shapes-the-banking-experience-302974381.html": {
       "acquired": "2026-12-29T13:02:52.099461+00:00",
       "acquisition_seconds": 172.099461,
@@ -2644,38 +2693,6 @@
       "status": "SCARTARE",
       "title": "Foretravel's Longtime Owners Sell Texas Luxury Motorcoach Manufacturer to Meridian Luxury Group",
       "url": "https://www.prnewswire.com/news-releases/foretravels-longtime-owners-sell-texas-luxury-motorcoach-manufacturer-to-meridian-luxury-group-302975510.html"
-    },
-    "https://www.prnewswire.com/news-releases/foundry-robotics-announces-40-million-in-financing-nyse-content-update-302975313.html": {
-      "acquired": "2026-12-28T14:02:33.040346+00:00",
-      "acquisition_seconds": 453.040346,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T13:55:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Foundry Robotics Announces $40 Million in Financing: NYSE Content Update",
-      "url": "https://www.prnewswire.com/news-releases/foundry-robotics-announces-40-million-in-financing-nyse-content-update-302975313.html"
-    },
-    "https://www.prnewswire.com/news-releases/from-keywords-to-conversations-made-in-chinacom-launches-ai-mode-for-global-sourcing-302975325.html": {
-      "acquired": "2026-12-28T14:17:43.717815+00:00",
-      "acquisition_seconds": 943.717815,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T14:02:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "From Keywords to Conversations: Made-in-China.com Launches AI Mode for Global Sourcing",
-      "url": "https://www.prnewswire.com/news-releases/from-keywords-to-conversations-made-in-chinacom-launches-ai-mode-for-global-sourcing-302975325.html"
     },
     "https://www.prnewswire.com/news-releases/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks-302976190.html": {
       "acquired": "2026-12-30T11:32:34.158899+00:00",
@@ -2837,9 +2854,9 @@
       "title": "HelloNation Explains Life Insurance Timing And Coverage Needs With Insights From Insurance Agent Tammy Edwards",
       "url": "https://www.prnewswire.com/news-releases/hellonation-explains-life-insurance-timing-and-coverage-needs-with-insights-from-insurance-agent-tammy-edwards-302969535.html"
     },
-    "https://www.prnewswire.com/news-releases/houston-developer-launches-pencl-to-help-builders-price-land-before-making-an-offer-302975237.html": {
-      "acquired": "2026-12-28T14:02:33.040346+00:00",
-      "acquisition_seconds": 153.040346,
+    "https://www.prnewswire.com/news-releases/hellonation-features-real-estate-expert-marty-pecoraro-on-estero-fl-neighborhoods-that-have-lower-hoa-fees--cdd-costs-302974117.html": {
+      "acquired": "2026-12-30T14:02:39.095416+00:00",
+      "acquisition_seconds": 519.095416,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2847,27 +2864,11 @@
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-12-28T14:00:00+00:00",
+      "published": "2026-12-30T13:54:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "Houston developer launches Pencl to help builders price land before making an offer",
-      "url": "https://www.prnewswire.com/news-releases/houston-developer-launches-pencl-to-help-builders-price-land-before-making-an-offer-302975237.html"
-    },
-    "https://www.prnewswire.com/news-releases/how-made-in-chinacom-helps-global-buyers-manage-risks-in-cross-border-trade-302975321.html": {
-      "acquired": "2026-12-28T14:02:33.040346+00:00",
-      "acquisition_seconds": 513.040346,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T13:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "How Made-in-China.com Helps Global Buyers Manage Risks in Cross-Border Trade",
-      "url": "https://www.prnewswire.com/news-releases/how-made-in-chinacom-helps-global-buyers-manage-risks-in-cross-border-trade-302975321.html"
+      "title": "HelloNation Features Real Estate Expert Marty Pecoraro on Estero, FL, Neighborhoods That Have Lower HOA Fees & CDD Costs",
+      "url": "https://www.prnewswire.com/news-releases/hellonation-features-real-estate-expert-marty-pecoraro-on-estero-fl-neighborhoods-that-have-lower-hoa-fees--cdd-costs-302974117.html"
     },
     "https://www.prnewswire.com/news-releases/htx-adds-support-to-tront-opens-tron-network-deposits-302975331.html": {
       "acquired": "2026-12-28T14:32:42.034832+00:00",
@@ -2917,9 +2918,9 @@
       "title": "In HelloNation, Insurance Expert Devery Prince Outlines When Alaska Families Should Review Life Insurance",
       "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-devery-prince-outlines-when-alaska-families-should-review-life-insurance-302974526.html"
     },
-    "https://www.prnewswire.com/news-releases/in-hellonation-retirement-planning-expert-katy-ridge-explains-retirement-income-through-annuities-302972966.html": {
-      "acquired": "2026-12-28T14:02:33.040346+00:00",
-      "acquisition_seconds": 693.040346,
+    "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-paul-cribbs-outlines-business-insurance-essentials-302974119.html": {
+      "acquired": "2026-12-30T14:02:39.095416+00:00",
+      "acquisition_seconds": 399.095416,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2927,11 +2928,11 @@
       "issuer": "",
       "kind": "wire",
       "penalized": [],
-      "published": "2026-12-28T13:51:00+00:00",
+      "published": "2026-12-30T13:56:00+00:00",
       "source": "PR Newswire / comunicati societari",
       "status": "SCARTARE",
-      "title": "In HelloNation, Retirement Planning Expert Katy Ridge Explains Retirement Income Through Annuities",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-retirement-planning-expert-katy-ridge-explains-retirement-income-through-annuities-302972966.html"
+      "title": "In HelloNation, Insurance Expert Paul Cribbs Outlines Business Insurance Essentials",
+      "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-paul-cribbs-outlines-business-insurance-essentials-302974119.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-tax-expert-joshua-case-cpa-explains-when-to-outsource-payroll-for-a-growing-business-302832091.html": {
       "acquired": "2026-12-29T20:16:29.819392+00:00",
@@ -3109,22 +3110,6 @@
       "title": "Mason Named Highest Ranked Virginia-Based Firm on the 2026 Forbes | Veritant Top RIA Firms List",
       "url": "https://www.prnewswire.com/news-releases/mason-named-highest-ranked-virginia-based-firm-on-the-2026-forbes--veritant-top-ria-firms-list-302975418.html"
     },
-    "https://www.prnewswire.com/news-releases/mercantile-bank-corporation-announces-fourth-quarter-and-full-year-2026-results-conference-call-and-webcast-302974465.html": {
-      "acquired": "2026-12-28T14:02:33.040346+00:00",
-      "acquisition_seconds": 153.040346,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Mercantile Bank Corporation Announces Fourth Quarter and Full Year 2026 Results Conference Call and Webcast",
-      "url": "https://www.prnewswire.com/news-releases/mercantile-bank-corporation-announces-fourth-quarter-and-full-year-2026-results-conference-call-and-webcast-302974465.html"
-    },
     "https://www.prnewswire.com/news-releases/motus-offers-perspective-as-irs-standard-mileage-rate-rises-to-76-5-cents-for-2027--302975529.html": {
       "acquired": "2026-12-28T21:32:59.065004+00:00",
       "acquisition_seconds": 839.065004,
@@ -3172,6 +3157,22 @@
       "status": "SCARTARE",
       "title": "New Research: Fears Over AI, Banking Disruptions and Personal Savings Threats Surge Thirteenfold",
       "url": "https://www.prnewswire.com/news-releases/new-research-fears-over-ai-banking-disruptions-and-personal-savings-threats-surge-thirteenfold-302975920.html"
+    },
+    "https://www.prnewswire.com/news-releases/nexpoint-real-estate-finance-inc-announces-series-a-preferred-stock-dividend-302975939.html": {
+      "acquired": "2026-12-30T14:02:39.095416+00:00",
+      "acquisition_seconds": 159.095416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "NexPoint Real Estate Finance, Inc. Announces Series A Preferred Stock Dividend",
+      "url": "https://www.prnewswire.com/news-releases/nexpoint-real-estate-finance-inc-announces-series-a-preferred-stock-dividend-302975939.html"
     },
     "https://www.prnewswire.com/news-releases/noahs-us-fintech-platform-arkos-launches-access-to-business-banking-accounts-through-a-us-bank-partner-helping-companies-go-global-and-manage-funds-worldwide-302975769.html": {
       "acquired": "2026-12-29T10:16:01.167802+00:00",
@@ -3284,6 +3285,22 @@
       "status": "SCARTARE",
       "title": "QoEAgent Delivers the Complete AI Quality of Earnings, With CPA Review Built In",
       "url": "https://www.prnewswire.com/news-releases/qoeagent-delivers-the-complete-ai-quality-of-earnings-with-cpa-review-built-in-302975812.html"
+    },
+    "https://www.prnewswire.com/news-releases/real-estate-expert-ann-jones-details-key-considerations-before-buying-land-in-northwest-florida-in-hellonation-302973850.html": {
+      "acquired": "2026-12-30T14:02:39.095416+00:00",
+      "acquisition_seconds": 699.095416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T13:51:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Real Estate Expert Ann Jones Details Key Considerations Before Buying Land in Northwest Florida in HelloNation",
+      "url": "https://www.prnewswire.com/news-releases/real-estate-expert-ann-jones-details-key-considerations-before-buying-land-in-northwest-florida-in-hellonation-302973850.html"
     },
     "https://www.prnewswire.com/news-releases/real-shows-network-announces-porch--stable-living-hosted-by-amy-cherry-taylor-and-team-302975466.html": {
       "acquired": "2026-12-28T19:17:34.150775+00:00",
@@ -3684,22 +3701,6 @@
       "status": "SCARTARE",
       "title": "Wealth Enhancement Expands Retirement Planning and Tax Planning Capabilities Through Two Strategic Partnerships",
       "url": "https://www.prnewswire.com/news-releases/wealth-enhancement-expands-retirement-planning-and-tax-planning-capabilities-through-two-strategic-partnerships-302975610.html"
-    },
-    "https://www.prnewswire.com/news-releases/westfield-specialty-names-ray-ash-chief-operating-officer-specialty-us-302973871.html": {
-      "acquired": "2026-12-28T14:02:33.040346+00:00",
-      "acquisition_seconds": 153.040346,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Westfield Specialty Names Ray Ash Chief Operating Officer, Specialty U.S.",
-      "url": "https://www.prnewswire.com/news-releases/westfield-specialty-names-ray-ash-chief-operating-officer-specialty-us-302973871.html"
     },
     "https://www.prnewswire.com/news-releases/when-el-nino-leaves-roads-damaged-what-drivers-should-know-about-potholes-debris-and-auto-claims-302975624.html": {
       "acquired": "2026-12-29T14:16:05.851430+00:00",
