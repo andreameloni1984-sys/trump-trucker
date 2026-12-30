@@ -2277,6 +2277,22 @@
       "title": "Bitmine Immersion Technologies (BMNR) maakt bekend dat zijn ETH-bezit 6,117 miljoen tokens bedraagt en dat de totale waarde van zijn cryptobezittingen, liquide middelen en verhandelbare effecten 10,1 miljard dollar bedraagt",
       "url": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-maakt-bekend-dat-zijn-eth-bezit-6-117-miljoen-tokens-bedraagt-en-dat-de-totale-waarde-van-zijn-cryptobezittingen-liquide-middelen-en-verhandelbare-effecten-10-1-miljard-dollar-bedraagt-302976150.html"
     },
+    "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html": {
+      "acquired": "2026-12-30T23:02:30.948076+00:00",
+      "acquisition_seconds": 90.948076,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "m-and-a",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T23:01:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
+      "url": "https://www.prnewswire.com/news-releases/bnccorp-and-oppfi-mutually-terminate-acquisition-agreement-302976697.html"
+    },
     "https://www.prnewswire.com/news-releases/bosko-brothers-capital-and-aspect-holdings-sign-memorandum-of-understanding-with-uzbekistans-ministry-of-mining-industry-and-geology-at-miami-g20-after-meeting-with-president-mirziyoyev-302976402.html": {
       "acquired": "2026-12-30T17:32:44.306942+00:00",
       "acquisition_seconds": 824.306942,
@@ -2580,22 +2596,6 @@
       "status": "SCARTARE",
       "title": "Financial Expert Brad Bailey Helps Homebuyers Prepare for a Mortgage Conversation",
       "url": "https://www.prnewswire.com/news-releases/financial-expert-brad-bailey-helps-homebuyers-prepare-for-a-mortgage-conversation-302974375.html"
-    },
-    "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html": {
-      "acquired": "2026-12-28T23:02:33.606729+00:00",
-      "acquisition_seconds": 513.606729,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T22:54:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Flex Set to Join S&P 500; IonQ to Join S&P MidCap 400; Others to Join S&P SmallCap 600",
-      "url": "https://www.prnewswire.com/news-releases/flex-set-to-join-sp-500-ionq-to-join-sp-midcap-400-others-to-join-sp-smallcap-600-302975560.html"
     },
     "https://www.prnewswire.com/news-releases/foretravels-longtime-owners-sell-texas-luxury-motorcoach-manufacturer-to-meridian-luxury-group-302975510.html": {
       "acquired": "2026-12-29T15:16:48.856216+00:00",
@@ -3349,6 +3349,22 @@
       "title": "Tradr Announces Liquidation of 11 Leveraged ETFs",
       "url": "https://www.prnewswire.com/news-releases/tradr-announces-liquidation-of-11-leveraged-etfs-302976006.html"
     },
+    "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html": {
+      "acquired": "2026-12-30T23:02:30.948076+00:00",
+      "acquisition_seconds": 330.948076,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-30T22:57:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Trinzic and Caris Life Sciences Set to Join S&P SmallCap 600",
+      "url": "https://www.prnewswire.com/news-releases/trinzic-and-caris-life-sciences-set-to-join-sp-smallcap-600-302976693.html"
+    },
     "https://www.prnewswire.com/news-releases/tristar-bank-marks-2026-with-award-winning-volunteerism-veteran-and-first-responder-support-and-investment-in-education-302976128.html": {
       "acquired": "2026-12-29T23:47:29.873034+00:00",
       "acquisition_seconds": 989.873034,
@@ -3508,6 +3524,22 @@
       "status": "SCARTARE",
       "title": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes"
+    },
+    "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law": {
+      "acquired": "2026-12-30T23:02:30.905616+00:00",
+      "acquisition_seconds": 359.905616,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "policy",
+      "penalized": [],
+      "published": "2026-12-30T22:56:31+00:00",
+      "source": "Casa Bianca – comunicati",
+      "status": "SCARTARE",
+      "title": "President Trump Signed 65 Congressional Bills Into Law",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c": {
       "acquired": "2026-12-28T23:47:36.645820+00:00",
