@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T20:45:12.251047+00:00",
+  "updated_at": "2026-12-30T20:47:23.642561+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21197,11 +21197,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T20:45:12.240030+00:00",
+      "at": "2026-12-30T20:47:22.578284+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-30T20:45:12.240030+00:00",
+      "at": "2026-12-30T20:47:22.578284+00:00",
       "market": false
     }
   },
@@ -23823,8 +23823,6 @@
   },
   "insiders": {
     "seen": [
-      "0001266824-26-000299",
-      "0001266824-26-000298",
       "0001266824-26-000297",
       "0001266824-26-000296",
       "0000905148-26-005428",
@@ -25822,7 +25820,9 @@
       "0001075736-26-000164",
       "0001437749-26-040887",
       "0001096906-26-002096",
-      "0001434653-26-000010"
+      "0001434653-26-000010",
+      "0002126186-26-000003",
+      "0001185533-26-000023"
     ],
     "queue": [],
     "buys": {
