@@ -261,22 +261,6 @@
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/28/3427823/0/en/btab-enters-2027-with-global-product-supply-expansion-exceeding-10-million-units-of-supplier-inventory.html": {
-      "acquired": "2026-12-28T21:32:59.404453+00:00",
-      "acquisition_seconds": 10139.404453,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T18:44:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Btab Enters 2027 With Global Product Supply Expansion Exceeding 10 Million Units of Supplier Inventory",
-      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427823/0/en/btab-enters-2027-with-global-product-supply-expansion-exceeding-10-million-units-of-supplier-inventory.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/29/3428055/0/en/atlas-trinity-tech-limited-announces-unaudited-financial-results-for-the-six-months-ended-september-30-2026.html": {
       "acquired": "2026-12-29T15:47:47.254576+00:00",
       "acquisition_seconds": 6467.254576,
@@ -1732,6 +1716,22 @@
       "status": "SCARTARE",
       "title": "Taylor Swift’s former Beverly Hills estate, where she wrote ‘1989,’ sells for $6.9 million",
       "url": "https://www.marketwatch.com/story/taylor-swifts-former-beverly-hills-estate-where-she-wrote-1989-sells-for-6-9-million-6523fbca"
+    },
+    "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4": {
+      "acquired": "2026-12-30T18:47:43.858060+00:00",
+      "acquisition_seconds": 823.85806,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-30T18:34:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.",
+      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4"
     },
     "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b": {
       "acquired": "2026-12-28T19:47:43.237122+00:00",
