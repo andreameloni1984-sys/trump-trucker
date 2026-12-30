@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T18:24:13.568188+00:00",
+  "updated_at": "2026-12-30T18:27:13.431146+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1270,6 +1270,29 @@
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "0d1779f0c45c0e043add6e73": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+      "primary_url": "",
+      "title": "Joint Declaration by the Shield of the Americas on Cuba",
+      "published": "Wed, 30 Dec 2026 18:18:17 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "Joint Declaration by the Shield of the Americas on Cuba We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to peace and security in the Western Hemisphere, with due […] The post Joint Declaration by the Shield of the Americas on Cuba appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-30T18:27:12.082587+00:00",
+      "event_id": "0d1779f0c45c0e043add6e73",
+      "action_reaction": {
+        "event_id": "0d1779f0c45c0e043add6e73",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "971b01160a5f318d2aa5be85": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8579,30 +8602,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "49c53ee02b203ecf7772301e": {
-      "source": "WHITE_HOUSE_RSS",
-      "feed_url": "https://www.whitehouse.gov/feed/",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
-      "primary_url": "",
-      "title": "Thanksgiving Day, 2026",
-      "published": "Wed, 25 Nov 2026 14:30:00 +0000",
-      "domains": [
-        "METALS",
-        "AI_TECH"
-      ],
-      "text": "Thanksgiving Day, 2026 As families and friends gather across our country to celebrate Thanksgiving in this 250th anniversary year of American Independence, we pledge to carry forward the spirit of faith and fellowship that marked the first Thanksgiving feast, and we renew our mission to continue ushering in the Golden Age of America so that every citizen has […] The post Thanksgiving Day, 2026 appeared first on The White House.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-25T14:42:09.556758+00:00",
-      "event_id": "49c53ee02b203ecf7772301e",
-      "action_reaction": {
-        "event_id": "49c53ee02b203ecf7772301e",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14017,7 +14016,8 @@
     "3971be012a8cc6bf52dcec48": "2026-12-28T19:12:16.077033+00:00",
     "ed80aed8bca4a57248ec3708": "2026-12-29T14:29:47.152052+00:00",
     "95964270b5ff6207e4d0efd6": "2026-12-29T16:45:24.959051+00:00",
-    "9e848a584e5181275e9c03d4": "2026-12-30T14:00:15.230102+00:00"
+    "9e848a584e5181275e9c03d4": "2026-12-30T14:00:15.230102+00:00",
+    "0d1779f0c45c0e043add6e73": "2026-12-30T18:27:12.082573+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20881,7 +20881,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 45,
+    "Trump": 46,
     "chiamate al mercato": 0,
     "quote/comunicati": 15,
     "operazioni miliardari": 11
@@ -21197,7 +21197,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T18:24:13.553791+00:00",
+      "at": "2026-12-30T18:27:12.225892+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
+      "at": "2026-12-30T18:27:12.225892+00:00",
       "market": false
     }
   },

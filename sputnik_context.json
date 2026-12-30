@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Joint Declaration by the Shield of the Americas on Cuba",
+   "published": "2026-12-30T18:18:17+00:00",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+   "source": "Casa Bianca",
+   "domains": [
+    "DEFENSE"
+   ],
+   "bias": []
+  },
+  {
    "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
    "published": "2026-12-30T04:30:00+00:00",
    "url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
@@ -220,5 +230,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-30T16:36:12.144012+00:00"
+ "updated_at": "2026-12-30T18:27:12.226935+00:00"
 }
