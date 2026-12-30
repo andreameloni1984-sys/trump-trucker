@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-30T18:15:13.152017+00:00",
+  "updated_at": "2026-12-30T18:17:42.381759+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21197,7 +21197,7 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-30T18:15:13.136271+00:00",
+      "at": "2026-12-30T18:17:41.253938+00:00",
       "market": false
     }
   },
@@ -23819,7 +23819,6 @@
   },
   "insiders": {
     "seen": [
-      "0000912282-26-001711",
       "0000093410-26-000224",
       "0001437749-26-040520",
       "0001437749-26-040519",
@@ -25818,7 +25817,8 @@
       "0001214659-26-015995",
       "0001643192-26-000003",
       "0002136327-26-000007",
-      "0001437749-26-040878"
+      "0001437749-26-040878",
+      "0001183768-26-000018"
     ],
     "queue": [],
     "buys": {
