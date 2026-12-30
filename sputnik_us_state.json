@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117864767166802159": {
-      "acquired": "2026-12-28T16:47:35.513237+00:00",
-      "acquisition_seconds": 2835.513237,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-28T16:00:20+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Video post from December 28, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117864767166802159"
-    },
     "https://truthsocial.com/@realDonaldTrump/117865331131693890": {
       "acquired": "2026-12-28T18:32:33.656420+00:00",
       "acquisition_seconds": 528.365546,
@@ -1702,22 +1686,6 @@
       "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
       "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327"
     },
-    "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e": {
-      "acquired": "2026-12-28T16:02:42.119954+00:00",
-      "acquisition_seconds": 282.119954,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-28T15:58:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e"
-    },
     "https://www.marketwatch.com/story/singer-brns-sells-charming-l-a-bungalow-for-1-3-million-just-2-years-after-buying-it-7125ca41": {
       "acquired": "2026-12-29T10:02:45.954529+00:00",
       "acquisition_seconds": 105.954529,
@@ -2789,22 +2757,6 @@
       "status": "SCARTARE",
       "title": "HTX Pioneers Unified Trading for Tokens Tracking the Same U.S. Stock",
       "url": "https://www.prnewswire.com/news-releases/htx-pioneers-unified-trading-for-tokens-tracking-the-same-us-stock-302975720.html"
-    },
-    "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-devery-prince-outlines-when-alaska-families-should-review-life-insurance-302974526.html": {
-      "acquired": "2026-12-28T16:02:42.157706+00:00",
-      "acquisition_seconds": 162.157706,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-28T16:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "In HelloNation, Insurance Expert Devery Prince Outlines When Alaska Families Should Review Life Insurance",
-      "url": "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-devery-prince-outlines-when-alaska-families-should-review-life-insurance-302974526.html"
     },
     "https://www.prnewswire.com/news-releases/in-hellonation-insurance-expert-paul-cribbs-outlines-business-insurance-essentials-302974119.html": {
       "acquired": "2026-12-30T14:02:39.095416+00:00",
