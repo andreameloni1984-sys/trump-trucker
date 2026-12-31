@@ -2180,22 +2180,6 @@
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac"
     },
-    "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088": {
-      "acquired": "2026-12-29T13:16:14.056557+00:00",
-      "acquisition_seconds": 314.056557,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-29T13:11:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "I’m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "url": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088"
-    },
     "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86": {
       "acquired": "2026-12-30T16:16:28.019151+00:00",
       "acquisition_seconds": 748.019151,
@@ -2836,6 +2820,22 @@
       "title": "BGL Announces the Sale of Total Military Management to Third Harbor Partners",
       "url": "https://www.prnewswire.com/news-releases/bgl-announces-the-sale-of-total-military-management-to-third-harbor-partners-302976623.html"
     },
+    "https://www.prnewswire.com/news-releases/bingx-wraps-up-a-year-of-evolution-inviting-users-to-unwrap-the-future-in-2027-302977025.html": {
+      "acquired": "2026-12-31T13:16:17.518972+00:00",
+      "acquisition_seconds": 77.518972,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T13:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "BingX Wraps Up a Year of Evolution, Inviting Users to \"Unwrap the Future\" in 2027",
+      "url": "https://www.prnewswire.com/news-releases/bingx-wraps-up-a-year-of-evolution-inviting-users-to-unwrap-the-future-in-2027-302977025.html"
+    },
     "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-117-000-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-10-1-miliardi-di-302976144.html": {
       "acquired": "2026-12-30T00:17:37.585504+00:00",
       "acquisition_seconds": 337.585504,
@@ -3043,6 +3043,22 @@
       "status": "SCARTARE",
       "title": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
       "url": "https://www.prnewswire.com/news-releases/city-of-atlanta-and-operation-hope-set-100-point-credit-score-goal-in-neighborhood-reinvestment-push-302976104.html"
+    },
+    "https://www.prnewswire.com/news-releases/columbia-banking-system-announces-date-of-fourth-quarter-2026-earnings-release-and-conference-call-302976542.html": {
+      "acquired": "2026-12-31T13:16:17.518972+00:00",
+      "acquisition_seconds": 77.518972,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "earnings",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T13:15:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Columbia Banking System Announces Date of Fourth Quarter 2026 Earnings Release and Conference Call",
+      "url": "https://www.prnewswire.com/news-releases/columbia-banking-system-announces-date-of-fourth-quarter-2026-earnings-release-and-conference-call-302976542.html"
     },
     "https://www.prnewswire.com/news-releases/corgi-appoints-jessica-caris-former-bloomberg-reporter-cnn-producer-and-walmart-executive-as-chief-communications-officer-302976132.html": {
       "acquired": "2026-12-29T23:47:29.873034+00:00",
@@ -3891,22 +3907,6 @@
       "status": "SCARTARE",
       "title": "Tetragon Financial Group Limited November 2026 Monthly Factsheet",
       "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-november-2026-monthly-factsheet-302976414.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-human-cost-of-specialty-drugs-sharx-highlights-one-familys-fight-for-access-302975760.html": {
-      "acquired": "2026-12-29T13:16:14.102617+00:00",
-      "acquisition_seconds": 614.102617,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T13:06:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "The Human Cost of Specialty Drugs: SHARx Highlights One Family's Fight for Access",
-      "url": "https://www.prnewswire.com/news-releases/the-human-cost-of-specialty-drugs-sharx-highlights-one-familys-fight-for-access-302975760.html"
     },
     "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html": {
       "acquired": "2026-12-29T14:02:44.303912+00:00",
