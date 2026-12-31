@@ -1,5 +1,21 @@
 {
   "invest_events": {
+    "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer": {
+      "acquired": "2026-12-31T12:21:05.515237+00:00",
+      "acquisition_seconds": 2165.515237,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "LLY",
+      "kind": "issuer",
+      "penalized": [],
+      "published": "2026-12-31T11:45:00+00:00",
+      "source": "Eli Lilly Investor Relations",
+      "status": "SCARTARE",
+      "title": "This New Year, Lilly introduces new Zepbound (tirzepatide) savings offer to support healthy weight resolutions",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer"
+    },
     "https://truthsocial.com/@realDonaldTrump/117870040941951467": {
       "acquired": "2026-12-29T14:33:04.835833+00:00",
       "acquisition_seconds": 694.142836,
