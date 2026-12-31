@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117866982208571279": {
-      "acquired": "2026-12-29T02:17:43.613019+00:00",
-      "acquisition_seconds": 3245.613019,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-29T01:23:38+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 29, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117866982208571279"
-    },
     "https://truthsocial.com/@realDonaldTrump/117869486558353463": {
       "acquired": "2026-12-29T12:47:48.146208+00:00",
       "acquisition_seconds": 2836.146208,
@@ -1892,22 +1876,6 @@
       "status": "SCARTARE",
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
       "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f"
-    },
-    "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb": {
-      "acquired": "2026-12-29T01:32:51.444364+00:00",
-      "acquisition_seconds": 171.444364,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-29T01:30:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb"
     },
     "https://www.marketwatch.com/story/the-race-to-build-self-improving-ai-has-an-unconventional-contender-85829861": {
       "acquired": "2026-12-29T12:02:34.107261+00:00",
