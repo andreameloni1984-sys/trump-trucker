@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T23:00:37.939092+00:00",
+  "updated_at": "2026-12-31T23:02:42.634734+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -13223,7 +13223,7 @@
       "cusip": ""
     }
   },
-  "morning_brief_date": "2026-12-31",
+  "morning_brief_date": "2027-01-01",
   "intelligence_items": {
     "f1f9ff0a5b2a1b688f6edf3f": "2026-10-26T05:00:32.916153+00:00",
     "5ca98c9813fcdbd3ca164bb1": "2026-10-26T05:00:32.916240+00:00",
@@ -21271,31 +21271,31 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2026-12-31T23:00:13.523840+00:00",
+      "at": "2026-12-31T23:02:16.953000+00:00",
       "market": true
     }
   },
@@ -23924,14 +23924,6 @@
   },
   "insiders": {
     "seen": [
-      "0001768267-26-000050",
-      "0001968932-26-000010",
-      "0001193125-26-506941",
-      "0001193125-26-506940",
-      "0001193125-26-506938",
-      "0001740940-26-000008",
-      "0001370946-26-000255",
-      "0001142618-26-000007",
       "0002170750-26-000004",
       "0002013086-26-000005",
       "0001620093-26-000013",
@@ -25923,7 +25915,15 @@
       "0000905148-26-005465",
       "0001104659-26-142036",
       "0001927186-26-000002",
-      "0001193125-26-516472"
+      "0001193125-26-516472",
+      "0001193125-26-516481",
+      "0001193125-26-516480",
+      "0001628280-26-081625",
+      "0001666121-26-000052",
+      "0001666120-26-000067",
+      "0001510281-26-000580",
+      "0002107955-26-000008",
+      "0001477720-26-000074"
     ],
     "queue": [],
     "buys": {
@@ -27805,6 +27805,39 @@
           "price": 127.4598,
           "value": 415901.3274,
           "acc": "0001666120-26-000066"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-31",
+          "shares": 6775.0,
+          "price": 127.2613,
+          "value": 862195.3075,
+          "acc": "0001666120-26-000067"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-31",
+          "shares": 5075.0,
+          "price": 126.5128,
+          "value": 642052.46,
+          "acc": "0001666120-26-000067"
+        },
+        {
+          "ticker": "TEAM",
+          "issuer": "Atlassian Corp",
+          "owner": "Cannon-Brookes Michael",
+          "title": "CEO, Co-Founder",
+          "date": "2026-12-31",
+          "shares": 1550.0,
+          "price": 128.212,
+          "value": 198728.59999999998,
+          "acc": "0001666120-26-000067"
         }
       ],
       "DCM": [
