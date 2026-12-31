@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T21:29:37.113098+00:00",
+  "updated_at": "2026-12-31T21:30:11.606121+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1284,6 +1284,38 @@
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "a8c7f19ce499871a24ac2810": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/",
+      "primary_url": "",
+      "title": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States",
+      "published": "Thu, 31 Dec 2026 21:14:59 +0000",
+      "domains": [
+        "TRADE_POLICY",
+        "RATES_MACRO"
+      ],
+      "text": "Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION It is important that this proclamation be signed in that our Trade Deficit with Canada is 90 Billion Dollars, and rising. Many companies are coming back into our Country because of the TARIFFS. They’re building in Ohio, Michigan, Alabama, Georgia, South Carolina, North Carolina, […] The post Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T21:30:09.949104+00:00",
+      "event_id": "a8c7f19ce499871a24ac2810",
+      "action_reaction": {
+        "event_id": "a8c7f19ce499871a24ac2810",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "473b906adbc42aadb305d68b": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8618,29 +8650,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "970a21c88c43d578c166e87a": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43733",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117681011948883217",
-      "title": "0.000% of Obama caused carcinogens were released into beautiful Iowa air after the Perfect detonation. WE ALL WORKED HARD! President DJT",
-      "published": "Thu, 26 Nov 2026 05:08:57 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "0.000% of Obama caused carcinogens were released into beautiful Iowa air after the Perfect detonation. WE ALL WORKED HARD! President DJT 0.000% of Obama caused carcinogens were released into beautiful Iowa air after the Perfect detonation. WE ALL WORKED HARD! President DJT",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T05:15:08.741869+00:00",
-      "event_id": "970a21c88c43d578c166e87a",
-      "action_reaction": {
-        "event_id": "970a21c88c43d578c166e87a",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14060,7 +14069,8 @@
     "f278c564df089e27cbd01487": "2026-12-31T02:45:14.624472+00:00",
     "382967585d59f38a9f882fbe": "2026-12-31T02:45:14.624907+00:00",
     "ed2fa0b7562734cdd9e527a1": "2026-12-31T15:15:09.424243+00:00",
-    "473b906adbc42aadb305d68b": "2026-12-31T20:15:36.840774+00:00"
+    "473b906adbc42aadb305d68b": "2026-12-31T20:15:36.840774+00:00",
+    "a8c7f19ce499871a24ac2810": "2026-12-31T21:30:09.949090+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20925,7 +20935,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 49,
+    "Trump": 50,
     "chiamate al mercato": 0,
     "quote/comunicati": 15,
     "operazioni miliardari": 11
@@ -21237,19 +21247,23 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T21:29:37.101795+00:00",
+      "at": "2026-12-31T21:30:10.054825+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T21:29:37.101795+00:00",
+      "at": "2026-12-31T21:30:10.054825+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T21:29:37.101795+00:00",
+      "at": "2026-12-31T21:30:10.054825+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T21:29:37.101795+00:00",
+      "at": "2026-12-31T21:30:10.054825+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
+      "at": "2026-12-31T21:30:10.054825+00:00",
       "market": false
     }
   },
