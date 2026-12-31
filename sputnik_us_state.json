@@ -2611,8 +2611,8 @@
       "url": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14"
     },
     "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7": {
-      "acquired": "2026-12-29T18:02:43.436469+00:00",
-      "acquisition_seconds": 643.436469,
+      "acquired": "2026-12-31T18:02:28.890886+00:00",
+      "acquisition_seconds": 328.890886,
       "beneficiaries": [],
       "bias": null,
       "category": "other",
@@ -2620,7 +2620,7 @@
       "issuer": "",
       "kind": "press",
       "penalized": [],
-      "published": "2026-12-29T17:52:00+00:00",
+      "published": "2026-12-31T17:57:00+00:00",
       "source": "MarketWatch / Dow Jones",
       "status": "SCARTARE",
       "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
@@ -3154,22 +3154,6 @@
       "title": "De grote herwaardering van Physical AI: Waarde verschuift naar hardware nu kasstromen doorslaggevend worden",
       "url": "https://www.prnewswire.com/news-releases/de-grote-herwaardering-van-physical-ai-waarde-verschuift-naar-hardware-nu-kasstromen-doorslaggevend-worden-302976139.html"
     },
-    "https://www.prnewswire.com/news-releases/die-groWe-neubewertung-der-physischen-ki-der-wert-verlagert-sich-auf-die-hardware-wahrend-der-cashflow-zum-entscheidenden-faktor-wird-302975968.html": {
-      "acquired": "2026-12-29T18:02:43.508733+00:00",
-      "acquisition_seconds": 403.508733,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T17:56:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Die große Neubewertung der physischen KI: Der Wert verlagert sich auf die Hardware, während der Cashflow zum entscheidenden Faktor wird",
-      "url": "https://www.prnewswire.com/news-releases/die-groWe-neubewertung-der-physischen-ki-der-wert-verlagert-sich-auf-die-hardware-wahrend-der-cashflow-zum-entscheidenden-faktor-wird-302975968.html"
-    },
     "https://www.prnewswire.com/news-releases/earnest-names-accredited-debt-relief-a-top-debt-relief-company-302975976.html": {
       "acquired": "2026-12-29T18:17:35.421035+00:00",
       "acquisition_seconds": 455.421035,
@@ -3313,22 +3297,6 @@
       "status": "SCARTARE",
       "title": "Glance receives FSQS certifications in North America and Northern Europe",
       "url": "https://www.prnewswire.com/news-releases/glance-receives-fsqs-certifications-in-north-america-and-northern-europe-302977043.html"
-    },
-    "https://www.prnewswire.com/news-releases/grande-reevaluation-de-lia-physique--la-valeur-se-deplace-vers-le-materiel-alors-que-les-flux-de-tresorerie-deviennent-rois-302975964.html": {
-      "acquired": "2026-12-29T18:02:43.508733+00:00",
-      "acquisition_seconds": 763.508733,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T17:50:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Grande réévaluation de l'IA physique: la valeur se déplace vers le matériel alors que les flux de trésorerie deviennent rois",
-      "url": "https://www.prnewswire.com/news-releases/grande-reevaluation-de-lia-physique--la-valeur-se-deplace-vers-le-materiel-alors-que-les-flux-de-tresorerie-deviennent-rois-302975964.html"
     },
     "https://www.prnewswire.com/news-releases/halfpricesoftcom-announces-the-release-of-the-ezaccounting-2027-302974529.html": {
       "acquired": "2026-12-30T10:02:34.653033+00:00",
