@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T20:45:10.634879+00:00",
+  "updated_at": "2026-12-31T20:47:14.512174+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21237,19 +21237,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T20:45:10.617151+00:00",
+      "at": "2026-12-31T20:47:13.863493+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T20:45:10.617151+00:00",
+      "at": "2026-12-31T20:47:13.863493+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T20:45:10.617151+00:00",
+      "at": "2026-12-31T20:47:13.863493+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T20:45:10.617151+00:00",
+      "at": "2026-12-31T20:47:13.863493+00:00",
       "market": false
     }
   },
@@ -23877,7 +23877,6 @@
   },
   "insiders": {
     "seen": [
-      "0002106873-26-000017",
       "0001356849-26-000020",
       "0001437749-26-040583",
       "0001643573-26-000010",
@@ -25876,7 +25875,8 @@
       "0001628280-26-081553",
       "0001493152-26-059012",
       "0001683168-26-009847",
-      "0001535264-26-000062"
+      "0001535264-26-000062",
+      "0000070858-26-000629"
     ],
     "queue": [],
     "buys": {
