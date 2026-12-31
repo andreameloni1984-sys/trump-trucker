@@ -1275,15 +1275,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T19:30:10.202633+00:00",
+  "updated_at": "2026-12-31T19:32:34.685385+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "5d5ece542ae4b64a2d22e137",
+    "TRUTH_ARCHIVE": "12deab872dd965a24084e178",
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "12deab872dd965a24084e178": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 31, 2026, 2:19 PM Original Post The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can’t. It’s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we’ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the Wars in both Venezuela and Iran. See chart attached. Don’t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that’s not what MAGA is all about! President DONALD J. TRUMP Image Previously posted December 31, 2026 Don",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T19:32:32.879984+00:00",
+      "event_id": "12deab872dd965a24084e178",
+      "action_reaction": {
+        "event_id": "12deab872dd965a24084e178",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "5d5ece542ae4b64a2d22e137": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8608,30 +8637,6 @@
       "event_id": "7451b9bc9c0d42ce2165b5b2",
       "action_reaction": {
         "event_id": "7451b9bc9c0d42ce2165b5b2",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "1a2f53181b05a0d60f46ca1f": {
-      "source": "WHITE_HOUSE_RSS",
-      "feed_url": "https://www.whitehouse.gov/feed/",
-      "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
-      "primary_url": "",
-      "title": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
-      "published": "Thu, 26 Nov 2026 00:38:59 +0000",
-      "domains": [
-        "DEFENSE",
-        "AI_TECH"
-      ],
-      "text": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure At President Donald J. Trump’s direction, the Administration is pursuing a coordinated, whole-of-government effort to modernize federal systems, strengthen our defenses, and protect America’s critical infrastructure. The Trump Administration has assembled a highly capable interagency team that remains hypervigilant in protecting our nation’s critical systems, confronting emerging threats, and ensuring America is secure, resilient, and […] The post President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure appeared first on The White House.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T00:45:19.236117+00:00",
-      "event_id": "1a2f53181b05a0d60f46ca1f",
-      "action_reaction": {
-        "event_id": "1a2f53181b05a0d60f46ca1f",
         "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
@@ -21232,15 +21237,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T19:30:10.186622+00:00",
+      "at": "2026-12-31T19:32:33.703976+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T19:30:10.186622+00:00",
+      "at": "2026-12-31T19:32:33.703976+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T19:30:10.186622+00:00",
+      "at": "2026-12-31T19:32:33.703976+00:00",
       "market": false
     }
   },
