@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "President Trump Signed 7 Congressional Bills Into Law",
+   "published": "2026-12-31T15:00:50+00:00",
+   "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+   "source": "Casa Bianca",
+   "domains": [
+    "METALS"
+   ],
+   "bias": []
+  },
+  {
    "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
    "published": "2026-12-31T02:42:47+00:00",
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
@@ -240,5 +250,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-31T04:30:12.867872+00:00"
+ "updated_at": "2026-12-31T15:15:09.529459+00:00"
 }
