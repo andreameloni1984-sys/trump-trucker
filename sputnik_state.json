@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T20:15:20.088135+00:00",
+  "updated_at": "2026-12-31T20:15:37.854824+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1284,6 +1284,29 @@
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "473b906adbc42aadb305d68b": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/",
+      "primary_url": "",
+      "title": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
+      "published": "Thu, 31 Dec 2026 20:00:31 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores Democrats are siding with a communist regime and state sponsor of terrorism that jails dissidents, harbors terrorists, and gives our adversaries a foothold 90 miles from the American homeland. After President Donald J. Trump took decisive action to safeguard national security and neutralize Cuba’s drone program, Democrats rushed to defend a ruthless dictatorship over the […] The post Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T20:15:36.840789+00:00",
+      "event_id": "473b906adbc42aadb305d68b",
+      "action_reaction": {
+        "event_id": "473b906adbc42aadb305d68b",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "12deab872dd965a24084e178": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8618,30 +8641,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "7451b9bc9c0d42ce2165b5b2": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43734",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117681028182445943",
-      "title": "RT @markkhalilWhere does @realDonaldTrump find the strength, energy, mental acuity, and talent?! Oh wait, I know.☝🏽👍🏽🇺🇸",
-      "published": "Thu, 26 Nov 2026 05:13:05 +0000",
-      "domains": [
-        "ENERGY",
-        "AI_TECH"
-      ],
-      "text": "RT @markkhalilWhere does @realDonaldTrump find the strength, energy, mental acuity, and talent?! Oh wait, I know.☝🏽👍🏽🇺🇸 RT @ markkhalil Where does @ realDonaldTrump find the strength, energy, mental acuity, and talent?! Oh wait, I know.☝🏽👍🏽🇺🇸 Reposted Mark Where does @ realDonaldTrump find the strength, energy, mental acuity, and talent?! Oh wait, I know.☝🏽👍🏽🇺🇸 View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T05:15:08.741694+00:00",
-      "event_id": "7451b9bc9c0d42ce2165b5b2",
-      "action_reaction": {
-        "event_id": "7451b9bc9c0d42ce2165b5b2",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14060,7 +14059,8 @@
     "0d1779f0c45c0e043add6e73": "2026-12-30T18:27:12.082573+00:00",
     "f278c564df089e27cbd01487": "2026-12-31T02:45:14.624472+00:00",
     "382967585d59f38a9f882fbe": "2026-12-31T02:45:14.624907+00:00",
-    "ed2fa0b7562734cdd9e527a1": "2026-12-31T15:15:09.424243+00:00"
+    "ed2fa0b7562734cdd9e527a1": "2026-12-31T15:15:09.424243+00:00",
+    "473b906adbc42aadb305d68b": "2026-12-31T20:15:36.840774+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21237,15 +21237,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T20:15:19.394080+00:00",
+      "at": "2026-12-31T20:15:36.995323+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T20:15:19.394080+00:00",
+      "at": "2026-12-31T20:15:36.995323+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T20:15:19.394080+00:00",
+      "at": "2026-12-31T20:15:36.995323+00:00",
+      "market": false
+    },
+    "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
+      "at": "2026-12-31T20:15:36.995323+00:00",
       "market": false
     }
   },
