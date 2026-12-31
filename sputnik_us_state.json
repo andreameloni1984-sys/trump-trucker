@@ -245,6 +245,22 @@
       "title": "Image post from December 30, 2026",
       "url": "https://truthsocial.com/@realDonaldTrump/117877736746332124"
     },
+    "https://truthsocial.com/@realDonaldTrump/117878662018538215": {
+      "acquired": "2026-12-31T03:47:31.262869+00:00",
+      "acquisition_seconds": 3213.262869,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2026-12-31T02:53:58+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "RT @Schoenlaw",
+      "url": "https://truthsocial.com/@realDonaldTrump/117878662018538215"
+    },
     "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm": {
       "acquired": "2026-12-29T19:03:18.134598+00:00",
       "acquisition_seconds": 198.134598,
@@ -2852,22 +2868,6 @@
       "status": "SCARTARE",
       "title": "Noah's U.S. Fintech Platform ArkOS Launches Access to Business Banking Accounts Through a U.S. Bank Partner, Helping Companies Go Global and Manage Funds Worldwide",
       "url": "https://www.prnewswire.com/news-releases/noahs-us-fintech-platform-arkos-launches-access-to-business-banking-accounts-through-a-us-bank-partner-helping-companies-go-global-and-manage-funds-worldwide-302975769.html"
-    },
-    "https://www.prnewswire.com/news-releases/on-site-visit-for-aacsb-accreditation-at-fudan-international-school-of-finance-successfully-completed-302975654.html": {
-      "acquired": "2026-12-29T03:47:30.318853+00:00",
-      "acquisition_seconds": 750.318853,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T03:35:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "On-site Visit for AACSB Accreditation at Fudan International School of Finance Successfully Completed",
-      "url": "https://www.prnewswire.com/news-releases/on-site-visit-for-aacsb-accreditation-at-fudan-international-school-of-finance-successfully-completed-302975654.html"
     },
     "https://www.prnewswire.com/news-releases/pacific-valley-bancorp-announces-a-3-million-increase-in-the-share-repurchase-program-approved-august-3-2026-302976519.html": {
       "acquired": "2026-12-30T17:32:44.306942+00:00",
