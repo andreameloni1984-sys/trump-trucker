@@ -276,22 +276,6 @@
       "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
     },
-    "https://www.globenewswire.com/news-release/2026/12/29/3428055/0/en/atlas-trinity-tech-limited-announces-unaudited-financial-results-for-the-six-months-ended-september-30-2026.html": {
-      "acquired": "2026-12-29T15:47:47.254576+00:00",
-      "acquisition_seconds": 6467.254576,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "earnings",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T14:00:00+00:00",
-      "source": "GlobeNewswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Atlas Trinity Tech Limited Announces Unaudited Financial Results for the Six Months Ended September 30, 2026",
-      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428055/0/en/atlas-trinity-tech-limited-announces-unaudited-financial-results-for-the-six-months-ended-september-30-2026.html"
-    },
     "https://www.globenewswire.com/news-release/2026/12/29/3428217/0/en/defi-development-corp-s-chad-preferred-stock-completes-60-consecutive-daily-dividend-payments.html": {
       "acquired": "2026-12-30T03:47:49.364322+00:00",
       "acquisition_seconds": 24469.364322,
@@ -3044,6 +3028,22 @@
       "title": "City of Atlanta and Operation HOPE set 100-point credit score goal in neighborhood reinvestment push",
       "url": "https://www.prnewswire.com/news-releases/city-of-atlanta-and-operation-hope-set-100-point-credit-score-goal-in-neighborhood-reinvestment-push-302976104.html"
     },
+    "https://www.prnewswire.com/news-releases/club-studio-celebrates-major-milestone-surpassing-30-locations-nationwide-302976822.html": {
+      "acquired": "2026-12-31T14:02:47.310416+00:00",
+      "acquisition_seconds": 167.310416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T14:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Club Studio® Celebrates Major Milestone, Surpassing 30 Locations Nationwide",
+      "url": "https://www.prnewswire.com/news-releases/club-studio-celebrates-major-milestone-surpassing-30-locations-nationwide-302976822.html"
+    },
     "https://www.prnewswire.com/news-releases/columbia-banking-system-announces-date-of-fourth-quarter-2026-earnings-release-and-conference-call-302976542.html": {
       "acquired": "2026-12-31T13:16:17.518972+00:00",
       "acquisition_seconds": 77.518972,
@@ -3316,6 +3316,38 @@
       "title": "Handle With Care Packaging Store in Oakland, CA Celebrates 40 Years Serving the Local Community with Long-time Owner",
       "url": "https://www.prnewswire.com/news-releases/handle-with-care-packaging-store-in-oakland-ca-celebrates-40-years-serving-the-local-community-with-long-time-owner-302976573.html"
     },
+    "https://www.prnewswire.com/news-releases/handle-with-care-packaging-store-owner-celebrates-25-years-serving-the-local-community-302976581.html": {
+      "acquired": "2026-12-31T14:02:47.310416+00:00",
+      "acquisition_seconds": 287.310416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T13:58:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Handle With Care Packaging Store Owner Celebrates 25 Years Serving the Local Community",
+      "url": "https://www.prnewswire.com/news-releases/handle-with-care-packaging-store-owner-celebrates-25-years-serving-the-local-community-302976581.html"
+    },
+    "https://www.prnewswire.com/news-releases/harrisx-shows-how-gen-alpha-teens-influence-brand-discovery-nyse-content-update-302977028.html": {
+      "acquired": "2026-12-31T14:02:47.310416+00:00",
+      "acquisition_seconds": 467.310416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T13:55:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "HarrisX Shows How Gen Alpha Teens Influence Brand Discovery: NYSE Content Update",
+      "url": "https://www.prnewswire.com/news-releases/harrisx-shows-how-gen-alpha-teens-influence-brand-discovery-nyse-content-update-302977028.html"
+    },
     "https://www.prnewswire.com/news-releases/hashkey-exchange-completes-first-phase-of-cold-wallet-migration-to-prepare-for-post-quantum-threats-302976297.html": {
       "acquired": "2026-12-30T09:32:49.274924+00:00",
       "acquisition_seconds": 949.274924,
@@ -3556,6 +3588,22 @@
       "title": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
       "url": "https://www.prnewswire.com/news-releases/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-302976181.html"
     },
+    "https://www.prnewswire.com/news-releases/navis-pack--ship-in-woodbridge-on-celebrates-25-years-serving-the-local-community-with-long-time-owner-302976578.html": {
+      "acquired": "2026-12-31T14:02:47.310416+00:00",
+      "acquisition_seconds": 707.310416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T13:51:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Navis Pack & Ship in Woodbridge, ON Celebrates 25 Years Serving the Local Community with Long-time Owner",
+      "url": "https://www.prnewswire.com/news-releases/navis-pack--ship-in-woodbridge-on-celebrates-25-years-serving-the-local-community-with-long-time-owner-302976578.html"
+    },
     "https://www.prnewswire.com/news-releases/new-battery-electric-trains-for-bostons-fairmount-line-302976549.html": {
       "acquired": "2026-12-30T19:02:36.127648+00:00",
       "acquisition_seconds": 276.127648,
@@ -3716,6 +3764,22 @@
       "title": "PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners",
       "url": "https://www.prnewswire.com/news-releases/postalannex-in-santa-clara-ca-celebrates-20-years-serving-the-local-community-with-long-time-owners-302976593.html"
     },
+    "https://www.prnewswire.com/news-releases/postalannex-in-santa-clara-ca-celebrates-20-years-serving-the-local-community-with-long-time-owners-302976615.html": {
+      "acquired": "2026-12-31T14:02:47.310416+00:00",
+      "acquisition_seconds": 527.310416,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T13:54:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "PostalAnnex in Santa Clara, CA Celebrates 20 Years Serving the Local Community with Long-time Owners",
+      "url": "https://www.prnewswire.com/news-releases/postalannex-in-santa-clara-ca-celebrates-20-years-serving-the-local-community-with-long-time-owners-302976615.html"
+    },
     "https://www.prnewswire.com/news-releases/prodeal-and-lightning-docs-partner-to-support-lenders-from-diligence-through-closing-302975883.html": {
       "acquired": "2026-12-29T15:32:48.788091+00:00",
       "acquisition_seconds": 288.788091,
@@ -3811,22 +3875,6 @@
       "status": "SCARTARE",
       "title": "SOLAI Limited Announces Agreement to Sell Ethiopia Data Center",
       "url": "https://www.prnewswire.com/news-releases/solai-limited-announces-agreement-to-sell-ethiopia-data-center-302976966.html"
-    },
-    "https://www.prnewswire.com/news-releases/sooth-releases-2027-eli-report-on-consumer-spending-nyse-content-update-302975841.html": {
-      "acquired": "2026-12-29T14:02:44.303912+00:00",
-      "acquisition_seconds": 464.303912,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T13:55:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Sooth Releases 2027 ELI Report on Consumer Spending: NYSE Content Update",
-      "url": "https://www.prnewswire.com/news-releases/sooth-releases-2027-eli-report-on-consumer-spending-nyse-content-update-302975841.html"
     },
     "https://www.prnewswire.com/news-releases/sp-cotality-case-shiller-index-reports-annual-gain-in-october-2026-302976109.html": {
       "acquired": "2026-12-29T22:14:32.975193+00:00",
@@ -3939,22 +3987,6 @@
       "status": "SCARTARE",
       "title": "Tetragon Financial Group Limited November 2026 Monthly Factsheet",
       "url": "https://www.prnewswire.com/news-releases/tetragon-financial-group-limited-november-2026-monthly-factsheet-302976414.html"
-    },
-    "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html": {
-      "acquired": "2026-12-29T14:02:44.303912+00:00",
-      "acquisition_seconds": 164.303912,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T14:00:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "THE MEXICO FUND, INC. ISSUES ITS 2026 ANNUAL REPORT",
-      "url": "https://www.prnewswire.com/news-releases/the-mexico-fund-inc-issues-its-2026-annual-report-302974936.html"
     },
     "https://www.prnewswire.com/news-releases/the-sacramento-kings-gather-for-a-private-evening-at-jean-georges-miami-tropic-residences-302975396.html": {
       "acquired": "2026-12-29T16:17:36.271736+00:00",
