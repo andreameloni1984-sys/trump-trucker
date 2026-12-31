@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T22:45:45.767862+00:00",
+  "updated_at": "2026-12-31T22:47:41.129578+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21271,31 +21271,31 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2026-12-31T22:45:21.399597+00:00",
+      "at": "2026-12-31T22:47:15.615288+00:00",
       "market": true
     }
   },
@@ -23924,11 +23924,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-506943",
-      "0001031296-26-000150",
-      "0001777676-26-000008",
-      "0001654954-26-010795",
-      "0002169121-26-000007",
       "0001768267-26-000050",
       "0001968932-26-000010",
       "0001193125-26-506941",
@@ -25923,7 +25918,12 @@
       "0001213900-26-134667",
       "0001213900-26-134666",
       "0000897069-26-002106",
-      "0000897069-26-002104"
+      "0000897069-26-002104",
+      "0001510281-26-000579",
+      "0000905148-26-005465",
+      "0001104659-26-142036",
+      "0001927186-26-000002",
+      "0001193125-26-516472"
     ],
     "queue": [],
     "buys": {
@@ -38592,6 +38592,72 @@
           "price": 11.9,
           "value": 1785.0,
           "acc": "0001104659-26-141032"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Rhee James",
+          "title": "Director; CEO",
+          "date": "2026-12-10",
+          "shares": 180.0,
+          "price": 11.82,
+          "value": 2127.6,
+          "acc": "0001104659-26-142036"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Rhee James",
+          "title": "Director; CEO",
+          "date": "2026-12-11",
+          "shares": 220.0,
+          "price": 11.9,
+          "value": 2618.0,
+          "acc": "0001104659-26-142036"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Rhee James",
+          "title": "Director; CEO",
+          "date": "2026-12-17",
+          "shares": 100.0,
+          "price": 11.86,
+          "value": 1186.0,
+          "acc": "0001104659-26-142036"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Rhee James",
+          "title": "Director; CEO",
+          "date": "2026-12-18",
+          "shares": 300.0,
+          "price": 11.88,
+          "value": 3564.0000000000005,
+          "acc": "0001104659-26-142036"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Rhee James",
+          "title": "Director; CEO",
+          "date": "2026-12-21",
+          "shares": 200.0,
+          "price": 11.83,
+          "value": 2366.0,
+          "acc": "0001104659-26-142036"
+        },
+        {
+          "ticker": "SPKLU",
+          "issuer": "Spark I Acquisition Corp",
+          "owner": "Rhee James",
+          "title": "Director; CEO",
+          "date": "2026-12-23",
+          "shares": 500.0,
+          "price": 11.98,
+          "value": 5990.0,
+          "acc": "0001104659-26-142036"
         }
       ],
       "QNBC": [
