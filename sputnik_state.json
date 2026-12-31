@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T23:15:32.676315+00:00",
+  "updated_at": "2026-12-31T23:17:43.839293+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21271,31 +21271,31 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2026-12-31T23:15:08.416983+00:00",
+      "at": "2026-12-31T23:17:18.382683+00:00",
       "market": true
     }
   },
@@ -23924,9 +23924,6 @@
   },
   "insiders": {
     "seen": [
-      "0001240666-26-000008",
-      "0001193125-26-506927",
-      "0001754181-26-000015",
       "0001070235-26-000176",
       "0001654954-26-010792",
       "0001070235-26-000175",
@@ -25923,7 +25920,10 @@
       "0002074258-26-000007",
       "0001193125-26-516484",
       "0001607859-26-000002",
-      "0002074262-26-000007"
+      "0002074262-26-000007",
+      "0001780649-26-000022",
+      "0001193125-26-516491",
+      "0001140361-26-050077"
     ],
     "queue": [],
     "buys": {
