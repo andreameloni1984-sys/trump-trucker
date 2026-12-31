@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T17:00:11.397230+00:00",
+  "updated_at": "2026-12-31T17:02:23.017831+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21226,19 +21226,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T17:00:11.379360+00:00",
+      "at": "2026-12-31T17:02:21.954857+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T17:00:11.379360+00:00",
+      "at": "2026-12-31T17:02:21.954857+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T17:00:11.379360+00:00",
+      "at": "2026-12-31T17:02:21.954857+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T17:00:11.379360+00:00",
+      "at": "2026-12-31T17:02:21.954857+00:00",
       "market": false
     }
   },
@@ -23866,12 +23866,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-506850",
-      "0001437749-26-040587",
-      "0001628280-26-080874",
-      "0002070979-26-000334",
-      "0001193125-26-506849",
-      "0001645593-26-000004",
       "0001145197-26-000224",
       "0001285785-26-000165",
       "0002101637-26-000006",
@@ -25865,7 +25859,13 @@
       "0002111103-26-000053",
       "0001750240-26-000007",
       "0001950027-26-000063",
-      "0001760581-26-000093"
+      "0001760581-26-000093",
+      "0001493152-26-058986",
+      "0001493152-26-058985",
+      "0001215315-26-000056",
+      "0001968243-26-000064",
+      "0001750052-26-000062",
+      "0001578926-26-000060"
     ],
     "queue": [],
     "buys": {
