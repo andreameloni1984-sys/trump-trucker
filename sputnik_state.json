@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T10:45:24.887296+00:00",
+  "updated_at": "2026-12-31T10:47:21.599437+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21217,15 +21217,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T10:45:24.865193+00:00",
+      "at": "2026-12-31T10:47:20.491863+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T10:45:24.865193+00:00",
+      "at": "2026-12-31T10:47:20.491863+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T10:45:24.865193+00:00",
+      "at": "2026-12-31T10:47:20.491863+00:00",
       "market": false
     }
   },
