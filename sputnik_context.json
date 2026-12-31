@@ -2,6 +2,26 @@
  "version": 1,
  "trump": [
   {
+   "title": "Fact Sheet: President Donald J. Trump Addresses National Security Risks by Protecting the American Copper Refining Industry",
+   "published": "2026-12-31T02:42:47+00:00",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+   "source": "Casa Bianca",
+   "domains": [
+    "METALS"
+   ],
+   "bias": []
+  },
+  {
+   "title": "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "published": "2026-12-31T02:39:01+00:00",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+   "source": "Casa Bianca",
+   "domains": [
+    "METALS"
+   ],
+   "bias": []
+  },
+  {
    "title": "Joint Declaration by the Shield of the Americas on Cuba",
    "published": "2026-12-30T18:18:17+00:00",
    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
@@ -230,5 +250,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-30T18:27:12.226935+00:00"
+ "updated_at": "2026-12-31T02:45:14.756631+00:00"
 }
