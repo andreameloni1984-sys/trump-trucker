@@ -2162,22 +2162,6 @@
       "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
       "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c"
     },
-    "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961": {
-      "acquired": "2026-12-29T15:16:48.780202+00:00",
-      "acquisition_seconds": 228.780202,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-29T15:13:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961"
-    },
     "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124": {
       "acquired": "2026-12-31T00:32:46.560111+00:00",
       "acquisition_seconds": 646.560111,
@@ -2209,6 +2193,22 @@
       "status": "SCARTARE",
       "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
       "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678"
+    },
+    "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186": {
+      "acquired": "2026-12-31T15:15:45.747271+00:00",
+      "acquisition_seconds": 765.747271,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "press",
+      "penalized": [],
+      "published": "2026-12-31T15:03:00+00:00",
+      "source": "MarketWatch / Dow Jones",
+      "status": "SCARTARE",
+      "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+      "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186"
     },
     "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e": {
       "acquired": "2026-12-31T14:33:17.848692+00:00",
@@ -3234,22 +3234,6 @@
       "title": "Faith Investor Services Spotlights Newest ETFs: NYSE Content Update",
       "url": "https://www.prnewswire.com/news-releases/faith-investor-services-spotlights-newest-etfs-nyse-content-update-302976381.html"
     },
-    "https://www.prnewswire.com/news-releases/foretravels-longtime-owners-sell-texas-luxury-motorcoach-manufacturer-to-meridian-luxury-group-302975510.html": {
-      "acquired": "2026-12-29T15:16:48.856216+00:00",
-      "acquisition_seconds": 288.856216,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-29T15:12:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "Foretravel's Longtime Owners Sell Texas Luxury Motorcoach Manufacturer to Meridian Luxury Group",
-      "url": "https://www.prnewswire.com/news-releases/foretravels-longtime-owners-sell-texas-luxury-motorcoach-manufacturer-to-meridian-luxury-group-302975510.html"
-    },
     "https://www.prnewswire.com/news-releases/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks-302976190.html": {
       "acquired": "2026-12-30T11:32:34.158899+00:00",
       "acquisition_seconds": 394.158899,
@@ -4097,6 +4081,38 @@
       "status": "SCARTARE",
       "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against Guggenheim Strategic Opportunities Fund and Certain Officers - GOF",
       "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-guggenheim-strategic-opportunities-fund-and-certain-officers--gof-302976570.html"
+    },
+    "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302976566.html": {
+      "acquired": "2026-12-31T15:15:45.814768+00:00",
+      "acquisition_seconds": 945.814768,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
+      "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-nuscale-power-corporation-and-certain-officers--smr-302976566.html"
+    },
+    "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302976572.html": {
+      "acquired": "2026-12-31T15:15:45.814768+00:00",
+      "acquisition_seconds": 945.814768,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "other",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "wire",
+      "penalized": [],
+      "published": "2026-12-31T15:00:00+00:00",
+      "source": "PR Newswire / comunicati societari",
+      "status": "SCARTARE",
+      "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers - SRXH",
+      "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302976572.html"
     },
     "https://www.prnewswire.com/news-releases/postalannex-in-el-paso-tx-celebrates-35-years-serving-the-local-community-with-long-time-owners-302976583.html": {
       "acquired": "2026-12-31T13:47:49.936893+00:00",
