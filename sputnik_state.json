@@ -1275,13 +1275,13 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T18:00:29.402798+00:00",
+  "updated_at": "2026-12-31T18:02:20.206737+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
     "TRUTH_ARCHIVE": "03bf5ef38f93858a85f981cb",
-    "OGE": "3695fc6a70b69869bc121978"
+    "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
     "ed2fa0b7562734cdd9e527a1": {
@@ -21222,19 +21222,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T18:00:29.388256+00:00",
+      "at": "2026-12-31T18:02:19.296592+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T18:00:29.388256+00:00",
+      "at": "2026-12-31T18:02:19.296592+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T18:00:29.388256+00:00",
+      "at": "2026-12-31T18:02:19.296592+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T18:00:29.388256+00:00",
+      "at": "2026-12-31T18:02:19.296592+00:00",
       "market": false
     }
   },
@@ -23862,7 +23862,6 @@
   },
   "insiders": {
     "seen": [
-      "0001178913-26-005824",
       "0001370014-26-000007",
       "0002070979-26-000330",
       "0001628280-26-080867",
@@ -25861,7 +25860,8 @@
       "0001928835-26-000003",
       "0000919574-26-008665",
       "0001840036-26-000005",
-      "0000892712-26-000409"
+      "0000892712-26-000409",
+      "0001676421-26-000011"
     ],
     "queue": [],
     "buys": {
