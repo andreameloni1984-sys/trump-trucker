@@ -1275,15 +1275,75 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T21:30:11.606121+00:00",
+  "updated_at": "2026-12-31T21:32:44.913746+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "12deab872dd965a24084e178",
+    "TRUTH_ARCHIVE": "aab9818a5c77001ba9316135",
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "ab57e0981accaaa7719832c5": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
+      "primary_url": "",
+      "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
+      "published": "Thu, 31 Dec 2026 21:25:49 +0000",
+      "domains": [
+        "TRADE_POLICY"
+      ],
+      "text": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing FORTIFYING AMERICA’S AUTOMOTIVE INDUSTRIAL BASE: Today, President Donald J. Trump signed a trade proclamation to safeguard our national security by accelerating new large-scale investment in American automotive manufacturing and strengthening domestic production capacity of automobiles and automobile parts. STRENGTHENING ECONOMIC AND NATIONAL SECURITY: President Trump has used tariffs on automobiles and automobile parts as a tool to […] The post Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T21:32:19.470205+00:00",
+      "event_id": "ab57e0981accaaa7719832c5",
+      "action_reaction": {
+        "event_id": "ab57e0981accaaa7719832c5",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
+    "aab9818a5c77001ba9316135": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 31, 2026, 4:05 PM Original Post I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given credit for bringing PEACE THROUGH STRENGTH! Congratulations on this very important additional role, Lee — As with everything else you have done, you will be an outstanding Highest Level Ambassador! President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 31, 2026, 2:19 PM Original Post The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T21:32:19.098094+00:00",
+      "event_id": "aab9818a5c77001ba9316135",
+      "action_reaction": {
+        "event_id": "aab9818a5c77001ba9316135",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "a8c7f19ce499871a24ac2810": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8604,52 +8664,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "83d0111c35d1257f8a73b899": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed The White House @WhiteHouse · November 25, 2026, 8:08 PM Original Post America's Mayor. 🇺🇸 President Donald J. Trump presents Rudy Giuliani with the Presidential Medal of Freedom. Donald J. Trump ReTruthed Melania Trump @MelaniaTrump · November 25, 2026, 10:04 PM Original Post Donald J. Trump ReTruthed Mark @markkhalil · November 26, 2026, 12:09 AM Original Post Where does @ realDonaldTrump find the strength, energy, mental acuity, and talent?! Oh wait, I know.☝🏽👍🏽🇺🇸 Donald J. Trump @realDonaldTrump · November 26, 2026, 12:08 AM Original Post 0.000% of Obama caused carcinogens were released into beautiful Iowa air after the Perfect detonation. WE ALL WORKED HARD! President DJT Donald J. Trump @realDonaldTrump · November 25, 2026, 3:37 PM Original Post Fake News CNN was hoping for a bad outcome in Iowa. Their pre-coverage was inaccurate and deplorable. When a PERFECT detonation was completed and there for all to see, they went CRA",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T05:32:13.892976+00:00",
-      "event_id": "83d0111c35d1257f8a73b899",
-      "action_reaction": {
-        "event_id": "83d0111c35d1257f8a73b899",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "1c5a5e128933ef305c4e394e": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "AI_TECH",
-        "MEDIA"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed Mark @markkhalil · November 26, 2026, 12:09 AM Original Post Where does @ realDonaldTrump find the strength, energy, mental acuity, and talent?! Oh wait, I know.☝🏽👍🏽🇺🇸 Donald J. Trump @realDonaldTrump · November 26, 2026, 12:08 AM Original Post 0.000% of Obama caused carcinogens were released into beautiful Iowa air after the Perfect detonation. WE ALL WORKED HARD! President DJT Donald J. Trump @realDonaldTrump · November 25, 2026, 3:37 PM Original Post Fake News CNN was hoping for a bad outcome in Iowa. Their pre-coverage was inaccurate and deplorable. When a PERFECT detonation was completed and there for all to see, they went CRAZY with anger. They want our Country to lose. “Another win for Trump!” Donald J. Trump @realDonaldTrump · November 25, 2026, 3:27 PM Original Post Rob Sands, the new future Governor of Iowa, is obviously unhappy that the Obama created (2009!) mess was so perfectly handled by the U.S. Army through a flaw",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T05:17:15.022672+00:00",
-      "event_id": "1c5a5e128933ef305c4e394e",
-      "action_reaction": {
-        "event_id": "1c5a5e128933ef305c4e394e",
-        "event_type": "OTHER",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14070,7 +14084,8 @@
     "382967585d59f38a9f882fbe": "2026-12-31T02:45:14.624907+00:00",
     "ed2fa0b7562734cdd9e527a1": "2026-12-31T15:15:09.424243+00:00",
     "473b906adbc42aadb305d68b": "2026-12-31T20:15:36.840774+00:00",
-    "a8c7f19ce499871a24ac2810": "2026-12-31T21:30:09.949090+00:00"
+    "a8c7f19ce499871a24ac2810": "2026-12-31T21:30:09.949090+00:00",
+    "ab57e0981accaaa7719832c5": "2026-12-31T21:32:19.470189+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21247,24 +21262,28 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T21:30:10.054825+00:00",
+      "at": "2026-12-31T21:32:19.610634+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T21:30:10.054825+00:00",
+      "at": "2026-12-31T21:32:19.610634+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T21:30:10.054825+00:00",
+      "at": "2026-12-31T21:32:19.610634+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T21:30:10.054825+00:00",
+      "at": "2026-12-31T21:32:19.610634+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T21:30:10.054825+00:00",
+      "at": "2026-12-31T21:32:19.610634+00:00",
       "market": false
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
+      "at": "2026-12-31T21:32:19.610634+00:00",
+      "market": true
     }
   },
   "user_journal": {
@@ -23892,34 +23911,6 @@
   },
   "insiders": {
     "seen": [
-      "0001620052-26-000011",
-      "0002164619-26-000008",
-      "0001104659-26-140126",
-      "0001140361-26-049250",
-      "0001193125-26-506914",
-      "0001193125-26-506915",
-      "0001140361-26-049249",
-      "0001193125-26-506913",
-      "0000037996-26-000227",
-      "0001193125-26-506912",
-      "0001193125-26-506911",
-      "0001193125-26-506910",
-      "0001193125-26-506909",
-      "0001104659-26-140124",
-      "0001193125-26-506907",
-      "0001193125-26-506908",
-      "0001178913-26-005844",
-      "0001104659-26-140122",
-      "0001193125-26-506905",
-      "0001193125-26-506906",
-      "0001104659-26-140121",
-      "0001193125-26-506904",
-      "0001193125-26-506903",
-      "0001214659-26-015707",
-      "0001193125-26-506902",
-      "0001193125-26-506918",
-      "0001193125-26-506901",
-      "0001193125-26-506917",
       "0001193125-26-506900",
       "0001193125-26-506916",
       "0001193125-26-506899",
@@ -25891,7 +25882,35 @@
       "0001233150-26-000015",
       "0001193125-26-516393",
       "0002045513-26-000004",
-      "0001193125-26-516392"
+      "0001193125-26-516392",
+      "0001213900-26-134634",
+      "0001741768-26-000007",
+      "0001565392-26-000007",
+      "0001682657-26-000007",
+      "0001742527-26-000007",
+      "0001846661-26-000007",
+      "0001437749-26-040983",
+      "0001213900-26-134633",
+      "0001414109-26-000024",
+      "0001193125-26-516408",
+      "0001589827-26-000005",
+      "0002009110-26-000017",
+      "0001168534-26-000013",
+      "0002026033-26-000011",
+      "0002021913-26-000012",
+      "0001829340-26-000016",
+      "0001354116-26-000007",
+      "0001079973-26-001671",
+      "0001244673-26-000015",
+      "0001209033-26-000016",
+      "0001550608-26-000027",
+      "0001437749-26-040980",
+      "0000950142-26-003409",
+      "0001317996-26-000012",
+      "0001536208-26-000011",
+      "0001628280-26-081578",
+      "0001628280-26-081577",
+      "0001628280-26-081576"
     ],
     "queue": [],
     "buys": {
