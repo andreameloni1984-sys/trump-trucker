@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T19:00:11.229667+00:00",
+  "updated_at": "2026-12-31T19:02:21.530257+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21232,15 +21232,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T19:00:11.213312+00:00",
+      "at": "2026-12-31T19:02:20.317422+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T19:00:11.213312+00:00",
+      "at": "2026-12-31T19:02:20.317422+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T19:00:11.213312+00:00",
+      "at": "2026-12-31T19:02:20.317422+00:00",
       "market": false
     }
   },
@@ -23868,9 +23868,6 @@
   },
   "insiders": {
     "seen": [
-      "0001193125-26-506840",
-      "0001178913-26-005822",
-      "0001781373-26-000015",
       "0001662991-26-000202",
       "0001662991-26-000201",
       "0002051769-26-000010",
@@ -25867,7 +25864,10 @@
       "0001676421-26-000011",
       "0001841752-26-000038",
       "0001628280-26-081547",
-      "0001213900-26-134426"
+      "0001213900-26-134426",
+      "0001140361-26-050007",
+      "0002064118-26-000006",
+      "0001822993-26-000215"
     ],
     "queue": [],
     "buys": {
@@ -38998,6 +38998,30 @@
           "price": 18.78,
           "value": 9390.0,
           "acc": "0001928835-26-000003"
+        }
+      ],
+      "BBSI": [
+        {
+          "ticker": "BBSI",
+          "issuer": "BARRETT BUSINESS SERVICES INC",
+          "owner": "Finn Mark Steven",
+          "title": "consigliere",
+          "date": "2026-12-30",
+          "shares": 500.0,
+          "price": 27.59,
+          "value": 13795.0,
+          "acc": "0002064118-26-000006"
+        },
+        {
+          "ticker": "BBSI",
+          "issuer": "BARRETT BUSINESS SERVICES INC",
+          "owner": "Finn Mark Steven",
+          "title": "consigliere",
+          "date": "2026-12-31",
+          "shares": 500.0,
+          "price": 27.25,
+          "value": 13625.0,
+          "acc": "0002064118-26-000006"
         }
       ]
     },
