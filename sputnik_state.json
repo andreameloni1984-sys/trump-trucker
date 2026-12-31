@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T00:15:26.678844+00:00",
+  "updated_at": "2026-12-31T00:17:45.327359+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,11 +21188,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-31T00:15:26.664376+00:00",
+      "at": "2026-12-31T00:17:44.360410+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T00:15:26.664376+00:00",
+      "at": "2026-12-31T00:17:44.360410+00:00",
       "market": false
     }
   },
@@ -23820,10 +23820,6 @@
   },
   "insiders": {
     "seen": [
-      "0001437749-26-040567",
-      "0001193125-26-506734",
-      "0002058897-26-000355",
-      "0001493152-26-057866",
       "0000887936-26-000105",
       "0001493152-26-057863",
       "0000887936-26-000104",
@@ -25819,7 +25815,11 @@
       "0001193125-26-515586",
       "0001104659-26-141751",
       "0001493152-26-058919",
-      "0002104456-26-000039"
+      "0002104456-26-000039",
+      "0001104659-26-141753",
+      "0001193125-26-515606",
+      "0001225208-26-009885",
+      "0002128469-26-000010"
     ],
     "queue": [],
     "buys": {
@@ -30104,6 +30104,28 @@
           "price": 3.9291,
           "value": 57184.1214,
           "acc": "0001193125-26-511001"
+        },
+        {
+          "ticker": "API",
+          "issuer": "Agora, Inc.",
+          "owner": "Zhao Bin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-29",
+          "shares": 19687.0,
+          "price": 3.9166,
+          "value": 77106.1042,
+          "acc": "0001193125-26-515606"
+        },
+        {
+          "ticker": "API",
+          "issuer": "Agora, Inc.",
+          "owner": "Zhao Bin",
+          "title": "Chief Executive Officer",
+          "date": "2026-12-30",
+          "shares": 19868.0,
+          "price": 3.9457,
+          "value": 78393.1676,
+          "acc": "0001193125-26-515606"
         }
       ],
       "AMPX": [
