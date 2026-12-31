@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T21:42:33.136257+00:00",
+  "updated_at": "2026-12-31T21:45:35.035722+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1284,6 +1284,37 @@
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "08db6e38a8f14e6eb3422dcc": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+      "primary_url": "",
+      "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+      "published": "Thu, 31 Dec 2026 21:36:33 +0000",
+      "domains": [
+        "TRADE_POLICY"
+      ],
+      "text": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts ADVANCING AMERICA’S ECONOMIC AND NATIONAL SECURITY: Today, President Donald J. Trump signed a proclamation that will increase tariffs on Canadian passenger vehicles and core automobile parts imported from Canada in response to actions taken by Canada that undermine the national security of the American automotive industry. ADDRESSING CANADA’S RETALIATORY TARIFFS: President Trump is taking action to protect […] The post Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T21:45:08.773379+00:00",
+      "event_id": "08db6e38a8f14e6eb3422dcc",
+      "action_reaction": {
+        "event_id": "08db6e38a8f14e6eb3422dcc",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "ab57e0981accaaa7719832c5": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8641,29 +8672,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "f234f43617d980df5d581dcc": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43740",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117681161738909385",
-      "title": "David E. Sanger, the mediocre reporter for the Failing New York Times, didn’t mention in his recent story on me the successful closing of the Border, best crime stats in years (lowest murder rate since 1900 - 126 years!), biggest Tax and Regulation Cuts, EVER, the most successful naval blockade in h",
-      "published": "Thu, 26 Nov 2026 05:47:03 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "David E. Sanger, the mediocre reporter for the Failing New York Times, didn’t mention in his recent story on me the successful closing of the Border, best crime stats in years (lowest murder rate since 1900 - 126 years!), biggest Tax and Regulation Cuts, EVER, the most successful naval blockade in h David E. Sanger, the mediocre reporter for the Failing New York Times, didn’t mention in his recent story on me the successful closing of the Border, best crime stats in years (lowest murder rate since 1900 - 126 years!), biggest Tax and Regulation Cuts, EVER, the most successful naval blockade in history, the destruction of Iran’s Navy and Air Force (and more!), the ONE DAY WIN against Venezuela, and today’s big success in straightening out the Obama caused mess in Iowa. David Sanger is a lowlife that only writes what he is told to write by his bosses. Also, until the Election, best Market, EVER, 82 days, settled 8 Wars, and the USA is respected again like never before!",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T05:48:08.405337+00:00",
-      "event_id": "f234f43617d980df5d581dcc",
-      "action_reaction": {
-        "event_id": "f234f43617d980df5d581dcc",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14085,7 +14093,8 @@
     "ed2fa0b7562734cdd9e527a1": "2026-12-31T15:15:09.424243+00:00",
     "473b906adbc42aadb305d68b": "2026-12-31T20:15:36.840774+00:00",
     "a8c7f19ce499871a24ac2810": "2026-12-31T21:30:09.949090+00:00",
-    "ab57e0981accaaa7719832c5": "2026-12-31T21:32:19.470189+00:00"
+    "ab57e0981accaaa7719832c5": "2026-12-31T21:32:19.470189+00:00",
+    "08db6e38a8f14e6eb3422dcc": "2026-12-31T21:45:08.773365+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -20950,7 +20959,7 @@
     }
   },
   "analyst_counts": {
-    "Trump": 50,
+    "Trump": 51,
     "chiamate al mercato": 0,
     "quote/comunicati": 15,
     "operazioni miliardari": 11
@@ -21262,27 +21271,31 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T21:42:08.541602+00:00",
+      "at": "2026-12-31T21:45:08.940124+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T21:42:08.541602+00:00",
+      "at": "2026-12-31T21:45:08.940124+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T21:42:08.541602+00:00",
+      "at": "2026-12-31T21:45:08.940124+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T21:42:08.541602+00:00",
+      "at": "2026-12-31T21:45:08.940124+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T21:42:08.541602+00:00",
+      "at": "2026-12-31T21:45:08.940124+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2026-12-31T21:42:08.541602+00:00",
+      "at": "2026-12-31T21:45:08.940124+00:00",
+      "market": true
+    },
+    "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
+      "at": "2026-12-31T21:45:08.940124+00:00",
       "market": true
     }
   },

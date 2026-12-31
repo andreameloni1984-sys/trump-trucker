@@ -2,6 +2,27 @@
  "version": 1,
  "trump": [
   {
+   "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
+   "published": "2026-12-31T21:36:33+00:00",
+   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
+   "source": "Casa Bianca",
+   "domains": [
+    "TRADE_POLICY"
+   ],
+   "bias": [
+    {
+     "instrument": "NASDAQ100",
+     "bias": "SHORT_BIAS",
+     "reason": "trade escalation may pressure growth assets and support defensive demand"
+    },
+    {
+     "instrument": "GOLD",
+     "bias": "LONG_BIAS",
+     "reason": "trade escalation may pressure growth assets and support defensive demand"
+    }
+   ]
+  },
+  {
    "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
    "published": "2026-12-31T21:25:49+00:00",
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
@@ -282,5 +303,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-31T21:32:44.291940+00:00"
+ "updated_at": "2026-12-31T21:45:33.858635+00:00"
 }
