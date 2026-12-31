@@ -1259,9 +1259,23 @@
       "evidence": "PRIMARY_DOCUMENT",
       "status": "CONFIRMED",
       "transaction_type": "DISCLOSURE_ONLY"
+    },
+    "7b52c72225acace212739582": {
+      "source": "SEC_EDGAR",
+      "cik": "0001494730",
+      "accession": "0001104659-26-141783",
+      "form": "4",
+      "filed_at": "2026-12-30",
+      "primary_document": "xslF345X06/tm2632913-1_4seq1.xml",
+      "company": "Musk Elon",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1494730/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml",
+      "event_id": "7b52c72225acace212739582",
+      "evidence": "PRIMARY_DOCUMENT",
+      "status": "CONFIRMED",
+      "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T02:45:16.550057+00:00",
+  "updated_at": "2026-12-31T02:47:23.768730+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20234,7 +20248,8 @@
     "85f105c215b828a807fa6346": "2026-12-22T02:47:17.200973+00:00",
     "2cd7ab9b85cb0fd3a8a062a3": "2026-12-23T01:47:16.542539+00:00",
     "fc364e557b9943a09c4e4e0f": "2026-12-30T02:02:17.029717+00:00",
-    "992e98b89f7fa28619c535be": "2026-12-30T02:02:17.029717+00:00"
+    "992e98b89f7fa28619c535be": "2026-12-30T02:02:17.029717+00:00",
+    "7b52c72225acace212739582": "2026-12-31T02:47:20.475858+00:00"
   },
   "analyst_seeded_ciks": {
     "0001494730": "2026-11-21T16:52:14.330835+00:00",
@@ -21192,19 +21207,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-31T02:45:14.755144+00:00",
+      "at": "2026-12-31T02:47:22.968069+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T02:45:14.755144+00:00",
+      "at": "2026-12-31T02:47:22.968069+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T02:45:14.755144+00:00",
+      "at": "2026-12-31T02:47:22.968069+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T02:45:14.755144+00:00",
+      "at": "2026-12-31T02:47:22.968069+00:00",
       "market": false
     }
   },
@@ -23832,8 +23847,6 @@
   },
   "insiders": {
     "seen": [
-      "0002170634-26-000003",
-      "0001654954-26-010775",
       "0000840489-26-000110",
       "0001654954-26-010773",
       "0001437749-26-040573",
@@ -25831,7 +25844,9 @@
       "0001649989-26-000014",
       "0001818383-26-000306",
       "0001193125-26-515675",
-      "0001649989-26-000016"
+      "0001649989-26-000016",
+      "0001104659-26-141783",
+      "0001193125-26-515680"
     ],
     "queue": [],
     "buys": {
