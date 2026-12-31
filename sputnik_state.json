@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T23:30:46.598632+00:00",
+  "updated_at": "2026-12-31T23:32:46.417754+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21271,31 +21271,31 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2026-12-31T23:30:21.566896+00:00",
+      "at": "2026-12-31T23:32:20.840646+00:00",
       "market": true
     }
   },
@@ -23924,20 +23924,6 @@
   },
   "insiders": {
     "seen": [
-      "0001070235-26-000176",
-      "0001654954-26-010792",
-      "0001070235-26-000175",
-      "0001070235-26-000174",
-      "0001178913-26-005848",
-      "0001070235-26-000173",
-      "0001070235-26-000172",
-      "0001683168-26-009741",
-      "0001628280-26-080925",
-      "0001688490-26-000009",
-      "0001178913-26-005846",
-      "0002043837-26-000012",
-      "0001859449-26-000009",
-      "0001349983-26-000021",
       "0001999371-26-028333",
       "0002143460-26-000007",
       "0001753926-26-002481",
@@ -25923,7 +25909,21 @@
       "0002074262-26-000007",
       "0001780649-26-000022",
       "0001193125-26-516491",
-      "0001140361-26-050077"
+      "0001140361-26-050077",
+      "0001193125-26-516529",
+      "0001193125-26-516526",
+      "0002074161-26-000007",
+      "0001193125-26-516522",
+      "0001307275-26-000009",
+      "0001193125-26-516519",
+      "0002140339-26-000006",
+      "0001193125-26-516503",
+      "0001193125-26-516501",
+      "0001398344-26-022728",
+      "0001193125-26-516498",
+      "0001193125-26-516496",
+      "0001510281-26-000582",
+      "0001193125-26-516493"
     ],
     "queue": [],
     "buys": {
@@ -29663,6 +29663,39 @@
           "price": 11.6377,
           "value": 872827.5,
           "acc": "0001398344-26-022410"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-29",
+          "shares": 75000.0,
+          "price": 11.8591,
+          "value": 889432.5,
+          "acc": "0001398344-26-022728"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-30",
+          "shares": 75000.0,
+          "price": 11.8822,
+          "value": 891164.9999999999,
+          "acc": "0001398344-26-022728"
+        },
+        {
+          "ticker": "BPRE",
+          "issuer": "Bluerock Private Real Estate Fund",
+          "owner": "KAMFAR RAMIN",
+          "title": "consigliere",
+          "date": "2026-12-31",
+          "shares": 43000.0,
+          "price": 11.6152,
+          "value": 499453.6,
+          "acc": "0001398344-26-022728"
         }
       ],
       "CCB": [
