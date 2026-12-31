@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T16:45:13.941039+00:00",
+  "updated_at": "2026-12-31T16:47:17.729853+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21226,19 +21226,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T16:45:13.923469+00:00",
+      "at": "2026-12-31T16:47:16.846305+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T16:45:13.923469+00:00",
+      "at": "2026-12-31T16:47:16.846305+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T16:45:13.923469+00:00",
+      "at": "2026-12-31T16:47:16.846305+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T16:45:13.923469+00:00",
+      "at": "2026-12-31T16:47:16.846305+00:00",
       "market": false
     }
   },
@@ -23866,10 +23866,6 @@
   },
   "insiders": {
     "seen": [
-      "0001145197-26-000225",
-      "0002070979-26-000336",
-      "0001178913-26-005826",
-      "0001517413-26-000408",
       "0001193125-26-506850",
       "0001437749-26-040587",
       "0001628280-26-080874",
@@ -25865,7 +25861,11 @@
       "0002114106-26-000004",
       "0001649989-26-000018",
       "0001976408-26-001091",
-      "0001193125-26-515935"
+      "0001193125-26-515935",
+      "0002111103-26-000053",
+      "0001750240-26-000007",
+      "0001950027-26-000063",
+      "0001760581-26-000093"
     ],
     "queue": [],
     "buys": {
