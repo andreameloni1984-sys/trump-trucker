@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T13:30:27.465992+00:00",
+  "updated_at": "2026-12-31T13:32:36.511655+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21217,15 +21217,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T13:30:27.452027+00:00",
+      "at": "2026-12-31T13:32:35.546225+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T13:30:27.452027+00:00",
+      "at": "2026-12-31T13:32:35.546225+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T13:30:27.452027+00:00",
+      "at": "2026-12-31T13:32:35.546225+00:00",
       "market": false
     }
   },
@@ -23853,10 +23853,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-080855",
-      "0001628280-26-080853",
-      "0001628280-26-080852",
-      "0001477932-26-007687",
       "0001654954-26-010781",
       "0001126328-26-000272",
       "0001126328-26-000271",
@@ -25852,7 +25848,11 @@
       "0001213900-26-134252",
       "0001649989-26-000017",
       "0001445826-26-000025",
-      "0001969473-26-000004"
+      "0001969473-26-000004",
+      "0001962944-26-000011",
+      "0001104659-26-141854",
+      "0001493152-26-058966",
+      "0001493152-26-058965"
     ],
     "queue": [],
     "buys": {
