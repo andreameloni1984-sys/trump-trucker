@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T22:12:36.050816+00:00",
+  "updated_at": "2026-12-31T22:15:22.698103+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21271,31 +21271,31 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2026-12-31T22:12:11.394246+00:00",
+      "at": "2026-12-31T22:14:57.051114+00:00",
       "market": true
     }
   },
@@ -23924,16 +23924,6 @@
   },
   "insiders": {
     "seen": [
-      "0001628280-26-080911",
-      "0001628280-26-080910",
-      "0001178913-26-005834",
-      "0001628280-26-080909",
-      "0001628280-26-080908",
-      "0001628280-26-080907",
-      "0001628280-26-080906",
-      "0001628280-26-080905",
-      "0001628280-26-080904",
-      "0000731766-26-000304",
       "0001178913-26-005832",
       "0001193125-26-506885",
       "0001193125-26-506884",
@@ -25923,7 +25913,17 @@
       "0001888654-26-000004",
       "0001790695-26-000018",
       "0001140361-26-050066",
-      "0001395643-26-000020"
+      "0001395643-26-000020",
+      "0000947871-26-001151",
+      "0001493152-26-059127",
+      "0001493152-26-059126",
+      "0001493152-26-059124",
+      "0001231919-26-001805",
+      "0001638833-26-000094",
+      "0001493152-26-059123",
+      "0001638833-26-000093",
+      "0001493152-26-059122",
+      "0001104659-26-142011"
     ],
     "queue": [],
     "buys": {
@@ -38779,6 +38779,39 @@
           "price": 14.81,
           "value": 1094488.62,
           "acc": "0001231919-26-001797"
+        },
+        {
+          "ticker": "BBTX",
+          "issuer": "Bambusa Therapeutics, Inc.",
+          "owner": "RA CAPITAL MANAGEMENT, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-30",
+          "shares": 87103.0,
+          "price": 14.79,
+          "value": 1288253.3699999999,
+          "acc": "0001231919-26-001805"
+        },
+        {
+          "ticker": "BBTX",
+          "issuer": "Bambusa Therapeutics, Inc.",
+          "owner": "RA CAPITAL MANAGEMENT, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-31",
+          "shares": 24646.0,
+          "price": 14.17,
+          "value": 349233.82,
+          "acc": "0001231919-26-001805"
+        },
+        {
+          "ticker": "BBTX",
+          "issuer": "Bambusa Therapeutics, Inc.",
+          "owner": "RA CAPITAL MANAGEMENT, L.P.",
+          "title": "consigliere",
+          "date": "2026-12-31",
+          "shares": 15000.0,
+          "price": 14.99,
+          "value": 224850.0,
+          "acc": "0001231919-26-001805"
         }
       ],
       "COE": [
@@ -39102,6 +39135,30 @@
           "price": 10.635,
           "value": 2977.7999999999997,
           "acc": "0002045513-26-000004"
+        }
+      ],
+      "NESR": [
+        {
+          "ticker": "NESR",
+          "issuer": "National Energy Services Reunited Corp.",
+          "owner": "Al-Nowais Yousif Mohammed Ali Nasser",
+          "title": "consigliere",
+          "date": "2026-12-29",
+          "shares": 229975.0,
+          "price": 21.7414,
+          "value": 4999978.465,
+          "acc": "0000947871-26-001151"
+        },
+        {
+          "ticker": "NESR",
+          "issuer": "National Energy Services Reunited Corp.",
+          "owner": "Al-Nowais Yousif Mohammed Ali Nasser",
+          "title": "consigliere",
+          "date": "2026-12-30",
+          "shares": 238478.0,
+          "price": 21.4961,
+          "value": 5126346.935799999,
+          "acc": "0000947871-26-001151"
         }
       ]
     },
