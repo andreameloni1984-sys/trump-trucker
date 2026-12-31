@@ -1275,15 +1275,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T03:00:10.277356+00:00",
+  "updated_at": "2026-12-31T03:02:18.791902+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "1b5a86390fee8bc3865fd1ae",
+    "TRUTH_ARCHIVE": "7ed695150753f34cb0e07e54",
     "OGE": "3695fc6a70b69869bc121978"
   },
   "intelligence_history": {
+    "7ed695150753f34cb0e07e54": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump ReTruthed Schoenlaw @Schoenlaw · December 29, 2026, 8:22 PM Original Post https://www. facebook.com/share/r/1JN5kSQg1 z/?mibextid=wwXIfr Donald J. Trump @realDonaldTrump · December 30, 2026, 5:58 PM Original Post Donald J. Trump @realDonaldTrump · December 30, 2026, 5:58 PM Original Post Donald J. Trump @realDonaldTrump · December 30, 2026, 8:49 AM Original Post I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be doing a prisoner swap of 1,404 prisoners, 702 on each side. I am happy to report that this will all be done, prior to the New Year, so that everyone, who has suffered so much, can be home with their families. It will take place tomorrow. I get the strong feeling that President Putin would like to end the War, and see PEACE! Likewise, the European Leaders would like to see Peace — That is a powerful combination! Thank you for your attent",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2026-12-31T03:02:17.299639+00:00",
+      "event_id": "7ed695150753f34cb0e07e54",
+      "action_reaction": {
+        "event_id": "7ed695150753f34cb0e07e54",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "382967585d59f38a9f882fbe": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8590,29 +8619,6 @@
       "action_reaction": {
         "event_id": "dda9e35f8e440c3b479d3e26",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "67a3c33843e1bdc463216857": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43731",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117678961891442355",
-      "title": "Rob Sands, the new future Governor of Iowa, is obviously unhappy that the Obama created (2009!) mess was so perfectly handled by the U.S. Army through a flawless detonation, that he’s now complaining about the lead up to the event. He hurt and delayed the process. Was absolutely no help. Just anothe",
-      "published": "Wed, 25 Nov 2026 20:27:36 +0000",
-      "domains": [
-        "AI_TECH"
-      ],
-      "text": "Rob Sands, the new future Governor of Iowa, is obviously unhappy that the Obama created (2009!) mess was so perfectly handled by the U.S. Army through a flawless detonation, that he’s now complaining about the lead up to the event. He hurt and delayed the process. Was absolutely no help. Just anothe Rob Sands, the new future Governor of Iowa, is obviously unhappy that the Obama created (2009!) mess was so perfectly handled by the U.S. Army through a flawless detonation, that he’s now complaining about the lead up to the event. He hurt and delayed the process. Was absolutely no help. Just another politician. He should rejoice at this great success, not nitpick and issue phony complaints on “transparency.” I will remember! President DJT",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-25T20:29:49.305601+00:00",
-      "event_id": "67a3c33843e1bdc463216857",
-      "action_reaction": {
-        "event_id": "67a3c33843e1bdc463216857",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21207,19 +21213,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-31T03:00:10.266086+00:00",
+      "at": "2026-12-31T03:02:18.050500+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T03:00:10.266086+00:00",
+      "at": "2026-12-31T03:02:18.050500+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/": {
-      "at": "2026-12-31T03:00:10.266086+00:00",
+      "at": "2026-12-31T03:02:18.050500+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/": {
-      "at": "2026-12-31T03:00:10.266086+00:00",
+      "at": "2026-12-31T03:02:18.050500+00:00",
       "market": false
     }
   },
