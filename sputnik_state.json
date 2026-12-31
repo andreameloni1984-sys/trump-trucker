@@ -1261,7 +1261,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2026-12-31T02:32:23.065388+00:00",
+  "updated_at": "2026-12-31T02:33:13.786830+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21188,11 +21188,11 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
-      "at": "2026-12-31T02:32:22.249675+00:00",
+      "at": "2026-12-31T02:33:13.770269+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
-      "at": "2026-12-31T02:32:22.249675+00:00",
+      "at": "2026-12-31T02:33:13.770269+00:00",
       "market": false
     }
   },
