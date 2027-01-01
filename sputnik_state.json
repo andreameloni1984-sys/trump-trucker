@@ -1275,15 +1275,44 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-01T02:45:32.492683+00:00",
+  "updated_at": "2027-01-01T02:47:41.043957+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "e770795d7128f73d04377090",
+    "TRUTH_ARCHIVE": "f8a0464a914330fca8918231",
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "f8a0464a914330fca8918231": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · December 31, 2026, 9:35 PM Original Post Donald J. Trump @realDonaldTrump · December 31, 2026, 6:47 PM Original Post Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · December 31, 2026, 4:05 PM Original Post I am pleased to announce that Lee Zeldin, in addition to his role as EPA Administrator, where he is doing a fantastic job, will be the Acting United States Ambassador to the United Nations, effective immediately. He will not only advocate for Peace and Stability across the Globe, but will ensure that America is given ",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2027-01-01T02:47:14.777535+00:00",
+      "event_id": "f8a0464a914330fca8918231",
+      "action_reaction": {
+        "event_id": "f8a0464a914330fca8918231",
+        "event_type": "TRADE_ESCALATION",
+        "historical_matches": [
+          "china_tariff_escalation_2025_10"
+        ],
+        "historical_directions": {
+          "US_EQUITIES": "DOWN",
+          "NASDAQ": "DOWN",
+          "USD": "DOWN",
+          "TREASURY_YIELDS": "DOWN",
+          "OIL": "DOWN"
+        },
+        "evidence": "HISTORICAL_ANALOGUE"
+      }
+    },
     "e770795d7128f73d04377090": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8651,29 +8680,6 @@
       "action_reaction": {
         "event_id": "e9cd846555df6e5b8a182ad1",
         "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "c2695adb03a2cd5389183d4d": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43741",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117682778730108467",
-      "title": "“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING, and the mainstream media can’t hide it anymore!”",
-      "published": "Thu, 26 Nov 2026 12:38:16 +0000",
-      "domains": [
-        "MEDIA"
-      ],
-      "text": "“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING, and the mainstream media can’t hide it anymore!” “U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING, and the mainstream media can’t hide it anymore!” View image",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T12:42:11.086040+00:00",
-      "event_id": "c2695adb03a2cd5389183d4d",
-      "action_reaction": {
-        "event_id": "c2695adb03a2cd5389183d4d",
-        "event_type": "OTHER",
         "historical_matches": [],
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
@@ -21285,23 +21291,23 @@
       "market": false
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/": {
-      "at": "2027-01-01T02:45:08.204817+00:00",
+      "at": "2027-01-01T02:47:15.358585+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2027-01-01T02:45:08.204817+00:00",
+      "at": "2027-01-01T02:47:15.358585+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2027-01-01T02:45:08.204817+00:00",
+      "at": "2027-01-01T02:47:15.358585+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2027-01-01T02:45:08.204817+00:00",
+      "at": "2027-01-01T02:47:15.358585+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2027-01-01T02:45:08.204817+00:00",
+      "at": "2027-01-01T02:47:15.358585+00:00",
       "market": true
     }
   },
@@ -23930,8 +23936,6 @@
   },
   "insiders": {
     "seen": [
-      "0001130464-26-000155",
-      "0001197020-26-000004",
       "0001575917-26-000012",
       "0001035422-26-000025",
       "0001754424-26-000005",
@@ -25929,7 +25933,9 @@
       "0001932848-26-000026",
       "0002058309-26-000025",
       "0001493152-26-059146",
-      "0001493152-26-059145"
+      "0001493152-26-059145",
+      "0001935707-26-000010",
+      "0001877170-26-000015"
     ],
     "queue": [],
     "buys": {
