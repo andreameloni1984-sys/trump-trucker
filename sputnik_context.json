@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+   "published": "2027-01-01T17:47:47+00:00",
+   "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+   "source": "Casa Bianca",
+   "domains": [
+    "DEFENSE"
+   ],
+   "bias": []
+  },
+  {
    "title": "Fact Sheet: President Donald J. Trump Takes Action to Bolster the American Automobile Sector By Increasing Tariffs on Canadian Passenger Vehicles and Core Automobile Parts",
    "published": "2026-12-31T21:36:33+00:00",
    "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/",
@@ -187,5 +197,5 @@
    "value": 3565620.2399999998
   }
  ],
- "updated_at": "2027-01-01T15:02:40.051548+00:00"
+ "updated_at": "2027-01-01T18:00:33.329499+00:00"
 }

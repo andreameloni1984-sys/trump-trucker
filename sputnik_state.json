@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-01T17:57:34.033609+00:00",
+  "updated_at": "2027-01-01T18:00:34.154969+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1284,6 +1284,29 @@
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "47cdea1804d7bfa07debdcba": {
+      "source": "WHITE_HOUSE_RSS",
+      "feed_url": "https://www.whitehouse.gov/feed/",
+      "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+      "primary_url": "",
+      "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+      "published": "Fri, 01 Jan 2027 17:47:47 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat A new national poll finds broad bipartisan support for President Donald J. Trump’s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump’s decisive leadership in confronting threats in our own hemisphere. The United States will not sit idly by […] The post ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat appeared first on The White House.",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2027-01-01T18:00:08.774581+00:00",
+      "event_id": "47cdea1804d7bfa07debdcba",
+      "action_reaction": {
+        "event_id": "47cdea1804d7bfa07debdcba",
+        "event_type": "OTHER",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "672fc84d4a0a373d8da8c61e": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8668,29 +8691,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "a6c7b4f3cf70f7c6ffb19c77": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43742",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117683175541431490",
-      "title": "A JOINT STATEMENT MADE BY PRESIDENT DONALD J. TRUMP AND SECRETARY GENERAL OF NATO, MARK RUTTE: President Trump and Secretary General Rutte had an outstanding meeting on Wednesday evening, at what is often referred to as the Southern White House — Mar-a-Lago.The meeting was very impactful, with the W",
-      "published": "Thu, 26 Nov 2026 14:19:11 +0000",
-      "domains": [
-        "DEFENSE"
-      ],
-      "text": "A JOINT STATEMENT MADE BY PRESIDENT DONALD J. TRUMP AND SECRETARY GENERAL OF NATO, MARK RUTTE: President Trump and Secretary General Rutte had an outstanding meeting on Wednesday evening, at what is often referred to as the Southern White House — Mar-a-Lago.The meeting was very impactful, with the W A JOINT STATEMENT MADE BY PRESIDENT DONALD J. TRUMP AND SECRETARY GENERAL OF NATO, MARK RUTTE: President Trump and Secretary General Rutte had an outstanding meeting on Wednesday evening, at what is often referred to as the Southern White House — Mar-a-Lago. The meeting was very impactful, with the War between Russia and Ukraine, and the Conflict in Iran, being the primary subjects of discussion. Additionally, all of the record setting achievements that the U.S. and NATO have made together at the Summits in the Hague, and Ankara, were discussed. We also talked about, at length, the importance of Russia and Ukraine avoiding any actions that intentionally, or unintentionally, expand the War — and the importance of obtaining a peaceful resolution to the War, as rapidly as possible! Lastly, we discussed Defense Spending, and the Investment in our Industrial Base, both in the United States, and all across NATO. I briefed NATO on the tremendous progress our Defense Companies are making on more than 20 new facilities currently under construction. The focus of these Companies is the building of Patriots, THAAD Systems, Tomahawks, and many new Weapons, both Offensive and Defensive, that ha",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T14:24:09.791123+00:00",
-      "event_id": "a6c7b4f3cf70f7c6ffb19c77",
-      "action_reaction": {
-        "event_id": "a6c7b4f3cf70f7c6ffb19c77",
-        "event_type": "GEOPOLITICAL_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14113,7 +14113,8 @@
     "473b906adbc42aadb305d68b": "2026-12-31T20:15:36.840774+00:00",
     "a8c7f19ce499871a24ac2810": "2026-12-31T21:30:09.949090+00:00",
     "ab57e0981accaaa7719832c5": "2026-12-31T21:32:19.470189+00:00",
-    "08db6e38a8f14e6eb3422dcc": "2026-12-31T21:45:08.773365+00:00"
+    "08db6e38a8f14e6eb3422dcc": "2026-12-31T21:45:08.773365+00:00",
+    "47cdea1804d7bfa07debdcba": "2027-01-01T18:00:08.774560+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21298,20 +21299,24 @@
       "market": false
     },
     "https://www.whitehouse.gov/releases/2026/12/democrats-defend-communist-cuba-a-state-sponsor-of-terrorism-90-miles-from-our-shores/": {
-      "at": "2027-01-01T17:57:09.306314+00:00",
+      "at": "2027-01-01T18:00:08.892546+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2027-01-01T17:57:09.306314+00:00",
+      "at": "2027-01-01T18:00:08.892546+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2027-01-01T17:57:09.306314+00:00",
+      "at": "2027-01-01T18:00:08.892546+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2027-01-01T17:57:09.306314+00:00",
+      "at": "2027-01-01T18:00:08.892546+00:00",
       "market": true
+    },
+    "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
+      "at": "2027-01-01T18:00:08.892546+00:00",
+      "market": false
     }
   },
   "user_journal": {
