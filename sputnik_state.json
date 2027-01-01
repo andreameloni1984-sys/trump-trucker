@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-01T21:21:32.800256+00:00",
+  "updated_at": "2027-01-01T21:24:32.781773+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21299,15 +21299,15 @@
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2027-01-01T21:21:08.396519+00:00",
+      "at": "2027-01-01T21:24:08.284613+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2027-01-01T21:21:08.396519+00:00",
+      "at": "2027-01-01T21:24:08.284613+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-01T21:21:08.396519+00:00",
+      "at": "2027-01-01T21:24:08.284613+00:00",
       "market": false
     }
   },
