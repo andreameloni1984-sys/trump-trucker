@@ -31,27 +31,6 @@
      "reason": "trade escalation may pressure growth assets and support defensive demand"
     }
    ]
-  },
-  {
-   "title": "Fact Sheet: President Donald J. Trump Takes Further Trade Action to Accelerate Investment in American Automotive Manufacturing",
-   "published": "2026-12-31T21:25:49+00:00",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/",
-   "source": "Casa Bianca",
-   "domains": [
-    "TRADE_POLICY"
-   ],
-   "bias": [
-    {
-     "instrument": "NASDAQ100",
-     "bias": "SHORT_BIAS",
-     "reason": "trade escalation may pressure growth assets and support defensive demand"
-    },
-    {
-     "instrument": "GOLD",
-     "bias": "LONG_BIAS",
-     "reason": "trade escalation may pressure growth assets and support defensive demand"
-    }
-   ]
   }
  ],
  "money": [
@@ -176,5 +155,5 @@
    "value": 3565620.2399999998
   }
  ],
- "updated_at": "2027-01-01T21:15:33.637551+00:00"
+ "updated_at": "2027-01-01T21:27:34.073813+00:00"
 }
