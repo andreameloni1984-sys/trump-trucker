@@ -1275,15 +1275,36 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-01T21:00:35.806130+00:00",
+  "updated_at": "2027-01-01T21:02:47.768171+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "20be187a6842d58865d39215",
-    "TRUTH_ARCHIVE": "364d08d280ea205427a02e3e",
+    "TRUTH_ARCHIVE": "8751b15cb30cbaa5e9c5936d",
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "8751b15cb30cbaa5e9c5936d": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · January 1, 2027, 3:33 PM Original Post “Great job President Trump! Someday they’ll be writing about this in the History Books. Right now, the Radical Left refuses to talk about it! There is only one Donald J. Trump!” Irving Q. Schwartz Donald J. Trump @realDonaldTrump · January 1, 2027, 1:32 PM Original Post Donald J. Trump @realDonaldTrump · January 1, 2027, 9:26 AM Original Post HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2027-01-01T21:02:21.218685+00:00",
+      "event_id": "8751b15cb30cbaa5e9c5936d",
+      "action_reaction": {
+        "event_id": "8751b15cb30cbaa5e9c5936d",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "364d08d280ea205427a02e3e": {
       "source": "TRUTH_ARCHIVE",
       "url": "https://www.trumpstruth.org/",
@@ -8661,29 +8682,6 @@
       "event_id": "b1c32ab52b9d4baca54e6440",
       "action_reaction": {
         "event_id": "b1c32ab52b9d4baca54e6440",
-        "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "f817b49bdfbd89a7fcdb90f4": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43745",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117683312242798397",
-      "title": "During my conversations in China with President Vladimir Putin, of Russia, I spent a lot of time talking about the fact that I would like to see President Putin pull back all Military aggression against territories throughout Europe, in the hopes that a Deal can be made between Russia and Ukraine, a",
-      "published": "Thu, 26 Nov 2026 14:53:57 +0000",
-      "domains": [
-        "DEFENSE"
-      ],
-      "text": "During my conversations in China with President Vladimir Putin, of Russia, I spent a lot of time talking about the fact that I would like to see President Putin pull back all Military aggression against territories throughout Europe, in the hopes that a Deal can be made between Russia and Ukraine, a RT: https://truthsocial.com/users/realDonaldTrump/statuses/117683175541431490 During my conversations in China with President Vladimir Putin, of Russia, I spent a lot of time talking about the fact that I would like to see President Putin pull back all Military aggression against territories throughout Europe, in the hopes that a Deal can be made between Russia and Ukraine, and made quickly. I really believe this is a strong possibility — Thousands of people are being killed each and every month, A COMPLETE BLOODBATH — and will be a Great Tribute to everyone! It was an Honor meeting with Secretary General of NATO, Mark Rutte, last night at Mar-a-Lago, where many topics were discussed, and in which I updated him on my talks with President Putin. Thank you for your attention to this matter! President DONALD J. TRUMP Quoted Donald J. Trump A JOINT STATEMENT MADE BY PRESIDENT DONALD J. TRUMP AND SECRETARY GENERAL OF NATO, MARK RUTTE: President Trump and Secretary General Rutte had an outstanding meeting on Wednesday evening, at what is often referred to as the Southern White House — Mar-a-Lago. The meeting was very impactful, with the War between Russia and Ukraine, and the Conflict i",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-26T15:00:10.452769+00:00",
-      "event_id": "f817b49bdfbd89a7fcdb90f4",
-      "action_reaction": {
-        "event_id": "f817b49bdfbd89a7fcdb90f4",
         "event_type": "TRADE_DE_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
@@ -21301,19 +21299,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2027-01-01T21:00:11.313623+00:00",
+      "at": "2027-01-01T21:02:21.837548+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2027-01-01T21:00:11.313623+00:00",
+      "at": "2027-01-01T21:02:21.837548+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2027-01-01T21:00:11.313623+00:00",
+      "at": "2027-01-01T21:02:21.837548+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-01T21:00:11.313623+00:00",
+      "at": "2027-01-01T21:02:21.837548+00:00",
       "market": false
     }
   },
@@ -23867,7 +23865,7 @@
       "AOMC": "2026-12-23",
       "API": "2026-12-22",
       "CWGL": "2026-12-28",
-      "IE": "2026-12-31"
+      "IE": "2027-01-01"
     },
     "seeded": [
       "0001849635",
@@ -23885,7 +23883,7 @@
       "0001040273",
       "0001791786"
     ],
-    "vol_date": "2026-12-31",
+    "vol_date": "2027-01-01",
     "cusip_tickers": {
       "037833100": "AAPL",
       "025816109": "AXP",
