@@ -78,27 +78,28 @@
  },
  "buffett": {
   "months": [
-   "2026-12"
+   "2026-12",
+   "2027-01"
   ],
   "holdings": {
    "intu": {
-    "qty": 0.0403,
-    "eur": 10.0,
+    "qty": 0.0786,
+    "eur": 19.98,
     "ticker": "INTU_US_EQ"
    },
    "rmd": {
-    "qty": 0.0462,
-    "eur": 9.99,
+    "qty": 0.0906,
+    "eur": 19.98,
     "ticker": "RMD_US_EQ"
    },
    "ctsh": {
-    "qty": 0.172,
-    "eur": 9.98,
+    "qty": 0.272,
+    "eur": 15.81,
     "ticker": "CTSH_US_EQ"
    }
   },
   "tickers": {
-   "_date": "2026-12-03",
+   "_date": "2027-01-01",
    "intu": "INTU_US_EQ",
    "rmd": "RMD_US_EQ",
    "ctsh": "CTSH_US_EQ"
