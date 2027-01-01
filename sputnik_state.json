@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-01T21:12:32.655884+00:00",
+  "updated_at": "2027-01-01T21:13:33.860093+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -20982,10 +20982,6 @@
   },
   "analyst_report_week": "2026-W52",
   "analyst_posts_seen": {
-    "https://www.trumpstruth.org/statuses/43790": {
-      "at": "2026-12-02T21:12:10.899464+00:00",
-      "market": false
-    },
     "https://www.trumpstruth.org/statuses/43792": {
       "at": "2026-12-03T04:48:08.413667+00:00",
       "market": false
@@ -21299,19 +21295,19 @@
       "market": false
     },
     "https://www.whitehouse.gov/presidential-actions/2026/12/strengthening-actions-taken-to-adjust-imports-of-automobiles-and-their-parts-into-the-united-states/": {
-      "at": "2027-01-01T21:12:08.255880+00:00",
+      "at": "2027-01-01T21:13:08.185542+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-further-trade-action-to-accelerate-investment-in-american-automotive-manufacturing/": {
-      "at": "2027-01-01T21:12:08.255880+00:00",
+      "at": "2027-01-01T21:13:08.185542+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/": {
-      "at": "2027-01-01T21:12:08.255880+00:00",
+      "at": "2027-01-01T21:13:08.185542+00:00",
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-01T21:12:08.255880+00:00",
+      "at": "2027-01-01T21:13:08.185542+00:00",
       "market": false
     }
   },
