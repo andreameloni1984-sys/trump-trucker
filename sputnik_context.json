@@ -2,6 +2,17 @@
  "version": 1,
  "trump": [
   {
+   "title": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICAThis evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of whic",
+   "published": "2027-01-01T23:17:08+00:00",
+   "url": "https://www.trumpstruth.org/statuses/44142",
+   "source": "Truth Social (Trump)",
+   "domains": [
+    "ENERGY",
+    "DEFENSE"
+   ],
+   "bias": []
+  },
+  {
    "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
    "published": "2027-01-01T17:47:47+00:00",
    "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
@@ -134,5 +145,5 @@
    "value": 3565620.2399999998
   }
  ],
- "updated_at": "2027-01-01T21:36:34.256192+00:00"
+ "updated_at": "2027-01-01T23:32:21.789996+00:00"
 }
