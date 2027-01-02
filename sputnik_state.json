@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-02T15:57:08.251374+00:00",
+  "updated_at": "2027-01-02T16:00:10.533929+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21306,11 +21306,11 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-02T15:57:08.235995+00:00",
+      "at": "2027-01-02T16:00:10.518423+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44142": {
-      "at": "2027-01-02T15:57:08.235995+00:00",
+      "at": "2027-01-02T16:00:10.518423+00:00",
       "market": false
     }
   },
