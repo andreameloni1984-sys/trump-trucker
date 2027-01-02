@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer": {
-      "acquired": "2026-12-31T12:21:05.515237+00:00",
-      "acquisition_seconds": 2165.515237,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "LLY",
-      "kind": "issuer",
-      "penalized": [],
-      "published": "2026-12-31T11:45:00+00:00",
-      "source": "Eli Lilly Investor Relations",
-      "status": "SCARTARE",
-      "title": "This New Year, Lilly introduces new Zepbound (tirzepatide) savings offer to support healthy weight resolutions",
-      "url": "https://investor.lilly.com/news-releases/news-release-details/new-year-lilly-introduces-new-zepbound-tirzepatide-savings-offer"
-    },
     "https://truthsocial.com/@realDonaldTrump/117881302998171390": {
       "acquired": "2026-12-31T15:02:55.685226+00:00",
       "acquisition_seconds": 3439.685226,
@@ -8087,38 +8071,6 @@
       "status": "SCARTARE",
       "title": "S. 6001 (IS) - Better Utilizing Investments to Leverage Development and Generating Renewable Energy to Electrify the Nation’s Infrastructure and Jobs Act",
       "url": "https://www.govinfo.gov/app/details/BILLS-119s6001is"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-119s6047is": {
-      "acquired": "2026-12-31T11:47:33.782198+00:00",
-      "acquisition_seconds": 873.782198,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-31T11:33:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "S. 6047 (IS) - Teresa A. Burroughs Advancing Blood Collection and Donation Act",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s6047is"
-    },
-    "https://www.govinfo.gov/app/details/BILLS-119s6051is": {
-      "acquired": "2026-12-31T11:47:33.782198+00:00",
-      "acquisition_seconds": 873.782198,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "bills",
-      "penalized": [],
-      "published": "2026-12-31T11:33:00+00:00",
-      "source": "Congresso / GovInfo",
-      "status": "SCARTARE",
-      "title": "S. 6051 (IS) - Cold War Nuclear Weapons Technician Veteran Act of 2026",
-      "url": "https://www.govinfo.gov/app/details/BILLS-119s6051is"
     },
     "https://www.govinfo.gov/app/details/BILLS-119s711is": {
       "acquired": "2026-12-31T23:32:55.242014+00:00",
