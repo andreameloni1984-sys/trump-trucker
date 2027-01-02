@@ -1,39 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117882535897213269": {
-      "acquired": "2026-12-31T19:32:44.639964+00:00",
-      "acquisition_seconds": 816.86157,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-31T19:19:09.408000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The United States is winning like never before! President DONALD J. TRUMP",
-      "url": "https://truthsocial.com/@realDonaldTrump/117882535897213269"
-    },
-    "https://truthsocial.com/@realDonaldTrump/117882536901441330": {
-      "acquired": "2026-12-31T19:32:44.639964+00:00",
-      "acquisition_seconds": 801.701803,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "primary_verified": true,
-      "published": "2026-12-31T19:19:24.731000+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that the",
-      "url": "https://truthsocial.com/@realDonaldTrump/117882536901441330"
-    },
     "https://truthsocial.com/@realDonaldTrump/117882955905792965": {
       "acquired": "2026-12-31T21:32:52.628333+00:00",
       "acquisition_seconds": 1614.858973,
@@ -200,6 +166,22 @@
       "status": "SCARTARE",
       "title": "The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biolo",
       "url": "https://truthsocial.com/@realDonaldTrump/117893427611655521"
+    },
+    "https://truthsocial.com/@realDonaldTrump/117893734407050714": {
+      "acquired": "2027-01-02T19:32:27.020098+00:00",
+      "acquisition_seconds": 2722.020098,
+      "beneficiaries": [],
+      "bias": null,
+      "category": "presidential",
+      "evidence": "direzione o conferma insufficiente",
+      "issuer": "",
+      "kind": "truth",
+      "penalized": [],
+      "published": "2027-01-02T18:47:05+00:00",
+      "source": "Donald Trump / Truth Social",
+      "status": "SCARTARE",
+      "title": "Video post from January 2, 2027",
+      "url": "https://truthsocial.com/@realDonaldTrump/117893734407050714"
     },
     "https://www.globenewswire.com/news-release/2027/01/01/3428997/0/en/geely-auto-group-reports-record-annual-sales-in-2026-building-on-quality-and-innovation-for-sustainable-growth.html": {
       "acquired": "2027-01-01T12:18:12.702377+00:00",
@@ -10152,22 +10134,6 @@
       "status": "SCARTARE",
       "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
       "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186"
-    },
-    "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a": {
-      "acquired": "2026-12-31T19:32:44.664011+00:00",
-      "acquisition_seconds": 704.664011,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-31T19:21:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a"
     },
     "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3": {
       "acquired": "2027-01-02T14:17:25.442907+00:00",
