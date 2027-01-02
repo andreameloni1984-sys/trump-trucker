@@ -2,6 +2,16 @@
  "version": 1,
  "trump": [
   {
+   "title": "Fact Sheet: President Trump Authorizes Decisive Military Action in Response to Iranian Threats",
+   "published": "2027-01-02T15:51:58+00:00",
+   "url": "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/",
+   "source": "Casa Bianca",
+   "domains": [
+    "DEFENSE"
+   ],
+   "bias": []
+  },
+  {
    "title": "A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICAThis evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of whic",
    "published": "2027-01-01T23:17:08+00:00",
    "url": "https://www.trumpstruth.org/statuses/44142",
@@ -135,5 +145,5 @@
    "value": 38816972.02
   }
  ],
- "updated_at": "2027-01-02T00:00:09.661760+00:00"
+ "updated_at": "2027-01-02T16:17:14.127980+00:00"
 }
