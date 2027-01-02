@@ -1,21 +1,5 @@
 {
   "invest_events": {
-    "https://truthsocial.com/@realDonaldTrump/117881302998171390": {
-      "acquired": "2026-12-31T15:02:55.685226+00:00",
-      "acquisition_seconds": 3439.685226,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "presidential",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "truth",
-      "penalized": [],
-      "published": "2026-12-31T14:05:36+00:00",
-      "source": "Donald Trump / Truth Social",
-      "status": "SCARTARE",
-      "title": "Image post from December 31, 2026",
-      "url": "https://truthsocial.com/@realDonaldTrump/117881302998171390"
-    },
     "https://truthsocial.com/@realDonaldTrump/117882336072961049": {
       "acquired": "2026-12-31T19:13:48.755157+00:00",
       "acquisition_seconds": 2728.755157,
@@ -10040,22 +10024,6 @@
       "title": "AI-driven layoffs jumped 160% in 2026 — but there’s a bigger worry for job seekers in 2027",
       "url": "https://www.marketwatch.com/story/ai-driven-layoffs-jumped-160-in-2026-but-theres-a-bigger-worry-for-job-seekers-in-2027-4d6d904e"
     },
-    "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4": {
-      "acquired": "2026-12-31T14:16:46.445464+00:00",
-      "acquisition_seconds": 286.445464,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-31T14:12:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
-      "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4"
-    },
     "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca": {
       "acquired": "2027-01-01T16:47:49.098443+00:00",
       "acquisition_seconds": 7009.098443,
@@ -10328,22 +10296,6 @@
       "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
       "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e"
     },
-    "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163": {
-      "acquired": "2026-12-31T14:16:46.445464+00:00",
-      "acquisition_seconds": 166.445464,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-31T14:14:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-      "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163"
-    },
     "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740": {
       "acquired": "2026-12-31T18:47:26.059594+00:00",
       "acquisition_seconds": 266.059594,
@@ -10359,22 +10311,6 @@
       "status": "SCARTARE",
       "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
       "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740"
-    },
-    "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d": {
-      "acquired": "2026-12-31T14:16:46.445464+00:00",
-      "acquisition_seconds": 406.445464,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "press",
-      "penalized": [],
-      "published": "2026-12-31T14:10:00+00:00",
-      "source": "MarketWatch / Dow Jones",
-      "status": "SCARTARE",
-      "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-      "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d"
     },
     "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053": {
       "acquired": "2027-01-01T19:32:51.925216+00:00",
@@ -11143,22 +11079,6 @@
       "status": "SCARTARE",
       "title": "Pomerantz Law Firm Announces the Filing of a Class Action Against SRX Global Inc. f/k/a SRx Health Solutions, Inc. Fund and Certain Officers - SRXH",
       "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-srx-global-inc-fka-srx-health-solutions-inc-fund-and-certain-officers--srxh-302976572.html"
-    },
-    "https://www.prnewswire.com/news-releases/what-to-keep-change-or-drop-a-year-end-review-of-your-home-and-auto-insurance-302976776.html": {
-      "acquired": "2026-12-31T14:16:46.537449+00:00",
-      "acquisition_seconds": 646.537449,
-      "beneficiaries": [],
-      "bias": null,
-      "category": "other",
-      "evidence": "direzione o conferma insufficiente",
-      "issuer": "",
-      "kind": "wire",
-      "penalized": [],
-      "published": "2026-12-31T14:06:00+00:00",
-      "source": "PR Newswire / comunicati societari",
-      "status": "SCARTARE",
-      "title": "What to Keep, Change or Drop: A Year-End Review of Your Home and Auto Insurance",
-      "url": "https://www.prnewswire.com/news-releases/what-to-keep-change-or-drop-a-year-end-review-of-your-home-and-auto-insurance-302976776.html"
     },
     "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law": {
       "acquired": "2026-12-31T15:02:55.775477+00:00",
