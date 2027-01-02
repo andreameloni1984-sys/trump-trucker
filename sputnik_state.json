@@ -1275,15 +1275,38 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-02T17:45:09.629217+00:00",
+  "updated_at": "2027-01-02T17:47:29.734718+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
     "WHITE_HOUSE": "fc684fd04d2afe6592d0561d",
-    "TRUTH_ARCHIVE": "fd6d08c2ee294205dafa8d0b",
+    "TRUTH_ARCHIVE": "1a1e01d43d4ac3d845610b53",
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "1a1e01d43d4ac3d845610b53": {
+      "source": "TRUTH_ARCHIVE",
+      "url": "https://www.trumpstruth.org/",
+      "title": "",
+      "published": "",
+      "domains": [
+        "ENERGY",
+        "DEFENSE",
+        "MEDIA"
+      ],
+      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · January 2, 2027, 12:29 PM Original Post The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biological, and Nuclear Weapons, in all cases to target Americans and High Ranking American Officials. His death is a colossal Military Victory, and a WIN for the World. It is, by far, the Biggest, and Most Important, Moment of the War. Thank you for your attention to this matter. President DONALD J. TRUMP Donald J. Trump @realDonaldTrump · January 2, 2027, 3:23 AM Original Post Donald J. Trump @realDonaldTrump · January 1, 2027, 8:23 PM Original Post There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretar",
+      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2027-01-02T17:47:28.609263+00:00",
+      "event_id": "1a1e01d43d4ac3d845610b53",
+      "action_reaction": {
+        "event_id": "1a1e01d43d4ac3d845610b53",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "d4af01b0888ea5bd5dab5d4b": {
       "source": "PUBLIC_RSS",
       "feed_url": "https://www.trumpstruth.org/feed",
@@ -8658,30 +8681,6 @@
       "event_id": "1bfc3b46a02686befde07504",
       "action_reaction": {
         "event_id": "1bfc3b46a02686befde07504",
-        "event_type": "TRADE_DE_ESCALATION",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
-    },
-    "ac62628c4d6f20086151cbfc": {
-      "source": "TRUTH_ARCHIVE",
-      "url": "https://www.trumpstruth.org/",
-      "title": "",
-      "published": "",
-      "domains": [
-        "ENERGY",
-        "DEFENSE",
-        "MEDIA",
-        "REAL_ESTATE"
-      ],
-      "text": "Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. Menu Submit Search the Archive About the Site FAQ Stats Our site archives all of Donald Trump's TRUTH Social posts, providing a searchable index of his statements, video transcripts, and image descriptions. An independent, searchable archive of Donald Trump’s Truth Social posts, video transcripts, and image descriptions. Latest posts Donald J. Trump @realDonaldTrump · November 27, 2026, 5:23 AM Original Post We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions. Donald J. Trump @realDonaldTrump · November 26, 2026, 4:29 PM Original Post Donald J. Trump @realDonaldTrump · November 26, 2026, 1:58 PM Original Post Donald J. Trump @realDonaldTrump · November 26, 2026, 1:37 PM Original Post Donald J. Trump @realDonaldTrump · November 26, 2026, 10:45 AM Original Post HAPPY THANKSGIVING TO ALL AMERICAN PATRIOTS WHO HAVE WORKED SO HARD TO MAKE OUR COUNTRY GREAT! Additionally, I would like to wish a Happy Thanksgiving to even those who issued fake Economic Numbers, just prior to the Election, and corrected them",
-      "evidence": "PUBLIC_SOURCE_TEXT_PAGE_LEVEL",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-27T10:32:12.358663+00:00",
-      "event_id": "ac62628c4d6f20086151cbfc",
-      "action_reaction": {
-        "event_id": "ac62628c4d6f20086151cbfc",
         "event_type": "TRADE_DE_ESCALATION",
         "historical_matches": [],
         "historical_directions": {},
@@ -21307,19 +21306,19 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-02T17:45:09.608154+00:00",
+      "at": "2027-01-02T17:47:28.834063+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44142": {
-      "at": "2027-01-02T17:45:09.608154+00:00",
+      "at": "2027-01-02T17:47:28.834063+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/": {
-      "at": "2027-01-02T17:45:09.608154+00:00",
+      "at": "2027-01-02T17:47:28.834063+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44145": {
-      "at": "2027-01-02T17:45:09.608154+00:00",
+      "at": "2027-01-02T17:47:28.834063+00:00",
       "market": false
     }
   },
