@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-02T17:06:09.008915+00:00",
+  "updated_at": "2027-01-02T17:09:11.303291+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21307,15 +21307,15 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-02T17:06:08.989192+00:00",
+      "at": "2027-01-02T17:09:11.288007+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44142": {
-      "at": "2027-01-02T17:06:08.989192+00:00",
+      "at": "2027-01-02T17:09:11.288007+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/": {
-      "at": "2027-01-02T17:06:08.989192+00:00",
+      "at": "2027-01-02T17:09:11.288007+00:00",
       "market": false
     }
   },
