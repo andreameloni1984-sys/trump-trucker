@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-02T17:39:08.348178+00:00",
+  "updated_at": "2027-01-02T17:42:13.891420+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -1284,6 +1284,29 @@
     "OGE": "548eeb410921b1275693bfba"
   },
   "intelligence_history": {
+    "d4af01b0888ea5bd5dab5d4b": {
+      "source": "PUBLIC_RSS",
+      "feed_url": "https://www.trumpstruth.org/feed",
+      "url": "https://www.trumpstruth.org/statuses/44145",
+      "primary_url": "https://truthsocial.com/@realDonaldTrump/117893427611655521",
+      "title": "The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biolo",
+      "published": "Sat, 02 Jan 2027 17:29:03 +0000",
+      "domains": [
+        "DEFENSE"
+      ],
+      "text": "The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biolo The Ayatollah, Mojtaba Khamenei, is dead, along with numerous of his highest ranking Generals. The Ayatollah was the single individual most responsible for Iran’s growing campaign of violence, repression, terrorism, assassination, lethal plotting, mass murder, and programs to develop Chemical, Biological, and Nuclear Weapons, in all cases to target Americans and High Ranking American Officials. His death is a colossal Military Victory, and a WIN for the World. It is, by far, the Biggest, and Most Important, Moment of the War. Thank you for your attention to this matter. President DONALD J. TRUMP",
+      "evidence": "PUBLIC_RSS_ITEM",
+      "status": "POTENTIAL_CORRELATION",
+      "detected_at": "2027-01-02T17:42:12.344856+00:00",
+      "event_id": "d4af01b0888ea5bd5dab5d4b",
+      "action_reaction": {
+        "event_id": "d4af01b0888ea5bd5dab5d4b",
+        "event_type": "GEOPOLITICAL_ESCALATION",
+        "historical_matches": [],
+        "historical_directions": {},
+        "evidence": "NO_ANALOGUE"
+      }
+    },
     "d18ef86f57736c54c1d68772": {
       "source": "WHITE_HOUSE_RSS",
       "feed_url": "https://www.whitehouse.gov/feed/",
@@ -8664,30 +8687,6 @@
         "historical_directions": {},
         "evidence": "NO_ANALOGUE"
       }
-    },
-    "994b5e21dcb6cc508eecdb78": {
-      "source": "PUBLIC_RSS",
-      "feed_url": "https://www.trumpstruth.org/feed",
-      "url": "https://www.trumpstruth.org/statuses/43750",
-      "primary_url": "https://truthsocial.com/@realDonaldTrump/117687912933180934",
-      "title": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state.We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Ira",
-      "published": "Fri, 27 Nov 2026 10:23:58 +0000",
-      "domains": [
-        "ENERGY",
-        "DEFENSE"
-      ],
-      "text": "We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state.We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Ira We support Iraqi Prime Minister Ali al-Zaidi’s efforts to assert state authority throughout Iraq, stop the smuggling of Iraqi oil, end corruption, and bring all weapons under the exclusive control of the state. We support Prime Minister al-Zaidi’s efforts to build a united, prosperous, and strong Iraq that makes its own political decisions.",
-      "evidence": "PUBLIC_RSS_ITEM",
-      "status": "POTENTIAL_CORRELATION",
-      "detected_at": "2026-11-27T10:27:09.097248+00:00",
-      "event_id": "994b5e21dcb6cc508eecdb78",
-      "action_reaction": {
-        "event_id": "994b5e21dcb6cc508eecdb78",
-        "event_type": "ENERGY",
-        "historical_matches": [],
-        "historical_directions": {},
-        "evidence": "NO_ANALOGUE"
-      }
     }
   },
   "transactions": {
@@ -14113,7 +14112,8 @@
     "08db6e38a8f14e6eb3422dcc": "2026-12-31T21:45:08.773365+00:00",
     "47cdea1804d7bfa07debdcba": "2027-01-01T18:00:08.774560+00:00",
     "f706335e2e572774f983425b": "2027-01-01T23:32:21.714812+00:00",
-    "d18ef86f57736c54c1d68772": "2027-01-02T16:17:13.981241+00:00"
+    "d18ef86f57736c54c1d68772": "2027-01-02T16:17:13.981241+00:00",
+    "d4af01b0888ea5bd5dab5d4b": "2027-01-02T17:42:12.344839+00:00"
   },
   "intelligence_feed_initialized": {
     "https://www.trumpstruth.org/feed": "2026-11-22T04:20:48.631490+00:00",
@@ -21307,15 +21307,19 @@
       "market": true
     },
     "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/": {
-      "at": "2027-01-02T17:39:08.326559+00:00",
+      "at": "2027-01-02T17:42:12.359058+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44142": {
-      "at": "2027-01-02T17:39:08.326559+00:00",
+      "at": "2027-01-02T17:42:12.359058+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/": {
-      "at": "2027-01-02T17:39:08.326559+00:00",
+      "at": "2027-01-02T17:42:12.359058+00:00",
+      "market": false
+    },
+    "https://www.trumpstruth.org/statuses/44145": {
+      "at": "2027-01-02T17:42:12.359058+00:00",
       "market": false
     }
   },
