@@ -1275,7 +1275,7 @@
       "transaction_type": "DISCLOSURE_ONLY"
     }
   },
-  "updated_at": "2027-01-02T19:06:09.148416+00:00",
+  "updated_at": "2027-01-02T19:09:09.410847+00:00",
   "telegram_update_offset": 275590742,
   "telegram_active": true,
   "intelligence": {
@@ -21309,15 +21309,15 @@
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44142": {
-      "at": "2027-01-02T19:06:09.132574+00:00",
+      "at": "2027-01-02T19:09:09.390518+00:00",
       "market": false
     },
     "https://www.whitehouse.gov/fact-sheets/2027/01/fact-sheet-president-trump-authorizes-decisive-military-action-in-response-to-iranian-threats/": {
-      "at": "2027-01-02T19:06:09.132574+00:00",
+      "at": "2027-01-02T19:09:09.390518+00:00",
       "market": false
     },
     "https://www.trumpstruth.org/statuses/44145": {
-      "at": "2027-01-02T19:06:09.132574+00:00",
+      "at": "2027-01-02T19:09:09.390518+00:00",
       "market": false
     }
   },
